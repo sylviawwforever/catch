@@ -10,10 +10,10 @@
     "weibo"
    ],
    "platformHeat": {
-    "news": 6459000,
-    "weibo": 70000
+    "weibo": 890000,
+    "news": 3243000
    },
-   "heat": 6529000,
+   "heat": 4133000,
    "members": [
     {
      "platform": "news",
@@ -5630,20 +5630,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 42,
-    "videos_skipped": 22,
     "collected": 373,
-    "want": 1000,
-    "queries": [
-     "霍启山"
-    ],
-    "cached": 0,
-    "fresh": 373,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 13.7,
@@ -5956,13 +5946,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-21T13:00:00+08:00",
-      "label": "13:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-11-21T16:00:00+08:00",
       "label": "16:00",
       "total": 0,
@@ -6197,9 +6180,19 @@
        "weibo": 70000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-11-29T11:00:00+08:00",
+      "label": "11:00",
+      "total": 4133000,
+      "platforms": {
+       "weibo": 890000,
+       "news": 3243000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-11-29T06:59:55.780122+08:00",
+    "updatedAt": "2026-11-29T11:30:23.505154+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -6224,10 +6217,9 @@
     "weibo"
    ],
    "platformHeat": {
-    "news": 1760000,
-    "weibo": 30000
+    "weibo": 250000
    },
-   "heat": 1790000,
+   "heat": 250000,
    "members": [
     {
      "platform": "news",
@@ -18279,21 +18271,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 62,
-    "videos_skipped": 89,
     "collected": 802,
-    "want": 1000,
-    "queries": [
-     "演唱会",
-     "岳云鹏"
-    ],
-    "cached": 0,
-    "fresh": 802,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 24.9,
@@ -18606,13 +18587,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-20T18:00:00+08:00",
-      "label": "18:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-11-20T20:00:00+08:00",
       "label": "20:00",
       "total": 0,
@@ -18838,9 +18812,18 @@
        "weibo": 30000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-11-29T11:00:00+08:00",
+      "label": "11:00",
+      "total": 250000,
+      "platforms": {
+       "weibo": 250000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-11-29T06:59:55.915160+08:00",
+    "updatedAt": "2026-11-29T11:30:23.648710+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -18865,10 +18848,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 870000,
-    "weibo": 40000
+    "zhihu": 17380000
    },
-   "heat": 910000,
+   "heat": 17380000,
    "members": [
     {
      "platform": "zhihu",
@@ -24455,20 +24437,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 59,
-    "videos_skipped": 2,
     "collected": 371,
-    "want": 1000,
-    "queries": [
-     "布伦特"
-    ],
-    "cached": 0,
-    "fresh": 371,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 11.9,
@@ -24781,15 +24753,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-20T18:00:00+08:00",
-      "label": "18:00",
-      "total": 970000,
-      "platforms": {
-       "zhihu": 970000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-20T20:00:00+08:00",
       "label": "20:00",
       "total": 0,
@@ -25008,9 +24971,18 @@
        "weibo": 40000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-11-29T11:00:00+08:00",
+      "label": "11:00",
+      "total": 17380000,
+      "platforms": {
+       "zhihu": 17380000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-11-29T06:59:55.976756+08:00",
+    "updatedAt": "2026-11-29T11:30:23.722505+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -25035,10 +25007,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 770000,
-    "weibo": 30000
+    "zhihu": 580000
    },
-   "heat": 800000,
+   "heat": 580000,
    "members": [
     {
      "platform": "zhihu",
@@ -40060,20 +40031,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 46,
-    "videos_skipped": 0,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "董明珠"
-    ],
-    "cached": 628,
-    "fresh": 372,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 12.6,
@@ -40386,15 +40347,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-20T18:00:00+08:00",
-      "label": "18:00",
-      "total": 4634000,
-      "platforms": {
-       "news": 4634000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-20T20:00:00+08:00",
       "label": "20:00",
       "total": 1092000,
@@ -40605,9 +40557,18 @@
        "weibo": 30000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-11-29T11:00:00+08:00",
+      "label": "11:00",
+      "total": 580000,
+      "platforms": {
+       "zhihu": 580000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-11-29T06:59:56.182733+08:00",
+    "updatedAt": "2026-11-29T11:30:23.937410+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -40632,10 +40593,11 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 730000,
-    "weibo": 30000
+    "weibo": 150000,
+    "zhihu": 590000,
+    "news": 5529000
    },
-   "heat": 760000,
+   "heat": 6269000,
    "members": [
     {
      "platform": "zhihu",
@@ -53707,22 +53669,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 60,
-    "videos_skipped": 125,
     "collected": 870,
-    "want": 1000,
-    "queries": [
-     "明王朝",
-     "赵贞吉",
-     "十五日"
-    ],
-    "cached": 0,
-    "fresh": 870,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 12.5,
@@ -54035,16 +53985,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-19T15:00:00+08:00",
-      "label": "15:00",
-      "total": 385000,
-      "platforms": {
-       "weibo": 380000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-20T13:00:00+08:00",
       "label": "13:00",
       "total": 1252000,
@@ -54252,9 +54192,20 @@
        "weibo": 30000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-11-29T11:00:00+08:00",
+      "label": "11:00",
+      "total": 6269000,
+      "platforms": {
+       "weibo": 150000,
+       "zhihu": 590000,
+       "news": 5529000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-11-29T06:59:56.336702+08:00",
+    "updatedAt": "2026-11-29T11:30:24.102169+08:00",
     "measuredPoints": 24
    },
    "risk": {
