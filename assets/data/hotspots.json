@@ -1,54 +1,60 @@
 {
  "text": [
   {
-   "title": "一觉醒来3名航天员回地球了",
+   "title": "印度为何对中巴航天合作有心理落差",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 34214000,
+   "heat": 36277000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A53%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%9B%9E%E5%9C%B0%E7%90%83%E4%BA%86%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%8D%B0%E5%BA%A6%E4%B8%BA%E4%BD%95%E5%AF%B9%E4%B8%AD%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%90%88%E4%BD%9C%E6%9C%89%E5%BF%83%E7%90%86%E8%90%BD%E5%B7%AE%23",
    "board": "今日头条热榜",
    "tokens": [
-    "觉醒",
-    "航天员",
-    "地球"
+    "印度",
+    "为何",
+    "中巴",
+    "航天",
+    "合作",
+    "心理",
+    "落差"
    ]
   },
   {
-   "title": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？",
+   "title": "12 月初全国多地将迎大回暖，湖北、湖南等地最高气温将超 30℃，本轮回暖强度为何这么大？这正常吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 10570000,
+   "heat": 9820000,
    "rank": 1,
-   "url": "https://www.zhihu.com/question/2110294327440011837",
+   "url": "https://www.zhihu.com/question/2110102151867454603",
    "board": "知乎热榜",
    "tokens": [
-    "人行横道",
-    "绿灯",
-    "秒致",
-    "残疾人",
-    "身亡",
-    "暴露",
-    "背后",
-    "问题"
+    "月初",
+    "全国",
+    "多地",
+    "迎大",
+    "回暖",
+    "湖北",
+    "湖南",
+    "最高"
    ]
   },
   {
-   "title": "建议大家要多交低熵体朋友",
+   "title": "2人接触幼犬未做暴露处置发病死亡",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1070000,
+   "heat": 1170000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B",
+   "url": "https://s.weibo.com/weibo?q=2%E4%BA%BA%E6%8E%A5%E8%A7%A6%E5%B9%BC%E7%8A%AC%E6%9C%AA%E5%81%9A%E6%9A%B4%E9%9C%B2%E5%A4%84%E7%BD%AE%E5%8F%91%E7%97%85%E6%AD%BB%E4%BA%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "建议",
-    "大家",
-    "交低",
-    "朋友"
+    "接触",
+    "幼犬",
+    "暴露",
+    "处置",
+    "发病",
+    "死亡"
    ]
   },
   {
@@ -86,69 +92,70 @@
    ]
   },
   {
-   "title": "Sam Darnold",
+   "title": "Cyber Monday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Sam%20Darnold",
+   "url": "https://twitter.com/search?q=Cyber%20Monday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Sam",
-    "Darnold"
+    "Cyber",
+    "Monday"
    ]
   },
   {
-   "title": "霍家三“儿媳”3种国籍",
+   "title": "王力宏李靓蕾为离婚官司出庭",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 30958000,
+   "heat": 32825000,
    "rank": 12,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%9C%8D%E5%AE%B6%E4%B8%89%E2%80%9C%E5%84%BF%E5%AA%B3%E2%80%9D3%E7%A7%8D%E5%9B%BD%E7%B1%8D%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%9D%8E%E9%9D%93%E8%95%BE%E4%B8%BA%E7%A6%BB%E5%A9%9A%E5%AE%98%E5%8F%B8%E5%87%BA%E5%BA%AD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "霍家",
-    "儿媳",
-    "国籍"
+    "王力宏",
+    "李靓蕾",
+    "离婚",
+    "官司",
+    "出庭"
    ]
   },
   {
-   "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权 30 分，周琦 21+15，如何评价本场比赛？",
+   "title": "博主感慨香港餐饮冷清到令人唏嘘，直言现在澳门比香港餐饮做得好，这是香港餐饮普遍现状吗？破局点在哪？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5220000,
+   "heat": 4280000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2110493581592848260",
+   "url": "https://www.zhihu.com/question/2110438963974334121",
    "board": "知乎热榜",
    "tokens": [
-    "男篮",
-    "预赛",
-    "中国男篮",
-    "加时",
-    "黎巴嫩",
-    "男篮",
-    "李弘权",
-    "周琦"
+    "博主",
+    "感慨",
+    "香港",
+    "餐饮",
+    "冷清",
+    "令人",
+    "唏嘘",
+    "直言"
    ]
   },
   {
-   "title": "今年是暖冬前冬冷后冬暖",
+   "title": "失主向迪士尼捡14万戒指者道歉",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 770000,
+   "heat": 1010000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96",
+   "url": "https://s.weibo.com/weibo?q=%E5%A4%B1%E4%B8%BB%E5%90%91%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E8%80%85%E9%81%93%E6%AD%89",
    "board": "微博热搜榜",
    "tokens": [
-    "今年",
-    "暖冬",
-    "前冬",
-    "冷后",
-    "冬暖"
+    "失主",
+    "迪士尼",
+    "戒指",
+    "道歉"
    ]
   },
   {
@@ -185,67 +192,66 @@
    ]
   },
   {
-   "title": "49ers",
+   "title": "#bytedanceSeedaudio",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=49ers",
+   "url": "https://twitter.com/search?q=%23bytedanceSeedaudio",
    "board": "X Trending (24h)",
    "tokens": [
-    "49ers"
+    "bytedanceSeedaudio"
    ]
   },
   {
-   "title": "蓄势聚能阔步行",
+   "title": "人工智能+交通运输”竞相创新",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 28012000,
+   "heat": 29701000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%93%84%E5%8A%BF%E8%81%9A%E8%83%BD%E9%98%94%E6%AD%A5%E8%A1%8C%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%2B%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E2%80%9D%E7%AB%9E%E7%9B%B8%E5%88%9B%E6%96%B0%23",
    "board": "今日头条热榜",
    "tokens": [
-    "蓄势",
-    "聚能",
-    "步行"
+    "人工智能",
+    "交通运输",
+    "竞相",
+    "创新"
    ]
   },
   {
-   "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+   "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4640000,
+   "heat": 4100000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2110045059974426625",
+   "url": "https://www.zhihu.com/question/2109395585832858299",
    "board": "知乎热榜",
    "tokens": [
-    "阿斯",
-    "CEO",
-    "提出",
-    "对华",
-    "出售",
-    "老一代",
-    "设备",
-    "保代差"
+    "网传",
+    "RSA",
+    "OpenAI",
+    "Anthropic",
+    "攻破",
+    "传闻",
+    "可信度"
    ]
   },
   {
-   "title": "神舟二十三号返回全记录",
+   "title": "宪法点亮生活",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 600000,
+   "heat": 680000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95",
+   "url": "https://s.weibo.com/weibo?q=%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB",
    "board": "微博热搜榜",
    "tokens": [
-    "神舟",
-    "二十三",
-    "返回",
-    "全记录"
+    "宪法",
+    "点亮",
+    "生活"
    ]
   },
   {
@@ -278,54 +284,51 @@
    ]
   },
   {
-   "title": "Raiders",
+   "title": "Good Monday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=Raiders",
+   "url": "https://twitter.com/search?q=Good%20Monday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Raiders"
+    "Good",
+    "Monday"
    ]
   },
   {
-   "title": "巴航天员出舱自己拉上拉链保暖",
+   "title": "孙颖莎打出11比0笑了",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 25346000,
+   "heat": 26875000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%89%93%E5%87%BA11%E6%AF%940%E7%AC%91%E4%BA%86%23",
    "board": "今日头条热榜",
    "tokens": [
-    "航天员",
-    "出舱",
-    "自己",
-    "拉上",
-    "拉链",
-    "保暖"
+    "孙颖莎",
+    "打出"
    ]
   },
   {
-   "title": "怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？",
+   "title": "法国正式陷入经济衰退，2026 年第三季度 GDP 下降 0.2%，主要原因是什么，有无复苏希望？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4570000,
+   "heat": 3670000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2110361214081618275",
+   "url": "https://www.zhihu.com/question/2110024884151755967",
    "board": "知乎热榜",
    "tokens": [
-    "搜狐",
-    "张朝阳",
-    "有点",
-    "庆幸",
-    "搜狐",
-    "模型",
-    "搜狐",
-    "而言"
+    "法国",
+    "正式",
+    "陷入",
+    "经济衰退",
+    "第三季度",
+    "GDP",
+    "下降",
+    "0.2%"
    ]
   },
   {
@@ -333,7 +336,7 @@
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 600000,
+   "heat": 640000,
    "rank": 4,
    "url": "https://s.weibo.com/weibo?q=%E5%A5%BD%E7%BE%BD%E7%BB%92%E6%9C%8D%E6%80%BB%E8%A6%81%E6%9C%89%E4%B8%AA%E7%AD%94%E6%A1%88",
    "board": "微博热搜榜",
@@ -382,63 +385,67 @@
    ]
   },
   {
-   "title": "Seahawks",
+   "title": "Spain",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Seahawks",
+   "url": "https://twitter.com/search?q=Spain",
    "board": "X Trending (24h)",
    "tokens": [
-    "Seahawks"
+    "Spain"
    ]
   },
   {
-   "title": "金正恩将访华",
+   "title": "A股放量大涨行情能延续吗",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 22934000,
+   "heat": 24317000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E%23",
+   "url": "https://so.toutiao.com/search?keyword=%23A%E8%82%A1%E6%94%BE%E9%87%8F%E5%A4%A7%E6%B6%A8%E8%A1%8C%E6%83%85%E8%83%BD%E5%BB%B6%E7%BB%AD%E5%90%97%23",
    "board": "今日头条热榜",
    "tokens": [
-    "金正恩",
-    "访华"
+    "A股",
+    "放量",
+    "大涨",
+    "行情",
+    "延续"
    ]
   },
   {
-   "title": "神舟二十三号载人飞船返回舱成功着陆，航天员张志远、黎家盈、阿里顺利出舱，本次返回任务哪些信息值得关注？",
+   "title": "巴基斯坦航天员在「天宫」为何只待 5 天？他的任务定位是什么？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3870000,
+   "heat": 3100000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2109991650999248515",
+   "url": "https://www.zhihu.com/question/2110771405088192495",
    "board": "知乎热榜",
    "tokens": [
-    "神舟",
-    "二十三",
-    "载人",
-    "飞船",
-    "返回舱",
-    "成功",
-    "着陆",
-    "航天员"
+    "巴基斯坦",
+    "航天员",
+    "天宫",
+    "为何",
+    "只待",
+    "任务",
+    "定位"
    ]
   },
   {
-   "title": "伊能静 我谁也不站",
+   "title": "曝Diable加入BLG",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 480000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99+%E6%88%91%E8%B0%81%E4%B9%9F%E4%B8%8D%E7%AB%99",
+   "url": "https://s.weibo.com/weibo?q=%E6%9B%9DDiable%E5%8A%A0%E5%85%A5BLG",
    "board": "微博热搜榜",
    "tokens": [
-    "伊能静"
+    "Diable",
+    "加入",
+    "BLG"
    ]
   },
   {
@@ -475,70 +482,68 @@
    ]
   },
   {
-   "title": "Browns",
+   "title": "#MondayMotivation",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Browns",
+   "url": "https://twitter.com/search?q=%23MondayMotivation",
    "board": "X Trending (24h)",
    "tokens": [
-    "Browns"
+    "MondayMotivation"
    ]
   },
   {
-   "title": "今年是暖冬前冬冷后冬暖",
+   "title": "普京听到毛主席名言会心一笑",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 20752000,
+   "heat": 22003000,
    "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%99%AE%E4%BA%AC%E5%90%AC%E5%88%B0%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%90%8D%E8%A8%80%E4%BC%9A%E5%BF%83%E4%B8%80%E7%AC%91%23",
    "board": "今日头条热榜",
    "tokens": [
-    "今年",
-    "暖冬",
-    "前冬",
-    "冷后",
-    "冬暖"
+    "普京",
+    "听到",
+    "毛主席",
+    "名言",
+    "会心一笑"
    ]
   },
   {
-   "title": "韩国主播展开 iPhoneDuo 时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+   "title": "河南洛宁投资 2800 万建饮水工程，完工却没水喝，湖南新化也有类似情况，两地成立调查组，具体情况如何？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2440000,
+   "heat": 2360000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2110293899809920117",
+   "url": "https://www.zhihu.com/question/2110667449498428765",
    "board": "知乎热榜",
    "tokens": [
-    "韩国",
-    "主播",
-    "展开",
-    "iPhoneDuo",
-    "手机",
-    "当场",
-    "爆屏",
-    "问题"
+    "河南",
+    "洛宁",
+    "投资",
+    "万建",
+    "饮水",
+    "工程",
+    "完工",
+    "没水"
    ]
   },
   {
-   "title": "中国单次在轨时间最长女航天员",
+   "title": "曝JackeyLove暂别赛场",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 510000,
+   "heat": 470000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%95%E6%AC%A1%E5%9C%A8%E8%BD%A8%E6%97%B6%E9%97%B4%E6%9C%80%E9%95%BF%E5%A5%B3%E8%88%AA%E5%A4%A9%E5%91%98",
+   "url": "https://s.weibo.com/weibo?q=%E6%9B%9DJackeyLove%E6%9A%82%E5%88%AB%E8%B5%9B%E5%9C%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "中国",
-    "单次",
-    "时间",
-    "最长",
-    "航天员"
+    "JackeyLove",
+    "暂别",
+    "赛场"
    ]
   },
   {
@@ -578,67 +583,70 @@
    ]
   },
   {
-   "title": "Spain",
+   "title": "Victory Monday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Spain",
+   "url": "https://twitter.com/search?q=Victory%20Monday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Spain"
+    "Victory",
+    "Monday"
    ]
   },
   {
-   "title": "黎家盈用粤语说“我返来喇”",
+   "title": "中低风险理财大面积破净普通人该咋办",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 18777000,
+   "heat": 19909000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%94%A8%E7%B2%A4%E8%AF%AD%E8%AF%B4%E2%80%9C%E6%88%91%E8%BF%94%E6%9D%A5%E5%96%87%E2%80%9D%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E4%BD%8E%E9%A3%8E%E9%99%A9%E7%90%86%E8%B4%A2%E5%A4%A7%E9%9D%A2%E7%A7%AF%E7%A0%B4%E5%87%80%E6%99%AE%E9%80%9A%E4%BA%BA%E8%AF%A5%E5%92%8B%E5%8A%9E%23",
    "board": "今日头条热榜",
    "tokens": [
-    "黎家",
-    "盈用",
-    "粤语",
-    "返来"
+    "风险",
+    "理财",
+    "大面积",
+    "破净",
+    "普通人",
+    "咋办"
    ]
   },
   {
-   "title": "国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？",
+   "title": "为什么赛博朋克 2077 的非洲成为了发达地区？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2020000,
+   "heat": 1810000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2109674559091762664",
+   "url": "https://www.zhihu.com/question/2109757768488034725",
    "board": "知乎热榜",
    "tokens": [
-    "国务院",
-    "国资委",
-    "要求",
-    "央企对",
-    "产能",
-    "过剩",
-    "低价",
-    "竞争"
+    "赛博",
+    "朋克",
+    "非洲",
+    "成为",
+    "发达",
+    "地区"
    ]
   },
   {
-   "title": "巴基斯坦航天员出舱了",
+   "title": "小米集团入选2026中国企业500强",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 370000,
+   "heat": 460000,
    "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%BA%86",
+   "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E9%9B%86%E5%9B%A2%E5%85%A5%E9%80%892026%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A500%E5%BC%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "巴基斯坦",
-    "航天员",
-    "出舱"
+    "小米",
+    "集团",
+    "入选",
+    "中国",
+    "企业"
    ]
   },
   {
@@ -676,68 +684,66 @@
    ]
   },
   {
-   "title": "Niners",
+   "title": "#IDontWantToOverreactBUT",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=Niners",
+   "url": "https://twitter.com/search?q=%23IDontWantToOverreactBUT",
    "board": "X Trending (24h)",
    "tokens": [
-    "Niners"
+    "IDontWantToOverreactBUT"
    ]
   },
   {
-   "title": "航天员为什么在太空换船",
+   "title": "香港航天员太空出差189天回家",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 16990000,
-   "rank": 9,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8%E5%A4%AA%E7%A9%BA%E6%8D%A2%E8%88%B9%23",
+   "heat": 18015000,
+   "rank": 7,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%A6%99%E6%B8%AF%E8%88%AA%E5%A4%A9%E5%91%98%E5%A4%AA%E7%A9%BA%E5%87%BA%E5%B7%AE189%E5%A4%A9%E5%9B%9E%E5%AE%B6%23",
    "board": "今日头条热榜",
    "tokens": [
+    "香港",
     "航天员",
     "太空",
-    "换船"
+    "出差",
+    "回家"
    ]
   },
   {
-   "title": "长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？",
+   "title": "为什么古人相信水银、明矾、硫磺等物质可以炼出长生不老药？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2000000,
+   "heat": 1720000,
    "rank": 8,
-   "url": "https://www.zhihu.com/question/2110050858050311311",
+   "url": "https://www.zhihu.com/question/314302015",
    "board": "知乎热榜",
    "tokens": [
-    "长崎",
-    "核爆",
-    "资料馆",
-    "启动",
-    "南京大屠杀",
-    "改称",
-    "南京",
-    "看待"
+    "古人",
+    "相信",
+    "水银",
+    "明矾",
+    "硫磺",
+    "物质",
+    "炼出",
+    "长生不老"
    ]
   },
   {
-   "title": "1129i茅台年度品牌节福利",
+   "title": "孙颖莎11比0后笑了",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 350000,
+   "heat": 450000,
    "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=1129i%E8%8C%85%E5%8F%B0%E5%B9%B4%E5%BA%A6%E5%93%81%E7%89%8C%E8%8A%82%E7%A6%8F%E5%88%A9",
+   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E11%E6%AF%940%E5%90%8E%E7%AC%91%E4%BA%86",
    "board": "微博热搜榜",
    "tokens": [
-    "1129i",
-    "茅台",
-    "年度",
-    "品牌",
-    "福利"
+    "孙颖莎"
    ]
   },
   {
@@ -777,67 +783,73 @@
    ]
   },
   {
-   "title": "Padres",
+   "title": "America in Bloom",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=Padres",
+   "url": "https://twitter.com/search?q=America%20in%20Bloom",
    "board": "X Trending (24h)",
    "tokens": [
-    "Padres"
+    "America",
+    "in",
+    "Bloom"
    ]
   },
   {
-   "title": "神二十三航天员返回地球意味着什么",
+   "title": "05后女大学生反向代购月入6万多",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 15373000,
-   "rank": 13,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%A5%9E%E4%BA%8C%E5%8D%81%E4%B8%89%E8%88%AA%E5%A4%A9%E5%91%98%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%23",
+   "heat": 16300000,
+   "rank": 8,
+   "url": "https://so.toutiao.com/search?keyword=%2305%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A%23",
    "board": "今日头条热榜",
    "tokens": [
-    "二十三",
-    "航天员",
-    "返回",
-    "地球",
-    "意味着"
+    "大学生",
+    "反向",
+    "代购",
+    "月入",
+    "万多"
    ]
   },
   {
-   "title": "Claude 被曝投毒 AI 科研，官方否认其系蓄意破坏，马斯克质疑其底层训练机制，到底是怎么回事？",
+   "title": "如何看待明星刘仪伟最近声称重庆火锅的历史只有三十多年，都是现在的人编出来的传统？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1990000,
+   "heat": 1650000,
    "rank": 9,
-   "url": "https://www.zhihu.com/question/2110372958103512826",
+   "url": "https://www.zhihu.com/question/2110346684010124502",
    "board": "知乎热榜",
    "tokens": [
-    "Claude",
-    "投毒",
-    "AI",
-    "科研",
-    "否认",
-    "其系",
-    "蓄意",
-    "破坏"
+    "看待",
+    "明星",
+    "刘仪伟",
+    "最近",
+    "声称",
+    "重庆火锅",
+    "历史",
+    "只有"
    ]
   },
   {
-   "title": "金正恩将访华",
+   "title": "白小纯就这样被猫舍老板梭哈小号ID",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 320000,
+   "heat": 430000,
    "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E",
+   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%B0%B1%E8%BF%99%E6%A0%B7%E8%A2%AB%E7%8C%AB%E8%88%8D%E8%80%81%E6%9D%BF%E6%A2%AD%E5%93%88%E5%B0%8F%E5%8F%B7ID",
    "board": "微博热搜榜",
    "tokens": [
-    "金正恩",
-    "访华"
+    "白小纯",
+    "这样",
+    "老板",
+    "梭哈",
+    "小号",
+    "ID"
    ]
   },
   {
@@ -875,69 +887,69 @@
    ]
   },
   {
-   "title": "#RHOP",
+   "title": "Lightning Lake",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=%23RHOP",
+   "url": "https://twitter.com/search?q=Lightning%20Lake",
    "board": "X Trending (24h)",
    "tokens": [
-    "RHOP"
+    "Lightning",
+    "Lake"
    ]
   },
   {
-   "title": "特朗普说桑切斯败选太棒了",
+   "title": "2026东北剧大爆发",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 13910000,
-   "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E6%A1%91%E5%88%87%E6%96%AF%E8%B4%A5%E9%80%89%E5%A4%AA%E6%A3%92%E4%BA%86%23",
+   "heat": 14749000,
+   "rank": 9,
+   "url": "https://so.toutiao.com/search?keyword=%232026%E4%B8%9C%E5%8C%97%E5%89%A7%E5%A4%A7%E7%88%86%E5%8F%91%23",
    "board": "今日头条热榜",
    "tokens": [
-    "特朗普",
-    "桑切斯",
-    "败选",
-    "太棒了"
+    "东北",
+    "剧大",
+    "爆发"
    ]
   },
   {
-   "title": "中国男篮不敌黎巴嫩，官方向球迷致歉，称将针对性解决问题，目前男篮最大的问题是什么？",
+   "title": "网传 Jackeylove 将于 2027 赛季加盟 BLG，你觉得该信息可信度有多高？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1980000,
+   "heat": 1600000,
    "rank": 10,
-   "url": "https://www.zhihu.com/question/2110644662109037094",
+   "url": "https://www.zhihu.com/question/2110688855959368471",
    "board": "知乎热榜",
    "tokens": [
-    "中国男篮",
-    "黎巴嫩",
-    "球迷",
-    "致歉",
-    "针对性",
-    "解决问题",
-    "男篮",
-    "最大"
+    "网传",
+    "Jackeylove",
+    "赛季",
+    "加盟",
+    "BLG",
+    "觉得",
+    "信息",
+    "可信度"
    ]
   },
   {
-   "title": "05后女大学生反向代购月入6万多",
+   "title": "成毅跳舞兑现破万福利",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 300000,
+   "heat": 400000,
    "rank": 10,
-   "url": "https://s.weibo.com/weibo?q=05%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A",
+   "url": "https://s.weibo.com/weibo?q=%E6%88%90%E6%AF%85%E8%B7%B3%E8%88%9E%E5%85%91%E7%8E%B0%E7%A0%B4%E4%B8%87%E7%A6%8F%E5%88%A9",
    "board": "微博热搜榜",
    "tokens": [
-    "大学生",
-    "反向",
-    "代购",
-    "月入",
-    "万多"
+    "成毅",
+    "跳舞",
+    "兑现",
+    "破万",
+    "福利"
    ]
   },
   {
@@ -970,53 +982,57 @@
    ]
   },
   {
-   "title": "Seattle",
+   "title": "#MondayVibes",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=Seattle",
+   "url": "https://twitter.com/search?q=%23MondayVibes",
    "board": "X Trending (24h)",
    "tokens": [
-    "Seattle"
+    "MondayVibes"
    ]
   }
  ],
  "ranking": [
   {
-   "title": "一觉醒来3名航天员回地球了",
+   "title": "印度为何对中巴航天合作有心理落差",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 34214000,
+   "heat": 36277000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A53%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%9B%9E%E5%9C%B0%E7%90%83%E4%BA%86%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%8D%B0%E5%BA%A6%E4%B8%BA%E4%BD%95%E5%AF%B9%E4%B8%AD%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%90%88%E4%BD%9C%E6%9C%89%E5%BF%83%E7%90%86%E8%90%BD%E5%B7%AE%23",
    "board": "今日头条热榜",
    "tokens": [
-    "觉醒",
-    "航天员",
-    "地球"
+    "印度",
+    "为何",
+    "中巴",
+    "航天",
+    "合作",
+    "心理",
+    "落差"
    ]
   },
   {
-   "title": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？",
+   "title": "12 月初全国多地将迎大回暖，湖北、湖南等地最高气温将超 30℃，本轮回暖强度为何这么大？这正常吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 10570000,
+   "heat": 9820000,
    "rank": 1,
-   "url": "https://www.zhihu.com/question/2110294327440011837",
+   "url": "https://www.zhihu.com/question/2110102151867454603",
    "board": "知乎热榜",
    "tokens": [
-    "人行横道",
-    "绿灯",
-    "秒致",
-    "残疾人",
-    "身亡",
-    "暴露",
-    "背后",
-    "问题"
+    "月初",
+    "全国",
+    "多地",
+    "迎大",
+    "回暖",
+    "湖北",
+    "湖南",
+    "最高"
    ]
   },
   {
@@ -1038,19 +1054,21 @@
    ]
   },
   {
-   "title": "建议大家要多交低熵体朋友",
+   "title": "2人接触幼犬未做暴露处置发病死亡",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1070000,
+   "heat": 1170000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B",
+   "url": "https://s.weibo.com/weibo?q=2%E4%BA%BA%E6%8E%A5%E8%A7%A6%E5%B9%BC%E7%8A%AC%E6%9C%AA%E5%81%9A%E6%9A%B4%E9%9C%B2%E5%A4%84%E7%BD%AE%E5%8F%91%E7%97%85%E6%AD%BB%E4%BA%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "建议",
-    "大家",
-    "交低",
-    "朋友"
+    "接触",
+    "幼犬",
+    "暴露",
+    "处置",
+    "发病",
+    "死亡"
    ]
   },
   {
@@ -1088,37 +1106,37 @@
    ]
   },
   {
-   "title": "Sam Darnold",
+   "title": "Cyber Monday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Sam%20Darnold",
+   "url": "https://twitter.com/search?q=Cyber%20Monday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Sam",
-    "Darnold"
+    "Cyber",
+    "Monday"
    ]
   },
   {
-   "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
+   "title": "西班牙大选改写政治格局：首相桑切斯承认败选，极右翼政党或首次入阁",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34588503",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34590568",
    "board": "澎湃新闻",
    "tokens": [
-    "AI",
-    "攻破",
-    "密码学",
-    "核心",
-    "难题",
-    "专家",
-    "警告",
-    "全球"
+    "西班牙",
+    "大选",
+    "改写",
+    "政治",
+    "格局",
+    "首相",
+    "桑切斯",
+    "承认"
    ]
   },
   {
@@ -1142,21 +1160,17 @@
    ]
   },
   {
-   "title": "巴航天员出舱自己拉上拉链保暖",
+   "title": "孙颖莎打出11比0笑了",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 25346000,
+   "heat": 26875000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E6%89%93%E5%87%BA11%E6%AF%940%E7%AC%91%E4%BA%86%23",
    "board": "今日头条热榜",
    "tokens": [
-    "航天员",
-    "出舱",
-    "自己",
-    "拉上",
-    "拉链",
-    "保暖"
+    "孙颖莎",
+    "打出"
    ]
   },
   {
@@ -1176,40 +1190,39 @@
    ]
   },
   {
-   "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权 30 分，周琦 21+15，如何评价本场比赛？",
+   "title": "博主感慨香港餐饮冷清到令人唏嘘，直言现在澳门比香港餐饮做得好，这是香港餐饮普遍现状吗？破局点在哪？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5220000,
+   "heat": 4280000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2110493581592848260",
+   "url": "https://www.zhihu.com/question/2110438963974334121",
    "board": "知乎热榜",
    "tokens": [
-    "男篮",
-    "预赛",
-    "中国男篮",
-    "加时",
-    "黎巴嫩",
-    "男篮",
-    "李弘权",
-    "周琦"
+    "博主",
+    "感慨",
+    "香港",
+    "餐饮",
+    "冷清",
+    "令人",
+    "唏嘘",
+    "直言"
    ]
   },
   {
-   "title": "今年是暖冬前冬冷后冬暖",
+   "title": "失主向迪士尼捡14万戒指者道歉",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 770000,
+   "heat": 1010000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96",
+   "url": "https://s.weibo.com/weibo?q=%E5%A4%B1%E4%B8%BB%E5%90%91%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E8%80%85%E9%81%93%E6%AD%89",
    "board": "微博热搜榜",
    "tokens": [
-    "今年",
-    "暖冬",
-    "前冬",
-    "冷后",
-    "冬暖"
+    "失主",
+    "迪士尼",
+    "戒指",
+    "道歉"
    ]
   },
   {
@@ -1266,36 +1279,34 @@
    ]
   },
   {
-   "title": "49ers",
+   "title": "#bytedanceSeedaudio",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=49ers",
+   "url": "https://twitter.com/search?q=%23bytedanceSeedaudio",
    "board": "X Trending (24h)",
    "tokens": [
-    "49ers"
+    "bytedanceSeedaudio"
    ]
   },
   {
-   "title": "央视曝光部分惠民饮水工程成“摆设”：耗资数千万元村民仍挑水",
+   "title": "经纬度｜二手经济火热，该省省、该花花",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34589118",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34575075",
    "board": "澎湃新闻",
    "tokens": [
-    "部分",
-    "惠民",
-    "饮水",
-    "工程",
-    "摆设",
-    "耗资",
-    "数千万元",
-    "村民"
+    "经纬度",
+    "二手",
+    "经济",
+    "火热",
+    "该省",
+    "花花"
    ]
   },
   {
@@ -1316,18 +1327,19 @@
    ]
   },
   {
-   "title": "蓄势聚能阔步行",
+   "title": "人工智能+交通运输”竞相创新",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 28012000,
+   "heat": 29701000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%93%84%E5%8A%BF%E8%81%9A%E8%83%BD%E9%98%94%E6%AD%A5%E8%A1%8C%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%2B%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E2%80%9D%E7%AB%9E%E7%9B%B8%E5%88%9B%E6%96%B0%23",
    "board": "今日头条热榜",
    "tokens": [
-    "蓄势",
-    "聚能",
-    "步行"
+    "人工智能",
+    "交通运输",
+    "竞相",
+    "创新"
    ]
   },
   {
@@ -1350,39 +1362,37 @@
    ]
   },
   {
-   "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+   "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4640000,
+   "heat": 4100000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2110045059974426625",
+   "url": "https://www.zhihu.com/question/2109395585832858299",
    "board": "知乎热榜",
    "tokens": [
-    "阿斯",
-    "CEO",
-    "提出",
-    "对华",
-    "出售",
-    "老一代",
-    "设备",
-    "保代差"
+    "网传",
+    "RSA",
+    "OpenAI",
+    "Anthropic",
+    "攻破",
+    "传闻",
+    "可信度"
    ]
   },
   {
-   "title": "神舟二十三号返回全记录",
+   "title": "宪法点亮生活",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 600000,
+   "heat": 680000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95",
+   "url": "https://s.weibo.com/weibo?q=%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB",
    "board": "微博热搜榜",
    "tokens": [
-    "神舟",
-    "二十三",
-    "返回",
-    "全记录"
+    "宪法",
+    "点亮",
+    "生活"
    ]
   },
   {
@@ -1435,36 +1445,34 @@
    ]
   },
   {
-   "title": "Raiders",
+   "title": "Good Monday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=Raiders",
+   "url": "https://twitter.com/search?q=Good%20Monday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Raiders"
+    "Good",
+    "Monday"
    ]
   },
   {
-   "title": "谭案说法｜北大教师遭医疗损害单眼近乎失明维权11年获赔388万元，锁定证据是关键",
+   "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34587310",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34590833",
    "board": "澎湃新闻",
    "tokens": [
-    "谭案",
-    "说法",
-    "北大",
-    "教师",
-    "医疗",
-    "损害",
-    "单眼",
-    "近乎"
+    "朝鲜劳动党",
+    "总书记",
+    "国务委员",
+    "金正恩",
+    "访华"
    ]
   },
   {
@@ -1484,17 +1492,20 @@
    ]
   },
   {
-   "title": "金正恩将访华",
+   "title": "A股放量大涨行情能延续吗",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 22934000,
+   "heat": 24317000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E%23",
+   "url": "https://so.toutiao.com/search?keyword=%23A%E8%82%A1%E6%94%BE%E9%87%8F%E5%A4%A7%E6%B6%A8%E8%A1%8C%E6%83%85%E8%83%BD%E5%BB%B6%E7%BB%AD%E5%90%97%23",
    "board": "今日头条热榜",
    "tokens": [
-    "金正恩",
-    "访华"
+    "A股",
+    "放量",
+    "大涨",
+    "行情",
+    "延续"
    ]
   },
   {
@@ -1514,23 +1525,23 @@
    ]
   },
   {
-   "title": "怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？",
+   "title": "法国正式陷入经济衰退，2026 年第三季度 GDP 下降 0.2%，主要原因是什么，有无复苏希望？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4570000,
+   "heat": 3670000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2110361214081618275",
+   "url": "https://www.zhihu.com/question/2110024884151755967",
    "board": "知乎热榜",
    "tokens": [
-    "搜狐",
-    "张朝阳",
-    "有点",
-    "庆幸",
-    "搜狐",
-    "模型",
-    "搜狐",
-    "而言"
+    "法国",
+    "正式",
+    "陷入",
+    "经济衰退",
+    "第三季度",
+    "GDP",
+    "下降",
+    "0.2%"
    ]
   },
   {
@@ -1538,7 +1549,7 @@
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 600000,
+   "heat": 640000,
    "rank": 4,
    "url": "https://s.weibo.com/weibo?q=%E5%A5%BD%E7%BE%BD%E7%BB%92%E6%9C%8D%E6%80%BB%E8%A6%81%E6%9C%89%E4%B8%AA%E7%AD%94%E6%A1%88",
    "board": "微博热搜榜",
@@ -1607,36 +1618,32 @@
    ]
   },
   {
-   "title": "Seahawks",
+   "title": "Spain",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Seahawks",
+   "url": "https://twitter.com/search?q=Spain",
    "board": "X Trending (24h)",
    "tokens": [
-    "Seahawks"
+    "Spain"
    ]
   },
   {
-   "title": "央媒曝光湖北公安县丹水河变黑水河：大面积死鱼死虾，记者取样被执法队长阻拦",
+   "title": "100比101不敌黎巴嫩，中国男篮致歉",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34587450",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34590413",
    "board": "澎湃新闻",
    "tokens": [
-    "央媒",
-    "湖北",
-    "公安县",
-    "水河",
-    "黑水河",
-    "大面积",
-    "死鱼",
-    "取样"
+    "不敌",
+    "黎巴嫩",
+    "中国男篮",
+    "致歉"
    ]
   },
   {
@@ -1655,20 +1662,20 @@
    ]
   },
   {
-   "title": "今年是暖冬前冬冷后冬暖",
+   "title": "普京听到毛主席名言会心一笑",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 20752000,
+   "heat": 22003000,
    "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%99%AE%E4%BA%AC%E5%90%AC%E5%88%B0%E6%AF%9B%E4%B8%BB%E5%B8%AD%E5%90%8D%E8%A8%80%E4%BC%9A%E5%BF%83%E4%B8%80%E7%AC%91%23",
    "board": "今日头条热榜",
    "tokens": [
-    "今年",
-    "暖冬",
-    "前冬",
-    "冷后",
-    "冬暖"
+    "普京",
+    "听到",
+    "毛主席",
+    "名言",
+    "会心一笑"
    ]
   },
   {
@@ -1689,36 +1696,37 @@
    ]
   },
   {
-   "title": "神舟二十三号载人飞船返回舱成功着陆，航天员张志远、黎家盈、阿里顺利出舱，本次返回任务哪些信息值得关注？",
+   "title": "巴基斯坦航天员在「天宫」为何只待 5 天？他的任务定位是什么？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3870000,
+   "heat": 3100000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2109991650999248515",
+   "url": "https://www.zhihu.com/question/2110771405088192495",
    "board": "知乎热榜",
    "tokens": [
-    "神舟",
-    "二十三",
-    "载人",
-    "飞船",
-    "返回舱",
-    "成功",
-    "着陆",
-    "航天员"
+    "巴基斯坦",
+    "航天员",
+    "天宫",
+    "为何",
+    "只待",
+    "任务",
+    "定位"
    ]
   },
   {
-   "title": "伊能静 我谁也不站",
+   "title": "曝Diable加入BLG",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 480000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E8%83%BD%E9%9D%99+%E6%88%91%E8%B0%81%E4%B9%9F%E4%B8%8D%E7%AB%99",
+   "url": "https://s.weibo.com/weibo?q=%E6%9B%9DDiable%E5%8A%A0%E5%85%A5BLG",
    "board": "微博热搜榜",
    "tokens": [
-    "伊能静"
+    "Diable",
+    "加入",
+    "BLG"
    ]
   },
   {
@@ -1775,50 +1783,54 @@
    ]
   },
   {
-   "title": "Browns",
+   "title": "#MondayMotivation",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Browns",
+   "url": "https://twitter.com/search?q=%23MondayMotivation",
    "board": "X Trending (24h)",
    "tokens": [
-    "Browns"
+    "MondayMotivation"
    ]
   },
   {
-   "title": "言短意长｜是时候让仿品退出博物馆了",
+   "title": "神舟二十三号载人飞船返回舱成功着陆，首次中外航天员联合飞行顺利完成",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34587765",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34590456",
    "board": "澎湃新闻",
    "tokens": [
-    "言短",
-    "意长",
-    "时候",
-    "仿品",
-    "退出",
-    "博物馆"
+    "神舟",
+    "二十三",
+    "载人",
+    "飞船",
+    "返回舱",
+    "成功",
+    "着陆",
+    "首次"
    ]
   },
   {
-   "title": "黎家盈用粤语说“我返来喇”",
+   "title": "中低风险理财大面积破净普通人该咋办",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 18777000,
+   "heat": 19909000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%8E%E5%AE%B6%E7%9B%88%E7%94%A8%E7%B2%A4%E8%AF%AD%E8%AF%B4%E2%80%9C%E6%88%91%E8%BF%94%E6%9D%A5%E5%96%87%E2%80%9D%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E4%BD%8E%E9%A3%8E%E9%99%A9%E7%90%86%E8%B4%A2%E5%A4%A7%E9%9D%A2%E7%A7%AF%E7%A0%B4%E5%87%80%E6%99%AE%E9%80%9A%E4%BA%BA%E8%AF%A5%E5%92%8B%E5%8A%9E%23",
    "board": "今日头条热榜",
    "tokens": [
-    "黎家",
-    "盈用",
-    "粤语",
-    "返来"
+    "风险",
+    "理财",
+    "大面积",
+    "破净",
+    "普通人",
+    "咋办"
    ]
   },
   {
@@ -1838,40 +1850,38 @@
    ]
   },
   {
-   "title": "韩国主播展开 iPhoneDuo 时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+   "title": "河南洛宁投资 2800 万建饮水工程，完工却没水喝，湖南新化也有类似情况，两地成立调查组，具体情况如何？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2440000,
+   "heat": 2360000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2110293899809920117",
+   "url": "https://www.zhihu.com/question/2110667449498428765",
    "board": "知乎热榜",
    "tokens": [
-    "韩国",
-    "主播",
-    "展开",
-    "iPhoneDuo",
-    "手机",
-    "当场",
-    "爆屏",
-    "问题"
+    "河南",
+    "洛宁",
+    "投资",
+    "万建",
+    "饮水",
+    "工程",
+    "完工",
+    "没水"
    ]
   },
   {
-   "title": "中国单次在轨时间最长女航天员",
+   "title": "曝JackeyLove暂别赛场",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 510000,
+   "heat": 470000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%95%E6%AC%A1%E5%9C%A8%E8%BD%A8%E6%97%B6%E9%97%B4%E6%9C%80%E9%95%BF%E5%A5%B3%E8%88%AA%E5%A4%A9%E5%91%98",
+   "url": "https://s.weibo.com/weibo?q=%E6%9B%9DJackeyLove%E6%9A%82%E5%88%AB%E8%B5%9B%E5%9C%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "中国",
-    "单次",
-    "时间",
-    "最长",
-    "航天员"
+    "JackeyLove",
+    "暂别",
+    "赛场"
    ]
   },
   {
@@ -1931,52 +1941,54 @@
    ]
   },
   {
-   "title": "Spain",
+   "title": "Victory Monday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Spain",
+   "url": "https://twitter.com/search?q=Victory%20Monday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Spain"
+    "Victory",
+    "Monday"
    ]
   },
   {
-   "title": "湖北成立联合调查组，对公安县丹水河受污染情况展开调查",
+   "title": "大学应有的模样｜大学要教学生怎么使用AI算力",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34588470",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34589312",
    "board": "澎湃新闻",
    "tokens": [
-    "湖北",
-    "成立",
-    "联合",
-    "调查组",
-    "公安县",
-    "水河",
-    "污染",
-    "展开"
+    "大学",
+    "应有",
+    "模样",
+    "大学",
+    "要教",
+    "学生",
+    "使用",
+    "AI"
    ]
   },
   {
-   "title": "特朗普说桑切斯败选太棒了",
+   "title": "香港航天员太空出差189天回家",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 13910000,
+   "heat": 18015000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E6%A1%91%E5%88%87%E6%96%AF%E8%B4%A5%E9%80%89%E5%A4%AA%E6%A3%92%E4%BA%86%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%A6%99%E6%B8%AF%E8%88%AA%E5%A4%A9%E5%91%98%E5%A4%AA%E7%A9%BA%E5%87%BA%E5%B7%AE189%E5%A4%A9%E5%9B%9E%E5%AE%B6%23",
    "board": "今日头条热榜",
    "tokens": [
-    "特朗普",
-    "桑切斯",
-    "败选",
-    "太棒了"
+    "香港",
+    "航天员",
+    "太空",
+    "出差",
+    "回家"
    ]
   },
   {
@@ -1998,55 +2010,93 @@
    ]
   },
   {
-   "title": "国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？",
+   "title": "为什么赛博朋克 2077 的非洲成为了发达地区？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2020000,
+   "heat": 1810000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2109674559091762664",
+   "url": "https://www.zhihu.com/question/2109757768488034725",
    "board": "知乎热榜",
    "tokens": [
-    "国务院",
-    "国资委",
-    "要求",
-    "央企对",
-    "产能",
-    "过剩",
-    "低价",
-    "竞争"
+    "赛博",
+    "朋克",
+    "非洲",
+    "成为",
+    "发达",
+    "地区"
    ]
   }
  ],
  "resonance": [
   {
-   "token": "航天员",
-   "platforms": [
-    "news",
-    "weibo",
-    "zhihu"
-   ],
-   "count": 7
-  },
-  {
-   "token": "二十三",
-   "platforms": [
-    "news",
-    "weibo",
-    "zhihu"
-   ],
-   "count": 3
-  },
-  {
-   "token": "金正恩",
+   "token": "孙颖莎",
    "platforms": [
     "news",
     "weibo"
    ],
    "count": 2
+  },
+  {
+   "token": "航天员",
+   "platforms": [
+    "news",
+    "zhihu"
+   ],
+   "count": 2
+  },
+  {
+   "token": "BLG",
+   "platforms": [
+    "weibo",
+    "zhihu"
+   ],
+   "count": 2
   }
  ],
  "slang": [
+  {
+   "word": "秋冬",
+   "desc": "《秋冬》是邓丽君演唱的日文歌曲，由中山丈二作词、堀江童子作曲，收录于专辑《邓丽君东洋金曲赏03》",
+   "defSource": "百度百科",
+   "kind": "邓丽君演唱的日文歌曲",
+   "mentions": 10,
+   "days": 6,
+   "dayList": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
+   ],
+   "platforms": [
+    "抖音"
+   ],
+   "platformCount": 1,
+   "variants": 6,
+   "samples": [
+    {
+     "platform": "抖音",
+     "day": "2026-11-24",
+     "title": "普通人秋冬有效穿搭",
+     "url": "https://www.douyin.com/search/%E6%99%AE%E9%80%9A%E4%BA%BA%E7%A7%8B%E5%86%AC%E6%9C%89%E6%95%88%E7%A9%BF%E6%90%AD"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-11-25",
+     "title": "韩系低饱和秋冬穿搭",
+     "url": "https://www.douyin.com/search/%E9%9F%A9%E7%B3%BB%E4%BD%8E%E9%A5%B1%E5%92%8C%E7%A7%8B%E5%86%AC%E7%A9%BF%E6%90%AD"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-11-28",
+     "title": "拿破仑夹克轻松拿捏秋冬混搭风",
+     "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E"
+    }
+   ],
+   "url": "http://baike.baidu.com/view/566456.htm"
+  },
   {
    "word": "画地为牢",
    "desc": "近 7 天在微博、抖音、知乎等平台热榜被反复提及，共 8 次，覆盖 3 天、3 个平台；在热榜中以「换我画地为牢了、文章我疆画地为牢」等不同句式出现，属当下在流通的可套用表达。",
@@ -2087,47 +2137,6 @@
     }
    ],
    "url": "https://baike.baidu.com/item/%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2"
-  },
-  {
-   "word": "秋冬",
-   "desc": "《秋冬》是邓丽君演唱的日文歌曲，由中山丈二作词、堀江童子作曲，收录于专辑《邓丽君东洋金曲赏03》",
-   "defSource": "百度百科",
-   "kind": "邓丽君演唱的日文歌曲",
-   "mentions": 8,
-   "days": 5,
-   "dayList": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-28",
-    "2026-11-29"
-   ],
-   "platforms": [
-    "抖音"
-   ],
-   "platformCount": 1,
-   "variants": 4,
-   "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-11-24",
-     "title": "普通人秋冬有效穿搭",
-     "url": "https://www.douyin.com/search/%E6%99%AE%E9%80%9A%E4%BA%BA%E7%A7%8B%E5%86%AC%E6%9C%89%E6%95%88%E7%A9%BF%E6%90%AD"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-11-25",
-     "title": "韩系低饱和秋冬穿搭",
-     "url": "https://www.douyin.com/search/%E9%9F%A9%E7%B3%BB%E4%BD%8E%E9%A5%B1%E5%92%8C%E7%A7%8B%E5%86%AC%E7%A9%BF%E6%90%AD"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-11-28",
-     "title": "拿破仑夹克轻松拿捏秋冬混搭风",
-     "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E"
-    }
-   ],
-   "url": "http://baike.baidu.com/view/566456.htm"
   },
   {
    "word": "申请出战",
