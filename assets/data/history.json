@@ -670,6 +670,17 @@
      "weibo": 240000
     },
     "type": "measured"
+   },
+   {
+    "t": "2026-12-02T16:00:00+08:00",
+    "label": "16:00",
+    "total": 72411000,
+    "platforms": {
+     "news": 61701000,
+     "zhihu": 8240000,
+     "weibo": 2470000
+    },
+    "type": "measured"
    }
   ],
   "E02": [
@@ -1261,6 +1272,17 @@
      "news": 880000
     },
     "type": "measured"
+   },
+   {
+    "t": "2026-12-02T16:00:00+08:00",
+    "label": "16:00",
+    "total": 35264000,
+    "platforms": {
+     "news": 32614000,
+     "zhihu": 1760000,
+     "weibo": 890000
+    },
+    "type": "measured"
    }
   ],
   "E03": [
@@ -1841,6 +1863,17 @@
     "total": 0,
     "platforms": {},
     "type": "measured"
+   },
+   {
+    "t": "2026-12-02T16:00:00+08:00",
+    "label": "16:00",
+    "total": 1635000,
+    "platforms": {
+     "zhihu": 1020000,
+     "weibo": 610000,
+     "news": 5000
+    },
+    "type": "measured"
    }
   ],
   "E04": [
@@ -2407,6 +2440,16 @@
      "news": 5000
     },
     "type": "measured"
+   },
+   {
+    "t": "2026-12-02T16:00:00+08:00",
+    "label": "16:00",
+    "total": 30116000,
+    "platforms": {
+     "news": 29516000,
+     "weibo": 600000
+    },
+    "type": "measured"
    }
   ],
   "E05": [
@@ -2826,6 +2869,16 @@
     "platforms": {
      "zhihu": 23240000,
      "news": 5230000
+    },
+    "type": "measured"
+   },
+   {
+    "t": "2026-12-02T16:00:00+08:00",
+    "label": "16:00",
+    "total": 26160000,
+    "platforms": {
+     "news": 25740000,
+     "weibo": 420000
     },
     "type": "measured"
    }
