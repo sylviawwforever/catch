@@ -1,15 +1,16 @@
 {
- "generatedAt": "2026-12-02T16:53:17.332020+08:00",
- "issueDate": "2026-12-02",
- "issueNo": "012",
- "dateLabel": "2026 年 12 月 02 日",
- "weekday": "星期三",
+ "generatedAt": "2026-12-03T21:22:52.139119+08:00",
+ "issueDate": "2026-12-03",
+ "issueNo": "013",
+ "dateLabel": "2026 年 12 月 03 日",
+ "weekday": "星期四",
  "mode": "full",
- "lastFullRun": "2026-12-02",
- "durationSec": 1389.6,
+ "lastFullRun": "2026-12-03",
+ "durationSec": 912.5,
  "platformStatus": {
   "weibo": {
-   "source": "tophub.today · weibo",
+   "source": "GitHub 每日热榜归档 · weibo（tophub 暂不可用）",
+   "fallback": true,
    "items": 50,
    "ok": true,
    "error": null,
@@ -17,8 +18,9 @@
    "emoji": "🐦"
   },
   "douyin": {
-   "source": "tophub.today · douyin",
-   "items": 47,
+   "source": "GitHub 每日热榜归档 · douyin（tophub 暂不可用）",
+   "fallback": true,
+   "items": 50,
    "ok": true,
    "error": null,
    "name": "抖音",
@@ -26,8 +28,8 @@
   },
   "xhs": {
    "source": "tophub 小红书热榜",
-   "items": 20,
-   "ok": true,
+   "items": 0,
+   "ok": false,
    "error": null,
    "needs_login": true,
    "note": "小红书 CLI 登录态已失效；执行 `xhs login` 可解锁真实笔记与评论抓取",
@@ -36,23 +38,25 @@
   },
   "x": {
    "source": "trends24.in · X 24h 趋势",
-   "items": 50,
-   "ok": true,
+   "items": 0,
+   "ok": false,
    "error": null,
    "name": "X",
    "emoji": "✳️"
   },
   "zhihu": {
-   "source": "tophub.today · zhihu",
-   "items": 50,
+   "source": "GitHub 每日热榜归档 · zhihu（tophub 暂不可用）",
+   "fallback": true,
+   "items": 12,
    "ok": true,
    "error": null,
    "name": "知乎",
    "emoji": "💡"
   },
   "news": {
-   "source": "tophub.today · news",
-   "items": 138,
+   "source": "GitHub 每日热榜归档 · news（tophub 暂不可用）",
+   "fallback": true,
+   "items": 50,
    "ok": true,
    "error": null,
    "name": "新闻",
@@ -60,7 +64,7 @@
   },
   "bili": {
    "source": "B站公开搜索与评论接口",
-   "items": 3853,
+   "items": 2813,
    "ok": true,
    "error": null,
    "name": "哔哩哔哩",
@@ -70,34 +74,35 @@
  },
  "partial": true,
  "failedPlatforms": [
-  "xhs"
+  "xhs",
+  "x"
  ],
  "degradedPlatforms": [
   "xhs",
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-02T16:53:17.332063+08:00",
+  "generatedAt": "2026-12-03T21:22:52.139161+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
  "slangStatus": {
   "source": "近 7 天公开热榜逐日归档 · 微博 / 抖音 / 知乎 / 百度 / 今日头条",
-  "window": "2026-11-26 ~ 2026-12-02",
+  "window": "2026-11-27 ~ 2026-12-03",
   "days": 7,
-  "corpus": 2302,
-  "candidates": 431,
+  "corpus": 2040,
+  "candidates": 324,
   "items": 5,
   "ok": true,
-  "note": "7 天 × 5 平台，候选 431 词，经可复用句式与百科类别仲裁后收录 5 词"
+  "note": "7 天 × 5 平台，候选 324 词，经可复用句式与百科类别仲裁后收录 5 词"
  },
  "commentTarget": 1000,
  "eventsPerDay": 5,
  "counts": {
   "hotItems": 60,
   "events": 5,
-  "comments": 3853,
-  "rawScanned": 355,
+  "comments": 2813,
+  "rawScanned": 162,
   "slang": 5
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
