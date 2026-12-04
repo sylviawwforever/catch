@@ -1,7 +1,7 @@
 {
  "id": "E01",
  "keyword": "金正恩",
- "total": 676,
+ "total": 680,
  "comments": [
   {
    "text": "80后，专业！别管礼貌不礼貌，先退弹，检查枪膛里有没有子弹，再空枪击发二次检验。",
@@ -2486,6 +2486,23 @@
    "recent": false
   },
   {
+   "text": "海军一定要有船！",
+   "likes": 34,
+   "author": "勃呆莔",
+   "platform": "bili",
+   "emoji": "📺",
+   "time": "2026-11-03 23:48",
+   "ip": "",
+   "sourceUrl": "https://www.bilibili.com/video/BV1Wkxm6gEh6",
+   "videoId": "BV1Wkxm6gEh6",
+   "isSub": false,
+   "videoTitle": "金正恩视察军舰建造现场：要建设任何敌人都不敢触犯的强大海军力量，就必须有先进而高新技术化的造船基地",
+   "sentiment": "中性",
+   "score": 0.0,
+   "relevant": true,
+   "recent": false
+  },
+  {
    "text": "李在明：我在暗！[大哭][大哭][大哭]",
    "likes": 33,
    "author": "东家有喜",
@@ -3415,6 +3432,23 @@
    "videoId": "BV1tAKozuEYx",
    "isSub": false,
    "videoTitle": "时隔一年半 金正恩妻子李雪主再度现身",
+   "sentiment": "中性",
+   "score": 0.0,
+   "relevant": true,
+   "recent": false
+  },
+  {
+   "text": "军舰一定要能在水上浮起来！[打call]",
+   "likes": 17,
+   "author": "康仔饭",
+   "platform": "bili",
+   "emoji": "📺",
+   "time": "2026-11-04 00:26",
+   "ip": "",
+   "sourceUrl": "https://www.bilibili.com/video/BV1Wkxm6gEh6",
+   "videoId": "BV1Wkxm6gEh6",
+   "isSub": false,
+   "videoTitle": "金正恩视察军舰建造现场：要建设任何敌人都不敢触犯的强大海军力量，就必须有先进而高新技术化的造船基地",
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
@@ -4863,7 +4897,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "第一",
@@ -5614,6 +5648,23 @@
    "recent": true
   },
   {
+   "text": "让你抢先总结了[doge]",
+   "likes": 6,
+   "author": "Poatan26",
+   "platform": "bili",
+   "emoji": "📺",
+   "time": "2026-11-04 00:11",
+   "ip": "",
+   "sourceUrl": "https://www.bilibili.com/video/BV1Wkxm6gEh6",
+   "videoId": "BV1Wkxm6gEh6",
+   "isSub": true,
+   "videoTitle": "金正恩视察军舰建造现场：要建设任何敌人都不敢触犯的强大海军力量，就必须有先进而高新技术化的造船基地",
+   "sentiment": "中性",
+   "score": 0.0,
+   "relevant": true,
+   "recent": false
+  },
+  {
    "text": "回复 @whatrulookingat :美国国父路易十六[doge]",
    "likes": 5,
    "author": "你们酱紫都是我的",
@@ -6138,7 +6189,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @笑寂清风洗我狂- :伟大的祖国，英雄万岁！祖国万岁！",
@@ -6393,7 +6444,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "没弹药了，先缓缓[doge]",
@@ -6492,6 +6543,23 @@
    "videoId": "BV1mMk6z7EHh",
    "isSub": true,
    "videoTitle": "【独家视频】金正恩参观天津市规划展览馆",
+   "sentiment": "中性",
+   "score": 0.0,
+   "relevant": true,
+   "recent": true
+  },
+  {
+   "text": "第四",
+   "likes": 4,
+   "author": "tcradv3",
+   "platform": "bili",
+   "emoji": "📺",
+   "time": "2026-12-01 12:34",
+   "ip": "",
+   "sourceUrl": "https://www.bilibili.com/video/BV1y81vzBE6t",
+   "videoId": "BV1y81vzBE6t",
+   "isSub": false,
+   "videoTitle": "现场视频 金正恩抵达人民大会堂",
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
@@ -7702,7 +7770,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "中朝友谊万古长青",
@@ -10626,7 +10694,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "有航空航天技术的地方造不出无人机",
