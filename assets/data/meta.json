@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-05T03:45:40.848616+08:00",
+ "generatedAt": "2026-12-05T12:05:23.312154+08:00",
  "issueDate": "2026-12-05",
  "issueNo": "015",
  "dateLabel": "2026 年 12 月 05 日",
  "weekday": "星期六",
- "mode": "full",
+ "mode": "hourly",
  "lastFullRun": "2026-12-05",
- "durationSec": 548.0,
+ "durationSec": 56.3,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
@@ -77,7 +77,7 @@
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-05T03:45:40.848656+08:00",
+  "generatedAt": "2026-12-05T12:05:23.312259+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
