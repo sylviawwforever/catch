@@ -1,20 +1,21 @@
 {
  "text": [
   {
-   "title": "专家：歼-35性能大大超过美国F-35",
+   "title": "马斯克为在美遇袭身亡华人厨师发声",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 70600000,
-   "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%93%E5%AE%B6%EF%BC%9A%E6%AD%BC-35%E6%80%A7%E8%83%BD%E5%A4%A7%E5%A4%A7%E8%B6%85%E8%BF%87%E7%BE%8E%E5%9B%BDF-35%23",
+   "heat": 89538000,
+   "rank": 12,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%BA%E5%9C%A8%E7%BE%8E%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%8F%91%E5%A3%B0%23",
    "board": "今日头条热榜",
    "tokens": [
-    "专家",
-    "性能",
-    "大大",
-    "超过",
-    "美国"
+    "马斯克",
+    "遇袭",
+    "身亡",
+    "华人",
+    "厨师",
+    "发声"
    ]
   },
   {
@@ -22,7 +23,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 14980000,
+   "heat": 17510000,
    "rank": 1,
    "url": "https://www.zhihu.com/pin/2112570692633993370",
    "board": "知乎热榜",
@@ -38,20 +39,19 @@
    ]
   },
   {
-   "title": "沈海高速隧道事故5人被控制",
+   "title": "跟妈妈同住一个月听见衰老",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 3040000,
-   "rank": 52,
-   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%855%E4%BA%BA%E8%A2%AB%E6%8E%A7%E5%88%B6",
+   "heat": 200000,
+   "rank": 1,
+   "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81",
    "board": "微博热搜榜",
    "tokens": [
-    "沈海",
-    "高速",
-    "隧道",
-    "事故",
-    "控制"
+    "妈妈",
+    "一个月",
+    "听见",
+    "衰老"
    ]
   },
   {
@@ -91,17 +91,17 @@
    ]
   },
   {
-   "title": "Good Saturday",
+   "title": "Wake Forest",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Good%20Saturday",
+   "url": "https://twitter.com/search?q=Wake%20Forest",
    "board": "X Trending (24h)",
    "tokens": [
-    "Good",
-    "Saturday"
+    "Wake",
+    "Forest"
    ]
   },
   {
@@ -109,8 +109,8 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 63881000,
-   "rank": 2,
+   "heat": 81017000,
+   "rank": 1,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E26%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%23",
    "board": "今日头条热榜",
    "tokens": [
@@ -123,38 +123,40 @@
    ]
   },
   {
-   "title": "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
+   "title": "比特币跌破 4.1 万美元，71 个沉寂十六七年的地址被激活，合计 3550 枚 BTC，哪些信息值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5200000,
+   "heat": 7310000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2112275417541501345",
+   "url": "https://www.zhihu.com/question/2112653176428152060",
    "board": "知乎热榜",
    "tokens": [
-    "小林",
-    "制药",
-    "保健品",
-    "数百人",
-    "死亡",
-    "上千人",
-    "损伤",
-    "暴露出"
+    "比特",
+    "跌破",
+    "4.1",
+    "万美元",
+    "沉寂",
+    "十六七年",
+    "地址",
+    "激活"
    ]
   },
   {
-   "title": "尖叫之夜内场",
+   "title": "青稚粉丝质疑天霸假赛",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1400000,
-   "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA",
+   "heat": 100000,
+   "rank": 2,
+   "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B",
    "board": "微博热搜榜",
    "tokens": [
-    "尖叫",
-    "之夜",
-    "内场"
+    "青稚",
+    "粉丝",
+    "质疑",
+    "天霸",
+    "假赛"
    ]
   },
   {
@@ -192,16 +194,16 @@
    ]
   },
   {
-   "title": "Caicedo",
+   "title": "#UFCSaudiaArabia",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Caicedo",
+   "url": "https://twitter.com/search?q=%23UFCSaudiaArabia",
    "board": "X Trending (24h)",
    "tokens": [
-    "Caicedo"
+    "UFCSaudiaArabia"
    ]
   },
   {
@@ -209,7 +211,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 57802000,
+   "heat": 73307000,
    "rank": 3,
    "url": "https://so.toutiao.com/search?keyword=%232026%E8%88%AA%E5%B1%95%E8%BF%99%E4%BA%9B%E9%A6%96%E7%A7%80%E6%9C%89%E4%BA%BF%E7%82%B9%E9%9C%87%E6%92%BC%23",
    "board": "今日头条热榜",
@@ -222,40 +224,40 @@
    ]
   },
   {
-   "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
+   "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3750000,
+   "heat": 1920000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2112199853606434033",
+   "url": "https://www.zhihu.com/question/2111675083508937299",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "特朗普",
-    "中国",
-    "过去",
-    "年里",
-    "建成",
-    "核电站",
-    "美国"
+    "反常",
+    "高温",
+    "这一",
+    "气候",
+    "信号",
+    "背后",
+    "值得",
+    "警惕"
    ]
   },
   {
-   "title": "一诺不打春季赛是自己决定的",
+   "title": "高铁时速400公里时代要来了",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 910000,
-   "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%AF%BA%E4%B8%8D%E6%89%93%E6%98%A5%E5%AD%A3%E8%B5%9B%E6%98%AF%E8%87%AA%E5%B7%B1%E5%86%B3%E5%AE%9A%E7%9A%84",
+   "heat": 100000,
+   "rank": 3,
+   "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E9%93%81%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86",
    "board": "微博热搜榜",
    "tokens": [
-    "一诺",
-    "春季",
-    "赛是",
-    "自己",
-    "决定"
+    "高铁",
+    "时速",
+    "公里",
+    "时代",
+    "要来"
    ]
   },
   {
@@ -292,18 +294,17 @@
    ]
   },
   {
-   "title": "La Mansión VIP 2",
+   "title": "Manchester United",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=La%20Mansi%C3%B3n%20VIP%202",
+   "url": "https://twitter.com/search?q=Manchester%20United",
    "board": "X Trending (24h)",
    "tokens": [
-    "La",
-    "Mansi",
-    "VIP"
+    "Manchester",
+    "United"
    ]
   },
   {
@@ -311,8 +312,8 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 52302000,
-   "rank": 12,
+   "heat": 66331000,
+   "rank": 13,
    "url": "https://so.toutiao.com/search?keyword=%23%E3%80%8A%E6%83%85%E6%B7%B1%E6%B7%B1%E9%9B%A8%E6%BF%9B%E6%BF%9B%E3%80%8B%E6%A2%A6%E8%90%8D%E6%89%AE%E6%BC%94%E8%80%85%E8%BF%91%E5%86%B5%23",
    "board": "今日头条热榜",
    "tokens": [
@@ -324,40 +325,40 @@
    ]
   },
   {
-   "title": "网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？该怎么办？",
+   "title": "183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2620000,
+   "heat": 1370000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2111837763486218226",
+   "url": "https://www.zhihu.com/question/2112470424575648178",
    "board": "知乎热榜",
    "tokens": [
-    "主动",
-    "退还",
-    "公司",
-    "发工资",
-    "绩效",
-    "达标",
-    "辞退",
-    "当事人"
+    "亮相",
+    "中国",
+    "航展",
+    "导弹",
+    "驱逐舰",
+    "首次",
+    "公众",
+    "开放"
    ]
   },
   {
-   "title": "高铁时速400公里时代要来了",
+   "title": "王楚然尖叫之夜内场最忙的人",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 680000,
-   "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E9%93%81%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86",
+   "heat": 100000,
+   "rank": 4,
+   "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA%E6%9C%80%E5%BF%99%E7%9A%84%E4%BA%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "高铁",
-    "时速",
-    "公里",
-    "时代",
-    "要来"
+    "王楚然",
+    "尖叫",
+    "之夜",
+    "内场",
+    "最忙"
    ]
   },
   {
@@ -398,72 +399,67 @@
    ]
   },
   {
-   "title": "Welbeck",
+   "title": "Coventry",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Welbeck",
+   "url": "https://twitter.com/search?q=Coventry",
    "board": "X Trending (24h)",
    "tokens": [
-    "Welbeck"
+    "Coventry"
    ]
   },
   {
-   "title": "遇害华人厨师家属决定捐其器官",
+   "title": "这类粗粮会让血糖飙升",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 47325000,
-   "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%AE%B6%E5%B1%9E%E5%86%B3%E5%AE%9A%E6%8D%90%E5%85%B6%E5%99%A8%E5%AE%98%23",
+   "heat": 60019000,
+   "rank": 14,
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%99%E7%B1%BB%E7%B2%97%E7%B2%AE%E4%BC%9A%E8%AE%A9%E8%A1%80%E7%B3%96%E9%A3%99%E5%8D%87%23",
    "board": "今日头条热榜",
    "tokens": [
-    "遇害",
-    "华人",
-    "厨师",
-    "家属",
-    "决定",
-    "捐其",
-    "器官"
+    "粗粮",
+    "血糖",
+    "飙升"
    ]
   },
   {
-   "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
+   "title": "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2100000,
+   "heat": 950000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2110839680786874920",
+   "url": "https://www.zhihu.com/question/2112275417541501345",
    "board": "知乎热榜",
    "tokens": [
-    "为啥",
-    "AI",
-    "剧里",
-    "人脸",
-    "长得",
-    "训练",
-    "素材",
-    "模型"
+    "小林",
+    "制药",
+    "保健品",
+    "数百人",
+    "死亡",
+    "上千人",
+    "损伤",
+    "暴露出"
    ]
   },
   {
-   "title": "千问和许飞就这样拿下大芒果",
+   "title": "沈腾站起来帮成毅解围",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 640000,
-   "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E5%8D%83%E9%97%AE%E5%92%8C%E8%AE%B8%E9%A3%9E%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%8B%BF%E4%B8%8B%E5%A4%A7%E8%8A%92%E6%9E%9C",
+   "heat": 100000,
+   "rank": 5,
+   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E7%AB%99%E8%B5%B7%E6%9D%A5%E5%B8%AE%E6%88%90%E6%AF%85%E8%A7%A3%E5%9B%B4",
    "board": "微博热搜榜",
    "tokens": [
-    "千问",
-    "许飞",
-    "这样",
-    "拿下",
-    "芒果"
+    "沈腾",
+    "起来",
+    "帮成毅",
+    "解围"
    ]
   },
   {
@@ -503,68 +499,71 @@
    ]
   },
   {
-   "title": "#longcat",
+   "title": "Desmond",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=%23longcat",
+   "url": "https://twitter.com/search?q=Desmond",
    "board": "X Trending (24h)",
    "tokens": [
-    "longcat"
+    "Desmond"
    ]
   },
   {
-   "title": "鸿蒙盛典竖屏直播设备是22台手机",
+   "title": "专家：歼-35性能大大超过美国F-35",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 42821000,
-   "rank": 13,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%B8%BF%E8%92%99%E7%9B%9B%E5%85%B8%E7%AB%96%E5%B1%8F%E7%9B%B4%E6%92%AD%E8%AE%BE%E5%A4%87%E6%98%AF22%E5%8F%B0%E6%89%8B%E6%9C%BA%23",
+   "heat": 54307000,
+   "rank": 2,
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%93%E5%AE%B6%EF%BC%9A%E6%AD%BC-35%E6%80%A7%E8%83%BD%E5%A4%A7%E5%A4%A7%E8%B6%85%E8%BF%87%E7%BE%8E%E5%9B%BDF-35%23",
    "board": "今日头条热榜",
    "tokens": [
-    "鸿蒙",
-    "盛典",
-    "竖屏",
-    "设备",
-    "手机"
+    "专家",
+    "性能",
+    "大大",
+    "超过",
+    "美国"
    ]
   },
   {
-   "title": "如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？",
+   "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2020000,
+   "heat": 870000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2112271493606536661",
+   "url": "https://www.zhihu.com/question/2112199853606434033",
    "board": "知乎热榜",
    "tokens": [
     "看待",
-    "复仇者",
-    "联盟",
-    "预售",
-    "首日",
-    "不到",
-    "小时",
-    "票房"
+    "特朗普",
+    "中国",
+    "过去",
+    "年里",
+    "建成",
+    "核电站",
+    "美国"
    ]
   },
   {
-   "title": "白鹿反戴皇冠",
+   "title": "沈海高速隧道事故已致26人死亡",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 630000,
-   "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E5%8F%8D%E6%88%B4%E7%9A%87%E5%86%A0",
+   "heat": 60000,
+   "rank": 6,
+   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "白鹿",
-    "反戴",
-    "皇冠"
+    "沈海",
+    "高速",
+    "隧道",
+    "事故",
+    "已致",
+    "死亡"
    ]
   },
   {
@@ -604,71 +603,69 @@
    ]
   },
   {
-   "title": "#WilliamEstConcertD1",
+   "title": "Crystal Palace",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=%23WilliamEstConcertD1",
+   "url": "https://twitter.com/search?q=Crystal%20Palace",
    "board": "X Trending (24h)",
    "tokens": [
-    "WilliamEstConcertD1"
+    "Crystal",
+    "Palace"
    ]
   },
   {
-   "title": "国乒战胜德国队晋级混团世界杯决赛",
+   "title": "业内：后续房价或全面上涨",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 38746000,
-   "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E4%B9%92%E6%88%98%E8%83%9C%E5%BE%B7%E5%9B%BD%E9%98%9F%E6%99%8B%E7%BA%A7%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%B3%E8%B5%9B%23",
+   "heat": 49139000,
+   "rank": 6,
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%9A%E5%86%85%EF%BC%9A%E5%90%8E%E7%BB%AD%E6%88%BF%E4%BB%B7%E6%88%96%E5%85%A8%E9%9D%A2%E4%B8%8A%E6%B6%A8%23",
    "board": "今日头条热榜",
    "tokens": [
-    "国乒",
-    "战胜",
-    "德国队",
-    "晋级",
-    "混团",
-    "世界杯",
-    "决赛"
+    "业内",
+    "后续",
+    "房价",
+    "全面",
+    "上涨"
    ]
   },
   {
-   "title": "短途蹭饭商务座将成历史，高铁商务座起步价按100 千米算，有车次 30 元商务座将涨至约 200 元，有何影响？",
+   "title": "如何看待据路透社报道，试验 33 号卫星在今年十月完成了一次天基拦截器试验?",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1790000,
+   "heat": 860000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2112157116400247163",
+   "url": "https://www.zhihu.com/question/2112550755710269093",
    "board": "知乎热榜",
    "tokens": [
-    "短途",
-    "商务",
-    "历史",
-    "高铁",
-    "商务",
-    "起步价",
-    "千米",
-    "车次"
+    "看待",
+    "路透社",
+    "试验",
+    "卫星",
+    "今年",
+    "十月",
+    "完成",
+    "一次"
    ]
   },
   {
-   "title": "遇难者全部为鲁BC3986乘客",
+   "title": "逐玉年度剧王",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 450000,
-   "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E9%81%87%E9%9A%BE%E8%80%85%E5%85%A8%E9%83%A8%E4%B8%BA%E9%B2%81BC3986%E4%B9%98%E5%AE%A2",
+   "heat": 50000,
+   "rank": 7,
+   "url": "https://s.weibo.com/weibo?q=%E9%80%90%E7%8E%89%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B",
    "board": "微博热搜榜",
    "tokens": [
-    "遇难者",
-    "全部",
-    "BC3986",
-    "乘客"
+    "逐玉",
+    "年度",
+    "剧王"
    ]
   },
   {
@@ -703,34 +700,34 @@
    ]
   },
   {
-   "title": "#CHELIV",
+   "title": "Liverpool",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=%23CHELIV",
+   "url": "https://twitter.com/search?q=Liverpool",
    "board": "X Trending (24h)",
    "tokens": [
-    "CHELIV"
+    "Liverpool"
    ]
   },
   {
-   "title": "大众为何在中国市场突然失灵",
+   "title": "小伙吃一次槟榔最终确诊口腔癌",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 35059000,
-   "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A7%E4%BC%97%E4%B8%BA%E4%BD%95%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%AA%81%E7%84%B6%E5%A4%B1%E7%81%B5%23",
+   "heat": 44463000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%B0%8F%E4%BC%99%E5%90%83%E4%B8%80%E6%AC%A1%E6%A7%9F%E6%A6%94%E6%9C%80%E7%BB%88%E7%A1%AE%E8%AF%8A%E5%8F%A3%E8%85%94%E7%99%8C%23",
    "board": "今日头条热榜",
    "tokens": [
-    "大众",
-    "为何",
-    "中国",
-    "市场",
-    "突然",
-    "失灵"
+    "小伙",
+    "一次",
+    "槟榔",
+    "最终",
+    "确诊",
+    "口腔癌"
    ]
   },
   {
@@ -738,7 +735,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1780000,
+   "heat": 840000,
    "rank": 8,
    "url": "https://www.zhihu.com/question/2110820591582306560",
    "board": "知乎热榜",
@@ -754,19 +751,22 @@
    ]
   },
   {
-   "title": "杨紫张凌赫内场热聊",
+   "title": "沈海高速吉坑隧道火情处置最新通报",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 450000,
-   "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E5%BC%A0%E5%87%8C%E8%B5%AB%E5%86%85%E5%9C%BA%E7%83%AD%E8%81%8A",
+   "heat": 50000,
+   "rank": 8,
+   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E5%90%89%E5%9D%91%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%A4%84%E7%BD%AE%E6%9C%80%E6%96%B0%E9%80%9A%E6%8A%A5",
    "board": "微博热搜榜",
    "tokens": [
-    "杨紫张",
-    "凌赫",
-    "内场",
-    "热聊"
+    "沈海",
+    "高速",
+    "吉坑",
+    "隧道",
+    "火情",
+    "处置",
+    "最新"
    ]
   },
   {
@@ -804,70 +804,66 @@
    ]
   },
   {
-   "title": "Utah",
+   "title": "ACC Championship",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=Utah",
+   "url": "https://twitter.com/search?q=ACC%20Championship",
    "board": "X Trending (24h)",
    "tokens": [
-    "Utah"
+    "ACC",
+    "Championship"
    ]
   },
   {
-   "title": "古巴谴责飞机侵犯领空 美称未参与",
+   "title": "黄景瑜关晓彤同框",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 31723000,
-   "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%8F%A4%E5%B7%B4%E8%B0%B4%E8%B4%A3%E9%A3%9E%E6%9C%BA%E4%BE%B5%E7%8A%AF%E9%A2%86%E7%A9%BA+%E7%BE%8E%E7%A7%B0%E6%9C%AA%E5%8F%82%E4%B8%8E%23",
+   "heat": 40232000,
+   "rank": 15,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%84%E6%99%AF%E7%91%9C%E5%85%B3%E6%99%93%E5%BD%A4%E5%90%8C%E6%A1%86%23",
    "board": "今日头条热榜",
    "tokens": [
-    "古巴",
-    "谴责",
-    "飞机",
-    "侵犯",
-    "领空",
-    "美称",
-    "参与"
+    "黄景",
+    "关晓彤",
+    "同框"
    ]
   },
   {
-   "title": "西游记》中，真的是大海里是水，但龙宫内是干的吗？如果是的话，各个人物进龙宫时怎么晾干衣服？",
+   "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1770000,
+   "heat": 830000,
    "rank": 9,
-   "url": "https://www.zhihu.com/question/1924912454988731256",
+   "url": "https://www.zhihu.com/question/2110839680786874920",
    "board": "知乎热榜",
    "tokens": [
-    "西游记",
-    "真的",
-    "海里",
-    "龙宫",
-    "如果",
-    "的话",
-    "各个",
-    "人物"
+    "为啥",
+    "AI",
+    "剧里",
+    "人脸",
+    "长得",
+    "训练",
+    "素材",
+    "模型"
    ]
   },
   {
-   "title": "越南人想2500元玩深圳一周",
+   "title": "又有3550枚BTC被激活",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 450000,
-   "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%83%B32500%E5%85%83%E7%8E%A9%E6%B7%B1%E5%9C%B3%E4%B8%80%E5%91%A8",
+   "heat": 50000,
+   "rank": 9,
+   "url": "https://s.weibo.com/weibo?q=%E5%8F%88%E6%9C%893550%E6%9E%9ABTC%E8%A2%AB%E6%BF%80%E6%B4%BB",
    "board": "微博热搜榜",
    "tokens": [
-    "越南人",
-    "深圳",
-    "一周"
+    "BTC",
+    "激活"
    ]
   },
   {
@@ -908,66 +904,68 @@
    ]
   },
   {
-   "title": "#Caturday",
+   "title": "Chelsea",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=%23Caturday",
+   "url": "https://twitter.com/search?q=Chelsea",
    "board": "X Trending (24h)",
    "tokens": [
-    "Caturday"
+    "Chelsea"
    ]
   },
   {
-   "title": "黄景瑜关晓彤同框",
+   "title": "神舟二十三航天员着陆时为何连续喊发",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 28704000,
-   "rank": 14,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%84%E6%99%AF%E7%91%9C%E5%85%B3%E6%99%93%E5%BD%A4%E5%90%8C%E6%A1%86%23",
+   "heat": 36403000,
+   "rank": 16,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%88%AA%E5%A4%A9%E5%91%98%E7%9D%80%E9%99%86%E6%97%B6%E4%B8%BA%E4%BD%95%E8%BF%9E%E7%BB%AD%E5%96%8A%E5%8F%91%23",
    "board": "今日头条热榜",
    "tokens": [
-    "黄景",
-    "关晓彤",
-    "同框"
+    "神舟",
+    "二十三",
+    "航天员",
+    "着陆时",
+    "为何",
+    "连续",
+    "喊发"
    ]
   },
   {
-   "title": "士兵突击》中，甘小宁因为没吃早饭和头天晚上站岗导致没去成老 A，为啥不跟成才一样再来一次？",
+   "title": "如何评价《仙剑奇侠传四：重制版》售卖 198 元？这个定价高了低了？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1770000,
+   "heat": 790000,
    "rank": 10,
-   "url": "https://www.zhihu.com/question/2095441877596125151",
+   "url": "https://www.zhihu.com/question/2112611460287414966",
    "board": "知乎热榜",
    "tokens": [
-    "士兵",
-    "突击",
-    "甘小宁",
-    "早饭",
-    "头天",
-    "晚上",
-    "站岗",
-    "导致"
+    "评价",
+    "仙剑",
+    "奇侠传",
+    "制版",
+    "售卖",
+    "定价"
    ]
   },
   {
-   "title": "国乒vs德国",
+   "title": "币圈继续崩盘",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 450000,
-   "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92vs%E5%BE%B7%E5%9B%BD",
+   "heat": 50000,
+   "rank": 10,
+   "url": "https://s.weibo.com/weibo?q=%E5%B8%81%E5%9C%88%E7%BB%A7%E7%BB%AD%E5%B4%A9%E7%9B%98",
    "board": "微博热搜榜",
    "tokens": [
-    "国乒",
-    "vs",
-    "德国"
+    "币圈",
+    "继续",
+    "崩盘"
    ]
   },
   {
@@ -1007,36 +1005,36 @@
    ]
   },
   {
-   "title": "Los Mavericks",
+   "title": "Cunha",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=Los%20Mavericks",
+   "url": "https://twitter.com/search?q=Cunha",
    "board": "X Trending (24h)",
    "tokens": [
-    "Los",
-    "Mavericks"
+    "Cunha"
    ]
   }
  ],
  "ranking": [
   {
-   "title": "专家：歼-35性能大大超过美国F-35",
+   "title": "国务院安委会挂牌督办26死隧道事故",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 70600000,
+   "heat": 81017000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%93%E5%AE%B6%EF%BC%9A%E6%AD%BC-35%E6%80%A7%E8%83%BD%E5%A4%A7%E5%A4%A7%E8%B6%85%E8%BF%87%E7%BE%8E%E5%9B%BDF-35%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E26%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%23",
    "board": "今日头条热榜",
    "tokens": [
-    "专家",
-    "性能",
-    "大大",
-    "超过",
-    "美国"
+    "国务院",
+    "安委会",
+    "挂牌",
+    "督办",
+    "隧道",
+    "事故"
    ]
   },
   {
@@ -1044,7 +1042,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 14980000,
+   "heat": 17510000,
    "rank": 1,
    "url": "https://www.zhihu.com/pin/2112570692633993370",
    "board": "知乎热榜",
@@ -1064,7 +1062,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7903900,
+   "heat": 7904100,
    "rank": 1,
    "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B+%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1078,18 +1076,19 @@
    ]
   },
   {
-   "title": "尖叫之夜内场",
+   "title": "跟妈妈同住一个月听见衰老",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1400000,
+   "heat": 200000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA",
+   "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E5%A6%88%E5%A6%88%E5%90%8C%E4%BD%8F%E4%B8%80%E4%B8%AA%E6%9C%88%E5%90%AC%E8%A7%81%E8%A1%B0%E8%80%81",
    "board": "微博热搜榜",
    "tokens": [
-    "尖叫",
-    "之夜",
-    "内场"
+    "妈妈",
+    "一个月",
+    "听见",
+    "衰老"
    ]
   },
   {
@@ -1149,37 +1148,35 @@
    ]
   },
   {
-   "title": "Good Saturday",
+   "title": "Wake Forest",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Good%20Saturday",
+   "url": "https://twitter.com/search?q=Wake%20Forest",
    "board": "X Trending (24h)",
    "tokens": [
-    "Good",
-    "Saturday"
+    "Wake",
+    "Forest"
    ]
   },
   {
-   "title": "沈海高速隧道着火事故最新通报：客车及货车驾驶员等5人被控制",
+   "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34634684",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34633942",
    "board": "澎湃新闻",
    "tokens": [
-    "沈海",
-    "高速",
-    "隧道",
-    "着火",
-    "事故",
-    "最新",
-    "客车",
-    "货车"
+    "VOGUE",
+    "求职",
+    "大学生",
+    "员工",
+    "某某",
+    "停职"
    ]
   },
   {
@@ -1198,21 +1195,20 @@
    ]
   },
   {
-   "title": "国务院安委会挂牌督办26死隧道事故",
+   "title": "专家：歼-35性能大大超过美国F-35",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 63881000,
+   "heat": 54307000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E26%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%93%E5%AE%B6%EF%BC%9A%E6%AD%BC-35%E6%80%A7%E8%83%BD%E5%A4%A7%E5%A4%A7%E8%B6%85%E8%BF%87%E7%BE%8E%E5%9B%BDF-35%23",
    "board": "今日头条热榜",
    "tokens": [
-    "国务院",
-    "安委会",
-    "挂牌",
-    "督办",
-    "隧道",
-    "事故"
+    "专家",
+    "性能",
+    "大大",
+    "超过",
+    "美国"
    ]
   },
   {
@@ -1220,7 +1216,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7809100,
+   "heat": 7808700,
    "rank": 2,
    "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1230,40 +1226,40 @@
    ]
   },
   {
-   "title": "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
+   "title": "比特币跌破 4.1 万美元，71 个沉寂十六七年的地址被激活，合计 3550 枚 BTC，哪些信息值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5200000,
+   "heat": 7310000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2112275417541501345",
+   "url": "https://www.zhihu.com/question/2112653176428152060",
    "board": "知乎热榜",
    "tokens": [
-    "小林",
-    "制药",
-    "保健品",
-    "数百人",
-    "死亡",
-    "上千人",
-    "损伤",
-    "暴露出"
+    "比特",
+    "跌破",
+    "4.1",
+    "万美元",
+    "沉寂",
+    "十六七年",
+    "地址",
+    "激活"
    ]
   },
   {
-   "title": "一诺不打春季赛是自己决定的",
+   "title": "青稚粉丝质疑天霸假赛",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 910000,
+   "heat": 100000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%AF%BA%E4%B8%8D%E6%89%93%E6%98%A5%E5%AD%A3%E8%B5%9B%E6%98%AF%E8%87%AA%E5%B7%B1%E5%86%B3%E5%AE%9A%E7%9A%84",
+   "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%B2%89%E4%B8%9D%E8%B4%A8%E7%96%91%E5%A4%A9%E9%9C%B8%E5%81%87%E8%B5%9B",
    "board": "微博热搜榜",
    "tokens": [
-    "一诺",
-    "春季",
-    "赛是",
-    "自己",
-    "决定"
+    "青稚",
+    "粉丝",
+    "质疑",
+    "天霸",
+    "假赛"
    ]
   },
   {
@@ -1318,35 +1314,35 @@
    ]
   },
   {
-   "title": "Caicedo",
+   "title": "#UFCSaudiaArabia",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Caicedo",
+   "url": "https://twitter.com/search?q=%23UFCSaudiaArabia",
    "board": "X Trending (24h)",
    "tokens": [
-    "Caicedo"
+    "UFCSaudiaArabia"
    ]
   },
   {
-   "title": "钟南山：我不认为AI能代替医生，脸和声音都被克隆去带货了",
+   "title": "沈海高速福鼎段吉坑隧道起火现场示意图",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34633311",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34635856",
    "board": "澎湃新闻",
    "tokens": [
-    "钟南山",
-    "AI",
-    "代替",
-    "医生",
-    "声音",
-    "克隆",
-    "带货"
+    "沈海",
+    "高速",
+    "福鼎",
+    "段吉坑",
+    "隧道",
+    "起火",
+    "示意图"
    ]
   },
   {
@@ -1374,7 +1370,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 57802000,
+   "heat": 73307000,
    "rank": 3,
    "url": "https://so.toutiao.com/search?keyword=%232026%E8%88%AA%E5%B1%95%E8%BF%99%E4%BA%9B%E9%A6%96%E7%A7%80%E6%9C%89%E4%BA%BF%E7%82%B9%E9%9C%87%E6%92%BC%23",
    "board": "今日头条热榜",
@@ -1391,7 +1387,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7713500,
+   "heat": 7714299,
    "rank": 3,
    "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1405,23 +1401,23 @@
    ]
   },
   {
-   "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
+   "title": "12 月多地出现 31℃反常高温，这一气候信号背后有哪些值得警惕的风险？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3750000,
+   "heat": 1920000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2112199853606434033",
+   "url": "https://www.zhihu.com/question/2111675083508937299",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "特朗普",
-    "中国",
-    "过去",
-    "年里",
-    "建成",
-    "核电站",
-    "美国"
+    "反常",
+    "高温",
+    "这一",
+    "气候",
+    "信号",
+    "背后",
+    "值得",
+    "警惕"
    ]
   },
   {
@@ -1429,7 +1425,7 @@
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 680000,
+   "heat": 100000,
    "rank": 3,
    "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E9%93%81%E6%97%B6%E9%80%9F400%E5%85%AC%E9%87%8C%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86",
    "board": "微博热搜榜",
@@ -1495,18 +1491,17 @@
    ]
   },
   {
-   "title": "La Mansión VIP 2",
+   "title": "Manchester United",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=La%20Mansi%C3%B3n%20VIP%202",
+   "url": "https://twitter.com/search?q=Manchester%20United",
    "board": "X Trending (24h)",
    "tokens": [
-    "La",
-    "Mansi",
-    "VIP"
+    "Manchester",
+    "United"
    ]
   },
   {
@@ -1541,22 +1536,21 @@
    ]
   },
   {
-   "title": "遇害华人厨师家属决定捐其器官",
+   "title": "小伙吃一次槟榔最终确诊口腔癌",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 47325000,
+   "heat": 44463000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%AE%B6%E5%B1%9E%E5%86%B3%E5%AE%9A%E6%8D%90%E5%85%B6%E5%99%A8%E5%AE%98%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%B0%8F%E4%BC%99%E5%90%83%E4%B8%80%E6%AC%A1%E6%A7%9F%E6%A6%94%E6%9C%80%E7%BB%88%E7%A1%AE%E8%AF%8A%E5%8F%A3%E8%85%94%E7%99%8C%23",
    "board": "今日头条热榜",
    "tokens": [
-    "遇害",
-    "华人",
-    "厨师",
-    "家属",
-    "决定",
-    "捐其",
-    "器官"
+    "小伙",
+    "一次",
+    "槟榔",
+    "最终",
+    "确诊",
+    "口腔癌"
    ]
   },
   {
@@ -1564,7 +1558,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7617000,
+   "heat": 7618300,
    "rank": 4,
    "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1579,40 +1573,40 @@
    ]
   },
   {
-   "title": "网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？该怎么办？",
+   "title": "183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放，哪些细节值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2620000,
+   "heat": 1370000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2111837763486218226",
+   "url": "https://www.zhihu.com/question/2112470424575648178",
    "board": "知乎热榜",
    "tokens": [
-    "主动",
-    "退还",
-    "公司",
-    "发工资",
-    "绩效",
-    "达标",
-    "辞退",
-    "当事人"
+    "亮相",
+    "中国",
+    "航展",
+    "导弹",
+    "驱逐舰",
+    "首次",
+    "公众",
+    "开放"
    ]
   },
   {
-   "title": "千问和许飞就这样拿下大芒果",
+   "title": "王楚然尖叫之夜内场最忙的人",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 640000,
+   "heat": 100000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E5%8D%83%E9%97%AE%E5%92%8C%E8%AE%B8%E9%A3%9E%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%8B%BF%E4%B8%8B%E5%A4%A7%E8%8A%92%E6%9E%9C",
+   "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%86%85%E5%9C%BA%E6%9C%80%E5%BF%99%E7%9A%84%E4%BA%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "千问",
-    "许飞",
-    "这样",
-    "拿下",
-    "芒果"
+    "王楚然",
+    "尖叫",
+    "之夜",
+    "内场",
+    "最忙"
    ]
   },
   {
@@ -1673,35 +1667,34 @@
    ]
   },
   {
-   "title": "Welbeck",
+   "title": "Coventry",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Welbeck",
+   "url": "https://twitter.com/search?q=Coventry",
    "board": "X Trending (24h)",
    "tokens": [
-    "Welbeck"
+    "Coventry"
    ]
   },
   {
-   "title": "25.2℃！刷新上海12月历史最高气温纪录",
+   "title": "马上评｜一句“扶贫中”，Vogue莫欺少年穷",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34633579",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34631699",
    "board": "澎湃新闻",
    "tokens": [
-    "25.2",
-    "刷新",
-    "上海",
-    "历史",
-    "最高",
-    "气温",
-    "纪录"
+    "马上",
+    "一句",
+    "扶贫",
+    "Vogue",
+    "莫欺",
+    "少年"
    ]
   },
   {
@@ -1722,72 +1715,73 @@
    ]
   },
   {
-   "title": "国乒战胜德国队晋级混团世界杯决赛",
+   "title": "基础教育迎来全方位改革",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 38746000,
+   "heat": 18077000,
    "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E4%B9%92%E6%88%98%E8%83%9C%E5%BE%B7%E5%9B%BD%E9%98%9F%E6%99%8B%E7%BA%A7%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%B3%E8%B5%9B%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%9F%BA%E7%A1%80%E6%95%99%E8%82%B2%E8%BF%8E%E6%9D%A5%E5%85%A8%E6%96%B9%E4%BD%8D%E6%94%B9%E9%9D%A9%23",
    "board": "今日头条热榜",
    "tokens": [
-    "国乒",
-    "战胜",
-    "德国队",
-    "晋级",
-    "混团",
-    "世界杯",
-    "决赛"
+    "基础教育",
+    "迎来",
+    "全方位",
+    "改革"
    ]
   },
   {
-   "title": "王楚钦爆冲名场面",
+   "title": "有参照物才知道万吨级导弹驱逐舰多大",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7520700,
+   "heat": 7522500,
    "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E7%88%86%E5%86%B2%E5%90%8D%E5%9C%BA%E9%9D%A2&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%9C%89%E5%8F%82%E7%85%A7%E7%89%A9%E6%89%8D%E7%9F%A5%E9%81%93%E4%B8%87%E5%90%A8%E7%BA%A7%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E5%A4%9A%E5%A4%A7&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "王楚",
-    "爆冲名",
-    "场面"
+    "参照物",
+    "知道",
+    "万吨级",
+    "导弹",
+    "驱逐舰",
+    "多大"
    ]
   },
   {
-   "title": "为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？",
+   "title": "小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2100000,
+   "heat": 950000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2110839680786874920",
+   "url": "https://www.zhihu.com/question/2112275417541501345",
    "board": "知乎热榜",
    "tokens": [
-    "为啥",
-    "AI",
-    "剧里",
-    "人脸",
-    "长得",
-    "训练",
-    "素材",
-    "模型"
+    "小林",
+    "制药",
+    "保健品",
+    "数百人",
+    "死亡",
+    "上千人",
+    "损伤",
+    "暴露出"
    ]
   },
   {
-   "title": "白鹿反戴皇冠",
+   "title": "沈腾站起来帮成毅解围",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 630000,
+   "heat": 100000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E5%8F%8D%E6%88%B4%E7%9A%87%E5%86%A0",
+   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E7%AB%99%E8%B5%B7%E6%9D%A5%E5%B8%AE%E6%88%90%E6%AF%85%E8%A7%A3%E5%9B%B4",
    "board": "微博热搜榜",
    "tokens": [
-    "白鹿",
-    "反戴",
-    "皇冠"
+    "沈腾",
+    "起来",
+    "帮成毅",
+    "解围"
    ]
   },
   {
@@ -1847,107 +1841,106 @@
    ]
   },
   {
-   "title": "#longcat",
+   "title": "Desmond",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=%23longcat",
+   "url": "https://twitter.com/search?q=Desmond",
    "board": "X Trending (24h)",
    "tokens": [
-    "longcat"
+    "Desmond"
    ]
   },
   {
-   "title": "暖侬心丨高铁上的“临时产房”：一群人接住了一个新生命",
+   "title": "沈海高速隧道着火事故：有遇难者是分拣鲍鱼苗女工，事发时正在回家路上",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34503354",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34635017",
    "board": "澎湃新闻",
    "tokens": [
-    "高铁",
-    "临时",
-    "产房",
-    "一群",
-    "人接",
-    "生命"
+    "沈海",
+    "高速",
+    "隧道",
+    "着火",
+    "事故",
+    "遇难者",
+    "分拣",
+    "鱼苗"
    ]
   },
   {
-   "title": "大众为何在中国市场突然失灵",
+   "title": "业内：后续房价或全面上涨",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 35059000,
+   "heat": 49139000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A7%E4%BC%97%E4%B8%BA%E4%BD%95%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E7%AA%81%E7%84%B6%E5%A4%B1%E7%81%B5%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%9A%E5%86%85%EF%BC%9A%E5%90%8E%E7%BB%AD%E6%88%BF%E4%BB%B7%E6%88%96%E5%85%A8%E9%9D%A2%E4%B8%8A%E6%B6%A8%23",
    "board": "今日头条热榜",
    "tokens": [
-    "大众",
-    "为何",
-    "中国",
-    "市场",
-    "突然",
-    "失灵"
+    "业内",
+    "后续",
+    "房价",
+    "全面",
+    "上涨"
    ]
   },
   {
-   "title": "遇害华人厨师家属发声：捐献其器官",
+   "title": "田曦薇获尖叫女演员奖",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7425200,
+   "heat": 7424600,
    "rank": 6,
-   "url": "https://www.baidu.com/s?wd=%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%AE%B6%E5%B1%9E%E5%8F%91%E5%A3%B0%EF%BC%9A%E6%8D%90%E7%8C%AE%E5%85%B6%E5%99%A8%E5%AE%98&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E7%94%B0%E6%9B%A6%E8%96%87%E8%8E%B7%E5%B0%96%E5%8F%AB%E5%A5%B3%E6%BC%94%E5%91%98%E5%A5%96&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "遇害",
-    "华人",
-    "厨师",
-    "家属",
-    "发声",
-    "捐献",
-    "器官"
+    "田曦",
+    "尖叫",
+    "女演员"
    ]
   },
   {
-   "title": "如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？",
+   "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2020000,
+   "heat": 870000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2112271493606536661",
+   "url": "https://www.zhihu.com/question/2112199853606434033",
    "board": "知乎热榜",
    "tokens": [
     "看待",
-    "复仇者",
-    "联盟",
-    "预售",
-    "首日",
-    "不到",
-    "小时",
-    "票房"
+    "特朗普",
+    "中国",
+    "过去",
+    "年里",
+    "建成",
+    "核电站",
+    "美国"
    ]
   },
   {
-   "title": "遇难者全部为鲁BC3986乘客",
+   "title": "沈海高速隧道事故已致26人死亡",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 450000,
+   "heat": 60000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E9%81%87%E9%9A%BE%E8%80%85%E5%85%A8%E9%83%A8%E4%B8%BA%E9%B2%81BC3986%E4%B9%98%E5%AE%A2",
+   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%B7%B2%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "遇难者",
-    "全部",
-    "BC3986",
-    "乘客"
+    "沈海",
+    "高速",
+    "隧道",
+    "事故",
+    "已致",
+    "死亡"
    ]
   },
   {
@@ -2007,74 +2000,80 @@
    ]
   },
   {
-   "title": "#WilliamEstConcertD1",
+   "title": "Crystal Palace",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=%23WilliamEstConcertD1",
+   "url": "https://twitter.com/search?q=Crystal%20Palace",
    "board": "X Trending (24h)",
    "tokens": [
-    "WilliamEstConcertD1"
+    "Crystal",
+    "Palace"
    ]
   },
   {
-   "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
+   "title": "境外飞机擅闯哈瓦那空投传单：古巴战机升空拦截，美官员称不知情未参与",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34633942",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34631528",
    "board": "澎湃新闻",
    "tokens": [
-    "VOGUE",
-    "求职",
-    "大学生",
-    "员工",
-    "某某",
-    "停职"
+    "境外",
+    "飞机",
+    "擅闯",
+    "哈瓦那",
+    "空投",
+    "传单",
+    "古巴",
+    "战机"
    ]
   },
   {
-   "title": "古巴谴责飞机侵犯领空 美称未参与",
+   "title": "小老虎进村睡觉被相关部门带走救助",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 31723000,
+   "heat": 24402000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%8F%A4%E5%B7%B4%E8%B0%B4%E8%B4%A3%E9%A3%9E%E6%9C%BA%E4%BE%B5%E7%8A%AF%E9%A2%86%E7%A9%BA+%E7%BE%8E%E7%A7%B0%E6%9C%AA%E5%8F%82%E4%B8%8E%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%B0%8F%E8%80%81%E8%99%8E%E8%BF%9B%E6%9D%91%E7%9D%A1%E8%A7%89%E8%A2%AB%E7%9B%B8%E5%85%B3%E9%83%A8%E9%97%A8%E5%B8%A6%E8%B5%B0%E6%95%91%E5%8A%A9%23",
    "board": "今日头条热榜",
    "tokens": [
-    "古巴",
-    "谴责",
-    "飞机",
-    "侵犯",
-    "领空",
-    "美称",
-    "参与"
+    "小老虎",
+    "进村",
+    "睡觉",
+    "部门",
+    "带走",
+    "救助"
    ]
   },
   {
-   "title": "暴雨暴雪来了！大降温",
+   "title": "遭围殴身亡华人厨师每天工作超11小时",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7333200,
+   "heat": 7332300,
    "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E9%9B%A8%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86%EF%BC%81%E5%A4%A7%E9%99%8D%E6%B8%A9&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E9%81%AD%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%AF%8F%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%B6%8511%E5%B0%8F%E6%97%B6&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "暴雨",
-    "暴雪",
-    "降温"
+    "围殴",
+    "身亡",
+    "华人",
+    "厨师",
+    "每天",
+    "工作",
+    "小时"
    ]
   }
  ],
  "resonance": [
   {
-   "token": "安委会",
+   "token": "国务院",
    "platforms": [
     "news",
     "zhihu"
@@ -2082,7 +2081,7 @@
    "count": 2
   },
   {
-   "token": "国务院",
+   "token": "安委会",
    "platforms": [
     "news",
     "zhihu"
@@ -2092,15 +2091,56 @@
  ],
  "slang": [
   {
+   "word": "势舞",
+   "desc": "近 7 天在微博、抖音等平台热榜被反复提及，共 9 次，覆盖 6 天、2 个平台；在热榜中以「成毅两京十五日手势舞侧拍花絮、成毅破万福利手势舞上新了」等不同句式出现，属当下在流通的可套用表达。",
+   "defSource": "本轮据近 7 天热榜语境归纳",
+   "kind": "新词（百科未收录）",
+   "mentions": 9,
+   "days": 6,
+   "dayList": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "platforms": [
+    "微博",
+    "抖音"
+   ],
+   "platformCount": 2,
+   "variants": 6,
+   "samples": [
+    {
+     "platform": "抖音",
+     "day": "2026-11-30",
+     "title": "谭松韵又学会了一支手势舞",
+     "url": "https://www.douyin.com/search/%E8%B0%AD%E6%9D%BE%E9%9F%B5%E5%8F%88%E5%AD%A6%E4%BC%9A%E4%BA%86%E4%B8%80%E6%94%AF%E6%89%8B%E5%8A%BF%E8%88%9E"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-01",
+     "title": "成毅破万福利手势舞上新了",
+     "url": "https://www.douyin.com/search/%E6%88%90%E6%AF%85%E7%A0%B4%E4%B8%87%E7%A6%8F%E5%88%A9%E6%89%8B%E5%8A%BF%E8%88%9E%E4%B8%8A%E6%96%B0%E4%BA%86"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-03",
+     "title": "纯稚手势舞全员开跳",
+     "url": "https://www.douyin.com/search/%E7%BA%AF%E7%A8%9A%E6%89%8B%E5%8A%BF%E8%88%9E%E5%85%A8%E5%91%98%E5%BC%80%E8%B7%B3"
+    }
+   ],
+   "url": "https://baike.baidu.com/item/%E5%8A%BF%E8%88%9E"
+  },
+  {
    "word": "秋冬",
    "desc": "《秋冬》是邓丽君演唱的日文歌曲，由中山丈二作词、堀江童子作曲，收录于专辑《邓丽君东洋金曲赏03》",
    "defSource": "百度百科",
    "kind": "邓丽君演唱的日文歌曲",
-   "mentions": 11,
-   "days": 7,
+   "mentions": 7,
+   "days": 5,
    "dayList": [
-    "2026-11-28",
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -2111,25 +2151,25 @@
     "抖音"
    ],
    "platformCount": 1,
-   "variants": 7,
+   "variants": 5,
    "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-11-28",
-     "title": "拿破仑夹克轻松拿捏秋冬混搭风",
-     "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-11-28",
-     "title": "秋冬通勤气质穿搭教程",
-     "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%80%9A%E5%8B%A4%E6%B0%94%E8%B4%A8%E7%A9%BF%E6%90%AD%E6%95%99%E7%A8%8B"
-    },
     {
      "platform": "抖音",
      "day": "2026-11-30",
      "title": "秋冬基础款搭配公式",
      "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%9F%BA%E7%A1%80%E6%AC%BE%E6%90%AD%E9%85%8D%E5%85%AC%E5%BC%8F"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-11-30",
+     "title": "秋冬温柔紫色系穿搭",
+     "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E6%B8%A9%E6%9F%94%E7%B4%AB%E8%89%B2%E7%B3%BB%E7%A9%BF%E6%90%AD"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-01",
+     "title": "简约的秋冬韩系松弛风look",
+     "url": "https://www.douyin.com/search/%E7%AE%80%E7%BA%A6%E7%9A%84%E7%A7%8B%E5%86%AC%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E9%A3%8Elook"
     }
    ],
    "url": "http://baike.baidu.com/view/566456.htm"
@@ -2139,11 +2179,12 @@
    "desc": "升级，也称“拖拉机”、“80分”、“双升”或“双抠”，是一款四人扑克牌游戏，分为打家和闲家两队",
    "defSource": "百度百科",
    "kind": "扑克牌游戏",
-   "mentions": 4,
-   "days": 2,
+   "mentions": 6,
+   "days": 3,
    "dayList": [
     "2026-12-01",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
    ],
    "platforms": [
     "今日头条",
@@ -2175,77 +2216,44 @@
    "url": "http://baike.baidu.com/subview/4836/5120642.htm"
   },
   {
-   "word": "申请出战",
-   "desc": "近 7 天在抖音等平台热榜被反复提及，共 3 次，覆盖 3 天、1 个平台；在热榜中以「二档大姨模仿申请出战、覆面系双人穿搭申请出战」等不同句式出现，属当下在流通的可套用表达。",
-   "defSource": "本轮据近 7 天热榜语境归纳",
-   "kind": "新词（百科未收录）",
-   "mentions": 3,
-   "days": 3,
-   "dayList": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30"
-   ],
-   "platforms": [
-    "抖音"
-   ],
-   "platformCount": 1,
-   "variants": 2,
-   "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-11-28",
-     "title": "二档大姨模仿申请出战",
-     "url": "https://www.douyin.com/search/%E4%BA%8C%E6%A1%A3%E5%A4%A7%E5%A7%A8%E6%A8%A1%E4%BB%BF%E7%94%B3%E8%AF%B7%E5%87%BA%E6%88%98"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-11-30",
-     "title": "覆面系双人穿搭申请出战",
-     "url": "https://www.douyin.com/search/%E8%A6%86%E9%9D%A2%E7%B3%BB%E5%8F%8C%E4%BA%BA%E7%A9%BF%E6%90%AD%E7%94%B3%E8%AF%B7%E5%87%BA%E6%88%98"
-    }
-   ],
-   "url": "https://baike.baidu.com/item/%E7%94%B3%E8%AF%B7%E5%87%BA%E6%88%98"
-  },
-  {
-   "word": "点赞",
-   "desc": "赞同、喜爱",
+   "word": "安排",
+   "desc": "拜托或者处理；整人",
    "defSource": "百度百科",
-   "kind": "网络流行语",
-   "mentions": 3,
+   "kind": "网络流行词",
+   "mentions": 4,
    "days": 3,
    "dayList": [
-    "2026-11-29",
+    "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-06"
    ],
    "platforms": [
-    "微博",
+    "今日头条",
     "抖音"
    ],
    "platformCount": 2,
    "variants": 2,
    "samples": [
     {
-     "platform": "微博",
-     "day": "2026-11-29",
-     "title": "黄景瑜797万点赞神图",
-     "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%99%AF%E7%91%9C797%E4%B8%87%E7%82%B9%E8%B5%9E%E7%A5%9E%E5%9B%BE&t=31&band_rank=44&Refer=top"
+     "platform": "抖音",
+     "day": "2026-11-30",
+     "title": "上天安排的最大嘛",
+     "url": "https://www.douyin.com/search/%E4%B8%8A%E5%A4%A9%E5%AE%89%E6%8E%92%E7%9A%84%E6%9C%80%E5%A4%A7%E5%98%9B"
     },
     {
-     "platform": "抖音",
+     "platform": "今日头条",
      "day": "2026-12-01",
-     "title": "贾冰冷面一周揽九百万点赞",
-     "url": "https://www.douyin.com/search/%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E4%B8%80%E5%91%A8%E6%8F%BD%E4%B9%9D%E7%99%BE%E4%B8%87%E7%82%B9%E8%B5%9E"
+     "title": "外交部介绍金正恩访华安排",
+     "url": "https://www.toutiao.com/article/7713860968706785834"
     },
     {
      "platform": "抖音",
-     "day": "2026-12-02",
-     "title": "现发团贾冰版冷面教程点赞超千万",
-     "url": "https://www.douyin.com/search/%E7%8E%B0%E5%8F%91%E5%9B%A2%E8%B4%BE%E5%86%B0%E7%89%88%E5%86%B7%E9%9D%A2%E6%95%99%E7%A8%8B%E7%82%B9%E8%B5%9E%E8%B6%85%E5%8D%83%E4%B8%87"
+     "day": "2026-12-06",
+     "title": "圣诞节美甲可以安排起来了",
+     "url": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E8%8A%82%E7%BE%8E%E7%94%B2%E5%8F%AF%E4%BB%A5%E5%AE%89%E6%8E%92%E8%B5%B7%E6%9D%A5%E4%BA%86"
     }
    ],
-   "url": "http://baike.baidu.com/subview/10359914/16270362.htm"
+   "url": "http://baike.baidu.com/item/%E5%AE%89%E6%8E%92/22710926"
   },
   {
    "word": "我做",
