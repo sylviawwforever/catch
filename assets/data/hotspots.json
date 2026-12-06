@@ -5,7 +5,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 35556000,
+   "heat": 40136000,
    "rank": 1,
    "url": "https://so.toutiao.com/search?keyword=%23%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%23",
    "board": "今日头条热榜",
@@ -22,7 +22,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 29150000,
+   "heat": 4020000,
    "rank": 1,
    "url": "https://www.zhihu.com/question/2112651933676860863",
    "board": "知乎热榜",
@@ -38,21 +38,18 @@
    ]
   },
   {
-   "title": "纽约华人社区已为梁杰才募集300万元",
+   "title": "赘婿出冠名权娶上亿千金",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1080000,
+   "heat": 1130000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%A4%BE%E5%8C%BA%E5%B7%B2%E4%B8%BA%E6%A2%81%E6%9D%B0%E6%89%8D%E5%8B%9F%E9%9B%86300%E4%B8%87%E5%85%83",
+   "url": "https://s.weibo.com/weibo?q=%E8%B5%98%E5%A9%BF%E5%87%BA%E5%86%A0%E5%90%8D%E6%9D%83%E5%A8%B6%E4%B8%8A%E4%BA%BF%E5%8D%83%E9%87%91",
    "board": "微博热搜榜",
    "tokens": [
-    "纽约",
-    "华人社区",
-    "已为",
-    "梁杰",
-    "募集",
-    "万元"
+    "赘婿",
+    "冠名权",
+    "千金"
    ]
   },
   {
@@ -92,69 +89,65 @@
    ]
   },
   {
-   "title": "Good Sunday",
+   "title": "Bengals",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Good%20Sunday",
+   "url": "https://twitter.com/search?q=Bengals",
    "board": "X Trending (24h)",
    "tokens": [
-    "Good",
-    "Sunday"
+    "Bengals"
    ]
   },
   {
-   "title": "牛弹琴：42岁华人厨师的命震醒无数人",
+   "title": "唐国强时隔32年再演诸葛亮",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 32172000,
-   "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%9B%E5%BC%B9%E7%90%B4%EF%BC%9A42%E5%B2%81%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%9A%84%E5%91%BD%E9%9C%87%E9%86%92%E6%97%A0%E6%95%B0%E4%BA%BA%23",
+   "heat": 36317000,
+   "rank": 2,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE%23",
    "board": "今日头条热榜",
    "tokens": [
-    "弹琴",
-    "华人",
-    "厨师",
-    "命震醒",
-    "无数"
+    "唐国强",
+    "时隔",
+    "再演",
+    "诸葛亮"
    ]
   },
   {
-   "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
+   "title": "天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4320000,
+   "heat": 2600000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2112618749786329326",
+   "url": "https://www.zhihu.com/question/2112164665505731398",
    "board": "知乎热榜",
    "tokens": [
-    "看抖音",
-    "CLI",
-    "上线",
-    "小时",
-    "功能",
-    "大幅度",
-    "削减",
-    "核心"
+    "天使",
+    "女孩",
+    "蓝妮妮",
+    "账号",
+    "数月",
+    "家人",
+    "孩子",
+    "不愿"
    ]
   },
   {
-   "title": "孙颖莎决赛对阵张本美和",
+   "title": "孙颖莎把张本美和打到快哭了",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 950000,
+   "heat": 510000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%86%B3%E8%B5%9B%E5%AF%B9%E9%98%B5%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C",
+   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8A%8A%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E6%89%93%E5%88%B0%E5%BF%AB%E5%93%AD%E4%BA%86",
    "board": "微博热搜榜",
    "tokens": [
     "孙颖莎",
-    "决赛",
-    "对阵",
     "张本"
    ]
   },
@@ -195,16 +188,16 @@
    ]
   },
   {
-   "title": "#DreaminaMakeBrandsSeen",
+   "title": "Browns",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=%23DreaminaMakeBrandsSeen",
+   "url": "https://twitter.com/search?q=Browns",
    "board": "X Trending (24h)",
    "tokens": [
-    "DreaminaMakeBrandsSeen"
+    "Browns"
    ]
   },
   {
@@ -212,7 +205,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 29111000,
+   "heat": 32861000,
    "rank": 3,
    "url": "https://so.toutiao.com/search?keyword=%23%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E4%B8%AD%E7%9A%84%E2%80%9C%E6%94%BF%E7%AD%96%E8%80%90%E5%BF%83%E2%80%9D%23",
    "board": "今日头条热榜",
@@ -226,39 +219,40 @@
    ]
   },
   {
-   "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
+   "title": "网友拆快递手脚脸被玻璃纤维扎伤，商家赔 600 元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后应怎么办？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3490000,
+   "heat": 1370000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2112344261580670145",
+   "url": "https://www.zhihu.com/question/2111855711206630187",
    "board": "知乎热榜",
    "tokens": [
-    "教育部",
-    "中小学",
-    "幼儿园",
-    "全面",
-    "设置",
-    "公安机关",
-    "护学岗",
-    "这一"
+    "快递",
+    "手脚",
+    "玻璃纤维",
+    "扎伤",
+    "商家",
+    "合理",
+    "暴露",
+    "背后"
    ]
   },
   {
-   "title": "中国展示月壤全家福",
+   "title": "探访海南热带雨林国家公园",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 890000,
+   "heat": 410000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%B1%95%E7%A4%BA%E6%9C%88%E5%A3%A4%E5%85%A8%E5%AE%B6%E7%A6%8F",
+   "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
    "board": "微博热搜榜",
    "tokens": [
-    "中国",
-    "展示",
-    "月壤",
-    "全家福"
+    "探访",
+    "海南",
+    "热带雨林",
+    "国家",
+    "公园"
    ]
   },
   {
@@ -292,69 +286,70 @@
    ]
   },
   {
-   "title": "T-MEC",
+   "title": "Giants",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=T-MEC",
+   "url": "https://twitter.com/search?q=Giants",
    "board": "X Trending (24h)",
    "tokens": [
-    "MEC"
+    "Giants"
    ]
   },
   {
-   "title": "天安门武警雪中站成最美风景",
+   "title": "梅德韦杰夫再次当选统俄党主席",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 26340000,
-   "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AD%A6%E8%AD%A6%E9%9B%AA%E4%B8%AD%E7%AB%99%E6%88%90%E6%9C%80%E7%BE%8E%E9%A3%8E%E6%99%AF%23",
+   "heat": 29734000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%A2%85%E5%BE%B7%E9%9F%A6%E6%9D%B0%E5%A4%AB%E5%86%8D%E6%AC%A1%E5%BD%93%E9%80%89%E7%BB%9F%E4%BF%84%E5%85%9A%E4%B8%BB%E5%B8%AD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "天安门",
-    "武警",
-    "雪中",
-    "最美",
-    "风景"
+    "梅德韦",
+    "杰夫",
+    "再次",
+    "当选",
+    "统俄党",
+    "主席"
    ]
   },
   {
-   "title": "新华社发文《国际「油荒」下，中国为何不慌？》，中国是如何抵御全球能源价格波动的？",
+   "title": "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1760000,
+   "heat": 1210000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2112467866675172567",
+   "url": "https://www.zhihu.com/question/2112841219906736396",
    "board": "知乎热榜",
    "tokens": [
-    "发文",
-    "国际",
-    "油荒",
-    "中国",
-    "为何",
-    "中国",
-    "抵御",
-    "全球"
+    "看谷歌",
+    "DeepMind",
+    "正在",
+    "AI",
+    "大规模",
+    "审核",
+    "人类",
+    "数学论文"
    ]
   },
   {
-   "title": "张凌赫白鹿好浓的be宿命感",
+   "title": "田曦薇李一桐真的回不去了吗",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 870000,
+   "heat": 150000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%99%BD%E9%B9%BF%E5%A5%BD%E6%B5%93%E7%9A%84be%E5%AE%BF%E5%91%BD%E6%84%9F",
+   "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E7%9C%9F%E7%9A%84%E5%9B%9E%E4%B8%8D%E5%8E%BB%E4%BA%86%E5%90%97",
    "board": "微博热搜榜",
    "tokens": [
-    "张凌赫",
-    "白鹿",
-    "be",
-    "宿命"
+    "田曦薇",
+    "李一桐",
+    "真的",
+    "回不去"
    ]
   },
   {
@@ -395,16 +390,16 @@
    ]
   },
   {
-   "title": "#WilliamEstConcertD2",
+   "title": "Gibbs",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=%23WilliamEstConcertD2",
+   "url": "https://twitter.com/search?q=Gibbs",
    "board": "X Trending (24h)",
    "tokens": [
-    "WilliamEstConcertD2"
+    "Gibbs"
    ]
   },
   {
@@ -412,7 +407,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 23834000,
+   "heat": 26904000,
    "rank": 5,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%9B%E8%BF%9E%E5%86%A0%23",
    "board": "今日头条热榜",
@@ -423,40 +418,39 @@
    ]
   },
   {
-   "title": "安东尼奥·普切出任中国 U-21 国家男子足球队主教练，怎么看待此事？",
+   "title": "神舟二十三号返回舱落地后为何 01 号航天员连喊好几遍“发 \"？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1380000,
+   "heat": 890000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2112915013845382211",
+   "url": "https://www.zhihu.com/question/2110792657110880796",
    "board": "知乎热榜",
    "tokens": [
-    "安东尼奥",
-    "普切",
-    "出任",
-    "中国",
-    "国家",
-    "足球队",
-    "主教练",
-    "看待"
+    "神舟",
+    "二十三",
+    "返回舱",
+    "落地",
+    "为何",
+    "航天员",
+    "连喊",
+    "好几遍"
    ]
   },
   {
-   "title": "被理发师贴嘴唇卡里还有九百块",
+   "title": "国乒混团夺冠与五星红旗合影",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 850000,
+   "heat": 120000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E7%90%86%E5%8F%91%E5%B8%88%E8%B4%B4%E5%98%B4%E5%94%87%E5%8D%A1%E9%87%8C%E8%BF%98%E6%9C%89%E4%B9%9D%E7%99%BE%E5%9D%97",
+   "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E5%A4%BA%E5%86%A0%E4%B8%8E%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E5%90%88%E5%BD%B1",
    "board": "微博热搜榜",
    "tokens": [
-    "理发师",
-    "嘴唇",
-    "卡里",
-    "还有",
-    "九百"
+    "国乒混团",
+    "夺冠",
+    "五星红旗",
+    "合影"
    ]
   },
   {
@@ -494,69 +488,67 @@
    ]
   },
   {
-   "title": "WILLIAMEST REIGN TOGETHER",
+   "title": "Bears",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=WILLIAMEST%20REIGN%20TOGETHER",
+   "url": "https://twitter.com/search?q=Bears",
    "board": "X Trending (24h)",
    "tokens": [
-    "WILLIAMEST",
-    "REIGN",
-    "TOGETHER"
+    "Bears"
    ]
   },
   {
-   "title": "混团世界杯俄罗斯8-7绝杀法国",
+   "title": "橘子还是桔子 到底哪个才规范",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 21566000,
+   "heat": 24344000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BF%84%E7%BD%97%E6%96%AF8-7%E7%BB%9D%E6%9D%80%E6%B3%95%E5%9B%BD%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%A9%98%E5%AD%90%E8%BF%98%E6%98%AF%E6%A1%94%E5%AD%90+%E5%88%B0%E5%BA%95%E5%93%AA%E4%B8%AA%E6%89%8D%E8%A7%84%E8%8C%83%23",
    "board": "今日头条热榜",
    "tokens": [
-    "混团",
-    "世界杯",
-    "俄罗斯",
-    "绝杀",
-    "法国"
+    "橘子",
+    "桔子",
+    "到底",
+    "哪个",
+    "规范"
    ]
   },
   {
-   "title": "男子与孩子约定「爸爸戒烟，孩子戒手机」，已坚持 142 天，计划省下烟钱带娃去北京，这样教育效果好吗？",
+   "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1110000,
+   "heat": 850000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2111799127294087483",
+   "url": "https://www.zhihu.com/question/2112344261580670145",
    "board": "知乎热榜",
    "tokens": [
-    "孩子",
-    "约定",
-    "爸爸",
-    "戒烟",
-    "孩子",
-    "手机",
-    "坚持",
-    "计划"
+    "教育部",
+    "中小学",
+    "幼儿园",
+    "全面",
+    "设置",
+    "公安机关",
+    "护学岗",
+    "这一"
    ]
   },
   {
-   "title": "唐山震感",
+   "title": "浪琴致歉",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 850000,
+   "heat": 120000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E5%94%90%E5%B1%B1%E9%9C%87%E6%84%9F",
+   "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E7%90%B4%E8%87%B4%E6%AD%89",
    "board": "微博热搜榜",
    "tokens": [
-    "唐山",
-    "震感"
+    "浪琴",
+    "致歉"
    ]
   },
   {
@@ -596,69 +588,67 @@
    ]
   },
   {
-   "title": "Ferrero",
+   "title": "Burrow",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Ferrero",
+   "url": "https://twitter.com/search?q=Burrow",
    "board": "X Trending (24h)",
    "tokens": [
-    "Ferrero"
+    "Burrow"
    ]
   },
   {
-   "title": "四川舰做好入列准备意味着什么",
+   "title": "陆毅女儿陆雨萱登央视完成出道首秀",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 19513000,
-   "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%9B%E5%B7%9D%E8%88%B0%E5%81%9A%E5%A5%BD%E5%85%A5%E5%88%97%E5%87%86%E5%A4%87%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%23",
+   "heat": 22027000,
+   "rank": 12,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E9%99%86%E9%9B%A8%E8%90%B1%E7%99%BB%E5%A4%AE%E8%A7%86%E5%AE%8C%E6%88%90%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80%23",
    "board": "今日头条热榜",
    "tokens": [
-    "四川",
-    "做好",
-    "入列",
-    "准备",
-    "意味着"
+    "陆毅",
+    "女儿",
+    "陆雨",
+    "完成",
+    "出道",
+    "首秀"
    ]
   },
   {
-   "title": "沈海高速吉坑隧道车祸，货车车轮起火引燃车载编织袋，造成大量浓烟，轮胎起火可能原因是啥？暴露出哪些问题？",
+   "title": "一个人的发型会影响整体颜值吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1110000,
+   "heat": 840000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2112573170251329924",
+   "url": "https://www.zhihu.com/question/2074463021548806711",
    "board": "知乎热榜",
    "tokens": [
-    "沈海",
-    "高速",
-    "吉坑",
-    "隧道",
-    "车祸",
-    "货车",
-    "车轮",
-    "起火"
+    "发型",
+    "影响",
+    "整体",
+    "颜值"
    ]
   },
   {
-   "title": "海澜之家张雪机车",
+   "title": "唐钱婷破世界纪录 包揽蛙泳双金",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 820000,
+   "heat": 120000,
    "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E6%BE%9C%E4%B9%8B%E5%AE%B6%E5%BC%A0%E9%9B%AA%E6%9C%BA%E8%BD%A6",
+   "url": "https://s.weibo.com/weibo?q=%E5%94%90%E9%92%B1%E5%A9%B7%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95+%E5%8C%85%E6%8F%BD%E8%9B%99%E6%B3%B3%E5%8F%8C%E9%87%91",
    "board": "微博热搜榜",
    "tokens": [
-    "海澜",
-    "之家",
-    "张雪",
-    "机车"
+    "唐钱婷",
+    "世界纪录",
+    "包揽",
+    "蛙泳",
+    "双金"
    ]
   },
   {
@@ -696,70 +686,70 @@
    ]
   },
   {
-   "title": "Asians",
+   "title": "Jaylon Johnson",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=Asians",
+   "url": "https://twitter.com/search?q=Jaylon%20Johnson",
    "board": "X Trending (24h)",
    "tokens": [
-    "Asians"
+    "Jaylon",
+    "Johnson"
    ]
   },
   {
-   "title": "陆毅女儿陆雨萱登央视完成出道首秀",
+   "title": "男子腹痛进ICU体内抽出黑色液体",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 17656000,
-   "rank": 12,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E9%99%86%E9%9B%A8%E8%90%B1%E7%99%BB%E5%A4%AE%E8%A7%86%E5%AE%8C%E6%88%90%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80%23",
+   "heat": 19931000,
+   "rank": 7,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E8%85%B9%E7%97%9B%E8%BF%9BICU%E4%BD%93%E5%86%85%E6%8A%BD%E5%87%BA%E9%BB%91%E8%89%B2%E6%B6%B2%E4%BD%93%23",
    "board": "今日头条热榜",
    "tokens": [
-    "陆毅",
-    "女儿",
-    "陆雨",
-    "完成",
-    "出道",
-    "首秀"
+    "腹痛",
+    "ICU",
+    "体内",
+    "抽出",
+    "黑色",
+    "液体"
    ]
   },
   {
-   "title": "为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？",
+   "title": "吴彦祖自曝因没有专业学过表演自卑，患「冒充者综合征」，什么是冒充者综合征？会有哪些表现？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1020000,
+   "heat": 770000,
    "rank": 8,
-   "url": "https://www.zhihu.com/question/415822512",
+   "url": "https://www.zhihu.com/question/2112546575939659016",
    "board": "知乎热榜",
    "tokens": [
-    "王漫妮",
-    "上海",
-    "柜员",
-    "当出",
-    "优越感",
-    "觉得",
-    "公务员"
+    "吴彦祖",
+    "曝因",
+    "专业",
+    "学过",
+    "表演",
+    "自卑",
+    "冒充",
+    "综合征"
    ]
   },
   {
-   "title": "法拉第未来被纳斯达克通知退市",
+   "title": "曝吃播邓炫疯假吃",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 820000,
+   "heat": 120000,
    "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82",
+   "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%83%E6%92%AD%E9%82%93%E7%82%AB%E7%96%AF%E5%81%87%E5%90%83",
    "board": "微博热搜榜",
    "tokens": [
-    "法拉第",
-    "未来",
-    "纳斯达克",
-    "通知",
-    "退市"
+    "曝吃播",
+    "邓炫",
+    "疯假"
    ]
   },
   {
@@ -799,68 +789,68 @@
    ]
   },
   {
-   "title": "Bill Gates",
+   "title": "Titans",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=Bill%20Gates",
+   "url": "https://twitter.com/search?q=Titans",
    "board": "X Trending (24h)",
    "tokens": [
-    "Bill",
-    "Gates"
+    "Titans"
    ]
   },
   {
-   "title": "中国台北队获混团世界杯第七名",
+   "title": "刘宇宁在健身房遭私生饭偷拍",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 15976000,
-   "rank": 9,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BD%E5%8F%B0%E5%8C%97%E9%98%9F%E8%8E%B7%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E7%AC%AC%E4%B8%83%E5%90%8D%23",
+   "heat": 18034000,
+   "rank": 13,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%88%98%E5%AE%87%E5%AE%81%E5%9C%A8%E5%81%A5%E8%BA%AB%E6%88%BF%E9%81%AD%E7%A7%81%E7%94%9F%E9%A5%AD%E5%81%B7%E6%8B%8D%23",
    "board": "今日头条热榜",
    "tokens": [
-    "中国台北队",
-    "混团",
-    "世界杯",
-    "第七名"
+    "刘宇宁",
+    "健身房",
+    "私生",
+    "偷拍"
    ]
   },
   {
-   "title": "杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？",
+   "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 990000,
+   "heat": 770000,
    "rank": 9,
-   "url": "https://www.zhihu.com/question/2105914711619397604",
+   "url": "https://www.zhihu.com/question/2112618749786329326",
    "board": "知乎热榜",
    "tokens": [
-    "超越",
-    "今天",
-    "太阳雨",
-    "演技",
-    "口碑",
-    "逆袭",
-    "角色",
-    "适配"
+    "看抖音",
+    "CLI",
+    "上线",
+    "小时",
+    "功能",
+    "大幅度",
+    "削减",
+    "核心"
    ]
   },
   {
-   "title": "雪中的霍格沃茨",
+   "title": "浪琴未官宣杨紫代言",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 810000,
+   "heat": 110000,
    "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E9%9B%AA%E4%B8%AD%E7%9A%84%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8",
+   "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E7%90%B4%E6%9C%AA%E5%AE%98%E5%AE%A3%E6%9D%A8%E7%B4%AB%E4%BB%A3%E8%A8%80",
    "board": "微博热搜榜",
    "tokens": [
-    "雪中",
-    "霍格",
-    "沃茨"
+    "浪琴",
+    "未官",
+    "宣杨",
+    "代言"
    ]
   },
   {
@@ -898,64 +888,70 @@
    ]
   },
   {
-   "title": "#SundayVibes",
+   "title": "Jags",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=%23SundayVibes",
+   "url": "https://twitter.com/search?q=Jags",
    "board": "X Trending (24h)",
    "tokens": [
-    "SundayVibes"
+    "Jags"
    ]
   },
   {
-   "title": "上海海港夺2026中国足协杯冠军",
+   "title": "珠海发布致全体市民的倡议书",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 14456000,
+   "heat": 16318000,
    "rank": 8,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF%E5%A4%BA2026%E4%B8%AD%E5%9B%BD%E8%B6%B3%E5%8D%8F%E6%9D%AF%E5%86%A0%E5%86%9B%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%8F%A0%E6%B5%B7%E5%8F%91%E5%B8%83%E8%87%B4%E5%85%A8%E4%BD%93%E5%B8%82%E6%B0%91%E7%9A%84%E5%80%A1%E8%AE%AE%E4%B9%A6%23",
    "board": "今日头条热榜",
    "tokens": [
-    "上海",
-    "海港",
-    "中国",
-    "足协杯",
-    "冠军"
+    "珠海",
+    "全体",
+    "市民",
+    "倡议书"
    ]
   },
   {
-   "title": "如何反击同事微妙的恶意？",
+   "title": "杨超越凭《今天是太阳雨》演技口碑逆袭，算角色适配还是演技真的实现了突破？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 930000,
+   "heat": 750000,
    "rank": 10,
-   "url": "https://www.zhihu.com/question/2108489524397466348",
+   "url": "https://www.zhihu.com/question/2105914711619397604",
    "board": "知乎热榜",
    "tokens": [
-    "反击",
-    "同事",
-    "微妙",
-    "恶意"
+    "超越",
+    "今天",
+    "太阳雨",
+    "演技",
+    "口碑",
+    "逆袭",
+    "角色",
+    "适配"
    ]
   },
   {
-   "title": "河北秦皇岛地震",
+   "title": "北京积雪厚到盖住实拍相机",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 770000,
+   "heat": 110000,
    "rank": 10,
-   "url": "https://s.weibo.com/weibo?q=%E6%B2%B3%E5%8C%97%E7%A7%A6%E7%9A%87%E5%B2%9B%E5%9C%B0%E9%9C%87",
+   "url": "https://s.weibo.com/weibo?q=%E5%8C%97%E4%BA%AC%E7%A7%AF%E9%9B%AA%E5%8E%9A%E5%88%B0%E7%9B%96%E4%BD%8F%E5%AE%9E%E6%8B%8D%E7%9B%B8%E6%9C%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "河北",
-    "秦皇岛",
-    "地震"
+    "北京",
+    "积雪",
+    "厚到",
+    "盖住",
+    "实拍",
+    "相机"
    ]
   },
   {
@@ -990,17 +986,16 @@
    ]
   },
   {
-   "title": "Blessed Sunday",
+   "title": "Caleb",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=Blessed%20Sunday",
+   "url": "https://twitter.com/search?q=Caleb",
    "board": "X Trending (24h)",
    "tokens": [
-    "Blessed",
-    "Sunday"
+    "Caleb"
    ]
   }
  ],
@@ -1010,7 +1005,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 35556000,
+   "heat": 40136000,
    "rank": 1,
    "url": "https://so.toutiao.com/search?keyword=%23%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1%23",
    "board": "今日头条热榜",
@@ -1023,11 +1018,28 @@
    ]
   },
   {
+   "title": "从张居正法之必行看总书记用典考量",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7904000,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E5%BC%A0%E5%B1%85%E6%AD%A3%E6%B3%95%E4%B9%8B%E5%BF%85%E8%A1%8C%E7%9C%8B%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%94%A8%E5%85%B8%E8%80%83%E9%87%8F&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "张居正",
+    "法之必行",
+    "总书记",
+    "用典",
+    "考量"
+   ]
+  },
+  {
    "title": "美航逼华人女子从头等舱降舱给白人让座，事后仅额外补偿 300 美元旅行抵用金，这合理吗？当事人该如何维权？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 29150000,
+   "heat": 4020000,
    "rank": 1,
    "url": "https://www.zhihu.com/question/2112651933676860863",
    "board": "知乎热榜",
@@ -1043,38 +1055,18 @@
    ]
   },
   {
-   "title": "从张居正法之必行看总书记用典考量",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7904800,
-   "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E5%BC%A0%E5%B1%85%E6%AD%A3%E6%B3%95%E4%B9%8B%E5%BF%85%E8%A1%8C%E7%9C%8B%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%94%A8%E5%85%B8%E8%80%83%E9%87%8F&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "张居正",
-    "法之必行",
-    "总书记",
-    "用典",
-    "考量"
-   ]
-  },
-  {
-   "title": "纽约华人社区已为梁杰才募集300万元",
+   "title": "赘婿出冠名权娶上亿千金",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1080000,
+   "heat": 1130000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%A4%BE%E5%8C%BA%E5%B7%B2%E4%B8%BA%E6%A2%81%E6%9D%B0%E6%89%8D%E5%8B%9F%E9%9B%86300%E4%B8%87%E5%85%83",
+   "url": "https://s.weibo.com/weibo?q=%E8%B5%98%E5%A9%BF%E5%87%BA%E5%86%A0%E5%90%8D%E6%9D%83%E5%A8%B6%E4%B8%8A%E4%BA%BF%E5%8D%83%E9%87%91",
    "board": "微博热搜榜",
    "tokens": [
-    "纽约",
-    "华人社区",
-    "已为",
-    "梁杰",
-    "募集",
-    "万元"
+    "赘婿",
+    "冠名权",
+    "千金"
    ]
   },
   {
@@ -1134,37 +1126,36 @@
    ]
   },
   {
-   "title": "Good Sunday",
+   "title": "Bengals",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Good%20Sunday",
+   "url": "https://twitter.com/search?q=Bengals",
    "board": "X Trending (24h)",
    "tokens": [
-    "Good",
-    "Sunday"
+    "Bengals"
    ]
   },
   {
-   "title": "直播丨南北“冰火两重天”！北京大雪纷飞，上海破高温纪录又响冬雷",
+   "title": "动画｜3分钟回看沈海高速福鼎段吉坑隧道事故",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34640087",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34635077",
    "board": "澎湃新闻",
    "tokens": [
-    "南北",
-    "冰火",
-    "两重天",
-    "北京",
-    "大雪纷飞",
-    "上海",
-    "高温",
-    "纪录"
+    "动画",
+    "分钟",
+    "回看",
+    "沈海",
+    "高速",
+    "福鼎",
+    "段吉坑",
+    "隧道"
    ]
   },
   {
@@ -1183,20 +1174,19 @@
    ]
   },
   {
-   "title": "天安门武警雪中站成最美风景",
+   "title": "唐国强时隔32年再演诸葛亮",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 26340000,
+   "heat": 36317000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AD%A6%E8%AD%A6%E9%9B%AA%E4%B8%AD%E7%AB%99%E6%88%90%E6%9C%80%E7%BE%8E%E9%A3%8E%E6%99%AF%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE%23",
    "board": "今日头条热榜",
    "tokens": [
-    "天安门",
-    "武警",
-    "雪中",
-    "最美",
-    "风景"
+    "唐国强",
+    "时隔",
+    "再演",
+    "诸葛亮"
    ]
   },
   {
@@ -1204,7 +1194,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7808200,
+   "heat": 7808500,
    "rank": 2,
    "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E8%BF%9E%E5%86%A0%EF%BC%81%E5%9B%BD%E4%B9%928%E6%AF%941%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1216,38 +1206,36 @@
    ]
   },
   {
-   "title": "怎么看抖音 CLI 上线 12 小时后，功能被大幅度削减，核心能力几乎被砍光？",
+   "title": "天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4320000,
+   "heat": 2600000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2112618749786329326",
+   "url": "https://www.zhihu.com/question/2112164665505731398",
    "board": "知乎热榜",
    "tokens": [
-    "看抖音",
-    "CLI",
-    "上线",
-    "小时",
-    "功能",
-    "大幅度",
-    "削减",
-    "核心"
+    "天使",
+    "女孩",
+    "蓝妮妮",
+    "账号",
+    "数月",
+    "家人",
+    "孩子",
+    "不愿"
    ]
   },
   {
-   "title": "孙颖莎决赛对阵张本美和",
+   "title": "孙颖莎把张本美和打到快哭了",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 950000,
+   "heat": 510000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%86%B3%E8%B5%9B%E5%AF%B9%E9%98%B5%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C",
+   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8A%8A%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E6%89%93%E5%88%B0%E5%BF%AB%E5%93%AD%E4%BA%86",
    "board": "微博热搜榜",
    "tokens": [
     "孙颖莎",
-    "决赛",
-    "对阵",
     "张本"
    ]
   },
@@ -1306,36 +1294,34 @@
    ]
   },
   {
-   "title": "#DreaminaMakeBrandsSeen",
+   "title": "Browns",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=%23DreaminaMakeBrandsSeen",
+   "url": "https://twitter.com/search?q=Browns",
    "board": "X Trending (24h)",
    "tokens": [
-    "DreaminaMakeBrandsSeen"
+    "Browns"
    ]
   },
   {
-   "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
+   "title": "公安部原副部长孟庆丰被查，已卸任6年多",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34639300",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34640345",
    "board": "澎湃新闻",
    "tokens": [
-    "吉坑",
-    "隧道",
-    "事故",
-    "涉事",
-    "客运公司",
-    "成立",
-    "一年",
-    "半已"
+    "公安部",
+    "原副",
+    "部长",
+    "庆丰",
+    "被查",
+    "卸任"
    ]
   },
   {
@@ -1363,7 +1349,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 29111000,
+   "heat": 32861000,
    "rank": 3,
    "url": "https://so.toutiao.com/search?keyword=%23%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E4%B8%AD%E7%9A%84%E2%80%9C%E6%94%BF%E7%AD%96%E8%80%90%E5%BF%83%E2%80%9D%23",
    "board": "今日头条热榜",
@@ -1377,54 +1363,57 @@
    ]
   },
   {
-   "title": "孙颖莎3比0横扫张本美和",
+   "title": "杭州12月气温31°C 西湖边上演乱穿衣",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7713099,
+   "heat": 7713000,
    "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E3%E6%AF%940%E6%A8%AA%E6%89%AB%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E12%E6%9C%88%E6%B0%94%E6%B8%A931%C2%B0C+%E8%A5%BF%E6%B9%96%E8%BE%B9%E4%B8%8A%E6%BC%94%E4%B9%B1%E7%A9%BF%E8%A1%A3&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "孙颖莎",
-    "横扫",
-    "张本"
+    "杭州",
+    "气温",
+    "西湖",
+    "上演",
+    "穿衣"
    ]
   },
   {
-   "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
+   "title": "网友拆快递手脚脸被玻璃纤维扎伤，商家赔 600 元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后应怎么办？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3490000,
+   "heat": 1370000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2112344261580670145",
+   "url": "https://www.zhihu.com/question/2111855711206630187",
    "board": "知乎热榜",
    "tokens": [
-    "教育部",
-    "中小学",
-    "幼儿园",
-    "全面",
-    "设置",
-    "公安机关",
-    "护学岗",
-    "这一"
+    "快递",
+    "手脚",
+    "玻璃纤维",
+    "扎伤",
+    "商家",
+    "合理",
+    "暴露",
+    "背后"
    ]
   },
   {
-   "title": "中国展示月壤全家福",
+   "title": "探访海南热带雨林国家公园",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 890000,
+   "heat": 410000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%B1%95%E7%A4%BA%E6%9C%88%E5%A3%A4%E5%85%A8%E5%AE%B6%E7%A6%8F",
+   "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
    "board": "微博热搜榜",
    "tokens": [
-    "中国",
-    "展示",
-    "月壤",
-    "全家福"
+    "探访",
+    "海南",
+    "热带雨林",
+    "国家",
+    "公园"
    ]
   },
   {
@@ -1478,33 +1467,36 @@
    ]
   },
   {
-   "title": "T-MEC",
+   "title": "Giants",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=T-MEC",
+   "url": "https://twitter.com/search?q=Giants",
    "board": "X Trending (24h)",
    "tokens": [
-    "MEC"
+    "Giants"
    ]
   },
   {
-   "title": "461个气象站破同期纪录，12月穿短袖有多罕见",
+   "title": "马上评｜饮料口水喷吐马拉松志愿者，禁赛还得“法办”",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34511489",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34641342",
    "board": "澎湃新闻",
    "tokens": [
-    "气象站",
-    "同期",
-    "纪录",
-    "短袖",
-    "罕见"
+    "马上",
+    "饮料",
+    "口水",
+    "喷吐",
+    "马拉松",
+    "志愿者",
+    "禁赛",
+    "法办"
    ]
   },
   {
@@ -1527,20 +1519,21 @@
    ]
   },
   {
-   "title": "牛弹琴：42岁华人厨师的命震醒无数人",
+   "title": "梅德韦杰夫再次当选统俄党主席",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 32172000,
+   "heat": 29734000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%9B%E5%BC%B9%E7%90%B4%EF%BC%9A42%E5%B2%81%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%9A%84%E5%91%BD%E9%9C%87%E9%86%92%E6%97%A0%E6%95%B0%E4%BA%BA%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%A2%85%E5%BE%B7%E9%9F%A6%E6%9D%B0%E5%A4%AB%E5%86%8D%E6%AC%A1%E5%BD%93%E9%80%89%E7%BB%9F%E4%BF%84%E5%85%9A%E4%B8%BB%E5%B8%AD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "弹琴",
-    "华人",
-    "厨师",
-    "命震醒",
-    "无数"
+    "梅德韦",
+    "杰夫",
+    "再次",
+    "当选",
+    "统俄党",
+    "主席"
    ]
   },
   {
@@ -1548,7 +1541,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7618099,
+   "heat": 7618300,
    "rank": 4,
    "url": "https://www.baidu.com/s?wd=%E8%93%9D%E5%A4%A9%E4%B8%8A%E7%9A%84%E7%AD%94%E5%8D%B7&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1558,39 +1551,39 @@
    ]
   },
   {
-   "title": "新华社发文《国际「油荒」下，中国为何不慌？》，中国是如何抵御全球能源价格波动的？",
+   "title": "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1760000,
+   "heat": 1210000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2112467866675172567",
+   "url": "https://www.zhihu.com/question/2112841219906736396",
    "board": "知乎热榜",
    "tokens": [
-    "发文",
-    "国际",
-    "油荒",
-    "中国",
-    "为何",
-    "中国",
-    "抵御",
-    "全球"
+    "看谷歌",
+    "DeepMind",
+    "正在",
+    "AI",
+    "大规模",
+    "审核",
+    "人类",
+    "数学论文"
    ]
   },
   {
-   "title": "张凌赫白鹿好浓的be宿命感",
+   "title": "田曦薇李一桐真的回不去了吗",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 870000,
+   "heat": 150000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%99%BD%E9%B9%BF%E5%A5%BD%E6%B5%93%E7%9A%84be%E5%AE%BF%E5%91%BD%E6%84%9F",
+   "url": "https://s.weibo.com/weibo?q=%E7%94%B0%E6%9B%A6%E8%96%87%E6%9D%8E%E4%B8%80%E6%A1%90%E7%9C%9F%E7%9A%84%E5%9B%9E%E4%B8%8D%E5%8E%BB%E4%BA%86%E5%90%97",
    "board": "微博热搜榜",
    "tokens": [
-    "张凌赫",
-    "白鹿",
-    "be",
-    "宿命"
+    "田曦薇",
+    "李一桐",
+    "真的",
+    "回不去"
    ]
   },
   {
@@ -1647,36 +1640,36 @@
    ]
   },
   {
-   "title": "#WilliamEstConcertD2",
+   "title": "Gibbs",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=%23WilliamEstConcertD2",
+   "url": "https://twitter.com/search?q=Gibbs",
    "board": "X Trending (24h)",
    "tokens": [
-    "WilliamEstConcertD2"
+    "Gibbs"
    ]
   },
   {
-   "title": "上海徐家汇今日气温再创新纪录！全市多个站点实况气温超30℃",
+   "title": "福建省委书记：深刻汲取沈海高速福鼎段隧道着火事故教训，从严从实抓好安全生产",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34639577",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34638168",
    "board": "澎湃新闻",
    "tokens": [
-    "上海",
-    "徐家汇",
-    "气温",
-    "创新纪录",
-    "全市",
-    "多个",
-    "站点",
-    "实况"
+    "福建省委",
+    "书记",
+    "深刻",
+    "汲取",
+    "沈海",
+    "高速",
+    "福鼎",
+    "隧道"
    ]
   },
   {
@@ -1698,7 +1691,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 23834000,
+   "heat": 26904000,
    "rank": 5,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%9B%E8%BF%9E%E5%86%A0%23",
    "board": "今日头条热榜",
@@ -1709,55 +1702,55 @@
    ]
   },
   {
-   "title": "王楚钦打崩张本智和",
+   "title": "你在南方艳阳高照 我在北方大雪纷飞",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7522500,
+   "heat": 7521600,
    "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%89%93%E5%B4%A9%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%BD%A0%E5%9C%A8%E5%8D%97%E6%96%B9%E8%89%B3%E9%98%B3%E9%AB%98%E7%85%A7+%E6%88%91%E5%9C%A8%E5%8C%97%E6%96%B9%E5%A4%A7%E9%9B%AA%E7%BA%B7%E9%A3%9E&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "王楚",
-    "打崩",
-    "张本"
+    "南方",
+    "艳阳高照",
+    "北方",
+    "大雪纷飞"
    ]
   },
   {
-   "title": "安东尼奥·普切出任中国 U-21 国家男子足球队主教练，怎么看待此事？",
+   "title": "神舟二十三号返回舱落地后为何 01 号航天员连喊好几遍“发 \"？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1380000,
+   "heat": 890000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2112915013845382211",
+   "url": "https://www.zhihu.com/question/2110792657110880796",
    "board": "知乎热榜",
    "tokens": [
-    "安东尼奥",
-    "普切",
-    "出任",
-    "中国",
-    "国家",
-    "足球队",
-    "主教练",
-    "看待"
+    "神舟",
+    "二十三",
+    "返回舱",
+    "落地",
+    "为何",
+    "航天员",
+    "连喊",
+    "好几遍"
    ]
   },
   {
-   "title": "被理发师贴嘴唇卡里还有九百块",
+   "title": "国乒混团夺冠与五星红旗合影",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 850000,
+   "heat": 120000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E7%90%86%E5%8F%91%E5%B8%88%E8%B4%B4%E5%98%B4%E5%94%87%E5%8D%A1%E9%87%8C%E8%BF%98%E6%9C%89%E4%B9%9D%E7%99%BE%E5%9D%97",
+   "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E5%A4%BA%E5%86%A0%E4%B8%8E%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E5%90%88%E5%BD%B1",
    "board": "微博热搜榜",
    "tokens": [
-    "理发师",
-    "嘴唇",
-    "卡里",
-    "还有",
-    "九百"
+    "国乒混团",
+    "夺冠",
+    "五星红旗",
+    "合影"
    ]
   },
   {
@@ -1815,105 +1808,102 @@
    ]
   },
   {
-   "title": "WILLIAMEST REIGN TOGETHER",
+   "title": "Bears",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=WILLIAMEST%20REIGN%20TOGETHER",
+   "url": "https://twitter.com/search?q=Bears",
    "board": "X Trending (24h)",
    "tokens": [
-    "WILLIAMEST",
-    "REIGN",
-    "TOGETHER"
+    "Bears"
    ]
   },
   {
-   "title": "视频丨沈海高速吉坑隧道内独家画面：隧道顶端墙面大面积破损",
+   "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34635247",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34639300",
    "board": "澎湃新闻",
    "tokens": [
-    "沈海",
-    "高速",
     "吉坑",
     "隧道",
-    "画面",
-    "隧道",
-    "顶端",
-    "墙面"
+    "事故",
+    "涉事",
+    "客运公司",
+    "成立",
+    "一年",
+    "半已"
    ]
   },
   {
-   "title": "混团世界杯俄罗斯8-7绝杀法国",
+   "title": "橘子还是桔子 到底哪个才规范",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 21566000,
+   "heat": 24344000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BF%84%E7%BD%97%E6%96%AF8-7%E7%BB%9D%E6%9D%80%E6%B3%95%E5%9B%BD%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%A9%98%E5%AD%90%E8%BF%98%E6%98%AF%E6%A1%94%E5%AD%90+%E5%88%B0%E5%BA%95%E5%93%AA%E4%B8%AA%E6%89%8D%E8%A7%84%E8%8C%83%23",
    "board": "今日头条热榜",
    "tokens": [
-    "混团",
-    "世界杯",
-    "俄罗斯",
-    "绝杀",
-    "法国"
+    "橘子",
+    "桔子",
+    "到底",
+    "哪个",
+    "规范"
    ]
   },
   {
-   "title": "北京大雪被外卖员的背影戳中了",
+   "title": "王楚钦打崩张本智和",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7426900,
+   "heat": 7427000,
    "rank": 6,
-   "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E5%A4%A7%E9%9B%AA%E8%A2%AB%E5%A4%96%E5%8D%96%E5%91%98%E7%9A%84%E8%83%8C%E5%BD%B1%E6%88%B3%E4%B8%AD%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%89%93%E5%B4%A9%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "北京",
-    "大雪",
-    "外卖",
-    "背影"
+    "王楚",
+    "打崩",
+    "张本"
    ]
   },
   {
-   "title": "男子与孩子约定「爸爸戒烟，孩子戒手机」，已坚持 142 天，计划省下烟钱带娃去北京，这样教育效果好吗？",
+   "title": "教育部宣布中小学幼儿园全面设置公安机关护学岗，这一政策落地有哪些难点？警力是否足够支撑？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1110000,
+   "heat": 850000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2111799127294087483",
+   "url": "https://www.zhihu.com/question/2112344261580670145",
    "board": "知乎热榜",
    "tokens": [
-    "孩子",
-    "约定",
-    "爸爸",
-    "戒烟",
-    "孩子",
-    "手机",
-    "坚持",
-    "计划"
+    "教育部",
+    "中小学",
+    "幼儿园",
+    "全面",
+    "设置",
+    "公安机关",
+    "护学岗",
+    "这一"
    ]
   },
   {
-   "title": "唐山震感",
+   "title": "浪琴致歉",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 850000,
+   "heat": 120000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E5%94%90%E5%B1%B1%E9%9C%87%E6%84%9F",
+   "url": "https://s.weibo.com/weibo?q=%E6%B5%AA%E7%90%B4%E8%87%B4%E6%AD%89",
    "board": "微博热搜榜",
    "tokens": [
-    "唐山",
-    "震感"
+    "浪琴",
+    "致歉"
    ]
   },
   {
@@ -1973,82 +1963,90 @@
    ]
   },
   {
-   "title": "Ferrero",
+   "title": "Burrow",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Ferrero",
+   "url": "https://twitter.com/search?q=Burrow",
    "board": "X Trending (24h)",
    "tokens": [
-    "Ferrero"
+    "Burrow"
    ]
   },
   {
-   "title": "公安部原副部长孟庆丰被查，已卸任6年多",
+   "title": "安东尼奥·普切出任中国U-21国家男足主教练",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34640345",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34638803",
    "board": "澎湃新闻",
    "tokens": [
-    "公安部",
-    "原副",
-    "部长",
-    "庆丰",
-    "被查",
-    "卸任"
+    "安东尼奥",
+    "普切",
+    "出任",
+    "中国",
+    "国家",
+    "男足",
+    "主教练"
    ]
   },
   {
-   "title": "四川舰做好入列准备意味着什么",
+   "title": "男子腹痛进ICU体内抽出黑色液体",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 19513000,
+   "heat": 19931000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%9B%E5%B7%9D%E8%88%B0%E5%81%9A%E5%A5%BD%E5%85%A5%E5%88%97%E5%87%86%E5%A4%87%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E8%85%B9%E7%97%9B%E8%BF%9BICU%E4%BD%93%E5%86%85%E6%8A%BD%E5%87%BA%E9%BB%91%E8%89%B2%E6%B6%B2%E4%BD%93%23",
    "board": "今日头条热榜",
    "tokens": [
-    "四川",
-    "做好",
-    "入列",
-    "准备",
-    "意味着"
+    "腹痛",
+    "ICU",
+    "体内",
+    "抽出",
+    "黑色",
+    "液体"
    ]
   },
   {
-   "title": "我以后也 neng cheng wei 海军”",
+   "title": "机器狼狼窝将展出",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7327500,
+   "heat": 7329600,
    "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%BB%A5%E5%90%8E%E4%B9%9F+neng+cheng+wei+%E6%B5%B7%E5%86%9B%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%8B%BC%E7%AA%9D%E5%B0%86%E5%B1%95%E5%87%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "以后",
-    "neng",
-    "cheng",
-    "wei",
-    "海军"
+    "机器",
+    "狼窝",
+    "展出"
    ]
   }
  ],
- "resonance": [],
+ "resonance": [
+  {
+   "token": "国乒混团",
+   "platforms": [
+    "news",
+    "weibo"
+   ],
+   "count": 2
+  }
+ ],
  "slang": [
   {
    "word": "势舞",
-   "desc": "近 7 天在微博、抖音等平台热榜被反复提及，共 9 次，覆盖 6 天、2 个平台；在热榜中以「成毅两京十五日手势舞侧拍花絮、成毅破万福利手势舞上新了」等不同句式出现，属当下在流通的可套用表达。",
+   "desc": "近 7 天在微博、抖音等平台热榜被反复提及，共 8 次，覆盖 5 天、2 个平台；在热榜中以「成毅两京十五日手势舞侧拍花絮、成毅破万福利手势舞上新了」等不同句式出现，属当下在流通的可套用表达。",
    "defSource": "本轮据近 7 天热榜语境归纳",
    "kind": "新词（百科未收录）",
-   "mentions": 9,
-   "days": 6,
+   "mentions": 8,
+   "days": 5,
    "dayList": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-03",
     "2026-12-04",
@@ -2060,14 +2058,8 @@
     "抖音"
    ],
    "platformCount": 2,
-   "variants": 6,
+   "variants": 5,
    "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-11-30",
-     "title": "谭松韵又学会了一支手势舞",
-     "url": "https://www.douyin.com/search/%E8%B0%AD%E6%9D%BE%E9%9F%B5%E5%8F%88%E5%AD%A6%E4%BC%9A%E4%BA%86%E4%B8%80%E6%94%AF%E6%89%8B%E5%8A%BF%E8%88%9E"
-    },
     {
      "platform": "抖音",
      "day": "2026-12-01",
@@ -2079,62 +2071,28 @@
      "day": "2026-12-03",
      "title": "纯稚手势舞全员开跳",
      "url": "https://www.douyin.com/search/%E7%BA%AF%E7%A8%9A%E6%89%8B%E5%8A%BF%E8%88%9E%E5%85%A8%E5%91%98%E5%BC%80%E8%B7%B3"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-04",
+     "title": "成毅两京十五日手势舞侧拍花絮",
+     "url": "https://www.douyin.com/search/%E6%88%90%E6%AF%85%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E6%89%8B%E5%8A%BF%E8%88%9E%E4%BE%A7%E6%8B%8D%E8%8A%B1%E7%B5%AE"
     }
    ],
    "url": "https://baike.baidu.com/item/%E5%8A%BF%E8%88%9E"
-  },
-  {
-   "word": "秋冬",
-   "desc": "《秋冬》是邓丽君演唱的日文歌曲，由中山丈二作词、堀江童子作曲，收录于专辑《邓丽君东洋金曲赏03》",
-   "defSource": "百度百科",
-   "kind": "邓丽君演唱的日文歌曲",
-   "mentions": 7,
-   "days": 5,
-   "dayList": [
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
-   ],
-   "platforms": [
-    "抖音"
-   ],
-   "platformCount": 1,
-   "variants": 5,
-   "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-11-30",
-     "title": "秋冬基础款搭配公式",
-     "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%9F%BA%E7%A1%80%E6%AC%BE%E6%90%AD%E9%85%8D%E5%85%AC%E5%BC%8F"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-11-30",
-     "title": "秋冬温柔紫色系穿搭",
-     "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E6%B8%A9%E6%9F%94%E7%B4%AB%E8%89%B2%E7%B3%BB%E7%A9%BF%E6%90%AD"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-01",
-     "title": "简约的秋冬韩系松弛风look",
-     "url": "https://www.douyin.com/search/%E7%AE%80%E7%BA%A6%E7%9A%84%E7%A7%8B%E5%86%AC%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E9%A3%8Elook"
-    }
-   ],
-   "url": "http://baike.baidu.com/view/566456.htm"
   },
   {
    "word": "升级",
    "desc": "升级，也称“拖拉机”、“80分”、“双升”或“双抠”，是一款四人扑克牌游戏，分为打家和闲家两队",
    "defSource": "百度百科",
    "kind": "扑克牌游戏",
-   "mentions": 6,
-   "days": 3,
+   "mentions": 7,
+   "days": 4,
    "dayList": [
     "2026-12-01",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ],
    "platforms": [
     "今日头条",
@@ -2166,14 +2124,94 @@
    "url": "http://baike.baidu.com/subview/4836/5120642.htm"
   },
   {
+   "word": "秋冬",
+   "desc": "《秋冬》是邓丽君演唱的日文歌曲，由中山丈二作词、堀江童子作曲，收录于专辑《邓丽君东洋金曲赏03》",
+   "defSource": "百度百科",
+   "kind": "邓丽君演唱的日文歌曲",
+   "mentions": 5,
+   "days": 4,
+   "dayList": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "platforms": [
+    "抖音"
+   ],
+   "platformCount": 1,
+   "variants": 3,
+   "samples": [
+    {
+     "platform": "抖音",
+     "day": "2026-12-01",
+     "title": "简约的秋冬韩系松弛风look",
+     "url": "https://www.douyin.com/search/%E7%AE%80%E7%BA%A6%E7%9A%84%E7%A7%8B%E5%86%AC%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E9%A3%8Elook"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-02",
+     "title": "秋冬离不开韩系低饱和穿搭",
+     "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E7%A6%BB%E4%B8%8D%E5%BC%80%E9%9F%A9%E7%B3%BB%E4%BD%8E%E9%A5%B1%E5%92%8C%E7%A9%BF%E6%90%AD"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-03",
+     "title": "秋冬暖男简约穿搭",
+     "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E6%9A%96%E7%94%B7%E7%AE%80%E7%BA%A6%E7%A9%BF%E6%90%AD"
+    }
+   ],
+   "url": "http://baike.baidu.com/view/566456.htm"
+  },
+  {
+   "word": "点赞",
+   "desc": "赞同、喜爱",
+   "defSource": "百度百科",
+   "kind": "网络流行语",
+   "mentions": 4,
+   "days": 4,
+   "dayList": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-06",
+    "2026-12-07"
+   ],
+   "platforms": [
+    "微博",
+    "抖音"
+   ],
+   "platformCount": 2,
+   "variants": 3,
+   "samples": [
+    {
+     "platform": "抖音",
+     "day": "2026-12-01",
+     "title": "贾冰冷面一周揽九百万点赞",
+     "url": "https://www.douyin.com/search/%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E4%B8%80%E5%91%A8%E6%8F%BD%E4%B9%9D%E7%99%BE%E4%B8%87%E7%82%B9%E8%B5%9E"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-02",
+     "title": "现发团贾冰版冷面教程点赞超千万",
+     "url": "https://www.douyin.com/search/%E7%8E%B0%E5%8F%91%E5%9B%A2%E8%B4%BE%E5%86%B0%E7%89%88%E5%86%B7%E9%9D%A2%E6%95%99%E7%A8%8B%E7%82%B9%E8%B5%9E%E8%B6%85%E5%8D%83%E4%B8%87"
+    },
+    {
+     "platform": "微博",
+     "day": "2026-12-06",
+     "title": "王橹杰点赞朱志鑫",
+     "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A9%B9%E6%9D%B0%E7%82%B9%E8%B5%9E%E6%9C%B1%E5%BF%97%E9%91%AB&t=31&band_rank=37&Refer=top"
+    }
+   ],
+   "url": "http://baike.baidu.com/subview/10359914/16270362.htm"
+  },
+  {
    "word": "安排",
    "desc": "拜托或者处理；整人",
    "defSource": "百度百科",
    "kind": "网络流行词",
-   "mentions": 4,
-   "days": 3,
+   "mentions": 3,
+   "days": 2,
    "dayList": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-06"
    ],
@@ -2186,7 +2224,7 @@
    "samples": [
     {
      "platform": "抖音",
-     "day": "2026-11-30",
+     "day": "2026-12-01",
      "title": "上天安排的最大嘛",
      "url": "https://www.douyin.com/search/%E4%B8%8A%E5%A4%A9%E5%AE%89%E6%8E%92%E7%9A%84%E6%9C%80%E5%A4%A7%E5%98%9B"
     },
@@ -2204,39 +2242,6 @@
     }
    ],
    "url": "http://baike.baidu.com/item/%E5%AE%89%E6%8E%92/22710926"
-  },
-  {
-   "word": "我做",
-   "desc": "近 7 天在微博、抖音等平台热榜被反复提及，共 2 次，覆盖 2 天、2 个平台；在热榜中以「我做表情你配音挑战、许飞说别听我说看我做什么」等不同句式出现，属当下在流通的可套用表达。",
-   "defSource": "本轮据近 7 天热榜语境归纳",
-   "kind": "新词（百科未收录）",
-   "mentions": 2,
-   "days": 2,
-   "dayList": [
-    "2026-11-30",
-    "2026-12-02"
-   ],
-   "platforms": [
-    "微博",
-    "抖音"
-   ],
-   "platformCount": 2,
-   "variants": 2,
-   "samples": [
-    {
-     "platform": "微博",
-     "day": "2026-11-30",
-     "title": "许飞说别听我说看我做什么",
-     "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E8%AF%B4%E5%88%AB%E5%90%AC%E6%88%91%E8%AF%B4%E7%9C%8B%E6%88%91%E5%81%9A%E4%BB%80%E4%B9%88&t=31&band_rank=25&Refer=top"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-02",
-     "title": "我做表情你配音挑战",
-     "url": "https://www.douyin.com/search/%E6%88%91%E5%81%9A%E8%A1%A8%E6%83%85%E4%BD%A0%E9%85%8D%E9%9F%B3%E6%8C%91%E6%88%98"
-    }
-   ],
-   "url": "https://baike.baidu.com/item/%E6%88%91%E5%81%9A"
   }
  ]
 }
