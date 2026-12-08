@@ -11,11 +11,11 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 26000000,
-    "news": 15023000,
-    "weibo": 240000
+    "weibo": 620000,
+    "zhihu": 5580000,
+    "news": 102486299
    },
-   "heat": 41263000,
+   "heat": 108686299,
    "members": [
     {
      "platform": "zhihu",
@@ -15053,21 +15053,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 17,
-    "videos_skipped": 2,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "特朗普"
-    ],
-    "cached": 323,
-    "fresh": 677,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 677,
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 8.7,
@@ -15380,17 +15369,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-26T09:00:00+08:00",
-      "label": "09:00",
-      "total": 40397000,
-      "platforms": {
-       "news": 35167000,
-       "zhihu": 5130000,
-       "weibo": 100000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-26T22:00:00+08:00",
       "label": "22:00",
       "total": 932000,
@@ -15621,9 +15599,20 @@
        "weibo": 240000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-08T13:00:00+08:00",
+      "label": "13:00",
+      "total": 108686299,
+      "platforms": {
+       "weibo": 620000,
+       "zhihu": 5580000,
+       "news": 102486299
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-08T00:50:17.345995+08:00",
+    "updatedAt": "2026-12-08T13:33:10.957073+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -15648,12 +15637,8 @@
     "x",
     "zhihu"
    ],
-   "platformHeat": {
-    "zhihu": 940000,
-    "x": 10000,
-    "news": 5000
-   },
-   "heat": 955000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "zhihu",
@@ -29748,24 +29733,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 71,
-    "videos_skipped": 278,
     "collected": 937,
-    "want": 1000,
-    "queries": [
-     "SpaceX",
-     "特斯拉",
-     "Tesla",
-     "and",
-     "马斯克"
-    ],
-    "cached": 0,
-    "fresh": 937,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 14.7,
@@ -30078,16 +30049,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-26T09:00:00+08:00",
-      "label": "09:00",
-      "total": 31491000,
-      "platforms": {
-       "news": 30811000,
-       "zhihu": 680000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-26T22:00:00+08:00",
       "label": "22:00",
       "total": 490000,
@@ -30310,9 +30271,16 @@
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-08T13:00:00+08:00",
+      "label": "13:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-08T00:50:17.509816+08:00",
+    "updatedAt": "2026-12-08T13:33:11.216990+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -30336,11 +30304,8 @@
     "news",
     "zhihu"
    ],
-   "platformHeat": {
-    "news": 4098000,
-    "zhihu": 1130000
-   },
-   "heat": 5228000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "news",
@@ -45370,25 +45335,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 33,
-    "videos_skipped": 174,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "莫斯科",
-     "美国政府",
-     "无人机",
-     "大规模",
-     "低成本",
-     "大批量"
-    ],
-    "cached": 0,
-    "fresh": 1000,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 12.6,
@@ -45701,16 +45651,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-26T09:00:00+08:00",
-      "label": "09:00",
-      "total": 19432000,
-      "platforms": {
-       "news": 19302000,
-       "weibo": 130000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-26T22:00:00+08:00",
       "label": "22:00",
       "total": 935000,
@@ -45927,9 +45867,16 @@
        "zhihu": 1130000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-08T13:00:00+08:00",
+      "label": "13:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-08T00:50:17.671864+08:00",
+    "updatedAt": "2026-12-08T13:33:11.379043+08:00",
     "measuredPoints": 24
    },
    "risk": {
