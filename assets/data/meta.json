@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-09T15:29:55.376476+08:00",
- "issueDate": "2026-12-09",
- "issueNo": "019",
- "dateLabel": "2026 年 12 月 09 日",
- "weekday": "星期三",
- "mode": "hourly",
- "lastFullRun": "2026-12-09",
- "durationSec": 48.8,
+ "generatedAt": "2026-12-10T09:40:21.560990+08:00",
+ "issueDate": "2026-12-10",
+ "issueNo": "020",
+ "dateLabel": "2026 年 12 月 10 日",
+ "weekday": "星期四",
+ "mode": "full",
+ "lastFullRun": "2026-12-10",
+ "durationSec": 1360.5,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
-   "items": 50,
+   "items": 52,
    "ok": true,
    "error": null,
    "name": "微博",
@@ -18,7 +18,7 @@
   },
   "douyin": {
    "source": "tophub.today · douyin",
-   "items": 40,
+   "items": 42,
    "ok": true,
    "error": null,
    "name": "抖音",
@@ -26,7 +26,7 @@
   },
   "xhs": {
    "source": "tophub 小红书热榜",
-   "items": 20,
+   "items": 17,
    "ok": true,
    "error": null,
    "needs_login": true,
@@ -60,7 +60,7 @@
   },
   "bili": {
    "source": "B站公开搜索与评论接口",
-   "items": 2082,
+   "items": 2848,
    "ok": true,
    "error": null,
    "name": "哔哩哔哩",
@@ -77,28 +77,28 @@
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-09T15:29:55.376605+08:00",
+  "generatedAt": "2026-12-10T09:40:21.561024+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
  "slangStatus": {
   "source": "近 7 天公开热榜逐日归档 · 微博 / 抖音 / 知乎 / 百度 / 今日头条",
-  "window": "2026-12-02 ~ 2026-12-08",
+  "window": "2026-12-04 ~ 2026-12-10",
   "days": 7,
-  "corpus": 2135,
-  "candidates": 286,
-  "items": 5,
+  "corpus": 2267,
+  "candidates": 266,
+  "items": 4,
   "ok": true,
-  "note": "7 天 × 5 平台，候选 286 词，经可复用句式与百科类别仲裁后收录 5 词"
+  "note": "7 天 × 5 平台，候选 266 词，经可复用句式与百科类别仲裁后收录 4 词"
  },
  "commentTarget": 1000,
  "eventsPerDay": 5,
  "counts": {
   "hotItems": 60,
   "events": 5,
-  "comments": 2082,
-  "rawScanned": 334,
-  "slang": 5
+  "comments": 2848,
+  "rawScanned": 335,
+  "slang": 4
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
 }
