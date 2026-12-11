@@ -1,18 +1,18 @@
 /* CATCH · 自动生成，请勿手工修改 —— 由 tools/build_site.py 装配 */
 window.CATCH_DATA = {
  "meta": {
-  "generatedAt": "2026-12-11T04:45:47.468727+08:00",
+  "generatedAt": "2026-12-11T19:56:08.560215+08:00",
   "issueDate": "2026-12-11",
   "issueNo": "021",
   "dateLabel": "2026 年 12 月 11 日",
   "weekday": "星期五",
-  "mode": "full",
+  "mode": "hourly",
   "lastFullRun": "2026-12-11",
-  "durationSec": 579.6,
+  "durationSec": 64.1,
   "platformStatus": {
    "weibo": {
     "source": "tophub.today · weibo",
-    "items": 50,
+    "items": 54,
     "ok": true,
     "error": null,
     "name": "微博",
@@ -54,7 +54,7 @@ window.CATCH_DATA = {
    },
    "news": {
     "source": "tophub.today · news",
-    "items": 124,
+    "items": 151,
     "ok": true,
     "error": null,
     "name": "新闻",
@@ -79,7 +79,7 @@ window.CATCH_DATA = {
    "bili"
   ],
   "freshness": {
-   "generatedAt": "2026-12-11T04:45:47.468809+08:00",
+   "generatedAt": "2026-12-11T19:56:08.560283+08:00",
    "maxExpectedAgeMinutes": 90,
    "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
   },
@@ -99,7 +99,7 @@ window.CATCH_DATA = {
    "hotItems": 60,
    "events": 3,
    "comments": 982,
-   "rawScanned": 331,
+   "rawScanned": 362,
    "slang": 5
   },
   "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
@@ -107,61 +107,57 @@ window.CATCH_DATA = {
  "hotspots": {
   "text": [
    {
-    "title": "适当提高退休人员基本养老金",
+    "title": "湖北原省长王晓东被双开",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 22816000,
-    "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91%23",
+    "heat": 30913000,
+    "rank": 2,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%B9%96%E5%8C%97%E5%8E%9F%E7%9C%81%E9%95%BF%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80%23",
     "board": "今日头条热榜",
     "tokens": [
-     "适当",
-     "提高",
-     "退休",
-     "人员",
-     "基本",
-     "养老金"
+     "湖北",
+     "省长",
+     "王晓东",
+     "双开"
     ]
    },
    {
-    "title": "美国顶流主播「甲亢哥」吃西湖醋鱼吃到后空翻，称这是完美的菜，这道菜符合多数外国食客的口味吗？",
+    "title": "大众汽车目标裁员 10 万人，员工离职除赔偿外还能再拿 36 万补偿，大众为何会走到砸钱请员工离职这一步？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3210000,
+    "heat": 16830000,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2113713744870166806",
+    "url": "https://www.zhihu.com/question/2114328287409467941",
     "board": "知乎热榜",
     "tokens": [
-     "美国",
-     "顶流",
-     "主播",
-     "甲亢",
-     "西湖",
-     "后空翻",
-     "完美",
-     "道菜"
+     "大众汽车",
+     "目标",
+     "裁员",
+     "万人",
+     "员工",
+     "离职",
+     "赔偿",
+     "补偿"
     ]
    },
    {
-    "title": "中央定调生育政策",
+    "title": "B站因电诈问题被约谈",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 330000,
+    "heat": 1080000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96",
+    "url": "https://s.weibo.com/weibo?q=B%E7%AB%99%E5%9B%A0%E7%94%B5%E8%AF%88%E9%97%AE%E9%A2%98%E8%A2%AB%E7%BA%A6%E8%B0%88",
     "board": "微博热搜榜",
     "tokens": [
-     "中央",
-     "定调",
-     "生育",
-     "政策"
+     "因电诈",
+     "问题"
     ]
    },
    {
-    "title": "没人为我发声吗 #内向社恐文静小女生演讲 #大学生期末考试 #学生展示环节 #大学生课堂汇报 #被逼疯的大学生",
+    "title": "同款羽绒服放这里了@准者官方旗舰店 #准者长暖羽绒服#内向社恐文静小女生演讲 #大学生期末考试 #大学生课堂汇报#被逼疯的大学生",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
@@ -170,14 +166,14 @@ window.CATCH_DATA = {
     "url": "https://www.douyin.com/video/7717132086738087333",
     "board": "抖音视频总榜",
     "tokens": [
-     "人为",
-     "发声",
-     "内向",
-     "社恐",
-     "文静",
-     "小女生",
-     "演讲",
-     "大学生"
+     "同款",
+     "羽绒服",
+     "这里",
+     "准者",
+     "旗舰店",
+     "准者",
+     "长暖",
+     "羽绒服"
     ]
    },
    {
@@ -199,70 +195,67 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Rubio",
+    "title": "#PercyJackson",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 1,
-    "url": "https://twitter.com/search?q=Rubio",
+    "url": "https://twitter.com/search?q=%23PercyJackson",
     "board": "X Trending (24h)",
     "tokens": [
-     "Rubio"
+     "PercyJackson"
     ]
    },
    {
-    "title": "中央定调生育政策",
+    "title": "A股上演奇迹日",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 20645000,
+    "heat": 27971000,
     "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23",
+    "url": "https://so.toutiao.com/search?keyword=%23A%E8%82%A1%E4%B8%8A%E6%BC%94%E5%A5%87%E8%BF%B9%E6%97%A5%23",
     "board": "今日头条热榜",
     "tokens": [
-     "中央",
-     "定调",
-     "生育",
-     "政策"
+     "A股",
+     "上演",
+     "奇迹"
     ]
    },
    {
-    "title": "中央经济工作会议在北京举行，部署 2027 年经济工作，有哪些重要信息值得关注？",
+    "title": "山东阳谷供暖延误超 20 天，十余万居民受影响，为何迟迟未能供暖？目前当地情况怎么样？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3100000,
+    "heat": 6740000,
     "rank": 2,
-    "url": "https://www.zhihu.com/question/2114424308470641755",
+    "url": "https://www.zhihu.com/question/2113970988941587693",
     "board": "知乎热榜",
     "tokens": [
-     "中央",
-     "经济",
-     "工作",
-     "会议",
-     "北京",
-     "举行",
-     "部署",
-     "经济"
+     "山东",
+     "阳谷",
+     "供暖",
+     "延误",
+     "十余万",
+     "居民",
+     "影响",
+     "为何"
     ]
    },
    {
-    "title": "夫妻长期凌晨1点睡觉先后患癌",
+    "title": "2026何以中国理想都城",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 230000,
-    "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C",
+    "heat": 1030000,
+    "rank": 53,
+    "url": "https://s.weibo.com/weibo?q=2026%E4%BD%95%E4%BB%A5%E4%B8%AD%E5%9B%BD%E7%90%86%E6%83%B3%E9%83%BD%E5%9F%8E",
     "board": "微博热搜榜",
     "tokens": [
-     "夫妻",
-     "长期",
-     "凌晨",
-     "睡觉",
-     "先后",
-     "患癌"
+     "何以",
+     "中国",
+     "理想",
+     "都城"
     ]
    },
    {
@@ -299,71 +292,68 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "The Game Awards",
+    "title": "#TheGameAwards",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=The%20Game%20Awards",
+    "url": "https://twitter.com/search?q=%23TheGameAwards",
     "board": "X Trending (24h)",
     "tokens": [
-     "The",
-     "Game",
-     "Awards"
+     "TheGameAwards"
     ]
    },
    {
-    "title": "开局之年新场景里看活力",
+    "title": "中央经济工作会议里的民生“含金量”",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 18680000,
+    "heat": 25309000,
     "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%9C%BA%E6%99%AF%E9%87%8C%E7%9C%8B%E6%B4%BB%E5%8A%9B%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8C%E7%9A%84%E6%B0%91%E7%94%9F%E2%80%9C%E5%90%AB%E9%87%91%E9%87%8F%E2%80%9D%23",
     "board": "今日头条热榜",
     "tokens": [
-     "开局",
-     "之年",
-     "场景",
-     "活力"
+     "中央",
+     "经济",
+     "工作",
+     "会议",
+     "民生",
+     "含金量"
     ]
    },
    {
-    "title": "为什么普通的中国厨师在美国纽约遭殴打致死，会引发纽约市长、美国总统和首富伊隆•马斯克的关注？",
+    "title": "长沙公安称「摩托车是引发事故的主要车种」暂不解禁，该判定的依据是否充分？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2290000,
+    "heat": 3000000,
     "rank": 3,
-    "url": "https://www.zhihu.com/question/2113327399152764553",
+    "url": "https://www.zhihu.com/question/2112930088551453244",
     "board": "知乎热榜",
     "tokens": [
-     "普通",
-     "中国",
-     "厨师",
-     "美国纽约",
-     "殴打",
-     "致死",
+     "长沙",
+     "公安",
+     "摩托车",
      "引发",
-     "纽约"
+     "事故",
+     "主要",
+     "解禁",
+     "判定"
     ]
    },
    {
-    "title": "中国经济交出亮眼成绩单",
+    "title": "奶茶店 苹果糖",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 230000,
-    "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95",
+    "heat": 980000,
+    "rank": 54,
+    "url": "https://s.weibo.com/weibo?q=%E5%A5%B6%E8%8C%B6%E5%BA%97+%E8%8B%B9%E6%9E%9C%E7%B3%96",
     "board": "微博热搜榜",
     "tokens": [
-     "中国",
-     "经济",
-     "交出",
-     "亮眼",
-     "成绩单"
+     "奶茶",
+     "苹果"
     ]
    },
    {
@@ -404,67 +394,68 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Kelsey Grammer",
+    "title": "Injustice 3",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=Kelsey%20Grammer",
+    "url": "https://twitter.com/search?q=Injustice%203",
     "board": "X Trending (24h)",
     "tokens": [
-     "Kelsey",
-     "Grammer"
+     "Injustice"
     ]
    },
    {
-    "title": "英媒：“中国震撼2.0”来了",
+    "title": "中方回应普京最新涉华表态",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 16902000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%8B%B1%E5%AA%92%EF%BC%9A%E2%80%9C%E4%B8%AD%E5%9B%BD%E9%9C%87%E6%92%BC2.0%E2%80%9D%E6%9D%A5%E4%BA%86%23",
+    "heat": 22901000,
+    "rank": 5,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81%23",
     "board": "今日头条热榜",
     "tokens": [
-     "英媒",
-     "中国",
-     "震撼",
-     "2.0"
+     "中方",
+     "普京",
+     "最新",
+     "涉华",
+     "表态"
     ]
    },
    {
-    "title": "字节内部全员信提出学习苹果、台积电，回归职能化管理，为何要这样调整？过去的事业部制不适合 AI 时代了吗？",
+    "title": "纽约游民入室杀害 62 岁华裔妇女，为何纽约作为世界级城市，接连被曝出极为恶劣的针对华裔暴力事件？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2050000,
+    "heat": 2820000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2114033366697898064",
+    "url": "https://www.zhihu.com/question/2114356895775584847",
     "board": "知乎热榜",
     "tokens": [
-     "字节",
-     "内部",
-     "全员",
-     "提出",
-     "学习",
-     "苹果",
-     "台积",
-     "回归"
+     "纽约",
+     "游民",
+     "入室",
+     "杀害",
+     "华裔",
+     "妇女",
+     "为何",
+     "纽约"
     ]
    },
    {
-    "title": "爱吃苹果糖的人天塌了",
+    "title": "英伟达芯片改售为租",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 220000,
-    "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86",
+    "heat": 810000,
+    "rank": 2,
+    "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%94%B9%E5%94%AE%E4%B8%BA%E7%A7%9F",
     "board": "微博热搜榜",
     "tokens": [
-     "苹果",
-     "天塌"
+     "伟达",
+     "芯片",
+     "改售"
     ]
    },
    {
@@ -498,69 +489,70 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Geraldo",
+    "title": "Ace Attorney",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Geraldo",
+    "url": "https://twitter.com/search?q=Ace%20Attorney",
     "board": "X Trending (24h)",
     "tokens": [
-     "Geraldo"
+     "Ace",
+     "Attorney"
     ]
    },
    {
-    "title": "夫妻结伴熬夜半年内双双确诊癌症",
+    "title": "前男友曝刘晓庆私生活混乱",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 15294000,
-    "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%AB%E5%A6%BB%E7%BB%93%E4%BC%B4%E7%86%AC%E5%A4%9C%E5%8D%8A%E5%B9%B4%E5%86%85%E5%8F%8C%E5%8F%8C%E7%A1%AE%E8%AF%8A%E7%99%8C%E7%97%87%23",
+    "heat": 20721000,
+    "rank": 21,
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%89%8D%E7%94%B7%E5%8F%8B%E6%9B%9D%E5%88%98%E6%99%93%E5%BA%86%E7%A7%81%E7%94%9F%E6%B4%BB%E6%B7%B7%E4%B9%B1%23",
     "board": "今日头条热榜",
     "tokens": [
-     "夫妻",
-     "结伴",
-     "熬夜",
-     "半年",
-     "双双",
-     "确诊",
-     "癌症"
+     "前男友",
+     "刘晓庆",
+     "私生活",
+     "混乱"
     ]
    },
    {
-    "title": "雄狮少年》制作方易动文化被法院列为被执行人，到底是怎么回事？",
+    "title": "恒大破产初步核查显示总负债超 1 万亿元货币资金，资金不足 4 亿元，如何解读这一数据？债权人怎么办？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1950000,
+    "heat": 2780000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2107566929963659283",
+    "url": "https://www.zhihu.com/question/2114295966706700752",
     "board": "知乎热榜",
     "tokens": [
-     "雄狮",
-     "少年",
-     "制作方",
-     "易动",
-     "文化",
-     "法院",
-     "列为",
-     "被执行人"
+     "恒大",
+     "破产",
+     "初步",
+     "核查",
+     "显示",
+     "负债",
+     "万亿元",
+     "货币资金"
     ]
    },
    {
-    "title": "曝iPhone20Pro有4款机型",
+    "title": "数读中央经济工作会议",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 200000,
-    "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E6%9B%9DiPhone20Pro%E6%9C%894%E6%AC%BE%E6%9C%BA%E5%9E%8B",
+    "heat": 620000,
+    "rank": 3,
+    "url": "https://s.weibo.com/weibo?q=%E6%95%B0%E8%AF%BB%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE",
     "board": "微博热搜榜",
     "tokens": [
-     "iPhone20Pro",
-     "机型"
+     "数读",
+     "中央",
+     "经济",
+     "工作",
+     "会议"
     ]
    },
    {
@@ -597,68 +589,70 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Revan",
+    "title": "Palestine",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=Revan",
+    "url": "https://twitter.com/search?q=Palestine",
     "board": "X Trending (24h)",
     "tokens": [
-     "Revan"
+     "Palestine"
     ]
    },
    {
-    "title": "梁杰财表弟崩溃痛哭说不能倒下",
+    "title": "沙特王储将缺席G20峰会",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 13839000,
-    "rank": 12,
-    "url": "https://so.toutiao.com/search?keyword=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%A1%A8%E5%BC%9F%E5%B4%A9%E6%BA%83%E7%97%9B%E5%93%AD%E8%AF%B4%E4%B8%8D%E8%83%BD%E5%80%92%E4%B8%8B%23",
+    "heat": 18749000,
+    "rank": 1,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%B2%99%E7%89%B9%E7%8E%8B%E5%82%A8%E5%B0%86%E7%BC%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%23",
     "board": "今日头条热榜",
     "tokens": [
-     "梁杰",
-     "表弟",
-     "崩溃",
-     "痛哭",
-     "不能",
-     "倒下"
+     "沙特",
+     "王储",
+     "缺席",
+     "G20",
+     "峰会"
     ]
    },
    {
-    "title": "美众议员南希·梅斯主张对梁杰财案 17 岁嫌犯判死刑，特朗普、多位议员的发声会修改州法，判处嫌犯死刑吗？",
+    "title": "同一个医院同一个医生，挂他的专家号要 300，普通号只要 30，二者有什么区别？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1930000,
+    "heat": 2680000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2114319626448528728",
+    "url": "https://www.zhihu.com/question/2110488010412265769",
     "board": "知乎热榜",
     "tokens": [
-     "众议员",
-     "南希",
-     "梅斯",
-     "主张",
-     "梁杰",
-     "财案",
-     "嫌犯",
-     "死刑"
+     "同一个",
+     "医院",
+     "同一个",
+     "医生",
+     "专家",
+     "普通",
+     "只要",
+     "二者"
     ]
    },
    {
-    "title": "虞书欣 宋亚轩",
+    "title": "华为首款动态血糖仪开售",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 200000,
-    "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3+%E5%AE%8B%E4%BA%9A%E8%BD%A9",
+    "heat": 550000,
+    "rank": 4,
+    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E9%A6%96%E6%AC%BE%E5%8A%A8%E6%80%81%E8%A1%80%E7%B3%96%E4%BB%AA%E5%BC%80%E5%94%AE",
     "board": "微博热搜榜",
     "tokens": [
-     "虞书欣",
-     "宋亚轩"
+     "华为",
+     "首款",
+     "动态",
+     "血糖仪",
+     "开售"
     ]
    },
    {
@@ -699,69 +693,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Frasier",
+    "title": "GOTY",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Frasier",
+    "url": "https://twitter.com/search?q=GOTY",
     "board": "X Trending (24h)",
     "tokens": [
-     "Frasier"
+     "GOTY"
     ]
    },
    {
-    "title": "中央定调明年继续国补",
+    "title": "内塔尼亚胡发言超时仍拒绝下台",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 12522000,
-    "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E5%9B%BD%E8%A1%A5%23",
+    "heat": 16965000,
+    "rank": 6,
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%8F%91%E8%A8%80%E8%B6%85%E6%97%B6%E4%BB%8D%E6%8B%92%E7%BB%9D%E4%B8%8B%E5%8F%B0%23",
     "board": "今日头条热榜",
     "tokens": [
-     "中央",
-     "定调",
-     "明年",
-     "继续",
-     "国补"
+     "内塔尼亚胡",
+     "发言",
+     "超时",
+     "拒绝",
+     "下台"
     ]
    },
    {
-    "title": "梁杰财死因鉴定公布，死因为头部钝力创伤引发并发症，这一鉴定结果将为案件判决带来哪些关键转变？",
+    "title": "女子证件照放置两个月后面部晕染变形，直呼「像女鬼一样」，从业人员分析是墨滴移位，这是啥原理？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1680000,
+    "heat": 2590000,
     "rank": 7,
-    "url": "https://www.zhihu.com/question/2114340241104565742",
+    "url": "https://www.zhihu.com/question/2110794693432943265",
     "board": "知乎热榜",
     "tokens": [
-     "梁杰",
-     "死因",
-     "鉴定",
-     "公布",
-     "头部",
-     "钝力",
-     "创伤",
-     "引发"
+     "证件照",
+     "放置",
+     "两个",
+     "面部",
+     "晕染",
+     "变形",
+     "直呼",
+     "女鬼"
     ]
    },
    {
-    "title": "许飞单方面和厉娜断联了",
+    "title": "九尾官宣加入DRGTCG",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 190000,
-    "rank": 7,
-    "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8D%95%E6%96%B9%E9%9D%A2%E5%92%8C%E5%8E%89%E5%A8%9C%E6%96%AD%E8%81%94%E4%BA%86",
+    "heat": 450000,
+    "rank": 5,
+    "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%B0%BE%E5%AE%98%E5%AE%A3%E5%8A%A0%E5%85%A5DRGTCG",
     "board": "微博热搜榜",
     "tokens": [
-     "许飞",
-     "单方面",
-     "厉娜",
-     "断联"
+     "九尾",
+     "官宣",
+     "加入",
+     "DRGTCG"
     ]
    },
    {
@@ -801,64 +795,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "KOTOR",
+    "title": "Xbox",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 7,
-    "url": "https://twitter.com/search?q=KOTOR",
+    "url": "https://twitter.com/search?q=Xbox",
     "board": "X Trending (24h)",
     "tokens": [
-     "KOTOR"
+     "Xbox"
     ]
    },
    {
-    "title": "俄遭大规模袭击8死78伤",
+    "title": "中东部将再迎一轮大范围雨雪",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 11330000,
-    "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%BF%84%E9%81%AD%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB8%E6%AD%BB78%E4%BC%A4%23",
+    "heat": 15351000,
+    "rank": 7,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E4%B8%9C%E9%83%A8%E5%B0%86%E5%86%8D%E8%BF%8E%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%23",
     "board": "今日头条热榜",
     "tokens": [
-     "俄遭",
-     "大规模",
-     "袭击"
+     "中东部",
+     "一轮",
+     "范围",
+     "雨雪"
     ]
    },
    {
-    "title": "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
+    "title": "山东艺考被曝多名考生睫毛被剪掉，具体是什么情况？艺考仅要求卸妆、不戴美瞳，要求剪睫毛是否矫枉过正了？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1620000,
+    "heat": 2460000,
     "rank": 8,
-    "url": "https://www.zhihu.com/question/2113958733361438845",
+    "url": "https://www.zhihu.com/question/2114323739173320127",
     "board": "知乎热榜",
     "tokens": [
-     "公司",
-     "承诺",
-     "工作",
-     "十年",
-     "黄金",
-     "胸章",
-     "半年",
-     "没发"
+     "山东",
+     "艺考",
+     "多名",
+     "考生",
+     "睫毛",
+     "剪掉",
+     "具体",
+     "艺考"
     ]
    },
    {
-    "title": "叶舒华回怼网友",
+    "title": "镇政府4小时还清4年欠债太荒诞",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 180000,
-    "rank": 8,
-    "url": "https://s.weibo.com/weibo?q=%E5%8F%B6%E8%88%92%E5%8D%8E%E5%9B%9E%E6%80%BC%E7%BD%91%E5%8F%8B",
+    "heat": 370000,
+    "rank": 6,
+    "url": "https://s.weibo.com/weibo?q=%E9%95%87%E6%94%BF%E5%BA%9C4%E5%B0%8F%E6%97%B6%E8%BF%98%E6%B8%854%E5%B9%B4%E6%AC%A0%E5%80%BA%E5%A4%AA%E8%8D%92%E8%AF%9E",
     "board": "微博热搜榜",
     "tokens": [
-     "叶舒华回"
+     "镇政府",
+     "小时",
+     "还清",
+     "欠债",
+     "荒诞"
     ]
    },
    {
@@ -898,69 +897,68 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Walter Payton",
+    "title": "Nets",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 8,
-    "url": "https://twitter.com/search?q=Walter%20Payton",
+    "url": "https://twitter.com/search?q=Nets",
     "board": "X Trending (24h)",
     "tokens": [
-     "Walter",
-     "Payton"
+     "Nets"
     ]
    },
    {
-    "title": "纽约华人靠不好惹的穿搭默默自保",
+    "title": "教师要求学生“自愿捐赠器官”",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 10252000,
+    "heat": 13890000,
     "rank": 8,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E9%9D%A0%E4%B8%8D%E5%A5%BD%E6%83%B9%E7%9A%84%E7%A9%BF%E6%90%AD%E9%BB%98%E9%BB%98%E8%87%AA%E4%BF%9D%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%95%99%E5%B8%88%E8%A6%81%E6%B1%82%E5%AD%A6%E7%94%9F%E2%80%9C%E8%87%AA%E6%84%BF%E6%8D%90%E8%B5%A0%E5%99%A8%E5%AE%98%E2%80%9D%23",
     "board": "今日头条热榜",
     "tokens": [
-     "纽约",
-     "华人",
-     "不好惹",
-     "默默",
-     "自保"
+     "教师",
+     "要求",
+     "学生",
+     "自愿",
+     "捐赠",
+     "器官"
     ]
    },
    {
-    "title": "尊界 v800 踏板断裂事件后，最新交付已经将刹车踏板更换为金属踏板，如何评价？",
+    "title": "华为为什么不做游戏显卡?",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1530000,
+    "heat": 2420000,
     "rank": 9,
-    "url": "https://www.zhihu.com/question/2114321113601799428",
+    "url": "https://www.zhihu.com/question/2103998380401751175",
     "board": "知乎热榜",
     "tokens": [
-     "尊界",
-     "v800",
-     "踏板",
-     "断裂",
-     "最新",
-     "交付",
-     "刹车踏板",
-     "更换"
+     "华为",
+     "游戏",
+     "显卡"
     ]
    },
    {
-    "title": "玛莎拉蒂纯电挂尊界标",
+    "title": "互扇事件老师担心舆论影响学生前途",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 80000,
-    "rank": 9,
-    "url": "https://s.weibo.com/weibo?q=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E7%BA%AF%E7%94%B5%E6%8C%82%E5%B0%8A%E7%95%8C%E6%A0%87",
+    "heat": 350000,
+    "rank": 7,
+    "url": "https://s.weibo.com/weibo?q=%E4%BA%92%E6%89%87%E4%BA%8B%E4%BB%B6%E8%80%81%E5%B8%88%E6%8B%85%E5%BF%83%E8%88%86%E8%AE%BA%E5%BD%B1%E5%93%8D%E5%AD%A6%E7%94%9F%E5%89%8D%E9%80%94",
     "board": "微博热搜榜",
     "tokens": [
-     "玛莎拉蒂",
-     "电挂",
-     "界标"
+     "互扇",
+     "老师",
+     "担心",
+     "舆论",
+     "影响",
+     "学生",
+     "前途"
     ]
    },
    {
@@ -997,69 +995,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Lagway",
+    "title": "Pelicans",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 9,
-    "url": "https://twitter.com/search?q=Lagway",
+    "url": "https://twitter.com/search?q=Pelicans",
     "board": "X Trending (24h)",
     "tokens": [
-     "Lagway"
+     "Pelicans"
     ]
    },
    {
-    "title": "大量印度民众排队申请赴华签证",
+    "title": "旺旺集团发海报声援梁杰财",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 9276000,
-    "rank": 9,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A7%E9%87%8F%E5%8D%B0%E5%BA%A6%E6%B0%91%E4%BC%97%E6%8E%92%E9%98%9F%E7%94%B3%E8%AF%B7%E8%B5%B4%E5%8D%8E%E7%AD%BE%E8%AF%81%23",
+    "heat": 13750000,
+    "rank": 65,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%97%BA%E6%97%BA%E9%9B%86%E5%9B%A2%E5%8F%91%E6%B5%B7%E6%8A%A5%E5%A3%B0%E6%8F%B4%E6%A2%81%E6%9D%B0%E8%B4%A2%23",
     "board": "今日头条热榜",
     "tokens": [
-     "大量",
-     "印度",
-     "民众",
-     "排队",
-     "申请",
-     "赴华",
-     "签证"
+     "旺旺",
+     "集团",
+     "海报",
+     "声援",
+     "梁杰"
     ]
    },
    {
-    "title": "如何看待 MiMo 将架构改为 Looped Transformer 并取名为 MiMiMo？",
+    "title": "大厂新年礼盒被员工低价转卖，为什么公司和员工对「好福利」的理解不同？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1430000,
+    "heat": 2400000,
     "rank": 10,
-    "url": "https://www.zhihu.com/question/2114138711873147168",
+    "url": "https://www.zhihu.com/question/2114724748320171998",
     "board": "知乎热榜",
     "tokens": [
-     "看待",
-     "MiMo",
-     "架构",
-     "改为",
-     "Looped",
-     "Transformer",
-     "取名为",
-     "MiMiMo"
+     "大厂",
+     "新年",
+     "礼盒",
+     "员工",
+     "低价",
+     "转卖",
+     "公司",
+     "员工"
     ]
    },
    {
-    "title": "后会友期 无聊",
+    "title": "云初令令有隐情吃瓜局",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 80000,
-    "rank": 10,
-    "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F+%E6%97%A0%E8%81%8A",
+    "heat": 350000,
+    "rank": 8,
+    "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E4%BB%A4%E6%9C%89%E9%9A%90%E6%83%85%E5%90%83%E7%93%9C%E5%B1%80",
     "board": "微博热搜榜",
     "tokens": [
-     "会友",
-     "无聊"
+     "云初",
+     "令令",
+     "隐情",
+     "吃瓜局"
     ]
    },
    {
@@ -1098,94 +1096,91 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Netanyahu",
+    "title": "Big Walk",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 10,
-    "url": "https://twitter.com/search?q=Netanyahu",
+    "url": "https://twitter.com/search?q=Big%20Walk",
     "board": "X Trending (24h)",
     "tokens": [
-     "Netanyahu"
+     "Big",
+     "Walk"
     ]
    }
   ],
   "ranking": [
    {
-    "title": "适当提高退休人员基本养老金",
+    "title": "沙特王储将缺席G20峰会",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 22816000,
+    "heat": 18749000,
     "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%B2%99%E7%89%B9%E7%8E%8B%E5%82%A8%E5%B0%86%E7%BC%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%23",
     "board": "今日头条热榜",
     "tokens": [
-     "适当",
-     "提高",
-     "退休",
-     "人员",
-     "基本",
-     "养老金"
+     "沙特",
+     "王储",
+     "缺席",
+     "G20",
+     "峰会"
     ]
    },
    {
-    "title": "中央经济工作会议在北京举行",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904200,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "中央",
-     "经济",
-     "工作",
-     "会议",
-     "北京",
-     "举行"
-    ]
-   },
-   {
-    "title": "美国顶流主播「甲亢哥」吃西湖醋鱼吃到后空翻，称这是完美的菜，这道菜符合多数外国食客的口味吗？",
+    "title": "大众汽车目标裁员 10 万人，员工离职除赔偿外还能再拿 36 万补偿，大众为何会走到砸钱请员工离职这一步？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3210000,
+    "heat": 16830000,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2113713744870166806",
+    "url": "https://www.zhihu.com/question/2114328287409467941",
     "board": "知乎热榜",
     "tokens": [
-     "美国",
-     "顶流",
-     "主播",
-     "甲亢",
-     "西湖",
-     "后空翻",
-     "完美",
-     "道菜"
+     "大众汽车",
+     "目标",
+     "裁员",
+     "万人",
+     "员工",
+     "离职",
+     "赔偿",
+     "补偿"
     ]
    },
    {
-    "title": "中央定调生育政策",
+    "title": "习近平将赴美国出席G20峰会",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7904100,
+    "rank": 1,
+    "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "习近平",
+     "赴美国",
+     "出席",
+     "G20",
+     "峰会"
+    ]
+   },
+   {
+    "title": "B站因电诈问题被约谈",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 330000,
+    "heat": 1080000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96",
+    "url": "https://s.weibo.com/weibo?q=B%E7%AB%99%E5%9B%A0%E7%94%B5%E8%AF%88%E9%97%AE%E9%A2%98%E8%A2%AB%E7%BA%A6%E8%B0%88",
     "board": "微博热搜榜",
     "tokens": [
-     "中央",
-     "定调",
-     "生育",
-     "政策"
+     "因电诈",
+     "问题"
     ]
    },
    {
-    "title": "没人为我发声吗 #内向社恐文静小女生演讲 #大学生期末考试 #学生展示环节 #大学生课堂汇报 #被逼疯的大学生",
+    "title": "同款羽绒服放这里了@准者官方旗舰店 #准者长暖羽绒服#内向社恐文静小女生演讲 #大学生期末考试 #大学生课堂汇报#被逼疯的大学生",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
@@ -1194,34 +1189,34 @@ window.CATCH_DATA = {
     "url": "https://www.douyin.com/video/7717132086738087333",
     "board": "抖音视频总榜",
     "tokens": [
-     "人为",
-     "发声",
-     "内向",
-     "社恐",
-     "文静",
-     "小女生",
-     "演讲",
-     "大学生"
+     "同款",
+     "羽绒服",
+     "这里",
+     "准者",
+     "旗舰店",
+     "准者",
+     "长暖",
+     "羽绒服"
     ]
    },
    {
-    "title": "原来当伴郎还有这待遇啊#婚礼纪实小视频 #婚礼游戏 #尘川影像 #滨州婚礼 #婚礼摄像",
+    "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #阿尔山",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 1,
-    "url": "https://www.douyin.com/video/7717216797488926003",
+    "url": "https://www.douyin.com/video/7717120170511299433",
     "board": "抖音热点榜",
     "tokens": [
-     "原来",
-     "伴郎",
-     "还有",
-     "待遇",
-     "婚礼",
-     "纪实",
-     "小视频",
-     "婚礼"
+     "学了",
+     "那么",
+     "多年",
+     "语文",
+     "此情此景",
+     "描述",
+     "大兴安岭",
+     "生态"
     ]
    },
    {
@@ -1243,99 +1238,27 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Rubio",
+    "title": "#PercyJackson",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 1,
-    "url": "https://twitter.com/search?q=Rubio",
+    "url": "https://twitter.com/search?q=%23PercyJackson",
     "board": "X Trending (24h)",
     "tokens": [
-     "Rubio"
+     "PercyJackson"
     ]
    },
    {
-    "title": "美联储如期加息25个基点，点阵图预计明年或再加息两次（附声明全文）",
+    "title": "视频丨中央经济工作会议在北京举行，习近平发表重要讲话",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 1,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34661854",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34670163",
     "board": "澎湃新闻",
-    "tokens": [
-     "美联储",
-     "如期",
-     "加息",
-     "基点",
-     "点阵图",
-     "预计",
-     "明年",
-     "加息"
-    ]
-   },
-   {
-    "title": "有哪些美食是在传播过程中因为当地人「误解」了最初做法，反而创造出了更受欢迎的本土版本？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://daily.zhihu.com/story/9794555",
-    "board": "知乎日报",
-    "tokens": [
-     "美食",
-     "传播",
-     "过程",
-     "当地人",
-     "误解",
-     "最初",
-     "做法",
-     "反而"
-    ]
-   },
-   {
-    "title": "英媒：“中国震撼2.0”来了",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 16902000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%8B%B1%E5%AA%92%EF%BC%9A%E2%80%9C%E4%B8%AD%E5%9B%BD%E9%9C%87%E6%92%BC2.0%E2%80%9D%E6%9D%A5%E4%BA%86%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "英媒",
-     "中国",
-     "震撼",
-     "2.0"
-    ]
-   },
-   {
-    "title": "中央定调生育政策",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7808400,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "中央",
-     "定调",
-     "生育",
-     "政策"
-    ]
-   },
-   {
-    "title": "中央经济工作会议在北京举行，部署 2027 年经济工作，有哪些重要信息值得关注？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 3100000,
-    "rank": 2,
-    "url": "https://www.zhihu.com/question/2114424308470641755",
-    "board": "知乎热榜",
     "tokens": [
      "中央",
      "经济",
@@ -1343,26 +1266,88 @@ window.CATCH_DATA = {
      "会议",
      "北京",
      "举行",
-     "部署",
-     "经济"
+     "习近平",
+     "发表"
     ]
    },
    {
-    "title": "夫妻长期凌晨1点睡觉先后患癌",
+    "title": "为什么 12306 不买 https 证书？",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://daily.zhihu.com/story/9794586",
+    "board": "知乎日报",
+    "tokens": [
+     "不买",
+     "https",
+     "证书"
+    ]
+   },
+   {
+    "title": "湖北原省长王晓东被双开",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 30913000,
+    "rank": 2,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%B9%96%E5%8C%97%E5%8E%9F%E7%9C%81%E9%95%BF%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E5%8F%8C%E5%BC%80%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "湖北",
+     "省长",
+     "王晓东",
+     "双开"
+    ]
+   },
+   {
+    "title": "王晓东被“双开”",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7808500,
+    "rank": 2,
+    "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%99%93%E4%B8%9C%E8%A2%AB%E2%80%9C%E5%8F%8C%E5%BC%80%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "王晓东",
+     "双开"
+    ]
+   },
+   {
+    "title": "山东阳谷供暖延误超 20 天，十余万居民受影响，为何迟迟未能供暖？目前当地情况怎么样？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 6740000,
+    "rank": 2,
+    "url": "https://www.zhihu.com/question/2113970988941587693",
+    "board": "知乎热榜",
+    "tokens": [
+     "山东",
+     "阳谷",
+     "供暖",
+     "延误",
+     "十余万",
+     "居民",
+     "影响",
+     "为何"
+    ]
+   },
+   {
+    "title": "英伟达芯片改售为租",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 230000,
+    "heat": 810000,
     "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E5%87%8C%E6%99%A81%E7%82%B9%E7%9D%A1%E8%A7%89%E5%85%88%E5%90%8E%E6%82%A3%E7%99%8C",
+    "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E6%94%B9%E5%94%AE%E4%B8%BA%E7%A7%9F",
     "board": "微博热搜榜",
     "tokens": [
-     "夫妻",
-     "长期",
-     "凌晨",
-     "睡觉",
-     "先后",
-     "患癌"
+     "伟达",
+     "芯片",
+     "改售"
     ]
    },
    {
@@ -1386,23 +1371,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #阿尔山",
+    "title": "怎么感觉我和别人跳的哪里有不一样？如果你没有超级棒棒糖，那一定有人会来帮忙！有一种爱需要你拼尽全力争取，而有一种爱只需要站在原地，愿我们都可以一直幸福快乐下去🍀#你永远值得被爱 #治愈 #搞笑",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.douyin.com/video/7717120170511299433",
+    "url": "https://www.douyin.com/video/7717303934063624165",
     "board": "抖音热点榜",
     "tokens": [
-     "学了",
-     "那么",
-     "多年",
-     "语文",
-     "此情此景",
-     "描述",
-     "大兴安岭",
-     "生态"
+     "感觉",
+     "别人",
+     "哪里",
+     "一样",
+     "如果",
+     "超级",
+     "棒棒糖",
+     "一定"
     ]
    },
    {
@@ -1419,125 +1404,125 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "The Game Awards",
+    "title": "#TheGameAwards",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=The%20Game%20Awards",
+    "url": "https://twitter.com/search?q=%23TheGameAwards",
     "board": "X Trending (24h)",
     "tokens": [
-     "The",
-     "Game",
-     "Awards"
+     "TheGameAwards"
     ]
    },
    {
-    "title": "大学应有的模样｜二十年前的大学，不必怀旧",
+    "title": "空中小摩托”井喷，反无装备升级：中国航展折射无人机攻防新变革",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34510335",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34669756",
     "board": "澎湃新闻",
     "tokens": [
-     "大学",
-     "应有",
-     "模样",
-     "二十年",
-     "大学",
-     "不必",
-     "怀旧"
+     "空中",
+     "摩托",
+     "井喷",
+     "装备",
+     "升级",
+     "中国",
+     "航展",
+     "折射"
     ]
    },
    {
-    "title": "俄罗斯沙皇的一天是怎样度过的？",
+    "title": "大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 2,
-    "url": "https://daily.zhihu.com/story/9794561",
+    "url": "https://daily.zhihu.com/story/9794588",
     "board": "知乎日报",
     "tokens": [
-     "俄罗斯",
-     "沙皇",
-     "一天",
-     "怎样",
-     "度过"
+     "大连",
+     "公交",
+     "雪天",
+     "打滑",
+     "司机",
+     "指挥",
+     "全车",
+     "一起"
     ]
    },
    {
-    "title": "开局之年新场景里看活力",
+    "title": "中央经济工作会议里的民生“含金量”",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 18680000,
+    "heat": 25309000,
     "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%BC%80%E5%B1%80%E4%B9%8B%E5%B9%B4%E6%96%B0%E5%9C%BA%E6%99%AF%E9%87%8C%E7%9C%8B%E6%B4%BB%E5%8A%9B%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E9%87%8C%E7%9A%84%E6%B0%91%E7%94%9F%E2%80%9C%E5%90%AB%E9%87%91%E9%87%8F%E2%80%9D%23",
     "board": "今日头条热榜",
     "tokens": [
-     "开局",
-     "之年",
-     "场景",
-     "活力"
+     "中央",
+     "经济",
+     "工作",
+     "会议",
+     "民生",
+     "含金量"
     ]
    },
    {
-    "title": "中央明确明年继续提高养老金",
+    "title": "哔哩哔哩被约谈",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7712300,
+    "heat": 7713099,
     "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%98%8E%E7%A1%AE%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E8%A2%AB%E7%BA%A6%E8%B0%88&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "中央",
-     "明确",
-     "明年",
-     "继续",
-     "提高",
-     "养老金"
+     "哔哩",
+     "哔哩"
     ]
    },
    {
-    "title": "为什么普通的中国厨师在美国纽约遭殴打致死，会引发纽约市长、美国总统和首富伊隆•马斯克的关注？",
+    "title": "长沙公安称「摩托车是引发事故的主要车种」暂不解禁，该判定的依据是否充分？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2290000,
+    "heat": 3000000,
     "rank": 3,
-    "url": "https://www.zhihu.com/question/2113327399152764553",
+    "url": "https://www.zhihu.com/question/2112930088551453244",
     "board": "知乎热榜",
     "tokens": [
-     "普通",
-     "中国",
-     "厨师",
-     "美国纽约",
-     "殴打",
-     "致死",
+     "长沙",
+     "公安",
+     "摩托车",
      "引发",
-     "纽约"
+     "事故",
+     "主要",
+     "解禁",
+     "判定"
     ]
    },
    {
-    "title": "中国经济交出亮眼成绩单",
+    "title": "数读中央经济工作会议",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 230000,
+    "heat": 620000,
     "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%BA%A4%E5%87%BA%E4%BA%AE%E7%9C%BC%E6%88%90%E7%BB%A9%E5%8D%95",
+    "url": "https://s.weibo.com/weibo?q=%E6%95%B0%E8%AF%BB%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE",
     "board": "微博热搜榜",
     "tokens": [
-     "中国",
+     "数读",
+     "中央",
      "经济",
-     "交出",
-     "亮眼",
-     "成绩单"
+     "工作",
+     "会议"
     ]
    },
    {
@@ -1561,23 +1546,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "北方的你看看，12月珠海的冬天还可以穿短裤玩水，#极端天气翻脸比翻书还快 #广东天气有多离谱 #珠海暴雨红色预警 @DOU+小助手",
+    "title": "原来当伴郎还有这待遇啊#婚礼纪实小视频 #婚礼游戏 #尘川影像 #滨州婚礼 #婚礼摄像",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.douyin.com/video/7717159205632183994",
+    "url": "https://www.douyin.com/video/7717216797488926003",
     "board": "抖音热点榜",
     "tokens": [
-     "北方",
-     "看看",
-     "珠海",
-     "冬天",
-     "短裤",
-     "玩水",
-     "极端",
-     "天气"
+     "原来",
+     "伴郎",
+     "还有",
+     "待遇",
+     "婚礼",
+     "纪实",
+     "小视频",
+     "婚礼"
     ]
    },
    {
@@ -1598,122 +1583,125 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Kelsey Grammer",
+    "title": "Injustice 3",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=Kelsey%20Grammer",
+    "url": "https://twitter.com/search?q=Injustice%203",
     "board": "X Trending (24h)",
     "tokens": [
-     "Kelsey",
-     "Grammer"
+     "Injustice"
     ]
    },
    {
-    "title": "美众院通过禁止所有中国汽车进口的法案，外交部：损害的是美国消费者利益",
+    "title": "超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34668282",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34671013",
     "board": "澎湃新闻",
     "tokens": [
-     "众院",
-     "通过",
-     "禁止",
-     "所有",
-     "中国",
-     "汽车",
-     "进口",
-     "法案"
+     "报名",
+     "人次",
+     "竞争",
+     "国网",
+     "万个",
+     "岗位",
+     "一门",
+     "考进"
     ]
    },
    {
-    "title": "你有没有想过自己开发一个有趣的、实用的程序？",
+    "title": "有没有一种可能，现在的大语言模型已经发展得接近极限了？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://daily.zhihu.com/story/9794567",
+    "url": "https://daily.zhihu.com/story/9794593",
     "board": "知乎日报",
     "tokens": [
      "有没有",
-     "想过",
-     "自己",
-     "开发",
-     "有趣",
-     "实用",
-     "程序"
+     "可能",
+     "现在",
+     "语言",
+     "模型",
+     "发展",
+     "接近",
+     "极限"
     ]
    },
    {
-    "title": "中央定调生育政策",
+    "title": "A股上演奇迹日",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 20645000,
+    "heat": 27971000,
     "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E7%94%9F%E8%82%B2%E6%94%BF%E7%AD%96%23",
+    "url": "https://so.toutiao.com/search?keyword=%23A%E8%82%A1%E4%B8%8A%E6%BC%94%E5%A5%87%E8%BF%B9%E6%97%A5%23",
     "board": "今日头条热榜",
     "tokens": [
-     "中央",
-     "定调",
-     "生育",
-     "政策"
+     "A股",
+     "上演",
+     "奇迹"
     ]
    },
    {
-    "title": "中国加入世贸组织25周年",
+    "title": "中国汽车如何“扎根”全球市场",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7615700,
+    "heat": 7616400,
     "rank": 4,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%85%A5%E4%B8%96%E8%B4%B8%E7%BB%84%E7%BB%8725%E5%91%A8%E5%B9%B4&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A6%82%E4%BD%95%E2%80%9C%E6%89%8E%E6%A0%B9%E2%80%9D%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
      "中国",
-     "加入",
-     "世贸组织",
-     "周年"
+     "汽车",
+     "扎根",
+     "全球",
+     "市场"
     ]
    },
    {
-    "title": "字节内部全员信提出学习苹果、台积电，回归职能化管理，为何要这样调整？过去的事业部制不适合 AI 时代了吗？",
+    "title": "纽约游民入室杀害 62 岁华裔妇女，为何纽约作为世界级城市，接连被曝出极为恶劣的针对华裔暴力事件？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2050000,
+    "heat": 2820000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2114033366697898064",
+    "url": "https://www.zhihu.com/question/2114356895775584847",
     "board": "知乎热榜",
     "tokens": [
-     "字节",
-     "内部",
-     "全员",
-     "提出",
-     "学习",
-     "苹果",
-     "台积",
-     "回归"
+     "纽约",
+     "游民",
+     "入室",
+     "杀害",
+     "华裔",
+     "妇女",
+     "为何",
+     "纽约"
     ]
    },
    {
-    "title": "爱吃苹果糖的人天塌了",
+    "title": "华为首款动态血糖仪开售",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 220000,
+    "heat": 550000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86",
+    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E9%A6%96%E6%AC%BE%E5%8A%A8%E6%80%81%E8%A1%80%E7%B3%96%E4%BB%AA%E5%BC%80%E5%94%AE",
     "board": "微博热搜榜",
     "tokens": [
-     "苹果",
-     "天塌"
+     "华为",
+     "首款",
+     "动态",
+     "血糖仪",
+     "开售"
     ]
    },
    {
@@ -1731,23 +1719,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "被一杯水封印的传奇存在#武汉公交 #赛场手 #传奇",
+    "title": "逛胖东来、买炸鸡腿和烤鸡、然后去对面巷子里 吃排骨焖面#胖东来 #许昌美食#卤面 #亲子互动",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.douyin.com/video/7717163920162671910",
+    "url": "https://www.douyin.com/video/7717501328112897930",
     "board": "抖音热点榜",
     "tokens": [
-     "一杯",
-     "封印",
-     "传奇",
-     "存在",
-     "武汉",
-     "公交",
-     "赛场",
-     "传奇"
+     "东来",
+     "炸鸡腿",
+     "烤鸡",
+     "然后",
+     "对面",
+     "巷子",
+     "排骨",
+     "东来"
     ]
    },
    {
@@ -1767,34 +1755,37 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Geraldo",
+    "title": "Ace Attorney",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Geraldo",
+    "url": "https://twitter.com/search?q=Ace%20Attorney",
     "board": "X Trending (24h)",
     "tokens": [
-     "Geraldo"
+     "Ace",
+     "Attorney"
     ]
    },
    {
-    "title": "中国加入世贸组织25年来，经济总量增长11倍多",
+    "title": "一图速览｜中央经济工作会议定调，2027年经济工作这样干",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34668395",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34669860",
     "board": "澎湃新闻",
     "tokens": [
-     "中国",
-     "加入",
-     "世贸组织",
-     "年来",
-     "经济总量",
-     "增长"
+     "一图",
+     "速览",
+     "中央",
+     "经济",
+     "工作",
+     "会议",
+     "定调",
+     "经济"
     ]
    },
    {
@@ -1804,7 +1795,7 @@ window.CATCH_DATA = {
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://daily.zhihu.com/story/9794569",
+    "url": "https://daily.zhihu.com/story/9794598",
     "board": "知乎日报",
     "tokens": [
      "瞎扯",
@@ -1813,69 +1804,74 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "俄遭大规模袭击8死78伤",
+    "title": "中方回应普京最新涉华表态",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 11330000,
+    "heat": 22901000,
     "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%BF%84%E9%81%AD%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB8%E6%AD%BB78%E4%BC%A4%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81%23",
     "board": "今日头条热榜",
     "tokens": [
-     "俄遭",
-     "大规模",
-     "袭击"
+     "中方",
+     "普京",
+     "最新",
+     "涉华",
+     "表态"
     ]
    },
    {
-    "title": "世界羽毛球即将告别一个时代",
+    "title": "骗子专挑iPhone下手 请关掉这个功能",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7523800,
+    "heat": 7523000,
     "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E7%BE%BD%E6%AF%9B%E7%90%83%E5%8D%B3%E5%B0%86%E5%91%8A%E5%88%AB%E4%B8%80%E4%B8%AA%E6%97%B6%E4%BB%A3&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E9%AA%97%E5%AD%90%E4%B8%93%E6%8C%91iPhone%E4%B8%8B%E6%89%8B+%E8%AF%B7%E5%85%B3%E6%8E%89%E8%BF%99%E4%B8%AA%E5%8A%9F%E8%83%BD&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "世界",
-     "羽毛球",
-     "即将",
-     "告别",
-     "时代"
+     "骗子",
+     "专挑",
+     "iPhone",
+     "下手",
+     "关掉",
+     "功能"
     ]
    },
    {
-    "title": "雄狮少年》制作方易动文化被法院列为被执行人，到底是怎么回事？",
+    "title": "恒大破产初步核查显示总负债超 1 万亿元货币资金，资金不足 4 亿元，如何解读这一数据？债权人怎么办？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1950000,
+    "heat": 2780000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2107566929963659283",
+    "url": "https://www.zhihu.com/question/2114295966706700752",
     "board": "知乎热榜",
     "tokens": [
-     "雄狮",
-     "少年",
-     "制作方",
-     "易动",
-     "文化",
-     "法院",
-     "列为",
-     "被执行人"
+     "恒大",
+     "破产",
+     "初步",
+     "核查",
+     "显示",
+     "负债",
+     "万亿元",
+     "货币资金"
     ]
    },
    {
-    "title": "曝iPhone20Pro有4款机型",
+    "title": "九尾官宣加入DRGTCG",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 200000,
+    "heat": 450000,
     "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E6%9B%9DiPhone20Pro%E6%9C%894%E6%AC%BE%E6%9C%BA%E5%9E%8B",
+    "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%B0%BE%E5%AE%98%E5%AE%A3%E5%8A%A0%E5%85%A5DRGTCG",
     "board": "微博热搜榜",
     "tokens": [
-     "iPhone20Pro",
-     "机型"
+     "九尾",
+     "官宣",
+     "加入",
+     "DRGTCG"
     ]
    },
    {
@@ -1896,23 +1892,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "你们相亲都是怎么样的，怎么感觉我遇到的这位相亲对象总让人出乎意料！今天来我的小院准备收拾一下房间，途中收到他的饭局邀约让我赶紧放下手中的活儿出门赴约，没想到你一句我一句直接聊家里了，最后当他拿出惊喜的那一刻，我终于悟到了他此行的目的，你说我妈看见了这期视频会不会又拿小棍撵我👀#惊喜 #暖心 #治愈系",
+    "title": "现在大棚太难了 #没有办法的办法 #农村大棚婚礼",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.douyin.com/video/7717193040871829371",
+    "url": "https://www.douyin.com/video/7717619381379421369",
     "board": "抖音热点榜",
     "tokens": [
-     "相亲",
-     "怎么样",
-     "感觉",
-     "遇到",
-     "这位",
-     "相亲",
-     "对象",
-     "总让"
+     "现在",
+     "大棚",
+     "太难",
+     "办法",
+     "办法",
+     "农村",
+     "大棚",
+     "婚礼"
     ]
    },
    {
@@ -1932,104 +1928,109 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Revan",
+    "title": "Palestine",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=Revan",
+    "url": "https://twitter.com/search?q=Palestine",
     "board": "X Trending (24h)",
     "tokens": [
-     "Revan"
+     "Palestine"
     ]
    },
    {
-    "title": "言短意长｜“身心健康课堂”，最不该发生师生“身心冲突”",
+    "title": "流感、缺电、药品短缺，伊朗全国公共机构停摆一天",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34665980",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34669704",
     "board": "澎湃新闻",
     "tokens": [
-     "言短",
-     "意长",
-     "身心健康",
-     "课堂",
-     "不该",
-     "发生",
-     "师生",
-     "身心"
+     "流感",
+     "缺电",
+     "药品",
+     "短缺",
+     "伊朗",
+     "全国",
+     "公共",
+     "机构"
     ]
    },
    {
-    "title": "夫妻结伴熬夜半年内双双确诊癌症",
+    "title": "内塔尼亚胡发言超时仍拒绝下台",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 15294000,
+    "heat": 16965000,
     "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%AB%E5%A6%BB%E7%BB%93%E4%BC%B4%E7%86%AC%E5%A4%9C%E5%8D%8A%E5%B9%B4%E5%86%85%E5%8F%8C%E5%8F%8C%E7%A1%AE%E8%AF%8A%E7%99%8C%E7%97%87%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E5%8F%91%E8%A8%80%E8%B6%85%E6%97%B6%E4%BB%8D%E6%8B%92%E7%BB%9D%E4%B8%8B%E5%8F%B0%23",
     "board": "今日头条热榜",
     "tokens": [
-     "夫妻",
-     "结伴",
-     "熬夜",
-     "半年",
-     "双双",
-     "确诊",
-     "癌症"
+     "内塔尼亚胡",
+     "发言",
+     "超时",
+     "拒绝",
+     "下台"
     ]
    },
    {
-    "title": "这玩意儿放出来是对付谁的”",
+    "title": "两名女兵雨中下直升机步调瞬间一致",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7427700,
+    "heat": 7428400,
     "rank": 6,
-    "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%BF%99%E7%8E%A9%E6%84%8F%E5%84%BF%E6%94%BE%E5%87%BA%E6%9D%A5%E6%98%AF%E5%AF%B9%E4%BB%98%E8%B0%81%E7%9A%84%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E5%A5%B3%E5%85%B5%E9%9B%A8%E4%B8%AD%E4%B8%8B%E7%9B%B4%E5%8D%87%E6%9C%BA%E6%AD%A5%E8%B0%83%E7%9E%AC%E9%97%B4%E4%B8%80%E8%87%B4&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "玩意儿",
-     "出来",
-     "对付"
+     "两名",
+     "女兵",
+     "雨中下",
+     "直升机",
+     "步调",
+     "瞬间",
+     "一致"
     ]
    },
    {
-    "title": "美众议员南希·梅斯主张对梁杰财案 17 岁嫌犯判死刑，特朗普、多位议员的发声会修改州法，判处嫌犯死刑吗？",
+    "title": "同一个医院同一个医生，挂他的专家号要 300，普通号只要 30，二者有什么区别？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1930000,
+    "heat": 2680000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2114319626448528728",
+    "url": "https://www.zhihu.com/question/2110488010412265769",
     "board": "知乎热榜",
     "tokens": [
-     "众议员",
-     "南希",
-     "梅斯",
-     "主张",
-     "梁杰",
-     "财案",
-     "嫌犯",
-     "死刑"
+     "同一个",
+     "医院",
+     "同一个",
+     "医生",
+     "专家",
+     "普通",
+     "只要",
+     "二者"
     ]
    },
    {
-    "title": "虞书欣 宋亚轩",
+    "title": "镇政府4小时还清4年欠债太荒诞",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 200000,
+    "heat": 370000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E8%99%9E%E4%B9%A6%E6%AC%A3+%E5%AE%8B%E4%BA%9A%E8%BD%A9",
+    "url": "https://s.weibo.com/weibo?q=%E9%95%87%E6%94%BF%E5%BA%9C4%E5%B0%8F%E6%97%B6%E8%BF%98%E6%B8%854%E5%B9%B4%E6%AC%A0%E5%80%BA%E5%A4%AA%E8%8D%92%E8%AF%9E",
     "board": "微博热搜榜",
     "tokens": [
-     "虞书欣",
-     "宋亚轩"
+     "镇政府",
+     "小时",
+     "还清",
+     "欠债",
+     "荒诞"
     ]
    },
    {
@@ -2053,21 +2054,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "热门 #传递正能量#精彩片段#情感#上热门",
+    "title": "武汉公交一个被一杯水封印的传奇存在#武汉公交 #赛场手 #传奇",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.douyin.com/video/7717130086655703759",
+    "url": "https://www.douyin.com/video/7717521347626208538",
     "board": "抖音热点榜",
     "tokens": [
-     "热门",
-     "传递",
-     "能量",
-     "精彩",
-     "情感",
-     "热门"
+     "武汉",
+     "公交",
+     "一杯",
+     "封印",
+     "传奇",
+     "存在",
+     "武汉",
+     "公交"
     ]
    },
    {
@@ -2088,70 +2091,66 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Frasier",
+    "title": "GOTY",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Frasier",
+    "url": "https://twitter.com/search?q=GOTY",
     "board": "X Trending (24h)",
     "tokens": [
-     "Frasier"
+     "GOTY"
     ]
    },
    {
-    "title": "超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意",
+    "title": "西安铁路警方通报“女子列车霸座自称养128人”：系无业人员，已行拘",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34671013",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34670168",
     "board": "澎湃新闻",
     "tokens": [
-     "报名",
-     "人次",
-     "竞争",
-     "国网",
-     "万个",
-     "岗位",
-     "一门",
-     "考进"
+     "西安",
+     "铁路",
+     "警方",
+     "列车",
+     "霸座",
+     "自称",
+     "无业人员",
+     "已行"
     ]
    },
    {
-    "title": "中央定调明年继续国补",
+    "title": "中东部将再迎一轮大范围雨雪",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 12522000,
+    "heat": 15351000,
     "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E5%9B%BD%E8%A1%A5%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E4%B8%9C%E9%83%A8%E5%B0%86%E5%86%8D%E8%BF%8E%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%8C%83%E5%9B%B4%E9%9B%A8%E9%9B%AA%23",
     "board": "今日头条热榜",
     "tokens": [
-     "中央",
-     "定调",
-     "明年",
-     "继续",
-     "国补"
+     "中东部",
+     "一轮",
+     "范围",
+     "雨雪"
     ]
    },
    {
-    "title": "纽约华人靠不好惹的穿搭默默自保",
+    "title": "爱吃苹果糖的人天塌了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7327900,
+    "heat": 7328000,
     "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E9%9D%A0%E4%B8%8D%E5%A5%BD%E6%83%B9%E7%9A%84%E7%A9%BF%E6%90%AD%E9%BB%98%E9%BB%98%E8%87%AA%E4%BF%9D&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "纽约",
-     "华人",
-     "不好惹",
-     "默默",
-     "自保"
+     "苹果",
+     "天塌"
     ]
    }
   ],
@@ -2375,10 +2374,10 @@ window.CATCH_DATA = {
     "weibo"
    ],
    "platformHeat": {
-    "news": 22816000,
-    "weibo": 50000
+    "zhihu": 2380000,
+    "news": 4673800
    },
-   "heat": 22866000,
+   "heat": 7053800,
    "members": [
     {
      "platform": "news",
@@ -3080,20 +3079,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 42,
-    "videos_skipped": 10,
     "collected": 541,
-    "want": 1000,
-    "queries": [
-     "养老金"
-    ],
-    "cached": 0,
-    "fresh": 541,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 14.6,
@@ -3407,17 +3396,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-11-28T21:00:00+08:00",
-      "label": "21:00",
-      "total": 13237000,
-      "platforms": {
-       "weibo": 500000,
-       "zhihu": 560000,
-       "news": 12177000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-29T06:00:00+08:00",
       "label": "06:00",
       "total": 6529000,
@@ -3649,16 +3627,26 @@ window.CATCH_DATA = {
        "weibo": 50000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-11T19:00:00+08:00",
+      "label": "19:00",
+      "total": 7053800,
+      "platforms": {
+       "zhihu": 2380000,
+       "news": 4673800
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-11T04:44:31.661431+08:00",
+    "updatedAt": "2026-12-11T19:56:08.456237+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 26,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 22,866,000，各平台分项为 news 22816000 + weibo 50000。本轮触发条目共 2 条，热度居前的是「适当提高退休人员基本养老金」等。系统抓取的真实热评样本 541 条，其中 541 条与本事件相关，近 30 天内发布的有 287 条；情绪分布为积极 14.6%、中性 83.3%、消极 2.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 7,053,800，各平台分项为 zhihu 2380000 + news 4673800。本轮触发条目共 2 条，热度居前的是「适当提高退休人员基本养老金」等。系统抓取的真实热评样本 541 条，其中 541 条与本事件相关，近 30 天内发布的有 287 条；情绪分布为积极 14.6%、中性 83.3%、消极 2.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -3670,7 +3658,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 22,866,000（news 22816000 + weibo 50000）"
+     "value": "约 7,053,800（zhihu 2380000 + news 4673800）"
     },
     {
      "label": "触发条目",
@@ -3706,14 +3694,14 @@ window.CATCH_DATA = {
    "resonance": 2,
    "commentRelevance": {
     "tokens": [
-     "当提高退休人",
-     "适当提高退休",
-     "休人员基本养",
      "提高退休人员",
      "高退休人员基",
+     "人员基本养老",
      "退休人员基本",
+     "当提高退休人",
      "员基本养老金",
-     "人员基本养老"
+     "适当提高退休",
+     "休人员基本养"
     ],
     "total": 541,
     "relevant": 541,
@@ -3739,11 +3727,8 @@ window.CATCH_DATA = {
     "news",
     "weibo"
    ],
-   "platformHeat": {
-    "news": 1695000,
-    "weibo": 80000
-   },
-   "heat": 1775000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "news",
@@ -4453,20 +4438,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 48,
-    "videos_skipped": 9,
     "collected": 262,
-    "want": 1000,
-    "queries": [
-     "孙颖莎"
-    ],
-    "cached": 0,
-    "fresh": 262,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 19.8,
@@ -4780,16 +4755,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-11-28T21:00:00+08:00",
-      "label": "21:00",
-      "total": 580000,
-      "platforms": {
-       "zhihu": 570000,
-       "news": 10000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-29T06:00:00+08:00",
       "label": "06:00",
       "total": 1790000,
@@ -5007,16 +4972,23 @@ window.CATCH_DATA = {
        "weibo": 80000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-11T19:00:00+08:00",
+      "label": "19:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-11T04:44:31.735076+08:00",
+    "updatedAt": "2026-12-11T19:56:08.504439+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 25,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 1,775,000，各平台分项为 news 1695000 + weibo 80000。本轮触发条目共 3 条，热度居前的是「孙颖莎4-3战胜陈幸同 晋级女单八强」等。系统抓取的真实热评样本 262 条，其中 262 条与本事件相关，近 30 天内发布的有 262 条；情绪分布为积极 19.8%、中性 78.2%、消极 1.9%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 0，各平台分项为 未拆分。本轮触发条目共 3 条，热度居前的是「孙颖莎4-3战胜陈幸同 晋级女单八强」等。系统抓取的真实热评样本 262 条，其中 262 条与本事件相关，近 30 天内发布的有 262 条；情绪分布为积极 19.8%、中性 78.2%、消极 1.9%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -5028,7 +5000,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 1,775,000（news 1695000 + weibo 80000）"
+     "value": "约 0（未拆分）"
     },
     {
      "label": "触发条目",
@@ -5091,11 +5063,8 @@ window.CATCH_DATA = {
     "news",
     "weibo"
    ],
-   "platformHeat": {
-    "news": 1255000,
-    "weibo": 50000
-   },
-   "heat": 1305000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "news",
@@ -5797,20 +5766,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 22,
-    "videos_skipped": 46,
     "collected": 179,
-    "want": 1000,
-    "queries": [
-     "遇害案"
-    ],
-    "cached": 0,
-    "fresh": 179,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 7.3,
@@ -6124,15 +6083,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-11-28T21:00:00+08:00",
-      "label": "21:00",
-      "total": 800000005000,
-      "platforms": {
-       "news": 800000005000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-29T06:00:00+08:00",
       "label": "06:00",
       "total": 910000,
@@ -6349,16 +6299,23 @@ window.CATCH_DATA = {
        "weibo": 50000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-11T19:00:00+08:00",
+      "label": "19:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-11T04:44:31.779968+08:00",
+    "updatedAt": "2026-12-11T19:56:08.535507+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 29,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 1,305,000，各平台分项为 news 1255000 + weibo 50000。本轮触发条目共 2 条，热度居前的是「梁杰财遇害案涉案三人都是问题少年」等。系统抓取的真实热评样本 179 条，其中 179 条与本事件相关，近 30 天内发布的有 179 条；情绪分布为积极 7.3%、中性 89.4%、消极 3.4%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 0，各平台分项为 未拆分。本轮触发条目共 2 条，热度居前的是「梁杰财遇害案涉案三人都是问题少年」等。系统抓取的真实热评样本 179 条，其中 179 条与本事件相关，近 30 天内发布的有 179 条；情绪分布为积极 7.3%、中性 89.4%、消极 3.4%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -6370,7 +6327,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 1,305,000（news 1255000 + weibo 50000）"
+     "value": "约 0（未拆分）"
     },
     {
      "label": "触发条目",
@@ -6424,5 +6381,5 @@ window.CATCH_DATA = {
    "commentsFile": "assets/data/comments/E03.json"
   }
  ],
- "builtAt": "2026-12-11T04:45:49.217802+08:00"
+ "builtAt": "2026-12-11T19:56:09.426737+08:00"
 };

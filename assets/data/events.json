@@ -10,10 +10,10 @@
     "weibo"
    ],
    "platformHeat": {
-    "news": 22816000,
-    "weibo": 50000
+    "zhihu": 2380000,
+    "news": 4673800
    },
-   "heat": 22866000,
+   "heat": 7053800,
    "members": [
     {
      "platform": "news",
@@ -8150,20 +8150,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 42,
-    "videos_skipped": 10,
     "collected": 541,
-    "want": 1000,
-    "queries": [
-     "养老金"
-    ],
-    "cached": 0,
-    "fresh": 541,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 12.0,
@@ -8476,17 +8466,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-28T21:00:00+08:00",
-      "label": "21:00",
-      "total": 13237000,
-      "platforms": {
-       "weibo": 500000,
-       "zhihu": 560000,
-       "news": 12177000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-29T06:00:00+08:00",
       "label": "06:00",
       "total": 6529000,
@@ -8718,9 +8697,19 @@
        "weibo": 50000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-11T19:00:00+08:00",
+      "label": "19:00",
+      "total": 7053800,
+      "platforms": {
+       "zhihu": 2380000,
+       "news": 4673800
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-11T04:44:31.661431+08:00",
+    "updatedAt": "2026-12-11T19:56:08.456237+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -8744,11 +8733,8 @@
     "news",
     "weibo"
    ],
-   "platformHeat": {
-    "news": 1695000,
-    "weibo": 80000
-   },
-   "heat": 1775000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "news",
@@ -12708,20 +12694,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 48,
-    "videos_skipped": 9,
     "collected": 262,
-    "want": 1000,
-    "queries": [
-     "孙颖莎"
-    ],
-    "cached": 0,
-    "fresh": 262,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 19.8,
@@ -13034,16 +13010,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-28T21:00:00+08:00",
-      "label": "21:00",
-      "total": 580000,
-      "platforms": {
-       "zhihu": 570000,
-       "news": 10000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-29T06:00:00+08:00",
       "label": "06:00",
       "total": 1790000,
@@ -13261,9 +13227,16 @@
        "weibo": 80000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-11T19:00:00+08:00",
+      "label": "19:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-11T04:44:31.735076+08:00",
+    "updatedAt": "2026-12-11T19:56:08.504439+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -13287,11 +13260,8 @@
     "news",
     "weibo"
    ],
-   "platformHeat": {
-    "news": 1255000,
-    "weibo": 50000
-   },
-   "heat": 1305000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "news",
@@ -15998,20 +15968,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 22,
-    "videos_skipped": 46,
     "collected": 179,
-    "want": 1000,
-    "queries": [
-     "遇害案"
-    ],
-    "cached": 0,
-    "fresh": 179,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 7.3,
@@ -16324,15 +16284,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-28T21:00:00+08:00",
-      "label": "21:00",
-      "total": 800000005000,
-      "platforms": {
-       "news": 800000005000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-29T06:00:00+08:00",
       "label": "06:00",
       "total": 910000,
@@ -16549,9 +16500,16 @@
        "weibo": 50000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-11T19:00:00+08:00",
+      "label": "19:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-11T04:44:31.779968+08:00",
+    "updatedAt": "2026-12-11T19:56:08.535507+08:00",
     "measuredPoints": 24
    },
    "risk": {

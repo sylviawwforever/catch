@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-11T04:45:47.468727+08:00",
+ "generatedAt": "2026-12-11T19:56:08.560215+08:00",
  "issueDate": "2026-12-11",
  "issueNo": "021",
  "dateLabel": "2026 年 12 月 11 日",
  "weekday": "星期五",
- "mode": "full",
+ "mode": "hourly",
  "lastFullRun": "2026-12-11",
- "durationSec": 579.6,
+ "durationSec": 64.1,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
-   "items": 50,
+   "items": 54,
    "ok": true,
    "error": null,
    "name": "微博",
@@ -52,7 +52,7 @@
   },
   "news": {
    "source": "tophub.today · news",
-   "items": 124,
+   "items": 151,
    "ok": true,
    "error": null,
    "name": "新闻",
@@ -77,7 +77,7 @@
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-11T04:45:47.468809+08:00",
+  "generatedAt": "2026-12-11T19:56:08.560283+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
@@ -97,7 +97,7 @@
   "hotItems": 60,
   "events": 3,
   "comments": 982,
-  "rawScanned": 331,
+  "rawScanned": 362,
   "slang": 5
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
