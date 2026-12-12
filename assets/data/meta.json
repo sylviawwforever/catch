@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-11T19:56:08.560215+08:00",
- "issueDate": "2026-12-11",
- "issueNo": "021",
- "dateLabel": "2026 年 12 月 11 日",
- "weekday": "星期五",
- "mode": "hourly",
- "lastFullRun": "2026-12-11",
- "durationSec": 64.1,
+ "generatedAt": "2026-12-12T17:02:03.724651+08:00",
+ "issueDate": "2026-12-12",
+ "issueNo": "022",
+ "dateLabel": "2026 年 12 月 12 日",
+ "weekday": "星期六",
+ "mode": "full",
+ "lastFullRun": "2026-12-12",
+ "durationSec": 1518.0,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
-   "items": 54,
+   "items": 56,
    "ok": true,
    "error": null,
    "name": "微博",
@@ -18,7 +18,7 @@
   },
   "douyin": {
    "source": "tophub.today · douyin",
-   "items": 44,
+   "items": 45,
    "ok": true,
    "error": null,
    "name": "抖音",
@@ -52,7 +52,7 @@
   },
   "news": {
    "source": "tophub.today · news",
-   "items": 151,
+   "items": 144,
    "ok": true,
    "error": null,
    "name": "新闻",
@@ -60,7 +60,7 @@
   },
   "bili": {
    "source": "B站公开搜索与评论接口",
-   "items": 982,
+   "items": 3322,
    "ok": true,
    "error": null,
    "name": "哔哩哔哩",
@@ -77,28 +77,28 @@
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-11T19:56:08.560283+08:00",
+  "generatedAt": "2026-12-12T17:02:03.724690+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
  "slangStatus": {
   "source": "近 7 天公开热榜逐日归档 · 微博 / 抖音 / 知乎 / 百度 / 今日头条",
-  "window": "2026-12-04 ~ 2026-12-10",
+  "window": "2026-12-06 ~ 2026-12-12",
   "days": 7,
-  "corpus": 2408,
-  "candidates": 282,
-  "items": 5,
+  "corpus": 2015,
+  "candidates": 240,
+  "items": 4,
   "ok": true,
-  "note": "7 天 × 5 平台，候选 282 词，经可复用句式与百科类别仲裁后收录 5 词"
+  "note": "7 天 × 5 平台，候选 240 词，经可复用句式与百科类别仲裁后收录 4 词"
  },
  "commentTarget": 1000,
  "eventsPerDay": 5,
  "counts": {
   "hotItems": 60,
-  "events": 3,
-  "comments": 982,
-  "rawScanned": 362,
-  "slang": 5
+  "events": 5,
+  "comments": 3322,
+  "rawScanned": 358,
+  "slang": 4
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
 }
