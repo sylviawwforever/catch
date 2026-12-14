@@ -1,53 +1,57 @@
 {
  "text": [
   {
-   "title": "豪车集体大降价",
+   "title": "高市早苗抵达迈阿密现场冷清无红毯",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 53017000,
-   "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%B1%AA%E8%BD%A6%E9%9B%86%E4%BD%93%E5%A4%A7%E9%99%8D%E4%BB%B7%23",
+   "heat": 50823000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E7%8E%B0%E5%9C%BA%E5%86%B7%E6%B8%85%E6%97%A0%E7%BA%A2%E6%AF%AF%23",
    "board": "今日头条热榜",
    "tokens": [
-    "豪车",
-    "集体",
-    "降价"
+    "高市",
+    "早苗",
+    "抵达",
+    "迈阿密",
+    "冷清",
+    "无红毯"
    ]
   },
   {
-   "title": "如何评价 OpenAI 提出「算术张量几何」，解决了包括 ABC 、 ERH 、沙努尔猜想等一众难题？",
+   "title": "甘肃会宁 5.8 级地震已致 62 人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5890000,
+   "heat": 18180000,
    "rank": 1,
-   "url": "https://www.zhihu.com/question/2115281658421298540",
+   "url": "https://www.zhihu.com/question/2115708293750583412",
    "board": "知乎热榜",
    "tokens": [
-    "评价",
-    "OpenAI",
-    "提出",
-    "算术",
-    "张量",
-    "几何",
-    "解决",
-    "包括"
+    "甘肃",
+    "会宁",
+    "5.8",
+    "地震",
+    "已致",
+    "遇难",
+    "百余人",
+    "受伤"
    ]
   },
   {
-   "title": "2026最具幸福感城市发布",
+   "title": "会宁5.8级地震61遇难121伤",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 1140000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=2026%E6%9C%80%E5%85%B7%E5%B9%B8%E7%A6%8F%E6%84%9F%E5%9F%8E%E5%B8%82%E5%8F%91%E5%B8%83",
+   "url": "https://s.weibo.com/weibo?q=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%8761%E9%81%87%E9%9A%BE121%E4%BC%A4",
    "board": "微博热搜榜",
    "tokens": [
-    "最具",
-    "幸福感",
-    "城市"
+    "会宁",
+    "5.8",
+    "地震",
+    "遇难"
    ]
   },
   {
@@ -84,70 +88,69 @@
    ]
   },
   {
-   "title": "Lee Majors",
+   "title": "Packers",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Lee%20Majors",
+   "url": "https://twitter.com/search?q=Packers",
    "board": "X Trending (24h)",
    "tokens": [
-    "Lee",
-    "Majors"
+    "Packers"
    ]
   },
   {
-   "title": "医生：冬天不戴帽像暖壶不盖盖",
+   "title": "GPT6.3复原圆明园",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 47972000,
+   "heat": 45986000,
    "rank": 12,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%8C%BB%E7%94%9F%EF%BC%9A%E5%86%AC%E5%A4%A9%E4%B8%8D%E6%88%B4%E5%B8%BD%E5%83%8F%E6%9A%96%E5%A3%B6%E4%B8%8D%E7%9B%96%E7%9B%96%23",
+   "url": "https://so.toutiao.com/search?keyword=%23GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "医生",
-    "冬天",
-    "戴帽",
-    "暖壶",
-    "不盖盖"
+    "GPT6.3",
+    "复原",
+    "圆明园"
    ]
   },
   {
-   "title": "妈妈辅导儿子做作业双双崩溃，陪孩子写作业该如何避免情绪失控？",
+   "title": "如何看待中科院官网撤下陈学思、徐红星两名院士的简历？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5170000,
+   "heat": 7610000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2114007911869556536",
+   "url": "https://www.zhihu.com/question/2115526323699453975",
    "board": "知乎热榜",
    "tokens": [
-    "妈妈",
-    "辅导",
-    "儿子",
-    "做作业",
-    "双双",
-    "崩溃",
-    "孩子",
-    "作业"
+    "看待",
+    "中科院",
+    "官网",
+    "撤下",
+    "陈学思",
+    "红星",
+    "两名",
+    "院士"
    ]
   },
   {
-   "title": "外媒评青稚世界第一",
+   "title": "特朗普没时间与高市早苗正式会谈",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 800000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%AA%92%E8%AF%84%E9%9D%92%E7%A8%9A%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88",
    "board": "微博热搜榜",
    "tokens": [
-    "外媒评",
-    "青稚",
-    "世界",
-    "第一"
+    "特朗普",
+    "时间",
+    "高市",
+    "早苗",
+    "正式",
+    "会谈"
    ]
   },
   {
@@ -184,69 +187,77 @@
    ]
   },
   {
-   "title": "#KeepPounding",
+   "title": "Josh Allen",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=%23KeepPounding",
+   "url": "https://twitter.com/search?q=Josh%20Allen",
    "board": "X Trending (24h)",
    "tokens": [
-    "KeepPounding"
+    "Josh",
+    "Allen"
    ]
   },
   {
-   "title": "从APEC到G20，中国方案汇聚发展合力",
+   "title": "多方救援力量集结赶往震区开展救援",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 43407000,
+   "heat": 41610000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%BB%8EAPEC%E5%88%B0G20%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%9A%E6%96%B9%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E9%9B%86%E7%BB%93%E8%B5%B6%E5%BE%80%E9%9C%87%E5%8C%BA%E5%BC%80%E5%B1%95%E6%95%91%E6%8F%B4%23",
    "board": "今日头条热榜",
    "tokens": [
-    "APEC",
-    "G20",
-    "中国",
-    "方案",
-    "汇聚",
-    "发展",
-    "合力"
+    "多方",
+    "救援",
+    "力量",
+    "集结",
+    "赶往",
+    "震区",
+    "开展",
+    "救援"
    ]
   },
   {
-   "title": "如何看待高中生买「i9 级处理器」电脑，发现问题并起诉到法院，法院判商家退一并赔偿六千元？",
+   "title": "西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4460000,
+   "heat": 7430000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2114981466127995868",
+   "url": "https://www.zhihu.com/question/2115590852017927909",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "高中生",
-    "i9",
-    "处理器",
-    "电脑",
-    "问题",
-    "起诉",
-    "法院"
+    "西安",
+    "小学",
+    "家长",
+    "接龙",
+    "驱逐",
+    "转校",
+    "校方",
+    "被判"
    ]
   },
   {
-   "title": "一起秒懂G20",
+   "title": "紧急拨付1.4亿元支持甘肃宁夏救灾",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 650000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20",
+   "url": "https://s.weibo.com/weibo?q=%E7%B4%A7%E6%80%A5%E6%8B%A8%E4%BB%981.4%E4%BA%BF%E5%85%83%E6%94%AF%E6%8C%81%E7%94%98%E8%82%83%E5%AE%81%E5%A4%8F%E6%95%91%E7%81%BE",
    "board": "微博热搜榜",
    "tokens": [
-    "一起",
-    "G20"
+    "紧急",
+    "拨付",
+    "1.4",
+    "亿元",
+    "支持",
+    "甘肃",
+    "宁夏",
+    "救灾"
    ]
   },
   {
@@ -285,68 +296,67 @@
    ]
   },
   {
-   "title": "The Six Million Dollar Man",
+   "title": "Bills",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=The%20Six%20Million%20Dollar%20Man",
+   "url": "https://twitter.com/search?q=Bills",
    "board": "X Trending (24h)",
    "tokens": [
-    "The",
-    "Six",
-    "Million",
-    "Dollar",
-    "Man"
+    "Bills"
    ]
   },
   {
-   "title": "女生从170斤减到100斤",
+   "title": "韩红基金会向甘肃地震灾区捐700万",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 39276000,
-   "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%B3%E7%94%9F%E4%BB%8E170%E6%96%A4%E5%87%8F%E5%88%B0100%E6%96%A4%23",
+   "heat": 37651000,
+   "rank": 14,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%9F%A9%E7%BA%A2%E5%9F%BA%E9%87%91%E4%BC%9A%E5%90%91%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA%E6%8D%90700%E4%B8%87%23",
    "board": "今日头条热榜",
    "tokens": [
-    "女生",
-    "减到"
+    "韩红",
+    "基金会",
+    "甘肃",
+    "地震",
+    "灾区"
    ]
   },
   {
-   "title": "徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？",
+   "title": "狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2640000,
+   "heat": 3340000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2115366102150681869",
+   "url": "https://www.zhihu.com/question/2115392452337202821",
    "board": "知乎热榜",
    "tokens": [
-    "徐直军",
-    "华为",
-    "终端",
-    "明后",
-    "可能",
-    "遇到困难",
-    "背后",
-    "原因"
+    "狂徒",
+    "末路",
+    "剧组",
+    "伪造",
+    "公章",
+    "调用",
+    "警力",
+    "第一"
    ]
   },
   {
-   "title": "山东地震",
+   "title": "vivo S70",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 580000,
+   "heat": 560000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E5%9C%B0%E9%9C%87",
+   "url": "https://s.weibo.com/weibo?q=vivo+S70",
    "board": "微博热搜榜",
    "tokens": [
-    "山东",
-    "地震"
+    "vivo",
+    "S70"
    ]
   },
   {
@@ -386,70 +396,69 @@
    ]
   },
   {
-   "title": "The Fall Guy",
+   "title": "Matt LaFleur",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=The%20Fall%20Guy",
+   "url": "https://twitter.com/search?q=Matt%20LaFleur",
    "board": "X Trending (24h)",
    "tokens": [
-    "The",
-    "Fall",
-    "Guy"
+    "Matt",
+    "LaFleur"
    ]
   },
   {
-   "title": "霍启刚致辞郭晶晶帮拿酒杯",
+   "title": "武汉82趟列车临时停运",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 35538000,
-   "rank": 13,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%9C%8D%E5%90%AF%E5%88%9A%E8%87%B4%E8%BE%9E%E9%83%AD%E6%99%B6%E6%99%B6%E5%B8%AE%E6%8B%BF%E9%85%92%E6%9D%AF%23",
+   "heat": 34068000,
+   "rank": 15,
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%AD%A6%E6%B1%8982%E8%B6%9F%E5%88%97%E8%BD%A6%E4%B8%B4%E6%97%B6%E5%81%9C%E8%BF%90%23",
    "board": "今日头条热榜",
    "tokens": [
-    "霍启刚",
-    "致辞",
-    "郭晶晶",
-    "酒杯"
+    "武汉",
+    "列车",
+    "临时",
+    "停运"
    ]
   },
   {
-   "title": "中央定调 2027 年继续「国补」，专家建议将家政、养老、文旅纳入补贴范围，补贴范围和力度可能有哪些变化？",
+   "title": "画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1990000,
+   "heat": 2900000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2114450159992160268",
+   "url": "https://www.zhihu.com/question/2113287899252891819",
    "board": "知乎热榜",
    "tokens": [
-    "中央",
-    "定调",
-    "继续",
-    "国补",
-    "专家建议",
-    "家政",
-    "养老",
-    "文旅"
+    "画家",
+    "李晨切",
+    "土豆",
+    "插画",
+    "质疑",
+    "AI",
+    "创作",
+    "写实"
    ]
   },
   {
-   "title": "AG和平精英发文",
+   "title": "王楚然现发4发文告别",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 580000,
+   "heat": 500000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=AG%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%8F%91%E6%96%87",
+   "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%8E%B0%E5%8F%914%E5%8F%91%E6%96%87%E5%91%8A%E5%88%AB",
    "board": "微博热搜榜",
    "tokens": [
-    "AG",
-    "和平",
-    "精英",
-    "发文"
+    "王楚然",
+    "现发",
+    "发文",
+    "告别"
    ]
   },
   {
@@ -489,68 +498,70 @@
    ]
   },
   {
-   "title": "#AskFFT",
+   "title": "Chivas",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=%23AskFFT",
+   "url": "https://twitter.com/search?q=Chivas",
    "board": "X Trending (24h)",
    "tokens": [
-    "AskFFT"
+    "Chivas"
    ]
   },
   {
-   "title": "坐飞机带充电宝要求再升级",
+   "title": "黑龙江省省长梁惠玲进京履新",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 32157000,
-   "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23",
+   "heat": 30826000,
+   "rank": 16,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%9C%81%E9%95%BF%E6%A2%81%E6%83%A0%E7%8E%B2%E8%BF%9B%E4%BA%AC%E5%B1%A5%E6%96%B0%23",
    "board": "今日头条热榜",
    "tokens": [
-    "坐飞机",
-    "充电",
-    "要求",
-    "升级"
+    "黑龙江省",
+    "省长",
+    "梁惠玲",
+    "进京",
+    "履新"
    ]
   },
   {
-   "title": "如何看待自媒体称《流浪地球 3》可能由上、下两部改为上、中、下三部上映？是真的吗？",
+   "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1360000,
+   "heat": 2330000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2114115688369604054",
+   "url": "https://www.zhihu.com/question/2115085628043948340",
    "board": "知乎热榜",
    "tokens": [
     "看待",
-    "媒体",
-    "流浪",
-    "地球",
-    "可能",
-    "两部",
-    "改为",
-    "三部"
+    "比亚迪",
+    "丰田",
+    "全球",
+    "公开",
+    "竞标",
+    "正式",
+    "获得"
    ]
   },
   {
-   "title": "曝娜然婚纱价格一万多",
+   "title": "特朗普海湖庄园设G20晚宴",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 570000,
+   "heat": 490000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%BA%B1%E4%BB%B7%E6%A0%BC%E4%B8%80%E4%B8%87%E5%A4%9A",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E8%AE%BEG20%E6%99%9A%E5%AE%B4",
    "board": "微博热搜榜",
    "tokens": [
-    "曝娜然",
-    "婚纱",
-    "价格",
-    "一万多"
+    "特朗普",
+    "海湖",
+    "庄园",
+    "G20",
+    "晚宴"
    ]
   },
   {
@@ -591,67 +602,69 @@
    ]
   },
   {
-   "title": "Tee Higgins",
+   "title": "WhatsApp",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Tee%20Higgins",
+   "url": "https://twitter.com/search?q=WhatsApp",
    "board": "X Trending (24h)",
    "tokens": [
-    "Tee",
-    "Higgins"
+    "WhatsApp"
    ]
   },
   {
-   "title": "奥迪A6L价格低至26万",
+   "title": "迈阿密迎接队伍中台胞激动表心声",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 29096000,
-   "rank": 14,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%A5%E8%BF%AAA6L%E4%BB%B7%E6%A0%BC%E4%BD%8E%E8%87%B326%E4%B8%87%23",
+   "heat": 27892000,
+   "rank": 1,
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%8E%A5%E9%98%9F%E4%BC%8D%E4%B8%AD%E5%8F%B0%E8%83%9E%E6%BF%80%E5%8A%A8%E8%A1%A8%E5%BF%83%E5%A3%B0%23",
    "board": "今日头条热榜",
    "tokens": [
-    "奥迪",
-    "A6L",
-    "价格低"
+    "迈阿密",
+    "迎接",
+    "队伍",
+    "台胞",
+    "激动",
+    "心声"
    ]
   },
   {
-   "title": "专家称 2027 年或成史上最热一年，背后的成因是什么？影响大吗？",
+   "title": "母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1220000,
+   "heat": 2100000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2093812611951359950",
+   "url": "https://www.zhihu.com/question/2113961924429869956",
    "board": "知乎热榜",
    "tokens": [
-    "专家",
-    "成史",
-    "一年",
-    "背后",
-    "成因",
-    "影响"
+    "母亲",
+    "吐槽",
+    "厘米",
+    "儿子",
+    "不到",
+    "儿科",
+    "医生",
+    "儿科"
    ]
   },
   {
-   "title": "花370万买机器人裁掉工人系假新闻",
+   "title": "两京十五日庆功宴",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
    "heat": 490000,
    "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E8%8A%B1370%E4%B8%87%E4%B9%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%A3%81%E6%8E%89%E5%B7%A5%E4%BA%BA%E7%B3%BB%E5%81%87%E6%96%B0%E9%97%BB",
+   "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%BA%86%E5%8A%9F%E5%AE%B4",
    "board": "微博热搜榜",
    "tokens": [
-    "万买",
-    "机器人",
-    "裁掉",
-    "工人",
-    "假新闻"
+    "两京",
+    "十五日",
+    "庆功宴"
    ]
   },
   {
@@ -691,66 +704,68 @@
    ]
   },
   {
-   "title": "Go Birds",
+   "title": "Good Monday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=Go%20Birds",
+   "url": "https://twitter.com/search?q=Good%20Monday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Go",
-    "Birds"
+    "Good",
+    "Monday"
    ]
   },
   {
-   "title": "孙颖莎夺WTT总决赛女单冠军",
+   "title": "甘肃会宁震区航拍",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 26328000,
-   "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BAWTT%E6%80%BB%E5%86%B3%E8%B5%9B%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B%23",
+   "heat": 27626000,
+   "rank": 57,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E9%9C%87%E5%8C%BA%E8%88%AA%E6%8B%8D%23",
    "board": "今日头条热榜",
    "tokens": [
-    "孙颖莎夺",
-    "WTT",
-    "总决赛",
-    "女单",
-    "冠军"
+    "甘肃",
+    "会宁",
+    "震区",
+    "航拍"
    ]
   },
   {
-   "title": "为什么 AI 没有帮助游戏像短剧一样爆发？",
+   "title": "李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了 1 个坑招 20 个人？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1090000,
+   "heat": 1740000,
    "rank": 8,
-   "url": "https://www.zhihu.com/question/2107863979511042821",
+   "url": "https://www.zhihu.com/question/2113225323785490771",
    "board": "知乎热榜",
    "tokens": [
-    "AI",
-    "帮助",
-    "游戏",
-    "短剧",
-    "一样",
-    "爆发"
+    "连江",
+    "痛批",
+    "非升",
+    "毁灭",
+    "人才",
+    "国内",
+    "预聘制",
+    "变成"
    ]
   },
   {
-   "title": "现在就出发",
+   "title": "乐游韩国玩点新的",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 360000,
+   "heat": 480000,
    "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91",
+   "url": "https://s.weibo.com/weibo?q=%E4%B9%90%E6%B8%B8%E9%9F%A9%E5%9B%BD%E7%8E%A9%E7%82%B9%E6%96%B0%E7%9A%84",
    "board": "微博热搜榜",
    "tokens": [
-    "现在",
-    "出发"
+    "乐游",
+    "韩国",
+    "玩点"
    ]
   },
   {
@@ -790,68 +805,70 @@
    ]
   },
   {
-   "title": "#ChiefsKingdom",
+   "title": "Cruz Azul",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=%23ChiefsKingdom",
+   "url": "https://twitter.com/search?q=Cruz%20Azul",
    "board": "X Trending (24h)",
    "tokens": [
-    "ChiefsKingdom"
+    "Cruz",
+    "Azul"
    ]
   },
   {
-   "title": "多项举措推动经济持续向新向优向好",
+   "title": "海天集团创始人张静章逝世",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 23822000,
-   "rank": 9,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%9A%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8E%A8%E5%8A%A8%E7%BB%8F%E6%B5%8E%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%E5%90%91%E5%A5%BD%23",
+   "heat": 25238000,
+   "rank": 6,
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%B5%B7%E5%A4%A9%E9%9B%86%E5%9B%A2%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%BC%A0%E9%9D%99%E7%AB%A0%E9%80%9D%E4%B8%96%23",
    "board": "今日头条热榜",
    "tokens": [
-    "多项",
-    "举措",
-    "推动",
-    "经济",
-    "持续",
-    "优向"
+    "海天",
+    "集团",
+    "创始人",
+    "张静章",
+    "逝世"
    ]
   },
   {
-   "title": "为什么任天堂不把红帽子和绿帽子的 IP 授权给腾讯做手游？",
+   "title": "那些便宜的自助餐到底是靠什么赚钱的？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1060000,
+   "heat": 1560000,
    "rank": 9,
-   "url": "https://www.zhihu.com/question/527379483",
+   "url": "https://www.zhihu.com/question/2044833091848496486",
    "board": "知乎热榜",
    "tokens": [
-    "任天堂",
-    "红帽子",
-    "绿帽子",
-    "IP",
-    "授权",
-    "腾讯",
-    "手游"
+    "那些",
+    "便宜",
+    "自助餐",
+    "到底",
+    "赚钱"
    ]
   },
   {
-   "title": "张伦硕说王嘉尔病得比较严重",
+   "title": "家长群里一句精神疾病致孩子被迫休学",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 300000,
+   "heat": 480000,
    "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%BC%A6%E7%A1%95%E8%AF%B4%E7%8E%8B%E5%98%89%E5%B0%94%E7%97%85%E5%BE%97%E6%AF%94%E8%BE%83%E4%B8%A5%E9%87%8D",
+   "url": "https://s.weibo.com/weibo?q=%E5%AE%B6%E9%95%BF%E7%BE%A4%E9%87%8C%E4%B8%80%E5%8F%A5%E7%B2%BE%E7%A5%9E%E7%96%BE%E7%97%85%E8%87%B4%E5%AD%A9%E5%AD%90%E8%A2%AB%E8%BF%AB%E4%BC%91%E5%AD%A6",
    "board": "微博热搜榜",
    "tokens": [
-    "张伦硕",
-    "王嘉尔病",
-    "比较严重"
+    "家长",
+    "群里",
+    "一句",
+    "精神疾病",
+    "孩子",
+    "被迫",
+    "休学"
    ]
   },
   {
@@ -892,66 +909,71 @@
    ]
   },
   {
-   "title": "#WhoDey",
+   "title": "Jordan Love",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=%23WhoDey",
+   "url": "https://twitter.com/search?q=Jordan%20Love",
    "board": "X Trending (24h)",
    "tokens": [
-    "WhoDey"
+    "Jordan",
+    "Love"
    ]
   },
   {
-   "title": "90后女子靠AI宠物视频月入超10万",
+   "title": "推动共同发展、全球治理的中国担当",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 21555000,
-   "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%2390%E5%90%8E%E5%A5%B3%E5%AD%90%E9%9D%A0AI%E5%AE%A0%E7%89%A9%E8%A7%86%E9%A2%91%E6%9C%88%E5%85%A5%E8%B6%8510%E4%B8%87%23",
+   "heat": 22836000,
+   "rank": 9,
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%8E%A8%E5%8A%A8%E5%85%B1%E5%90%8C%E5%8F%91%E5%B1%95%E3%80%81%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%8B%85%E5%BD%93%23",
    "board": "今日头条热榜",
    "tokens": [
-    "AI",
-    "宠物",
-    "入超"
+    "推动",
+    "共同",
+    "发展",
+    "全球",
+    "治理",
+    "中国",
+    "担当"
    ]
   },
   {
-   "title": "为什么品质不错的咖啡店容易撑不下去，靠营销的店却天天排队？",
+   "title": "怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1050000,
+   "heat": 1390000,
    "rank": 10,
-   "url": "https://www.zhihu.com/question/2106440494200918339",
+   "url": "https://www.zhihu.com/question/2115751957419792180",
    "board": "知乎热榜",
    "tokens": [
-    "品质",
-    "不错",
-    "咖啡店",
-    "容易",
-    "撑不下去",
-    "营销",
-    "天天",
-    "排队"
+    "安全",
+    "公司",
+    "俄罗斯",
+    "方块",
+    "游戏",
+    "拖住",
+    "前沿",
+    "AI"
    ]
   },
   {
-   "title": "2027年中国经济这样干",
+   "title": "孙颖莎晒国乒大合影",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 300000,
+   "heat": 460000,
    "rank": 10,
-   "url": "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BF%99%E6%A0%B7%E5%B9%B2",
+   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%99%92%E5%9B%BD%E4%B9%92%E5%A4%A7%E5%90%88%E5%BD%B1",
    "board": "微博热搜榜",
    "tokens": [
-    "中国",
-    "经济",
-    "这样"
+    "孙颖莎",
+    "国乒大",
+    "合影"
    ]
   },
   {
@@ -990,83 +1012,88 @@
    ]
   },
   {
-   "title": "Vaki",
+   "title": "#SilverPalace",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=Vaki",
+   "url": "https://twitter.com/search?q=%23SilverPalace",
    "board": "X Trending (24h)",
    "tokens": [
-    "Vaki"
+    "SilverPalace"
    ]
   }
  ],
  "ranking": [
   {
-   "title": "女生从170斤减到100斤",
+   "title": "迈阿密迎接队伍中台胞激动表心声",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 39276000,
+   "heat": 27892000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%B3%E7%94%9F%E4%BB%8E170%E6%96%A4%E5%87%8F%E5%88%B0100%E6%96%A4%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%8E%A5%E9%98%9F%E4%BC%8D%E4%B8%AD%E5%8F%B0%E8%83%9E%E6%BF%80%E5%8A%A8%E8%A1%A8%E5%BF%83%E5%A3%B0%23",
    "board": "今日头条热榜",
    "tokens": [
-    "女生",
-    "减到"
-   ]
-  },
-  {
-   "title": "一起“秒懂”G20 迈阿密峰会谈什么",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7904200,
-   "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%B5%B7%E2%80%9C%E7%A7%92%E6%87%82%E2%80%9DG20+%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%E8%B0%88%E4%BB%80%E4%B9%88&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "一起",
-    "G20",
     "迈阿密",
-    "会谈"
+    "迎接",
+    "队伍",
+    "台胞",
+    "激动",
+    "心声"
    ]
   },
   {
-   "title": "如何评价 OpenAI 提出「算术张量几何」，解决了包括 ABC 、 ERH 、沙努尔猜想等一众难题？",
+   "title": "甘肃会宁 5.8 级地震已致 62 人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5890000,
+   "heat": 18180000,
    "rank": 1,
-   "url": "https://www.zhihu.com/question/2115281658421298540",
+   "url": "https://www.zhihu.com/question/2115708293750583412",
    "board": "知乎热榜",
    "tokens": [
-    "评价",
-    "OpenAI",
-    "提出",
-    "算术",
-    "张量",
-    "几何",
-    "解决",
-    "包括"
+    "甘肃",
+    "会宁",
+    "5.8",
+    "地震",
+    "已致",
+    "遇难",
+    "百余人",
+    "受伤"
    ]
   },
   {
-   "title": "2026最具幸福感城市发布",
+   "title": "习近平会见德国总理默茨",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7904800,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E9%BB%98%E8%8C%A8&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "习近平",
+    "会见",
+    "德国总理",
+    "默茨"
+   ]
+  },
+  {
+   "title": "会宁5.8级地震61遇难121伤",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 1140000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=2026%E6%9C%80%E5%85%B7%E5%B9%B8%E7%A6%8F%E6%84%9F%E5%9F%8E%E5%B8%82%E5%8F%91%E5%B8%83",
+   "url": "https://s.weibo.com/weibo?q=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%8761%E9%81%87%E9%9A%BE121%E4%BC%A4",
    "board": "微博热搜榜",
    "tokens": [
-    "最具",
-    "幸福感",
-    "城市"
+    "会宁",
+    "5.8",
+    "地震",
+    "遇难"
    ]
   },
   {
@@ -1085,17 +1112,23 @@
    ]
   },
   {
-   "title": "心态崩了呀#拼豆",
+   "title": "婚礼上父亲致辞，男人成功要感谢这三个人！ #婚礼现场 #婚礼现场 #婚礼父亲致辞 #婚礼父母环节 #主持人景浩",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.douyin.com/video/7715778485516155505",
+   "url": "https://www.douyin.com/video/7718416162434157412",
    "board": "抖音热点榜",
    "tokens": [
-    "心态",
-    "拼豆"
+    "婚礼",
+    "父亲",
+    "致辞",
+    "男人",
+    "成功",
+    "感谢",
+    "三个",
+    "婚礼"
    ]
   },
   {
@@ -1117,17 +1150,16 @@
    ]
   },
   {
-   "title": "Lee Majors",
+   "title": "Packers",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Lee%20Majors",
+   "url": "https://twitter.com/search?q=Packers",
    "board": "X Trending (24h)",
    "tokens": [
-    "Lee",
-    "Majors"
+    "Packers"
    ]
   },
   {
@@ -1151,114 +1183,114 @@
    ]
   },
   {
-   "title": "为什么《红楼梦》几乎没有正面「宅斗」，却仍然是中国最残酷的权力叙事？",
+   "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://daily.zhihu.com/story/9794629",
+   "url": "https://daily.zhihu.com/story/9794659",
    "board": "知乎日报",
    "tokens": [
-    "红楼梦",
-    "几乎",
-    "正面",
-    "宅斗",
-    "仍然",
-    "中国",
-    "残酷",
-    "权力"
+    "三颗",
+    "恒星",
+    "以上",
+    "恒星系",
+    "系统",
+    "运转",
+    "起来"
    ]
   },
   {
-   "title": "坐飞机带充电宝要求再升级",
+   "title": "贾跃亭为何放弃造车",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 32157000,
+   "heat": 20663000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9D%90%E9%A3%9E%E6%9C%BA%E5%B8%A6%E5%85%85%E7%94%B5%E5%AE%9D%E8%A6%81%E6%B1%82%E5%86%8D%E5%8D%87%E7%BA%A7%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%B4%BE%E8%B7%83%E4%BA%AD%E4%B8%BA%E4%BD%95%E6%94%BE%E5%BC%83%E9%80%A0%E8%BD%A6%23",
    "board": "今日头条热榜",
    "tokens": [
-    "坐飞机",
-    "充电",
-    "要求",
-    "升级"
+    "贾跃亭",
+    "为何",
+    "放弃",
+    "造车"
    ]
   },
   {
-   "title": "习近平抵达美国迈阿密出席G20峰会",
+   "title": "习近平对甘肃5.8级地震作重要指示",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7808400,
+   "heat": 7809299,
    "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
     "习近平",
-    "抵达",
-    "美国",
-    "迈阿密",
-    "出席",
-    "G20",
-    "峰会"
+    "甘肃",
+    "5.8",
+    "地震",
+    "重要",
+    "指示"
    ]
   },
   {
-   "title": "妈妈辅导儿子做作业双双崩溃，陪孩子写作业该如何避免情绪失控？",
+   "title": "如何看待中科院官网撤下陈学思、徐红星两名院士的简历？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5170000,
+   "heat": 7610000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2114007911869556536",
+   "url": "https://www.zhihu.com/question/2115526323699453975",
    "board": "知乎热榜",
    "tokens": [
-    "妈妈",
-    "辅导",
-    "儿子",
-    "做作业",
-    "双双",
-    "崩溃",
-    "孩子",
-    "作业"
+    "看待",
+    "中科院",
+    "官网",
+    "撤下",
+    "陈学思",
+    "红星",
+    "两名",
+    "院士"
    ]
   },
   {
-   "title": "外媒评青稚世界第一",
+   "title": "特朗普没时间与高市早苗正式会谈",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 800000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%AA%92%E8%AF%84%E9%9D%92%E7%A8%9A%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88",
    "board": "微博热搜榜",
    "tokens": [
-    "外媒评",
-    "青稚",
-    "世界",
-    "第一"
+    "特朗普",
+    "时间",
+    "高市",
+    "早苗",
+    "正式",
+    "会谈"
    ]
   },
   {
-   "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #我的阿尔山",
+   "title": "哈哈哈哈 仪式很帅 #新娘入场#婚礼搞笑瞬间#奥特曼#狂想中国主持人刘允乐#聊城婚礼主持人刘允乐",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.douyin.com/video/7717120170511299433",
+   "url": "https://www.douyin.com/video/7718592762111615433",
    "board": "抖音热点榜",
    "tokens": [
-    "学了",
-    "那么",
-    "多年",
-    "语文",
-    "此情此景",
-    "描述",
-    "大兴安岭",
-    "生态"
+    "哈哈哈哈",
+    "仪式",
+    "很帅",
+    "新娘",
+    "入场",
+    "婚礼",
+    "搞笑",
+    "瞬间"
    ]
   },
   {
@@ -1275,125 +1307,129 @@
    ]
   },
   {
-   "title": "#KeepPounding",
+   "title": "Josh Allen",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=%23KeepPounding",
+   "url": "https://twitter.com/search?q=Josh%20Allen",
    "board": "X Trending (24h)",
    "tokens": [
-    "KeepPounding"
+    "Josh",
+    "Allen"
    ]
   },
   {
-   "title": "一图知政丨G20峰会看点前瞻",
+   "title": "视频丨习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34690272",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34692573",
    "board": "澎湃新闻",
    "tokens": [
-    "一图",
-    "知政",
-    "G20",
-    "峰会",
-    "看点",
-    "前瞻"
+    "习近平",
+    "抵达",
+    "迈阿密",
+    "出席",
+    "十国集团",
+    "领导人",
+    "第二十一次",
+    "峰会"
    ]
   },
   {
-   "title": "在云南看到成片大棚养蚂蚱：大棚关得住大部分，但逃逸肯定有，为什么不会酿成蝗灾？",
+   "title": "五线谱是屎山代码吗?",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://daily.zhihu.com/story/9794631",
+   "url": "https://daily.zhihu.com/story/9794652",
    "board": "知乎日报",
    "tokens": [
-    "云南",
-    "成片",
-    "大棚",
-    "蚂蚱",
-    "大棚",
-    "关得",
-    "大部分",
-    "逃逸"
+    "五线谱",
+    "代码"
    ]
   },
   {
-   "title": "从APEC到G20，中国方案汇聚发展合力",
+   "title": "多方救援力量集结赶往震区开展救援",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 43407000,
+   "heat": 41610000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E4%BB%8EAPEC%E5%88%B0G20%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%9A%E6%96%B9%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E9%9B%86%E7%BB%93%E8%B5%B6%E5%BE%80%E9%9C%87%E5%8C%BA%E5%BC%80%E5%B1%95%E6%95%91%E6%8F%B4%23",
    "board": "今日头条热榜",
    "tokens": [
-    "APEC",
-    "G20",
-    "中国",
-    "方案",
-    "汇聚",
-    "发展",
-    "合力"
+    "多方",
+    "救援",
+    "力量",
+    "集结",
+    "赶往",
+    "震区",
+    "开展",
+    "救援"
    ]
   },
   {
-   "title": "礼兵分列红毯两侧欢迎习主席",
+   "title": "明年起部分消费税调整 涉及小汽车",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7712200,
+   "heat": 7714299,
    "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4+%E6%B6%89%E5%8F%8A%E5%B0%8F%E6%B1%BD%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "礼兵",
-    "分列",
-    "红毯",
-    "两侧",
-    "欢迎",
-    "主席"
+    "明年",
+    "部分",
+    "消费税",
+    "调整",
+    "涉及",
+    "小汽车"
    ]
   },
   {
-   "title": "如何看待高中生买「i9 级处理器」电脑，发现问题并起诉到法院，法院判商家退一并赔偿六千元？",
+   "title": "西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4460000,
+   "heat": 7430000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2114981466127995868",
+   "url": "https://www.zhihu.com/question/2115590852017927909",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "高中生",
-    "i9",
-    "处理器",
-    "电脑",
-    "问题",
-    "起诉",
-    "法院"
+    "西安",
+    "小学",
+    "家长",
+    "接龙",
+    "驱逐",
+    "转校",
+    "校方",
+    "被判"
    ]
   },
   {
-   "title": "一起秒懂G20",
+   "title": "紧急拨付1.4亿元支持甘肃宁夏救灾",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 650000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E7%A7%92%E6%87%82G20",
+   "url": "https://s.weibo.com/weibo?q=%E7%B4%A7%E6%80%A5%E6%8B%A8%E4%BB%981.4%E4%BA%BF%E5%85%83%E6%94%AF%E6%8C%81%E7%94%98%E8%82%83%E5%AE%81%E5%A4%8F%E6%95%91%E7%81%BE",
    "board": "微博热搜榜",
    "tokens": [
-    "一起",
-    "G20"
+    "紧急",
+    "拨付",
+    "1.4",
+    "亿元",
+    "支持",
+    "甘肃",
+    "宁夏",
+    "救灾"
    ]
   },
   {
@@ -1417,20 +1453,23 @@
    ]
   },
   {
-   "title": "好多人不知道 迪士尼还有这项目",
+   "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #我的阿尔山",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.douyin.com/video/7717987499847712162",
+   "url": "https://www.douyin.com/video/7717120170511299433",
    "board": "抖音热点榜",
    "tokens": [
-    "好多",
-    "知道",
-    "迪士尼",
-    "还有",
-    "项目"
+    "学了",
+    "那么",
+    "多年",
+    "语文",
+    "此情此景",
+    "描述",
+    "大兴安岭",
+    "生态"
    ]
   },
   {
@@ -1451,129 +1490,125 @@
    ]
   },
   {
-   "title": "The Six Million Dollar Man",
+   "title": "Bills",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=The%20Six%20Million%20Dollar%20Man",
+   "url": "https://twitter.com/search?q=Bills",
    "board": "X Trending (24h)",
    "tokens": [
-    "The",
-    "Six",
-    "Million",
-    "Dollar",
-    "Man"
+    "Bills"
    ]
   },
   {
-   "title": "白岩松谈受贿22亿杨有林被执行死刑：明刑正法，绝不姑息",
+   "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34689101",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34693489",
    "board": "澎湃新闻",
    "tokens": [
-    "白岩松",
-    "受贿",
-    "亿杨",
-    "有林",
-    "执行",
-    "死刑",
-    "明刑",
-    "正法"
+    "习近平",
+    "甘肃",
+    "白银市",
+    "会宁县",
+    "5.8",
+    "地震",
+    "作出",
+    "重要"
    ]
   },
   {
-   "title": "如何看待江西在古代名人辈出，而现在却没有什么存在感了？",
+   "title": "历史上有没有那种面积特别大但是知名度却很小的帝国？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://daily.zhihu.com/story/9794641",
+   "url": "https://daily.zhihu.com/story/9794660",
    "board": "知乎日报",
    "tokens": [
-    "看待",
-    "江西",
-    "古代",
-    "名人",
-    "辈出",
-    "现在",
-    "存在"
+    "历史",
+    "有没有",
+    "那种",
+    "面积",
+    "特别",
+    "知名度",
+    "很小",
+    "帝国"
    ]
   },
   {
-   "title": "孙颖莎夺WTT总决赛女单冠军",
+   "title": "高市早苗抵达迈阿密现场冷清无红毯",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 26328000,
+   "heat": 50823000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BAWTT%E6%80%BB%E5%86%B3%E8%B5%9B%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E7%8E%B0%E5%9C%BA%E5%86%B7%E6%B8%85%E6%97%A0%E7%BA%A2%E6%AF%AF%23",
    "board": "今日头条热榜",
    "tokens": [
-    "孙颖莎夺",
-    "WTT",
-    "总决赛",
-    "女单",
-    "冠军"
+    "高市",
+    "早苗",
+    "抵达",
+    "迈阿密",
+    "冷清",
+    "无红毯"
    ]
   },
   {
-   "title": "从APEC到G20 中国方案汇聚发展合力",
+   "title": "多支救援力量赶赴震区",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7617400,
+   "heat": 7616400,
    "rank": 4,
-   "url": "https://www.baidu.com/s?wd=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E6%94%AF%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E8%B5%B6%E8%B5%B4%E9%9C%87%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "APEC",
-    "G20",
-    "中国",
-    "方案",
-    "汇聚",
-    "发展",
-    "合力"
+    "多支",
+    "救援",
+    "力量",
+    "赶赴",
+    "震区"
    ]
   },
   {
-   "title": "徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？",
+   "title": "狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2640000,
+   "heat": 3340000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2115366102150681869",
+   "url": "https://www.zhihu.com/question/2115392452337202821",
    "board": "知乎热榜",
    "tokens": [
-    "徐直军",
-    "华为",
-    "终端",
-    "明后",
-    "可能",
-    "遇到困难",
-    "背后",
-    "原因"
+    "狂徒",
+    "末路",
+    "剧组",
+    "伪造",
+    "公章",
+    "调用",
+    "警力",
+    "第一"
    ]
   },
   {
-   "title": "山东地震",
+   "title": "vivo S70",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 580000,
+   "heat": 560000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E5%9C%B0%E9%9C%87",
+   "url": "https://s.weibo.com/weibo?q=vivo+S70",
    "board": "微博热搜榜",
    "tokens": [
-    "山东",
-    "地震"
+    "vivo",
+    "S70"
    ]
   },
   {
@@ -1595,23 +1630,21 @@
    ]
   },
   {
-   "title": "老师要求学生们从装满水的杯子中取出里面的橘子所玩的游戏。",
+   "title": "热门 #传递正能量#精彩片段#情感#上热门",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.douyin.com/video/7718089533901009043",
+   "url": "https://www.douyin.com/video/7718722495729567616",
    "board": "抖音热点榜",
    "tokens": [
-    "老师",
-    "要求",
-    "学生",
-    "装满水",
-    "杯子",
-    "取出",
-    "里面",
-    "橘子"
+    "热门",
+    "传递",
+    "能量",
+    "精彩",
+    "情感",
+    "热门"
    ]
   },
   {
@@ -1631,124 +1664,118 @@
    ]
   },
   {
-   "title": "The Fall Guy",
+   "title": "Matt LaFleur",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=The%20Fall%20Guy",
+   "url": "https://twitter.com/search?q=Matt%20LaFleur",
    "board": "X Trending (24h)",
    "tokens": [
-    "The",
-    "Fall",
-    "Guy"
+    "Matt",
+    "LaFleur"
    ]
   },
   {
-   "title": "马上评｜伪造警方公章、冒充央企骗警力，谁在“狂徒末路”？",
+   "title": "一图知政丨G20峰会看点前瞻",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34691131",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34690272",
    "board": "澎湃新闻",
    "tokens": [
-    "马上",
-    "伪造",
-    "警方",
-    "公章",
-    "冒充",
-    "央企骗",
-    "警力",
-    "狂徒"
+    "一图",
+    "知政",
+    "G20",
+    "峰会",
+    "看点",
+    "前瞻"
    ]
   },
   {
-   "title": "风力发电机为什么会被迷信者称为「斩龙钉」？",
+   "title": "瞎扯 · 如何正确地吐槽",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://daily.zhihu.com/story/9794647",
+   "url": "https://daily.zhihu.com/story/9794669",
    "board": "知乎日报",
    "tokens": [
-    "风力",
-    "发电机",
-    "迷信",
-    "称为",
-    "斩龙"
+    "瞎扯",
+    "正确",
+    "地吐槽"
    ]
   },
   {
-   "title": "90后女子靠AI宠物视频月入超10万",
+   "title": "邓亚萍：孙颖莎拿到了属于她的冠军",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 21555000,
+   "heat": 13851000,
    "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%2390%E5%90%8E%E5%A5%B3%E5%AD%90%E9%9D%A0AI%E5%AE%A0%E7%89%A9%E8%A7%86%E9%A2%91%E6%9C%88%E5%85%A5%E8%B6%8510%E4%B8%87%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%82%93%E4%BA%9A%E8%90%8D%EF%BC%9A%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8B%BF%E5%88%B0%E4%BA%86%E5%B1%9E%E4%BA%8E%E5%A5%B9%E7%9A%84%E5%86%A0%E5%86%9B%23",
    "board": "今日头条热榜",
    "tokens": [
-    "AI",
-    "宠物",
-    "入超"
+    "邓亚萍",
+    "孙颖莎",
+    "拿到",
+    "属于",
+    "冠军"
    ]
   },
   {
-   "title": "特朗普：将为G20与会政要举行晚宴",
+   "title": "高市早苗转着圈“鞠躬6连”",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7524100,
+   "heat": 7521200,
    "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%BD%AC%E7%9D%80%E5%9C%88%E2%80%9C%E9%9E%A0%E8%BA%AC6%E8%BF%9E%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "特朗普",
-    "G20",
-    "与会",
-    "政要",
-    "举行",
-    "晚宴"
+    "高市",
+    "早苗转",
+    "鞠躬"
    ]
   },
   {
-   "title": "中央定调 2027 年继续「国补」，专家建议将家政、养老、文旅纳入补贴范围，补贴范围和力度可能有哪些变化？",
+   "title": "画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1990000,
+   "heat": 2900000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2114450159992160268",
+   "url": "https://www.zhihu.com/question/2113287899252891819",
    "board": "知乎热榜",
    "tokens": [
-    "中央",
-    "定调",
-    "继续",
-    "国补",
-    "专家建议",
-    "家政",
-    "养老",
-    "文旅"
+    "画家",
+    "李晨切",
+    "土豆",
+    "插画",
+    "质疑",
+    "AI",
+    "创作",
+    "写实"
    ]
   },
   {
-   "title": "AG和平精英发文",
+   "title": "王楚然现发4发文告别",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 580000,
+   "heat": 500000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=AG%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%8F%91%E6%96%87",
+   "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%8E%B0%E5%8F%914%E5%8F%91%E6%96%87%E5%91%8A%E5%88%AB",
    "board": "微博热搜榜",
    "tokens": [
-    "AG",
-    "和平",
-    "精英",
-    "发文"
+    "王楚然",
+    "现发",
+    "发文",
+    "告别"
    ]
   },
   {
@@ -1807,104 +1834,106 @@
    ]
   },
   {
-   "title": "#AskFFT",
+   "title": "Chivas",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=%23AskFFT",
+   "url": "https://twitter.com/search?q=Chivas",
    "board": "X Trending (24h)",
    "tokens": [
-    "AskFFT"
+    "Chivas"
    ]
   },
   {
-   "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+   "title": "马上评｜伪造警方公章、冒充央企骗警力，谁在“狂徒末路”？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34689109",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34691131",
    "board": "澎湃新闻",
    "tokens": [
-    "AI",
-    "再次",
-    "挑战",
-    "百年",
-    "数学",
-    "难题",
-    "OpenAI",
-    "连发"
+    "马上",
+    "伪造",
+    "警方",
+    "公章",
+    "冒充",
+    "央企骗",
+    "警力",
+    "狂徒"
    ]
   },
   {
-   "title": "豪车集体大降价",
+   "title": "海天集团创始人张静章逝世",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 53017000,
+   "heat": 25238000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%B1%AA%E8%BD%A6%E9%9B%86%E4%BD%93%E5%A4%A7%E9%99%8D%E4%BB%B7%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%B5%B7%E5%A4%A9%E9%9B%86%E5%9B%A2%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%BC%A0%E9%9D%99%E7%AB%A0%E9%80%9D%E4%B8%96%23",
    "board": "今日头条热榜",
    "tokens": [
-    "豪车",
-    "集体",
-    "降价"
+    "海天",
+    "集团",
+    "创始人",
+    "张静章",
+    "逝世"
    ]
   },
   {
-   "title": "8省区部分地区有大到暴雪",
+   "title": "男子捡到的狗成网红被原主起诉要收益",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7425800,
+   "heat": 7423700,
    "rank": 6,
-   "url": "https://www.baidu.com/s?wd=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%8D%A1%E5%88%B0%E7%9A%84%E7%8B%97%E6%88%90%E7%BD%91%E7%BA%A2%E8%A2%AB%E5%8E%9F%E4%B8%BB%E8%B5%B7%E8%AF%89%E8%A6%81%E6%94%B6%E7%9B%8A&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "省区",
-    "部分",
-    "地区",
-    "有大到",
-    "暴雪"
+    "成网",
+    "原主",
+    "起诉",
+    "收益"
    ]
   },
   {
-   "title": "如何看待自媒体称《流浪地球 3》可能由上、下两部改为上、中、下三部上映？是真的吗？",
+   "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1360000,
+   "heat": 2330000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2114115688369604054",
+   "url": "https://www.zhihu.com/question/2115085628043948340",
    "board": "知乎热榜",
    "tokens": [
     "看待",
-    "媒体",
-    "流浪",
-    "地球",
-    "可能",
-    "两部",
-    "改为",
-    "三部"
+    "比亚迪",
+    "丰田",
+    "全球",
+    "公开",
+    "竞标",
+    "正式",
+    "获得"
    ]
   },
   {
-   "title": "曝娜然婚纱价格一万多",
+   "title": "特朗普海湖庄园设G20晚宴",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 570000,
+   "heat": 490000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E5%A8%9C%E7%84%B6%E5%A9%9A%E7%BA%B1%E4%BB%B7%E6%A0%BC%E4%B8%80%E4%B8%87%E5%A4%9A",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E8%AE%BEG20%E6%99%9A%E5%AE%B4",
    "board": "微博热搜榜",
    "tokens": [
-    "曝娜然",
-    "婚纱",
-    "价格",
-    "一万多"
+    "特朗普",
+    "海湖",
+    "庄园",
+    "G20",
+    "晚宴"
    ]
   },
   {
@@ -1928,23 +1957,23 @@
    ]
   },
   {
-   "title": "武汉公交一个被一杯水封印的传奇存在#武汉公交 #赛场手 #传奇",
+   "title": "拍照给大姐把屁股卡秃噜皮了😆 我结婚找的这位摄影师，真的太有意思了，当时笑到腮帮子足足疼了好几天。 #家人们聚在一起真开心 #温馨氛围感拉满 #结婚现场喜气洋洋",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.douyin.com/video/7717521347626208538",
+   "url": "https://www.douyin.com/video/7718364936250574203",
    "board": "抖音热点榜",
    "tokens": [
-    "武汉",
-    "公交",
-    "一杯",
-    "封印",
-    "传奇",
-    "存在",
-    "武汉",
-    "公交"
+    "拍照",
+    "大姐",
+    "屁股",
+    "卡秃噜",
+    "结婚",
+    "这位",
+    "摄影师",
+    "真的"
    ]
   },
   {
@@ -1965,97 +1994,96 @@
    ]
   },
   {
-   "title": "Tee Higgins",
+   "title": "WhatsApp",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Tee%20Higgins",
+   "url": "https://twitter.com/search?q=WhatsApp",
    "board": "X Trending (24h)",
    "tokens": [
-    "Tee",
-    "Higgins"
+    "WhatsApp"
    ]
   },
   {
-   "title": "人文经济学探路者｜“惠安女”的软符号和硬实力",
+   "title": "中国奥委会原秘书长魏纪中逝世",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34673378",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34691356",
    "board": "澎湃新闻",
    "tokens": [
-    "人文",
-    "经济学",
-    "探路者",
-    "惠安女",
-    "符号",
-    "实力"
+    "中国奥委会",
+    "秘书长",
+    "魏纪中",
+    "逝世"
    ]
   },
   {
-   "title": "特朗普：将在海湖庄园举行G20晚宴",
+   "title": "华为站在万亿门前高管为何主动泼冷水",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 17648000,
+   "heat": 16917000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E5%9C%A8%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E4%B8%BE%E8%A1%8CG20%E6%99%9A%E5%AE%B4%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%8D%8E%E4%B8%BA%E7%AB%99%E5%9C%A8%E4%B8%87%E4%BA%BF%E9%97%A8%E5%89%8D%E9%AB%98%E7%AE%A1%E4%B8%BA%E4%BD%95%E4%B8%BB%E5%8A%A8%E6%B3%BC%E5%86%B7%E6%B0%B4%23",
    "board": "今日头条热榜",
    "tokens": [
-    "特朗普",
-    "海湖",
-    "庄园",
-    "举行",
-    "G20",
-    "晚宴"
+    "华为",
+    "万亿",
+    "门前",
+    "高管",
+    "为何",
+    "主动",
+    "泼冷水"
    ]
   },
   {
-   "title": "医保不再为价高药多付费",
+   "title": "长城汽车获41亿补贴引爆股价",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7330700,
+   "heat": 7332700,
    "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A6%E8%8E%B741%E4%BA%BF%E8%A1%A5%E8%B4%B4%E5%BC%95%E7%88%86%E8%82%A1%E4%BB%B7&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "医保",
-    "不再",
-    "价高",
-    "药多",
-    "付费"
+    "长城汽车",
+    "补贴",
+    "引爆",
+    "股价"
    ]
   },
   {
-   "title": "专家称 2027 年或成史上最热一年，背后的成因是什么？影响大吗？",
+   "title": "母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1220000,
+   "heat": 2100000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2093812611951359950",
+   "url": "https://www.zhihu.com/question/2113961924429869956",
    "board": "知乎热榜",
    "tokens": [
-    "专家",
-    "成史",
-    "一年",
-    "背后",
-    "成因",
-    "影响"
+    "母亲",
+    "吐槽",
+    "厘米",
+    "儿子",
+    "不到",
+    "儿科",
+    "医生",
+    "儿科"
    ]
   }
  ],
  "resonance": [
   {
-   "token": "G20",
+   "token": "5.8",
    "platforms": [
-    "news",
-    "weibo"
+    "weibo",
+    "zhihu"
    ],
    "count": 2
   }
