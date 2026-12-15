@@ -1,72 +1,73 @@
 {
  "text": [
   {
-   "title": "高市早苗抵达迈阿密现场冷清无红毯",
+   "title": "习近平抵达海湖庄园",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 50823000,
-   "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E7%8E%B0%E5%9C%BA%E5%86%B7%E6%B8%85%E6%97%A0%E7%BA%A2%E6%AF%AF%23",
+   "heat": 21051000,
+   "rank": 1,
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "高市",
-    "早苗",
+    "习近平",
     "抵达",
-    "迈阿密",
-    "冷清",
-    "无红毯"
+    "海湖",
+    "庄园"
    ]
   },
   {
-   "title": "甘肃会宁 5.8 级地震已致 62 人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？",
+   "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次 G20 峰会的看点有哪些？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 18180000,
+   "heat": 12650000,
    "rank": 1,
-   "url": "https://www.zhihu.com/question/2115708293750583412",
+   "url": "https://www.zhihu.com/question/2115872306731946888",
    "board": "知乎热榜",
    "tokens": [
-    "甘肃",
-    "会宁",
-    "5.8",
-    "地震",
-    "已致",
-    "遇难",
-    "百余人",
-    "受伤"
+    "G20",
+    "峰会",
+    "日至",
+    "美国",
+    "佛罗里达州",
+    "迈阿密",
+    "举行",
+    "此次"
    ]
   },
   {
-   "title": "会宁5.8级地震61遇难121伤",
+   "title": "特朗普送的东道主礼物曝光",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1140000,
+   "heat": 1080000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%8761%E9%81%87%E9%9A%BE121%E4%BC%A4",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%9A%84%E4%B8%9C%E9%81%93%E4%B8%BB%E7%A4%BC%E7%89%A9%E6%9B%9D%E5%85%89",
    "board": "微博热搜榜",
    "tokens": [
-    "会宁",
-    "5.8",
-    "地震",
-    "遇难"
+    "特朗普",
+    "东道主",
+    "礼物"
    ]
   },
   {
-   "title": "感受一下这场雪的威力。",
+   "title": "扎啤灭霸 #动物园小浣熊 #扎啤 #灭建国 #灭霸",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.douyin.com/video/7718221221204166306",
+   "url": "https://www.douyin.com/video/7717938755751363706",
    "board": "抖音视频总榜",
    "tokens": [
-    "感受一下",
-    "这场",
-    "威力"
+    "扎啤",
+    "灭霸",
+    "动物园",
+    "浣熊",
+    "扎啤",
+    "建国",
+    "灭霸"
    ]
   },
   {
@@ -88,89 +89,87 @@
    ]
   },
   {
-   "title": "Packers",
+   "title": "Steelers",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Packers",
+   "url": "https://twitter.com/search?q=Steelers",
    "board": "X Trending (24h)",
    "tokens": [
-    "Packers"
+    "Steelers"
    ]
   },
   {
-   "title": "GPT6.3复原圆明园",
+   "title": "坦博尔上市即破发",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 45986000,
+   "heat": 19048000,
    "rank": 12,
-   "url": "https://so.toutiao.com/search?keyword=%23GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%9D%A6%E5%8D%9A%E5%B0%94%E4%B8%8A%E5%B8%82%E5%8D%B3%E7%A0%B4%E5%8F%91%23",
    "board": "今日头条热榜",
    "tokens": [
-    "GPT6.3",
-    "复原",
-    "圆明园"
+    "坦博尔",
+    "上市",
+    "即破发"
    ]
   },
   {
-   "title": "如何看待中科院官网撤下陈学思、徐红星两名院士的简历？",
+   "title": "浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU，血糖「爆表」真是无糖可乐的锅吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 7610000,
+   "heat": 11680000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2115526323699453975",
+   "url": "https://www.zhihu.com/question/2115841861587943875",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "中科院",
-    "官网",
-    "撤下",
-    "陈学思",
-    "红星",
-    "两名",
-    "院士"
+    "浙江",
+    "老伯",
+    "一晚",
+    "两瓶",
+    "无糖",
+    "可乐",
+    "糖尿病",
+    "酮症"
    ]
   },
   {
-   "title": "特朗普没时间与高市早苗正式会谈",
+   "title": "穿羽绒服两层比穿多层更暖",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 800000,
+   "heat": 760000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88",
+   "url": "https://s.weibo.com/weibo?q=%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96",
    "board": "微博热搜榜",
    "tokens": [
-    "特朗普",
-    "时间",
-    "高市",
-    "早苗",
-    "正式",
-    "会谈"
+    "羽绒服",
+    "两层",
+    "比穿",
+    "多层"
    ]
   },
   {
-   "title": "第一次从小猫脸上看到了震惊和惶恐 #深夜斗舞 #小猫咪能有什么坏心眼 #抽象 #通透 #宠物出道计划",
+   "title": "看完笑的我好崩溃 #搞笑 #闯关游戏 #情侣 #爆笑cr：十四",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 3,
-   "url": "https://www.douyin.com/video/7718069528740301691",
+   "rank": 2,
+   "url": "https://www.douyin.com/video/7718705906690608435",
    "board": "抖音视频总榜",
    "tokens": [
-    "第一次",
-    "从小",
-    "脸上",
-    "震惊",
-    "惶恐",
-    "深夜",
-    "斗舞",
-    "小猫咪"
+    "完笑",
+    "崩溃",
+    "搞笑",
+    "闯关",
+    "游戏",
+    "情侣",
+    "爆笑",
+    "cr"
    ]
   },
   {
@@ -187,95 +186,92 @@
    ]
   },
   {
-   "title": "Josh Allen",
+   "title": "#JohnCenaClassic",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Josh%20Allen",
+   "url": "https://twitter.com/search?q=%23JohnCenaClassic",
    "board": "X Trending (24h)",
    "tokens": [
-    "Josh",
-    "Allen"
+    "JohnCenaClassic"
    ]
   },
   {
-   "title": "多方救援力量集结赶往震区开展救援",
+   "title": "中国与贸发会议联合发布报告",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 41610000,
+   "heat": 17235000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%9A%E6%96%B9%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E9%9B%86%E7%BB%93%E8%B5%B6%E5%BE%80%E9%9C%87%E5%8C%BA%E5%BC%80%E5%B1%95%E6%95%91%E6%8F%B4%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BD%E4%B8%8E%E8%B4%B8%E5%8F%91%E4%BC%9A%E8%AE%AE%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%E6%8A%A5%E5%91%8A%23",
    "board": "今日头条热榜",
    "tokens": [
-    "多方",
-    "救援",
-    "力量",
-    "集结",
-    "赶往",
-    "震区",
-    "开展",
-    "救援"
+    "中国",
+    "贸发",
+    "会议",
+    "联合",
+    "报告"
    ]
   },
   {
-   "title": "西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？",
+   "title": "巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 7430000,
+   "heat": 3820000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2115590852017927909",
+   "url": "https://www.zhihu.com/question/2116091586006214282",
    "board": "知乎热榜",
    "tokens": [
-    "西安",
-    "小学",
-    "家长",
-    "接龙",
-    "驱逐",
-    "转校",
-    "校方",
-    "被判"
+    "巴菲特",
+    "遗嘱",
+    "公开",
+    "分给",
+    "妻子",
+    "孩子",
+    "每人",
+    "员工"
    ]
   },
   {
-   "title": "紧急拨付1.4亿元支持甘肃宁夏救灾",
+   "title": "中国经验助力能源转型与新兴产业合作",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 650000,
+   "heat": 730000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E7%B4%A7%E6%80%A5%E6%8B%A8%E4%BB%981.4%E4%BA%BF%E5%85%83%E6%94%AF%E6%8C%81%E7%94%98%E8%82%83%E5%AE%81%E5%A4%8F%E6%95%91%E7%81%BE",
+   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E9%AA%8C%E5%8A%A9%E5%8A%9B%E8%83%BD%E6%BA%90%E8%BD%AC%E5%9E%8B%E4%B8%8E%E6%96%B0%E5%85%B4%E4%BA%A7%E4%B8%9A%E5%90%88%E4%BD%9C",
    "board": "微博热搜榜",
    "tokens": [
-    "紧急",
-    "拨付",
-    "1.4",
-    "亿元",
-    "支持",
-    "甘肃",
-    "宁夏",
-    "救灾"
+    "中国",
+    "经验",
+    "助力",
+    "能源",
+    "转型",
+    "新兴产业",
+    "合作"
    ]
   },
   {
-   "title": "社恐情侣有福了... #搞笑 #情侣",
+   "title": "知道你急但是你先别急 你吃不了 #橘白猫咪 #宠物干饭时刻 #馋猫上线啦 #家有贪吃猫 #命运戏弄大馋猫",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 4,
-   "url": "https://www.douyin.com/video/7718260943448214784",
+   "rank": 3,
+   "url": "https://www.douyin.com/video/7718718915786216954",
    "board": "抖音视频总榜",
    "tokens": [
-    "社恐",
-    "情侣",
-    "有福",
-    "...",
-    "搞笑",
-    "情侣"
+    "知道",
+    "别急",
+    "不了",
+    "橘白",
+    "猫咪",
+    "宠物",
+    "干饭",
+    "时刻"
    ]
   },
   {
@@ -296,87 +292,89 @@
    ]
   },
   {
-   "title": "Bills",
+   "title": "#AvengersDoomsday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=Bills",
+   "url": "https://twitter.com/search?q=%23AvengersDoomsday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Bills"
+    "AvengersDoomsday"
    ]
   },
   {
-   "title": "韩红基金会向甘肃地震灾区捐700万",
+   "title": "短剧演员赵早儿离世 年仅26岁",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 37651000,
-   "rank": 14,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%9F%A9%E7%BA%A2%E5%9F%BA%E9%87%91%E4%BC%9A%E5%90%91%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA%E6%8D%90700%E4%B8%87%23",
+   "heat": 15595000,
+   "rank": 13,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E8%B5%B5%E6%97%A9%E5%84%BF%E7%A6%BB%E4%B8%96+%E5%B9%B4%E4%BB%8526%E5%B2%81%23",
    "board": "今日头条热榜",
    "tokens": [
-    "韩红",
-    "基金会",
-    "甘肃",
-    "地震",
-    "灾区"
+    "短剧",
+    "演员",
+    "赵早",
+    "离世",
+    "年仅"
    ]
   },
   {
-   "title": "狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？",
+   "title": "武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3340000,
+   "heat": 3280000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2115392452337202821",
+   "url": "https://www.zhihu.com/question/2114771688718193209",
    "board": "知乎热榜",
    "tokens": [
-    "狂徒",
-    "末路",
-    "剧组",
-    "伪造",
-    "公章",
-    "调用",
-    "警力",
-    "第一"
+    "武汉",
+    "公园",
+    "五十只",
+    "打工",
+    "上岗",
+    "专吃",
+    "福寿螺",
+    "园方"
    ]
   },
   {
-   "title": "vivo S70",
+   "title": "鸿蒙座舱能聊能干",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 560000,
+   "heat": 720000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=vivo+S70",
+   "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%92%99%E5%BA%A7%E8%88%B1%E8%83%BD%E8%81%8A%E8%83%BD%E5%B9%B2",
    "board": "微博热搜榜",
    "tokens": [
-    "vivo",
-    "S70"
+    "鸿蒙",
+    "座舱",
+    "能聊",
+    "能干"
    ]
   },
   {
-   "title": "又是被可爱到的一天 #澳牧 #铲屎官日常记录 #小狗日记 #可爱到犯规 #电臀",
+   "title": "我靠 眼花了？？？？本视频由即梦网页版制 你们的圣诞礼物没了要 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 5,
-   "url": "https://www.douyin.com/video/7718337975377641067",
+   "rank": 4,
+   "url": "https://www.douyin.com/video/7718563066958811007",
    "board": "抖音视频总榜",
    "tokens": [
-    "可爱",
-    "一天",
-    "澳牧",
-    "日常",
-    "记录",
-    "小狗",
-    "日记",
-    "可爱"
+    "眼花",
+    "网页",
+    "版制",
+    "圣诞礼物",
+    "AI",
+    "电脑",
+    "全面",
+    "一站式"
    ]
   },
   {
@@ -396,89 +394,85 @@
    ]
   },
   {
-   "title": "Matt LaFleur",
+   "title": "Mason Rudolph",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Matt%20LaFleur",
+   "url": "https://twitter.com/search?q=Mason%20Rudolph",
    "board": "X Trending (24h)",
    "tokens": [
-    "Matt",
-    "LaFleur"
+    "Mason",
+    "Rudolph"
    ]
   },
   {
-   "title": "武汉82趟列车临时停运",
+   "title": "外媒：中国为全球发展贡献力量",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 34068000,
-   "rank": 15,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%AD%A6%E6%B1%8982%E8%B6%9F%E5%88%97%E8%BD%A6%E4%B8%B4%E6%97%B6%E5%81%9C%E8%BF%90%23",
+   "heat": 14111000,
+   "rank": 5,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%96%E5%AA%92%EF%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BA%E5%85%A8%E7%90%83%E5%8F%91%E5%B1%95%E8%B4%A1%E7%8C%AE%E5%8A%9B%E9%87%8F%23",
    "board": "今日头条热榜",
    "tokens": [
-    "武汉",
-    "列车",
-    "临时",
-    "停运"
+    "外媒",
+    "中国",
+    "全球",
+    "发展",
+    "贡献力量"
    ]
   },
   {
-   "title": "画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？",
+   "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2900000,
+   "heat": 2890000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2113287899252891819",
+   "url": "https://www.zhihu.com/question/2115126539155136570",
    "board": "知乎热榜",
    "tokens": [
-    "画家",
-    "李晨切",
-    "土豆",
-    "插画",
-    "质疑",
-    "AI",
-    "创作",
-    "写实"
+    "车主",
+    "比亚迪",
+    "新车",
+    "行驶",
+    "方向盘",
+    "锁死",
+    "店方",
+    "脚垫"
    ]
   },
   {
-   "title": "王楚然现发4发文告别",
+   "title": "G20高市早苗费尽心思的丢脸之旅",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 500000,
+   "heat": 710000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%8E%B0%E5%8F%914%E5%8F%91%E6%96%87%E5%91%8A%E5%88%AB",
+   "url": "https://s.weibo.com/weibo?q=G20%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%B4%B9%E5%B0%BD%E5%BF%83%E6%80%9D%E7%9A%84%E4%B8%A2%E8%84%B8%E4%B9%8B%E6%97%85",
    "board": "微博热搜榜",
    "tokens": [
-    "王楚然",
-    "现发",
-    "发文",
-    "告别"
+    "G20",
+    "高市",
+    "早苗",
+    "费尽心思",
+    "丢脸",
+    "之旅"
    ]
   },
   {
-   "title": "谁家的美人鱼#戏精们的课余生活 #美人鱼 #课间戏精上线",
+   "title": "嗷嗷是什么",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 6,
-   "url": "https://www.douyin.com/video/7716826886316567971",
+   "rank": 5,
+   "url": "https://www.douyin.com/video/7718658926492779429",
    "board": "抖音视频总榜",
    "tokens": [
-    "谁家",
-    "美人鱼",
-    "戏精们",
-    "课余",
-    "生活",
-    "美人鱼",
-    "课间",
-    "戏精"
+    "嗷嗷"
    ]
   },
   {
@@ -498,90 +492,81 @@
    ]
   },
   {
-   "title": "Chivas",
+   "title": "Travis Hunter",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Chivas",
+   "url": "https://twitter.com/search?q=Travis%20Hunter",
    "board": "X Trending (24h)",
    "tokens": [
-    "Chivas"
+    "Travis",
+    "Hunter"
    ]
   },
   {
-   "title": "黑龙江省省长梁惠玲进京履新",
+   "title": "男子自制空调房放羊一觉睡丢107只羊",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 30826000,
-   "rank": 16,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%9C%81%E9%95%BF%E6%A2%81%E6%83%A0%E7%8E%B2%E8%BF%9B%E4%BA%AC%E5%B1%A5%E6%96%B0%23",
+   "heat": 12768000,
+   "rank": 6,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E8%87%AA%E5%88%B6%E7%A9%BA%E8%B0%83%E6%88%BF%E6%94%BE%E7%BE%8A%E4%B8%80%E8%A7%89%E7%9D%A1%E4%B8%A2107%E5%8F%AA%E7%BE%8A%23",
    "board": "今日头条热榜",
    "tokens": [
-    "黑龙江省",
-    "省长",
-    "梁惠玲",
-    "进京",
-    "履新"
+    "自制",
+    "空调",
+    "放羊",
+    "一觉",
+    "只羊"
    ]
   },
   {
-   "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
+   "title": "山东三家肉企被曝与哈尔滨病猪企业存在关联，当地开启调查，哪些信息值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2330000,
+   "heat": 2690000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2115085628043948340",
+   "url": "https://www.zhihu.com/question/2116103659725645044",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "比亚迪",
-    "丰田",
-    "全球",
-    "公开",
-    "竞标",
-    "正式",
-    "获得"
+    "山东",
+    "三家",
+    "肉企",
+    "哈尔滨",
+    "病猪",
+    "企业",
+    "存在",
+    "关联"
    ]
   },
   {
-   "title": "特朗普海湖庄园设G20晚宴",
+   "title": "PEL",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 490000,
+   "heat": 710000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E8%AE%BEG20%E6%99%9A%E5%AE%B4",
+   "url": "https://s.weibo.com/weibo?q=PEL",
    "board": "微博热搜榜",
    "tokens": [
-    "特朗普",
-    "海湖",
-    "庄园",
-    "G20",
-    "晚宴"
+    "PEL"
    ]
   },
   {
-   "title": "抖音推流核心规则，看懂少踩坑 1．只有用户在推荐页刷到你的视频，主动看完、点赞、评论，才属于有效互动，能够助推作品获得更多流量。2．自己反复刷视频循环播放、主动串门求赞、互赞秒评这……版本过低，升级后可展示全部信息",
+   "title": "门口长猫了",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 7,
-   "url": "https://www.douyin.com/video/7702775962504906618",
+   "rank": 6,
+   "url": "https://www.douyin.com/video/7718689771714931625",
    "board": "抖音视频总榜",
    "tokens": [
-    "抖音",
-    "推流",
-    "核心",
-    "规则",
-    "懂少",
-    "只有",
-    "用户",
-    "推荐"
+    "门口",
+    "长猫"
    ]
   },
   {
@@ -602,89 +587,87 @@
    ]
   },
   {
-   "title": "WhatsApp",
+   "title": "DK Metcalf",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=WhatsApp",
+   "url": "https://twitter.com/search?q=DK%20Metcalf",
    "board": "X Trending (24h)",
    "tokens": [
-    "WhatsApp"
+    "DK",
+    "Metcalf"
    ]
   },
   {
-   "title": "迈阿密迎接队伍中台胞激动表心声",
+   "title": "特朗普亲自安排G20晚宴座次",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 27892000,
-   "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%8E%A5%E9%98%9F%E4%BC%8D%E4%B8%AD%E5%8F%B0%E8%83%9E%E6%BF%80%E5%8A%A8%E8%A1%A8%E5%BF%83%E5%A3%B0%23",
+   "heat": 11553000,
+   "rank": 2,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%23",
    "board": "今日头条热榜",
    "tokens": [
-    "迈阿密",
-    "迎接",
-    "队伍",
-    "台胞",
-    "激动",
-    "心声"
+    "特朗普",
+    "亲自",
+    "安排",
+    "G20",
+    "晚宴",
+    "座次"
    ]
   },
   {
-   "title": "母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？",
+   "title": "为什么如今姥姥带娃的现象越来越普遍？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2100000,
+   "heat": 2500000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2113961924429869956",
+   "url": "https://www.zhihu.com/question/2083628807873884550",
    "board": "知乎热榜",
    "tokens": [
-    "母亲",
-    "吐槽",
-    "厘米",
-    "儿子",
-    "不到",
-    "儿科",
-    "医生",
-    "儿科"
+    "如今",
+    "姥姥",
+    "带娃",
+    "现象",
+    "越来越",
+    "普遍"
    ]
   },
   {
-   "title": "两京十五日庆功宴",
+   "title": "收官文王楚然没发明年见",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 490000,
+   "heat": 710000,
    "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%BA%86%E5%8A%9F%E5%AE%B4",
+   "url": "https://s.weibo.com/weibo?q=%E6%94%B6%E5%AE%98%E6%96%87%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%B2%A1%E5%8F%91%E6%98%8E%E5%B9%B4%E8%A7%81",
    "board": "微博热搜榜",
    "tokens": [
-    "两京",
-    "十五日",
-    "庆功宴"
+    "收官",
+    "文王",
+    "楚然",
+    "发明"
    ]
   },
   {
-   "title": "老铁给我发的复联5，怎么有点不对劲 #复仇者联盟 本视频由即梦网页版制作 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台",
+   "title": "这谁绷得住…？#家庭日常 #妈妈的迷惑行为 #王甜心",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 8,
-   "url": "https://www.douyin.com/video/7718047988974669056",
+   "rank": 7,
+   "url": "https://www.douyin.com/video/7718352133364668913",
    "board": "抖音视频总榜",
    "tokens": [
-    "老铁",
-    "给我发",
-    "复联",
-    "有点",
-    "不对劲",
-    "复仇者",
-    "联盟",
-    "网页"
+    "家庭",
+    "日常",
+    "妈妈",
+    "迷惑",
+    "行为",
+    "甜心"
    ]
   },
   {
@@ -704,88 +687,85 @@
    ]
   },
   {
-   "title": "Good Monday",
+   "title": "Jags",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=Good%20Monday",
+   "url": "https://twitter.com/search?q=Jags",
    "board": "X Trending (24h)",
    "tokens": [
-    "Good",
-    "Monday"
+    "Jags"
    ]
   },
   {
-   "title": "甘肃会宁震区航拍",
+   "title": "女子丈夫去世卡内153万被取空",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 27626000,
-   "rank": 57,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E9%9C%87%E5%8C%BA%E8%88%AA%E6%8B%8D%23",
+   "heat": 10454000,
+   "rank": 7,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%B3%E5%AD%90%E4%B8%88%E5%A4%AB%E5%8E%BB%E4%B8%96%E5%8D%A1%E5%86%85153%E4%B8%87%E8%A2%AB%E5%8F%96%E7%A9%BA%23",
    "board": "今日头条热榜",
    "tokens": [
-    "甘肃",
-    "会宁",
-    "震区",
-    "航拍"
+    "丈夫",
+    "去世",
+    "卡内",
+    "取空"
    ]
   },
   {
-   "title": "李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了 1 个坑招 20 个人？",
+   "title": "你陪大领导和小领导出门，突然下雨了，你只带了一把伞，该怎么办？高情商的处理方案是什么？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1740000,
+   "heat": 2300000,
    "rank": 8,
-   "url": "https://www.zhihu.com/question/2113225323785490771",
+   "url": "https://www.zhihu.com/question/1981001210204022561",
    "board": "知乎热榜",
    "tokens": [
-    "连江",
-    "痛批",
-    "非升",
-    "毁灭",
-    "人才",
-    "国内",
-    "预聘制",
-    "变成"
+    "领导",
+    "领导",
+    "出门",
+    "突然",
+    "下雨",
+    "一把",
+    "怎么办",
+    "情商"
    ]
   },
   {
-   "title": "乐游韩国玩点新的",
+   "title": "央视曝光神水骗局",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 480000,
+   "heat": 710000,
    "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=%E4%B9%90%E6%B8%B8%E9%9F%A9%E5%9B%BD%E7%8E%A9%E7%82%B9%E6%96%B0%E7%9A%84",
+   "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E7%A5%9E%E6%B0%B4%E9%AA%97%E5%B1%80",
    "board": "微博热搜榜",
    "tokens": [
-    "乐游",
-    "韩国",
-    "玩点"
+    "骗局"
    ]
   },
   {
-   "title": "啤酒界也有自己的UFC了 #啤酒 #ufc #格斗 #八角笼 #命硬的小裴",
+   "title": "昨天才去看了大象 @Jervis 哈哈哈哈哈哈 #新加坡夜间动物园",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 9,
-   "url": "https://www.douyin.com/video/7717624609612493759",
+   "rank": 8,
+   "url": "https://www.douyin.com/video/7717533135051236731",
    "board": "抖音视频总榜",
    "tokens": [
-    "啤酒",
-    "自己",
-    "UFC",
-    "啤酒",
-    "ufc",
-    "格斗",
-    "八角",
-    "命硬"
+    "昨天",
+    "大象",
+    "Jervis",
+    "哈哈哈",
+    "哈哈哈",
+    "新加坡",
+    "夜间",
+    "动物园"
    ]
   },
   {
@@ -805,90 +785,85 @@
    ]
   },
   {
-   "title": "Cruz Azul",
+   "title": "Embiid",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=Cruz%20Azul",
+   "url": "https://twitter.com/search?q=Embiid",
    "board": "X Trending (24h)",
    "tokens": [
-    "Cruz",
-    "Azul"
+    "Embiid"
    ]
   },
   {
-   "title": "海天集团创始人张静章逝世",
+   "title": "先进制造业向“融”发力",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 25238000,
-   "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%B5%B7%E5%A4%A9%E9%9B%86%E5%9B%A2%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%BC%A0%E9%9D%99%E7%AB%A0%E9%80%9D%E4%B8%96%23",
+   "heat": 9459000,
+   "rank": 9,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%85%88%E8%BF%9B%E5%88%B6%E9%80%A0%E4%B8%9A%E5%90%91%E2%80%9C%E8%9E%8D%E2%80%9D%E5%8F%91%E5%8A%9B%23",
    "board": "今日头条热榜",
    "tokens": [
-    "海天",
-    "集团",
-    "创始人",
-    "张静章",
-    "逝世"
+    "先进",
+    "制造业",
+    "发力"
    ]
   },
   {
-   "title": "那些便宜的自助餐到底是靠什么赚钱的？",
+   "title": "男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1560000,
+   "heat": 2210000,
    "rank": 9,
-   "url": "https://www.zhihu.com/question/2044833091848496486",
+   "url": "https://www.zhihu.com/question/2115811038952276610",
    "board": "知乎热榜",
    "tokens": [
-    "那些",
-    "便宜",
-    "自助餐",
-    "到底",
-    "赚钱"
+    "边牧后",
+    "合拍",
+    "成网",
+    "两年",
+    "后原",
+    "主人",
+    "讨要",
+    "起诉"
    ]
   },
   {
-   "title": "家长群里一句精神疾病致孩子被迫休学",
+   "title": "白鹿侯明昊2017年拍的剧明天播",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 480000,
+   "heat": 710000,
    "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E5%AE%B6%E9%95%BF%E7%BE%A4%E9%87%8C%E4%B8%80%E5%8F%A5%E7%B2%BE%E7%A5%9E%E7%96%BE%E7%97%85%E8%87%B4%E5%AD%A9%E5%AD%90%E8%A2%AB%E8%BF%AB%E4%BC%91%E5%AD%A6",
+   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E4%BE%AF%E6%98%8E%E6%98%8A2017%E5%B9%B4%E6%8B%8D%E7%9A%84%E5%89%A7%E6%98%8E%E5%A4%A9%E6%92%AD",
    "board": "微博热搜榜",
    "tokens": [
-    "家长",
-    "群里",
-    "一句",
-    "精神疾病",
-    "孩子",
-    "被迫",
-    "休学"
+    "白鹿",
+    "侯明昊",
+    "明天"
    ]
   },
   {
-   "title": "2027幸福如同懒羊羊 #非遗文化 @西阳寺村纯粮酒",
+   "title": "甜心没有一个人要～#王甜心#要抱抱 #inmyfeelings 音频：@坤脸超人",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 10,
-   "url": "https://www.douyin.com/video/7717836429825651877",
+   "rank": 9,
+   "url": "https://www.douyin.com/video/7718338618850542504",
    "board": "抖音视频总榜",
    "tokens": [
-    "幸福",
-    "如同",
-    "懒羊羊",
-    "非遗",
-    "文化",
-    "西阳",
-    "村纯",
-    "粮酒"
+    "甜心",
+    "人要",
+    "甜心",
+    "抱抱",
+    "inmyfeelings",
+    "音频",
+    "超人"
    ]
   },
   {
@@ -909,91 +884,85 @@
    ]
   },
   {
-   "title": "Jordan Love",
+   "title": "Zilla",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=Jordan%20Love",
+   "url": "https://twitter.com/search?q=Zilla",
    "board": "X Trending (24h)",
    "tokens": [
-    "Jordan",
-    "Love"
+    "Zilla"
    ]
   },
   {
-   "title": "推动共同发展、全球治理的中国担当",
+   "title": "武汉积雪深度已达12-15厘米",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 22836000,
-   "rank": 9,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%8E%A8%E5%8A%A8%E5%85%B1%E5%90%8C%E5%8F%91%E5%B1%95%E3%80%81%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E7%9A%84%E4%B8%AD%E5%9B%BD%E6%8B%85%E5%BD%93%23",
+   "heat": 8559000,
+   "rank": 14,
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%AD%A6%E6%B1%89%E7%A7%AF%E9%9B%AA%E6%B7%B1%E5%BA%A6%E5%B7%B2%E8%BE%BE12-15%E5%8E%98%E7%B1%B3%23",
    "board": "今日头条热榜",
    "tokens": [
-    "推动",
-    "共同",
-    "发展",
-    "全球",
-    "治理",
-    "中国",
-    "担当"
+    "武汉",
+    "积雪",
+    "深度",
+    "已达",
+    "厘米"
    ]
   },
   {
-   "title": "怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？",
+   "title": "如何看待 Levent 发布 41 个数学问题的 lean 验证代码？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1390000,
+   "heat": 2120000,
    "rank": 10,
-   "url": "https://www.zhihu.com/question/2115751957419792180",
+   "url": "https://www.zhihu.com/question/2116088327233446121",
    "board": "知乎热榜",
    "tokens": [
-    "安全",
-    "公司",
-    "俄罗斯",
-    "方块",
-    "游戏",
-    "拖住",
-    "前沿",
-    "AI"
+    "看待",
+    "Levent",
+    "数学",
+    "问题",
+    "lean",
+    "验证",
+    "代码"
    ]
   },
   {
-   "title": "孙颖莎晒国乒大合影",
+   "title": "特朗普亲自安排G20领导人晚宴座次",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 460000,
+   "heat": 710000,
    "rank": 10,
-   "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E6%99%92%E5%9B%BD%E4%B9%92%E5%A4%A7%E5%90%88%E5%BD%B1",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "孙颖莎",
-    "国乒大",
-    "合影"
+    "特朗普",
+    "亲自",
+    "安排",
+    "G20",
+    "领导人",
+    "晚宴",
+    "座次"
    ]
   },
   {
-   "title": "还好我的猫在家，不然我都不知道怎么办了#橘猫 #幸福的味道 #万物可爱计划 #猫咪的迷惑行为",
+   "title": "目前见过最离谱的 #四级",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 11,
-   "url": "https://www.douyin.com/video/7718018600305729194",
+   "rank": 10,
+   "url": "https://www.douyin.com/video/7718393424878024099",
    "board": "抖音视频总榜",
    "tokens": [
-    "还好",
-    "在家",
-    "不然",
-    "知道",
-    "怎么办",
-    "橘猫",
-    "幸福",
-    "味道"
+    "离谱",
+    "四级"
    ]
   },
   {
@@ -1012,123 +981,125 @@
    ]
   },
   {
-   "title": "#SilverPalace",
+   "title": "Trevor Lawrence",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=%23SilverPalace",
+   "url": "https://twitter.com/search?q=Trevor%20Lawrence",
    "board": "X Trending (24h)",
    "tokens": [
-    "SilverPalace"
+    "Trevor",
+    "Lawrence"
    ]
   }
  ],
  "ranking": [
   {
-   "title": "迈阿密迎接队伍中台胞激动表心声",
+   "title": "习近平抵达海湖庄园",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 27892000,
+   "heat": 21051000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%88%E9%98%BF%E5%AF%86%E8%BF%8E%E6%8E%A5%E9%98%9F%E4%BC%8D%E4%B8%AD%E5%8F%B0%E8%83%9E%E6%BF%80%E5%8A%A8%E8%A1%A8%E5%BF%83%E5%A3%B0%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "迈阿密",
-    "迎接",
-    "队伍",
-    "台胞",
-    "激动",
-    "心声"
+    "习近平",
+    "抵达",
+    "海湖",
+    "庄园"
    ]
   },
   {
-   "title": "甘肃会宁 5.8 级地震已致 62 人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？",
+   "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次 G20 峰会的看点有哪些？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 18180000,
+   "heat": 12650000,
    "rank": 1,
-   "url": "https://www.zhihu.com/question/2115708293750583412",
+   "url": "https://www.zhihu.com/question/2115872306731946888",
    "board": "知乎热榜",
    "tokens": [
-    "甘肃",
-    "会宁",
-    "5.8",
-    "地震",
-    "已致",
-    "遇难",
-    "百余人",
-    "受伤"
+    "G20",
+    "峰会",
+    "日至",
+    "美国",
+    "佛罗里达州",
+    "迈阿密",
+    "举行",
+    "此次"
    ]
   },
   {
-   "title": "习近平会见德国总理默茨",
+   "title": "习近平会见英国首相伯纳姆",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7904800,
+   "heat": 7904400,
    "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E9%BB%98%E8%8C%A8&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%BC%AF%E7%BA%B3%E5%A7%86&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
     "习近平",
     "会见",
-    "德国总理",
-    "默茨"
+    "英国首相",
+    "伯纳姆"
    ]
   },
   {
-   "title": "会宁5.8级地震61遇难121伤",
+   "title": "特朗普送的东道主礼物曝光",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1140000,
+   "heat": 1080000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%8761%E9%81%87%E9%9A%BE121%E4%BC%A4",
+   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%9A%84%E4%B8%9C%E9%81%93%E4%B8%BB%E7%A4%BC%E7%89%A9%E6%9B%9D%E5%85%89",
    "board": "微博热搜榜",
    "tokens": [
-    "会宁",
-    "5.8",
-    "地震",
-    "遇难"
+    "特朗普",
+    "东道主",
+    "礼物"
    ]
   },
   {
-   "title": "感受一下这场雪的威力。",
+   "title": "扎啤灭霸 #动物园小浣熊 #扎啤 #灭建国 #灭霸",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.douyin.com/video/7718221221204166306",
+   "url": "https://www.douyin.com/video/7717938755751363706",
    "board": "抖音视频总榜",
    "tokens": [
-    "感受一下",
-    "这场",
-    "威力"
+    "扎啤",
+    "灭霸",
+    "动物园",
+    "浣熊",
+    "扎啤",
+    "建国",
+    "灭霸"
    ]
   },
   {
-   "title": "婚礼上父亲致辞，男人成功要感谢这三个人！ #婚礼现场 #婚礼现场 #婚礼父亲致辞 #婚礼父母环节 #主持人景浩",
+   "title": "哈哈哈哈 仪式很帅 #新娘入场#婚礼搞笑瞬间#奥特曼#狂想中国主持人刘允乐#聊城婚礼主持人刘允乐",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.douyin.com/video/7718416162434157412",
+   "url": "https://www.douyin.com/video/7718592762111615433",
    "board": "抖音热点榜",
    "tokens": [
+    "哈哈哈哈",
+    "仪式",
+    "很帅",
+    "新娘",
+    "入场",
     "婚礼",
-    "父亲",
-    "致辞",
-    "男人",
-    "成功",
-    "感谢",
-    "三个",
-    "婚礼"
+    "搞笑",
+    "瞬间"
    ]
   },
   {
@@ -1150,147 +1121,164 @@
    ]
   },
   {
-   "title": "Packers",
+   "title": "Steelers",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Packers",
+   "url": "https://twitter.com/search?q=Steelers",
    "board": "X Trending (24h)",
    "tokens": [
-    "Packers"
+    "Steelers"
    ]
   },
   {
-   "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+   "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34692341",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34698553",
    "board": "澎湃新闻",
    "tokens": [
+    "详讯",
     "习近平",
-    "抵达",
-    "迈阿密",
     "出席",
     "十国集团",
     "领导人",
     "第二十一次",
-    "峰会"
+    "峰会",
+    "发表"
    ]
   },
   {
-   "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？",
+   "title": "古代人为什么要在墓室画画？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://daily.zhihu.com/story/9794659",
+   "url": "https://daily.zhihu.com/story/9794672",
    "board": "知乎日报",
    "tokens": [
-    "三颗",
-    "恒星",
-    "以上",
-    "恒星系",
-    "系统",
-    "运转",
-    "起来"
+    "古代人",
+    "墓室",
+    "画画"
    ]
   },
   {
-   "title": "贾跃亭为何放弃造车",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 20663000,
-   "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%B4%BE%E8%B7%83%E4%BA%AD%E4%B8%BA%E4%BD%95%E6%94%BE%E5%BC%83%E9%80%A0%E8%BD%A6%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "贾跃亭",
-    "为何",
-    "放弃",
-    "造车"
-   ]
-  },
-  {
-   "title": "习近平对甘肃5.8级地震作重要指示",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7809299,
-   "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "习近平",
-    "甘肃",
-    "5.8",
-    "地震",
-    "重要",
-    "指示"
-   ]
-  },
-  {
-   "title": "如何看待中科院官网撤下陈学思、徐红星两名院士的简历？",
+   "title": "浙江老伯一晚喝下两瓶无糖可乐，因糖尿病酮症酸中毒进 ICU，血糖「爆表」真是无糖可乐的锅吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 7610000,
+   "heat": 11680000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2115526323699453975",
+   "url": "https://www.zhihu.com/question/2115841861587943875",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "中科院",
-    "官网",
-    "撤下",
-    "陈学思",
-    "红星",
-    "两名",
-    "院士"
+    "浙江",
+    "老伯",
+    "一晚",
+    "两瓶",
+    "无糖",
+    "可乐",
+    "糖尿病",
+    "酮症"
    ]
   },
   {
-   "title": "特朗普没时间与高市早苗正式会谈",
+   "title": "特朗普亲自安排G20晚宴座次",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 11553000,
+   "rank": 2,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "特朗普",
+    "亲自",
+    "安排",
+    "G20",
+    "晚宴",
+    "座次"
+   ]
+  },
+  {
+   "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7809700,
+   "rank": 2,
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "习近平",
+    "抵达",
+    "海湖",
+    "庄园",
+    "特朗普",
+    "夫妇",
+    "迎接"
+   ]
+  },
+  {
+   "title": "穿羽绒服两层比穿多层更暖",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 800000,
+   "heat": 760000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%AD%A3%E5%BC%8F%E4%BC%9A%E8%B0%88",
+   "url": "https://s.weibo.com/weibo?q=%E7%A9%BF%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%A4%E5%B1%82%E6%AF%94%E7%A9%BF%E5%A4%9A%E5%B1%82%E6%9B%B4%E6%9A%96",
    "board": "微博热搜榜",
    "tokens": [
-    "特朗普",
-    "时间",
-    "高市",
-    "早苗",
-    "正式",
-    "会谈"
+    "羽绒服",
+    "两层",
+    "比穿",
+    "多层"
    ]
   },
   {
-   "title": "哈哈哈哈 仪式很帅 #新娘入场#婚礼搞笑瞬间#奥特曼#狂想中国主持人刘允乐#聊城婚礼主持人刘允乐",
+   "title": "看完笑的我好崩溃 #搞笑 #闯关游戏 #情侣 #爆笑cr：十四",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.douyin.com/video/7718592762111615433",
+   "url": "https://www.douyin.com/video/7718705906690608435",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "完笑",
+    "崩溃",
+    "搞笑",
+    "闯关",
+    "游戏",
+    "情侣",
+    "爆笑",
+    "cr"
+   ]
+  },
+  {
+   "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #我的阿尔山",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 2,
+   "url": "https://www.douyin.com/video/7717120170511299433",
    "board": "抖音热点榜",
    "tokens": [
-    "哈哈哈哈",
-    "仪式",
-    "很帅",
-    "新娘",
-    "入场",
-    "婚礼",
-    "搞笑",
-    "瞬间"
+    "学了",
+    "那么",
+    "多年",
+    "语文",
+    "此情此景",
+    "描述",
+    "大兴安岭",
+    "生态"
    ]
   },
   {
@@ -1307,32 +1295,29 @@
    ]
   },
   {
-   "title": "Josh Allen",
+   "title": "#JohnCenaClassic",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Josh%20Allen",
+   "url": "https://twitter.com/search?q=%23JohnCenaClassic",
    "board": "X Trending (24h)",
    "tokens": [
-    "Josh",
-    "Allen"
+    "JohnCenaClassic"
    ]
   },
   {
-   "title": "视频丨习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+   "title": "视频丨习近平出席二十国集团领导人第二十一次峰会",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34692573",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34698754",
    "board": "澎湃新闻",
    "tokens": [
     "习近平",
-    "抵达",
-    "迈阿密",
     "出席",
     "十国集团",
     "领导人",
@@ -1341,135 +1326,130 @@
    ]
   },
   {
-   "title": "五线谱是屎山代码吗?",
+   "title": "为什么《茶花女》里玛格丽特会欠下那么多债务？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://daily.zhihu.com/story/9794652",
+   "url": "https://daily.zhihu.com/story/9794671",
    "board": "知乎日报",
    "tokens": [
-    "五线谱",
-    "代码"
+    "茶花女",
+    "玛格丽特",
+    "欠下",
+    "那么",
+    "债务"
    ]
   },
   {
-   "title": "多方救援力量集结赶往震区开展救援",
+   "title": "中国与贸发会议联合发布报告",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 41610000,
+   "heat": 17235000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%9A%E6%96%B9%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E9%9B%86%E7%BB%93%E8%B5%B6%E5%BE%80%E9%9C%87%E5%8C%BA%E5%BC%80%E5%B1%95%E6%95%91%E6%8F%B4%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BD%E4%B8%8E%E8%B4%B8%E5%8F%91%E4%BC%9A%E8%AE%AE%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%E6%8A%A5%E5%91%8A%23",
    "board": "今日头条热榜",
    "tokens": [
-    "多方",
-    "救援",
-    "力量",
-    "集结",
-    "赶往",
-    "震区",
-    "开展",
-    "救援"
+    "中国",
+    "贸发",
+    "会议",
+    "联合",
+    "报告"
    ]
   },
   {
-   "title": "明年起部分消费税调整 涉及小汽车",
+   "title": "雪中黄鹤楼",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7714299,
+   "heat": 7713900,
    "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E8%B5%B7%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4+%E6%B6%89%E5%8F%8A%E5%B0%8F%E6%B1%BD%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E4%B8%AD%E9%BB%84%E9%B9%A4%E6%A5%BC&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "明年",
-    "部分",
-    "消费税",
-    "调整",
-    "涉及",
-    "小汽车"
+    "雪中",
+    "黄鹤楼"
    ]
   },
   {
-   "title": "西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？",
+   "title": "巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 7430000,
+   "heat": 3820000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2115590852017927909",
+   "url": "https://www.zhihu.com/question/2116091586006214282",
    "board": "知乎热榜",
    "tokens": [
-    "西安",
-    "小学",
-    "家长",
-    "接龙",
-    "驱逐",
-    "转校",
-    "校方",
-    "被判"
+    "巴菲特",
+    "遗嘱",
+    "公开",
+    "分给",
+    "妻子",
+    "孩子",
+    "每人",
+    "员工"
    ]
   },
   {
-   "title": "紧急拨付1.4亿元支持甘肃宁夏救灾",
+   "title": "中国经验助力能源转型与新兴产业合作",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 650000,
+   "heat": 730000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E7%B4%A7%E6%80%A5%E6%8B%A8%E4%BB%981.4%E4%BA%BF%E5%85%83%E6%94%AF%E6%8C%81%E7%94%98%E8%82%83%E5%AE%81%E5%A4%8F%E6%95%91%E7%81%BE",
+   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E9%AA%8C%E5%8A%A9%E5%8A%9B%E8%83%BD%E6%BA%90%E8%BD%AC%E5%9E%8B%E4%B8%8E%E6%96%B0%E5%85%B4%E4%BA%A7%E4%B8%9A%E5%90%88%E4%BD%9C",
    "board": "微博热搜榜",
    "tokens": [
-    "紧急",
-    "拨付",
-    "1.4",
-    "亿元",
-    "支持",
-    "甘肃",
-    "宁夏",
-    "救灾"
+    "中国",
+    "经验",
+    "助力",
+    "能源",
+    "转型",
+    "新兴产业",
+    "合作"
    ]
   },
   {
-   "title": "第一次从小猫脸上看到了震惊和惶恐 #深夜斗舞 #小猫咪能有什么坏心眼 #抽象 #通透 #宠物出道计划",
+   "title": "知道你急但是你先别急 你吃不了 #橘白猫咪 #宠物干饭时刻 #馋猫上线啦 #家有贪吃猫 #命运戏弄大馋猫",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.douyin.com/video/7718069528740301691",
+   "url": "https://www.douyin.com/video/7718718915786216954",
    "board": "抖音视频总榜",
    "tokens": [
-    "第一次",
-    "从小",
-    "脸上",
-    "震惊",
-    "惶恐",
-    "深夜",
-    "斗舞",
-    "小猫咪"
+    "知道",
+    "别急",
+    "不了",
+    "橘白",
+    "猫咪",
+    "宠物",
+    "干饭",
+    "时刻"
    ]
   },
   {
-   "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #我的阿尔山",
+   "title": "清潭洞最高价450美元纯手法瘦脸&头皮护理ASMR 4 #ASMR #助眠 #施利spa探店 #解压 #秋冬换季护肤不烧心",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.douyin.com/video/7717120170511299433",
+   "url": "https://www.douyin.com/video/7718743498958179635",
    "board": "抖音热点榜",
    "tokens": [
-    "学了",
-    "那么",
-    "多年",
-    "语文",
-    "此情此景",
-    "描述",
-    "大兴安岭",
-    "生态"
+    "清潭",
+    "最高价",
+    "美元",
+    "手法",
+    "瘦脸",
+    "头皮",
+    "护理",
+    "ASMR"
    ]
   },
   {
@@ -1490,161 +1470,161 @@
    ]
   },
   {
-   "title": "Bills",
+   "title": "#AvengersDoomsday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=Bills",
+   "url": "https://twitter.com/search?q=%23AvengersDoomsday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Bills"
+    "AvengersDoomsday"
    ]
   },
   {
-   "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+   "title": "澎湃读报丨走好大国正确相处之路，国内主要报纸版面呈现G20再聚首",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34693489",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34700506",
    "board": "澎湃新闻",
    "tokens": [
-    "习近平",
-    "甘肃",
-    "白银市",
-    "会宁县",
-    "5.8",
-    "地震",
-    "作出",
-    "重要"
+    "澎湃",
+    "读报",
+    "大国",
+    "正确",
+    "相处",
+    "国内",
+    "主要",
+    "报纸"
    ]
   },
   {
-   "title": "历史上有没有那种面积特别大但是知名度却很小的帝国？",
+   "title": "世界上一共有多少种问号？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://daily.zhihu.com/story/9794660",
+   "url": "https://daily.zhihu.com/story/9794680",
    "board": "知乎日报",
    "tokens": [
-    "历史",
-    "有没有",
-    "那种",
-    "面积",
-    "特别",
-    "知名度",
-    "很小",
-    "帝国"
+    "世界",
+    "一共",
+    "多少",
+    "问号"
    ]
   },
   {
-   "title": "高市早苗抵达迈阿密现场冷清无红毯",
+   "title": "战机飞越致敬 欢迎二十国集团领导人",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 50823000,
+   "heat": 7617200,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E7%8E%B0%E5%9C%BA%E5%86%B7%E6%B8%85%E6%97%A0%E7%BA%A2%E6%AF%AF%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "高市",
-    "早苗",
-    "抵达",
-    "迈阿密",
-    "冷清",
-    "无红毯"
-   ]
-  },
-  {
-   "title": "多支救援力量赶赴震区",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7616400,
-   "rank": 4,
-   "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E6%94%AF%E6%95%91%E6%8F%B4%E5%8A%9B%E9%87%8F%E8%B5%B6%E8%B5%B4%E9%9C%87%E5%8C%BA&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E8%87%B4%E6%95%AC+%E6%AC%A2%E8%BF%8E%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "多支",
-    "救援",
-    "力量",
-    "赶赴",
-    "震区"
+    "战机",
+    "飞越",
+    "致敬",
+    "欢迎",
+    "十国集团",
+    "领导人"
    ]
   },
   {
-   "title": "狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？",
+   "title": "众人冒着大雪吃席",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7007000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%97%E4%BA%BA%E5%86%92%E7%9D%80%E5%A4%A7%E9%9B%AA%E5%90%83%E5%B8%AD%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "众人",
+    "大雪",
+    "吃席"
+   ]
+  },
+  {
+   "title": "武汉一公园请五十只「打工鸭」上岗，专吃福寿螺，园方呼吁游客切勿投喂以免鸭群偷懒，效果咋样？能吃干净吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3340000,
+   "heat": 3280000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2115392452337202821",
+   "url": "https://www.zhihu.com/question/2114771688718193209",
    "board": "知乎热榜",
    "tokens": [
-    "狂徒",
-    "末路",
-    "剧组",
-    "伪造",
-    "公章",
-    "调用",
-    "警力",
-    "第一"
+    "武汉",
+    "公园",
+    "五十只",
+    "打工",
+    "上岗",
+    "专吃",
+    "福寿螺",
+    "园方"
    ]
   },
   {
-   "title": "vivo S70",
+   "title": "鸿蒙座舱能聊能干",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 560000,
+   "heat": 720000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=vivo+S70",
+   "url": "https://s.weibo.com/weibo?q=%E9%B8%BF%E8%92%99%E5%BA%A7%E8%88%B1%E8%83%BD%E8%81%8A%E8%83%BD%E5%B9%B2",
    "board": "微博热搜榜",
    "tokens": [
-    "vivo",
-    "S70"
+    "鸿蒙",
+    "座舱",
+    "能聊",
+    "能干"
    ]
   },
   {
-   "title": "社恐情侣有福了... #搞笑 #情侣",
+   "title": "我靠 眼花了？？？？本视频由即梦网页版制 你们的圣诞礼物没了要 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.douyin.com/video/7718260943448214784",
+   "url": "https://www.douyin.com/video/7718563066958811007",
    "board": "抖音视频总榜",
    "tokens": [
-    "社恐",
-    "情侣",
-    "有福",
-    "...",
-    "搞笑",
-    "情侣"
+    "眼花",
+    "网页",
+    "版制",
+    "圣诞礼物",
+    "AI",
+    "电脑",
+    "全面",
+    "一站式"
    ]
   },
   {
-   "title": "热门 #传递正能量#精彩片段#情感#上热门",
+   "title": "黄金加工厂怎么不怕被工人带回家#黄金加工厂 #黄金",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.douyin.com/video/7718722495729567616",
+   "url": "https://www.douyin.com/video/7719002139967687974",
    "board": "抖音热点榜",
    "tokens": [
-    "热门",
-    "传递",
-    "能量",
-    "精彩",
-    "情感",
-    "热门"
+    "黄金",
+    "加工厂",
+    "不怕",
+    "工人",
+    "带回家",
+    "黄金",
+    "加工厂",
+    "黄金"
    ]
   },
   {
@@ -1664,35 +1644,37 @@
    ]
   },
   {
-   "title": "Matt LaFleur",
+   "title": "Mason Rudolph",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Matt%20LaFleur",
+   "url": "https://twitter.com/search?q=Mason%20Rudolph",
    "board": "X Trending (24h)",
    "tokens": [
-    "Matt",
-    "LaFleur"
+    "Mason",
+    "Rudolph"
    ]
   },
   {
-   "title": "一图知政丨G20峰会看点前瞻",
+   "title": "甘肃会宁5.8级地震破坏力为何如此之大？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34690272",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34695199",
    "board": "澎湃新闻",
    "tokens": [
-    "一图",
-    "知政",
-    "G20",
-    "峰会",
-    "看点",
-    "前瞻"
+    "甘肃",
+    "会宁",
+    "5.8",
+    "地震",
+    "破坏力",
+    "为何",
+    "如此",
+    "之大"
    ]
   },
   {
@@ -1702,7 +1684,7 @@
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://daily.zhihu.com/story/9794669",
+   "url": "https://daily.zhihu.com/story/9794681",
    "board": "知乎日报",
    "tokens": [
     "瞎扯",
@@ -1711,110 +1693,110 @@
    ]
   },
   {
-   "title": "邓亚萍：孙颖莎拿到了属于她的冠军",
+   "title": "外媒：中国为全球发展贡献力量",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 13851000,
+   "heat": 14111000,
    "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%82%93%E4%BA%9A%E8%90%8D%EF%BC%9A%E5%AD%99%E9%A2%96%E8%8E%8E%E6%8B%BF%E5%88%B0%E4%BA%86%E5%B1%9E%E4%BA%8E%E5%A5%B9%E7%9A%84%E5%86%A0%E5%86%9B%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%96%E5%AA%92%EF%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BA%E5%85%A8%E7%90%83%E5%8F%91%E5%B1%95%E8%B4%A1%E7%8C%AE%E5%8A%9B%E9%87%8F%23",
    "board": "今日头条热榜",
    "tokens": [
-    "邓亚萍",
-    "孙颖莎",
-    "拿到",
-    "属于",
-    "冠军"
+    "外媒",
+    "中国",
+    "全球",
+    "发展",
+    "贡献力量"
    ]
   },
   {
-   "title": "高市早苗转着圈“鞠躬6连”",
+   "title": "高市早苗出席晚宴拍照努力“凹造型”",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 7521200,
    "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%BD%AC%E7%9D%80%E5%9C%88%E2%80%9C%E9%9E%A0%E8%BA%AC6%E8%BF%9E%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%87%BA%E5%B8%AD%E6%99%9A%E5%AE%B4%E6%8B%8D%E7%85%A7%E5%8A%AA%E5%8A%9B%E2%80%9C%E5%87%B9%E9%80%A0%E5%9E%8B%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
     "高市",
-    "早苗转",
-    "鞠躬"
+    "早苗",
+    "出席",
+    "晚宴",
+    "拍照",
+    "努力",
+    "造型"
    ]
   },
   {
-   "title": "画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？",
+   "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2900000,
+   "heat": 2890000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2113287899252891819",
+   "url": "https://www.zhihu.com/question/2115126539155136570",
    "board": "知乎热榜",
    "tokens": [
-    "画家",
-    "李晨切",
-    "土豆",
-    "插画",
-    "质疑",
-    "AI",
-    "创作",
-    "写实"
+    "车主",
+    "比亚迪",
+    "新车",
+    "行驶",
+    "方向盘",
+    "锁死",
+    "店方",
+    "脚垫"
    ]
   },
   {
-   "title": "王楚然现发4发文告别",
+   "title": "G20高市早苗费尽心思的丢脸之旅",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 500000,
+   "heat": 710000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%8E%B0%E5%8F%914%E5%8F%91%E6%96%87%E5%91%8A%E5%88%AB",
+   "url": "https://s.weibo.com/weibo?q=G20%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%B4%B9%E5%B0%BD%E5%BF%83%E6%80%9D%E7%9A%84%E4%B8%A2%E8%84%B8%E4%B9%8B%E6%97%85",
    "board": "微博热搜榜",
    "tokens": [
-    "王楚然",
-    "现发",
-    "发文",
-    "告别"
+    "G20",
+    "高市",
+    "早苗",
+    "费尽心思",
+    "丢脸",
+    "之旅"
    ]
   },
   {
-   "title": "又是被可爱到的一天 #澳牧 #铲屎官日常记录 #小狗日记 #可爱到犯规 #电臀",
+   "title": "嗷嗷是什么",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.douyin.com/video/7718337975377641067",
+   "url": "https://www.douyin.com/video/7718658926492779429",
    "board": "抖音视频总榜",
    "tokens": [
-    "可爱",
-    "一天",
-    "澳牧",
-    "日常",
-    "记录",
-    "小狗",
-    "日记",
-    "可爱"
+    "嗷嗷"
    ]
   },
   {
-   "title": "民间摔跤精彩片段！#民间娱乐 #摔跤搞笑视频",
+   "title": "代入Reno我也送手机，代入博主我也爽，可我只是个在家急得团团转的网友！#opporeno17 #oppo #显化成功",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.douyin.com/video/7717590459878651299",
+   "url": "https://www.douyin.com/video/7713581986258990057",
    "board": "抖音热点榜",
    "tokens": [
-    "民间",
-    "摔跤",
-    "精彩",
-    "民间",
-    "娱乐",
-    "摔跤",
-    "搞笑"
+    "代入",
+    "Reno",
+    "手机",
+    "代入",
+    "博主",
+    "只是",
+    "在家",
+    "急得"
    ]
   },
   {
@@ -1834,146 +1816,139 @@
    ]
   },
   {
-   "title": "Chivas",
+   "title": "Travis Hunter",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Chivas",
+   "url": "https://twitter.com/search?q=Travis%20Hunter",
    "board": "X Trending (24h)",
    "tokens": [
-    "Chivas"
+    "Travis",
+    "Hunter"
    ]
   },
   {
-   "title": "马上评｜伪造警方公章、冒充央企骗警力，谁在“狂徒末路”？",
+   "title": "明年起，我国调整部分消费税征收环节、税目、税率",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34691131",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34695778",
    "board": "澎湃新闻",
    "tokens": [
-    "马上",
-    "伪造",
-    "警方",
-    "公章",
-    "冒充",
-    "央企骗",
-    "警力",
-    "狂徒"
+    "明年",
+    "我国",
+    "调整",
+    "部分",
+    "消费税",
+    "征收",
+    "环节",
+    "税目"
    ]
   },
   {
-   "title": "海天集团创始人张静章逝世",
+   "title": "男子自制空调房放羊一觉睡丢107只羊",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 25238000,
+   "heat": 12768000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%B5%B7%E5%A4%A9%E9%9B%86%E5%9B%A2%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%BC%A0%E9%9D%99%E7%AB%A0%E9%80%9D%E4%B8%96%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E8%87%AA%E5%88%B6%E7%A9%BA%E8%B0%83%E6%88%BF%E6%94%BE%E7%BE%8A%E4%B8%80%E8%A7%89%E7%9D%A1%E4%B8%A2107%E5%8F%AA%E7%BE%8A%23",
    "board": "今日头条热榜",
    "tokens": [
-    "海天",
-    "集团",
-    "创始人",
-    "张静章",
-    "逝世"
+    "自制",
+    "空调",
+    "放羊",
+    "一觉",
+    "只羊"
    ]
   },
   {
-   "title": "男子捡到的狗成网红被原主起诉要收益",
+   "title": "AI《我爱我家》续集被要求即刻下架",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7423700,
+   "heat": 7424299,
    "rank": 6,
-   "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%8D%A1%E5%88%B0%E7%9A%84%E7%8B%97%E6%88%90%E7%BD%91%E7%BA%A2%E8%A2%AB%E5%8E%9F%E4%B8%BB%E8%B5%B7%E8%AF%89%E8%A6%81%E6%94%B6%E7%9B%8A&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=AI%E3%80%8A%E6%88%91%E7%88%B1%E6%88%91%E5%AE%B6%E3%80%8B%E7%BB%AD%E9%9B%86%E8%A2%AB%E8%A6%81%E6%B1%82%E5%8D%B3%E5%88%BB%E4%B8%8B%E6%9E%B6&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "成网",
-    "原主",
-    "起诉",
-    "收益"
+    "AI",
+    "我家",
+    "续集",
+    "要求",
+    "即刻",
+    "下架"
    ]
   },
   {
-   "title": "如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？",
+   "title": "山东三家肉企被曝与哈尔滨病猪企业存在关联，当地开启调查，哪些信息值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2330000,
+   "heat": 2690000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2115085628043948340",
+   "url": "https://www.zhihu.com/question/2116103659725645044",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "比亚迪",
-    "丰田",
-    "全球",
-    "公开",
-    "竞标",
-    "正式",
-    "获得"
+    "山东",
+    "三家",
+    "肉企",
+    "哈尔滨",
+    "病猪",
+    "企业",
+    "存在",
+    "关联"
    ]
   },
   {
-   "title": "特朗普海湖庄园设G20晚宴",
+   "title": "PEL",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 490000,
+   "heat": 710000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E8%AE%BEG20%E6%99%9A%E5%AE%B4",
+   "url": "https://s.weibo.com/weibo?q=PEL",
    "board": "微博热搜榜",
    "tokens": [
-    "特朗普",
-    "海湖",
-    "庄园",
-    "G20",
-    "晚宴"
+    "PEL"
    ]
   },
   {
-   "title": "谁家的美人鱼#戏精们的课余生活 #美人鱼 #课间戏精上线",
+   "title": "门口长猫了",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.douyin.com/video/7716826886316567971",
+   "url": "https://www.douyin.com/video/7718689771714931625",
    "board": "抖音视频总榜",
    "tokens": [
-    "谁家",
-    "美人鱼",
-    "戏精们",
-    "课余",
-    "生活",
-    "美人鱼",
-    "课间",
-    "戏精"
+    "门口",
+    "长猫"
    ]
   },
   {
-   "title": "拍照给大姐把屁股卡秃噜皮了😆 我结婚找的这位摄影师，真的太有意思了，当时笑到腮帮子足足疼了好几天。 #家人们聚在一起真开心 #温馨氛围感拉满 #结婚现场喜气洋洋",
+   "title": "老妈这一次虽然没有直击我和男生的互动现场，但她在家默默看了一天我和臭宝哥同框工作的画面，自从相亲之后一直没有向我表露心声的妈，这次终于忍不住了…原以为是妈妈对女儿上纲上线的规定大法，没想到她内心竟是这样想的…听完妈妈的话让我有了下次咱光明正大偷家的想法👀#人生感悟 #催婚 #人间温暖",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.douyin.com/video/7718364936250574203",
+   "url": "https://www.douyin.com/video/7719078921074192377",
    "board": "抖音热点榜",
    "tokens": [
-    "拍照",
-    "大姐",
-    "屁股",
-    "卡秃噜",
-    "结婚",
-    "这位",
-    "摄影师",
-    "真的"
+    "老妈",
+    "一次",
+    "虽然",
+    "直击",
+    "男生",
+    "互动",
+    "在家",
+    "默默"
    ]
   },
   {
@@ -1994,98 +1969,85 @@
    ]
   },
   {
-   "title": "WhatsApp",
+   "title": "DK Metcalf",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=WhatsApp",
+   "url": "https://twitter.com/search?q=DK%20Metcalf",
    "board": "X Trending (24h)",
    "tokens": [
-    "WhatsApp"
+    "DK",
+    "Metcalf"
    ]
   },
   {
-   "title": "中国奥委会原秘书长魏纪中逝世",
+   "title": "马上评｜“手搓”不是抗拒 AI，是拥抱人的温度",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34691356",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34695044",
    "board": "澎湃新闻",
    "tokens": [
-    "中国奥委会",
-    "秘书长",
-    "魏纪中",
-    "逝世"
+    "马上",
+    "抗拒",
+    "AI",
+    "拥抱",
+    "温度"
    ]
   },
   {
-   "title": "华为站在万亿门前高管为何主动泼冷水",
+   "title": "女子丈夫去世卡内153万被取空",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 16917000,
+   "heat": 10454000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%8D%8E%E4%B8%BA%E7%AB%99%E5%9C%A8%E4%B8%87%E4%BA%BF%E9%97%A8%E5%89%8D%E9%AB%98%E7%AE%A1%E4%B8%BA%E4%BD%95%E4%B8%BB%E5%8A%A8%E6%B3%BC%E5%86%B7%E6%B0%B4%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%B3%E5%AD%90%E4%B8%88%E5%A4%AB%E5%8E%BB%E4%B8%96%E5%8D%A1%E5%86%85153%E4%B8%87%E8%A2%AB%E5%8F%96%E7%A9%BA%23",
    "board": "今日头条热榜",
    "tokens": [
-    "华为",
-    "万亿",
-    "门前",
-    "高管",
-    "为何",
-    "主动",
-    "泼冷水"
+    "丈夫",
+    "去世",
+    "卡内",
+    "取空"
    ]
   },
   {
-   "title": "长城汽车获41亿补贴引爆股价",
+   "title": "三甲医生回应“多吃水煮蛋”",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7332700,
+   "heat": 7329000,
    "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E9%95%BF%E5%9F%8E%E6%B1%BD%E8%BD%A6%E8%8E%B741%E4%BA%BF%E8%A1%A5%E8%B4%B4%E5%BC%95%E7%88%86%E8%82%A1%E4%BB%B7&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%89%E7%94%B2%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E2%80%9C%E5%A4%9A%E5%90%83%E6%B0%B4%E7%85%AE%E8%9B%8B%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "长城汽车",
-    "补贴",
-    "引爆",
-    "股价"
-   ]
-  },
-  {
-   "title": "母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2100000,
-   "rank": 7,
-   "url": "https://www.zhihu.com/question/2113961924429869956",
-   "board": "知乎热榜",
-   "tokens": [
-    "母亲",
-    "吐槽",
-    "厘米",
-    "儿子",
-    "不到",
-    "儿科",
+    "三甲",
     "医生",
-    "儿科"
+    "水煮蛋"
    ]
   }
  ],
  "resonance": [
   {
-   "token": "5.8",
+   "token": "G20",
    "platforms": [
+    "news",
     "weibo",
     "zhihu"
    ],
-   "count": 2
+   "count": 4
+  },
+  {
+   "token": "特朗普",
+   "platforms": [
+    "news",
+    "weibo"
+   ],
+   "count": 3
   }
  ],
  "slang": [
@@ -2131,53 +2093,13 @@
    "url": "https://baike.baidu.com/item/%E9%9F%A9%E7%B3%BB"
   },
   {
-   "word": "圣诞",
-   "desc": "近 7 天在抖音等平台热榜被反复提及，共 4 次，覆盖 3 天、1 个平台；在热榜中以「圣诞出片穿搭来了、圣诞季邂逅甜甜的爱情」等不同句式出现，属当下在流通的可套用表达。",
-   "defSource": "本轮据近 7 天热榜语境归纳",
-   "kind": "新词（百科未收录）",
-   "mentions": 4,
-   "days": 3,
-   "dayList": [
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "platforms": [
-    "抖音"
-   ],
-   "platformCount": 1,
-   "variants": 3,
-   "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-12-08",
-     "title": "圣诞出片穿搭来了",
-     "url": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD%E6%9D%A5%E4%BA%86"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-09",
-     "title": "圣诞抽象穿搭大赏",
-     "url": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E6%8A%BD%E8%B1%A1%E7%A9%BF%E6%90%AD%E5%A4%A7%E8%B5%8F"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-10",
-     "title": "圣诞季邂逅甜甜的爱情",
-     "url": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E5%AD%A3%E9%82%82%E9%80%85%E7%94%9C%E7%94%9C%E7%9A%84%E7%88%B1%E6%83%85"
-    }
-   ],
-   "url": "https://baike.baidu.com/item/%E5%9C%A3%E8%AF%9E"
-  },
-  {
    "word": "淡人",
    "desc": "平时没太大情绪波动，待人接物都是平平淡淡的，遇事不慌，没什么大的情绪波动的人",
    "defSource": "百度百科",
    "kind": "网络流行用语",
-   "mentions": 4,
-   "days": 3,
+   "mentions": 3,
+   "days": 2,
    "dayList": [
-    "2026-12-08",
     "2026-12-13",
     "2026-12-14"
    ],
@@ -2185,14 +2107,8 @@
     "抖音"
    ],
    "platformCount": 1,
-   "variants": 3,
+   "variants": 2,
    "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-12-08",
-     "title": "低饱和淡人一周穿搭分享",
-     "url": "https://www.douyin.com/search/%E4%BD%8E%E9%A5%B1%E5%92%8C%E6%B7%A1%E4%BA%BA%E4%B8%80%E5%91%A8%E7%A9%BF%E6%90%AD%E5%88%86%E4%BA%AB"
-    },
     {
      "platform": "抖音",
      "day": "2026-12-13",
@@ -2207,82 +2123,6 @@
     }
    ],
    "url": "http://baike.baidu.com/item/%E6%B7%A1%E4%BA%BA"
-  },
-  {
-   "word": "氛围",
-   "desc": "近 7 天在抖音等平台热榜被反复提及，共 3 次，覆盖 2 天、1 个平台；在热榜中以「古早滤镜氛围感的神、沉浸式感受青稚氛围感变装」等不同句式出现，属当下在流通的可套用表达。",
-   "defSource": "本轮据近 7 天热榜语境归纳",
-   "kind": "新词（百科未收录）",
-   "mentions": 3,
-   "days": 2,
-   "dayList": [
-    "2026-12-08",
-    "2026-12-10"
-   ],
-   "platforms": [
-    "抖音"
-   ],
-   "platformCount": 1,
-   "variants": 3,
-   "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-12-08",
-     "title": "古早滤镜氛围感的神",
-     "url": "https://www.douyin.com/search/%E5%8F%A4%E6%97%A9%E6%BB%A4%E9%95%9C%E6%B0%9B%E5%9B%B4%E6%84%9F%E7%9A%84%E7%A5%9E"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-08",
-     "title": "沉浸式感受青稚氛围感变装",
-     "url": "https://www.douyin.com/search/%E6%B2%89%E6%B5%B8%E5%BC%8F%E6%84%9F%E5%8F%97%E9%9D%92%E7%A8%9A%E6%B0%9B%E5%9B%B4%E6%84%9F%E5%8F%98%E8%A3%85"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-10",
-     "title": "被自己的雪中漫步氛围感美到了",
-     "url": "https://www.douyin.com/search/%E8%A2%AB%E8%87%AA%E5%B7%B1%E7%9A%84%E9%9B%AA%E4%B8%AD%E6%BC%AB%E6%AD%A5%E6%B0%9B%E5%9B%B4%E6%84%9F%E7%BE%8E%E5%88%B0%E4%BA%86"
-    }
-   ],
-   "url": "https://baike.baidu.com/item/%E6%B0%9B%E5%9B%B4"
-  },
-  {
-   "word": "围感",
-   "desc": "近 7 天在抖音等平台热榜被反复提及，共 3 次，覆盖 2 天、1 个平台；在热榜中以「古早滤镜氛围感的神、沉浸式感受青稚氛围感变装」等不同句式出现，属当下在流通的可套用表达。",
-   "defSource": "本轮据近 7 天热榜语境归纳",
-   "kind": "新词（百科未收录）",
-   "mentions": 3,
-   "days": 2,
-   "dayList": [
-    "2026-12-08",
-    "2026-12-10"
-   ],
-   "platforms": [
-    "抖音"
-   ],
-   "platformCount": 1,
-   "variants": 3,
-   "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-12-08",
-     "title": "古早滤镜氛围感的神",
-     "url": "https://www.douyin.com/search/%E5%8F%A4%E6%97%A9%E6%BB%A4%E9%95%9C%E6%B0%9B%E5%9B%B4%E6%84%9F%E7%9A%84%E7%A5%9E"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-08",
-     "title": "沉浸式感受青稚氛围感变装",
-     "url": "https://www.douyin.com/search/%E6%B2%89%E6%B5%B8%E5%BC%8F%E6%84%9F%E5%8F%97%E9%9D%92%E7%A8%9A%E6%B0%9B%E5%9B%B4%E6%84%9F%E5%8F%98%E8%A3%85"
-    },
-    {
-     "platform": "抖音",
-     "day": "2026-12-10",
-     "title": "被自己的雪中漫步氛围感美到了",
-     "url": "https://www.douyin.com/search/%E8%A2%AB%E8%87%AA%E5%B7%B1%E7%9A%84%E9%9B%AA%E4%B8%AD%E6%BC%AB%E6%AD%A5%E6%B0%9B%E5%9B%B4%E6%84%9F%E7%BE%8E%E5%88%B0%E4%BA%86"
-    }
-   ],
-   "url": "https://baike.baidu.com/item/%E5%9B%B4%E6%84%9F"
   }
  ]
 }
