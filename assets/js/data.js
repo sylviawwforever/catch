@@ -1,18 +1,18 @@
 /* CATCH · 自动生成，请勿手工修改 —— 由 tools/build_site.py 装配 */
 window.CATCH_DATA = {
  "meta": {
-  "generatedAt": "2026-12-16T13:05:57.478831+08:00",
+  "generatedAt": "2026-12-16T23:52:23.434027+08:00",
   "issueDate": "2026-12-16",
   "issueNo": "026",
   "dateLabel": "2026 年 12 月 16 日",
   "weekday": "星期三",
-  "mode": "full",
+  "mode": "hourly",
   "lastFullRun": "2026-12-16",
-  "durationSec": 559.1,
+  "durationSec": 59.8,
   "platformStatus": {
    "weibo": {
     "source": "tophub.today · weibo",
-    "items": 51,
+    "items": 53,
     "ok": true,
     "error": null,
     "name": "微博",
@@ -54,7 +54,7 @@ window.CATCH_DATA = {
    },
    "news": {
     "source": "tophub.today · news",
-    "items": 124,
+    "items": 150,
     "ok": true,
     "error": null,
     "name": "新闻",
@@ -79,7 +79,7 @@ window.CATCH_DATA = {
    "bili"
   ],
   "freshness": {
-   "generatedAt": "2026-12-16T13:05:57.478867+08:00",
+   "generatedAt": "2026-12-16T23:52:23.434133+08:00",
    "maxExpectedAgeMinutes": 90,
    "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
   },
@@ -99,7 +99,7 @@ window.CATCH_DATA = {
    "hotItems": 60,
    "events": 5,
    "comments": 546,
-   "rawScanned": 329,
+   "rawScanned": 357,
    "slang": 2
   },
   "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
@@ -107,55 +107,57 @@ window.CATCH_DATA = {
  "hotspots": {
   "text": [
    {
-    "title": "多位政要晒与习主席同框照",
+    "title": "华春莹再度担任外交部新闻发言人",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 25357000,
-    "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%9A%E4%BD%8D%E6%94%BF%E8%A6%81%E6%99%92%E4%B8%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%90%8C%E6%A1%86%E7%85%A7%23",
+    "heat": 22625000,
+    "rank": 2,
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%BA%A6%E6%8B%85%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA%23",
     "board": "今日头条热榜",
     "tokens": [
-     "多位",
-     "政要",
-     "主席",
-     "同框照"
+     "华春莹",
+     "再度",
+     "担任",
+     "外交部",
+     "新闻",
+     "发言人"
     ]
    },
    {
-    "title": "宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？",
+    "title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6540000,
+    "heat": 19310000,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2116298525655033367",
+    "url": "https://www.zhihu.com/question/2116436456860395057",
     "board": "知乎热榜",
     "tokens": [
-     "宇树",
-     "科技",
-     "公告",
-     "拟用",
-     "闲置",
-     "资金",
-     "理财",
-     "怎样"
+     "美元",
+     "首在",
+     "迈阿密",
+     "举行",
+     "会晤",
+     "信息",
+     "值得",
+     "关注"
     ]
    },
    {
-    "title": "程序员1年迟到2852分钟被辞退",
+    "title": "TEC无缘刺激杯决赛",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 1140000,
+    "heat": 1270000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E7%A8%8B%E5%BA%8F%E5%91%981%E5%B9%B4%E8%BF%9F%E5%88%B02852%E5%88%86%E9%92%9F%E8%A2%AB%E8%BE%9E%E9%80%80",
+    "url": "https://s.weibo.com/weibo?q=TEC%E6%97%A0%E7%BC%98%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B",
     "board": "微博热搜榜",
     "tokens": [
-     "程序员",
-     "迟到",
-     "分钟",
-     "辞退"
+     "TEC",
+     "无缘",
+     "刺激",
+     "决赛"
     ]
    },
    {
@@ -196,69 +198,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Pretti",
+    "title": "Bucky Irving",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 1,
-    "url": "https://twitter.com/search?q=Pretti",
+    "url": "https://twitter.com/search?q=Bucky%20Irving",
     "board": "X Trending (24h)",
     "tokens": [
-     "Pretti"
+     "Bucky",
+     "Irving"
     ]
    },
    {
-    "title": "特朗普：不支持台湾地区领导人的举动",
+    "title": "特朗普点名赖清德 “台独”遭暴击",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 22944000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8%23",
+    "heat": 20472000,
+    "rank": 4,
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E8%B5%96%E6%B8%85%E5%BE%B7+%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D%E9%81%AD%E6%9A%B4%E5%87%BB%23",
     "board": "今日头条热榜",
     "tokens": [
      "特朗普",
-     "支持",
-     "台湾地区",
-     "领导人",
-     "举动"
+     "点名",
+     "赖清德",
+     "台独",
+     "遭暴击"
     ]
    },
    {
-    "title": "家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？",
+    "title": "G20 晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2930000,
+    "heat": 11030000,
     "rank": 2,
-    "url": "https://www.zhihu.com/question/2116136901677692748",
+    "url": "https://www.zhihu.com/question/2116267446273438189",
     "board": "知乎热榜",
     "tokens": [
-     "家委会",
-     "计划",
-     "班费",
-     "支出",
-     "老师",
-     "礼物",
-     "校方",
-     "叫停"
+     "G20",
+     "晚宴",
+     "蟹肉",
+     "牛柳",
+     "配海",
+     "鲈鱼",
+     "苹果",
+     "甜点"
     ]
    },
    {
-    "title": "复联5烂番茄创系列最低",
+    "title": "民航局回应充电宝新规",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 850000,
+    "heat": 860000,
     "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%83%82%E7%95%AA%E8%8C%84%E5%88%9B%E7%B3%BB%E5%88%97%E6%9C%80%E4%BD%8E",
+    "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
     "board": "微博热搜榜",
     "tokens": [
-     "复联",
-     "番茄",
-     "系列",
-     "最低"
+     "民航局",
+     "充电",
+     "宝新规"
     ]
    },
    {
@@ -295,69 +297,70 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Tamara",
+    "title": "Good Wednesday",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Tamara",
+    "url": "https://twitter.com/search?q=Good%20Wednesday",
     "board": "X Trending (24h)",
     "tokens": [
-     "Tamara"
+     "Good",
+     "Wednesday"
     ]
    },
    {
-    "title": "中国经济稳中有进向新向优",
+    "title": "六张网”托起热气腾腾的日子",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 20761000,
+    "heat": 18524000,
     "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%A8%B3%E4%B8%AD%E6%9C%89%E8%BF%9B%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90%23",
     "board": "今日头条热榜",
     "tokens": [
-     "中国",
-     "经济",
-     "稳中有进"
+     "六张",
+     "托起",
+     "热气腾腾",
+     "日子"
     ]
    },
    {
-    "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？",
+    "title": "特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2660000,
+    "heat": 3830000,
     "rank": 3,
-    "url": "https://www.zhihu.com/question/2116234623311206103",
+    "url": "https://www.zhihu.com/question/2116511518892356897",
     "board": "知乎热榜",
     "tokens": [
-     "红果",
-     "短剧",
-     "试推",
-     "1.9",
-     "元免",
-     "广告",
-     "折算",
-     "每月"
+     "特朗普",
+     "美方",
+     "对台",
+     "政策",
+     "不变",
+     "支持",
+     "台湾地区",
+     "领导人"
     ]
    },
    {
-    "title": "全国粮食产量连续3年稳超1.4万亿斤",
+    "title": "一图解读11月我国经济运行亮点",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 680000,
+    "heat": 860000,
     "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E7%B2%AE%E9%A3%9F%E4%BA%A7%E9%87%8F%E8%BF%9E%E7%BB%AD3%E5%B9%B4%E7%A8%B3%E8%B6%851.4%E4%B8%87%E4%BA%BF%E6%96%A4",
+    "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%9B%BE%E8%A7%A3%E8%AF%BB11%E6%9C%88%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BF%90%E8%A1%8C%E4%BA%AE%E7%82%B9",
     "board": "微博热搜榜",
     "tokens": [
-     "全国",
-     "粮食产量",
-     "连续",
-     "稳超",
-     "1.4",
-     "万亿斤"
+     "一图",
+     "解读",
+     "我国",
+     "经济运行",
+     "亮点"
     ]
    },
    {
@@ -398,75 +401,74 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "NCAA",
+    "title": "Joe Judge",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=NCAA",
+    "url": "https://twitter.com/search?q=Joe%20Judge",
     "board": "X Trending (24h)",
     "tokens": [
-     "NCAA"
+     "Joe",
+     "Judge"
     ]
    },
    {
-    "title": "特朗普：美国愿向中国出口更多芯片",
+    "title": "中美元首迈阿密会晤为何规格特殊",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 18785000,
-    "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%23",
+    "heat": 16761000,
+    "rank": 1,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BF%88%E9%98%BF%E5%AF%86%E4%BC%9A%E6%99%A4%E4%B8%BA%E4%BD%95%E8%A7%84%E6%A0%BC%E7%89%B9%E6%AE%8A%23",
     "board": "今日头条热榜",
     "tokens": [
-     "特朗普",
-     "美国",
-     "愿向",
-     "中国",
-     "出口",
-     "芯片"
+     "美元",
+     "迈阿密",
+     "会晤",
+     "为何",
+     "规格",
+     "特殊"
     ]
    },
    {
-    "title": "于东来称胖东来保洁月薪达到八、九千元，最低员工工资可能在六千元，为啥胖东来能给保洁开这么高的工资？",
+    "title": "复联 5》烂番茄新鲜度 50%，或成系列最低分，你看后观感如何？这个评级客观吗？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2400000,
+    "heat": 3410000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2116220169064390694",
+    "url": "https://www.zhihu.com/question/2116488076625305727",
     "board": "知乎热榜",
     "tokens": [
-     "东来",
-     "称胖",
-     "东来",
-     "保洁",
-     "月薪",
-     "达到",
-     "九千元",
-     "最低"
+     "复联",
+     "番茄",
+     "新鲜度",
+     "50%",
+     "或成",
+     "系列",
+     "最低",
+     "观感"
     ]
    },
    {
-    "title": "和刘亦菲共赴智界品牌之夜",
+    "title": "闲鱼服务代办可以办哪些事",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 460000,
+    "heat": 860000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E5%88%98%E4%BA%A6%E8%8F%B2%E5%85%B1%E8%B5%B4%E6%99%BA%E7%95%8C%E5%93%81%E7%89%8C%E4%B9%8B%E5%A4%9C",
+    "url": "https://s.weibo.com/weibo?q=%E9%97%B2%E9%B1%BC%E6%9C%8D%E5%8A%A1%E4%BB%A3%E5%8A%9E%E5%8F%AF%E4%BB%A5%E5%8A%9E%E5%93%AA%E4%BA%9B%E4%BA%8B",
     "board": "微博热搜榜",
     "tokens": [
-     "刘亦菲",
-     "共赴",
-     "智界",
-     "品牌",
-     "之夜"
+     "闲鱼",
+     "服务",
+     "代办"
     ]
    },
    {
-    "title": "我靠 眼花了？？？？本视频由即梦网页版制 你们的圣诞礼物没了要 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台",
+    "title": "我靠 眼花了？？？本视频由即梦网页版制作 你们的圣诞礼物没了要 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
@@ -477,7 +479,7 @@ window.CATCH_DATA = {
     "tokens": [
      "眼花",
      "网页",
-     "版制",
+     "制作",
      "圣诞礼物",
      "AI",
      "电脑",
@@ -502,69 +504,63 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Infinity Vision",
+    "title": "Hump Day",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Infinity%20Vision",
+    "url": "https://twitter.com/search?q=Hump%20Day",
     "board": "X Trending (24h)",
     "tokens": [
-     "Infinity",
-     "Vision"
+     "Hump",
+     "Day"
     ]
    },
    {
-    "title": "龙餐馆进入奥斯卡国际影片短名单",
+    "title": "刘德华朱丽蒨被偶遇",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 16997000,
-    "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%BE%99%E9%A4%90%E9%A6%86%E8%BF%9B%E5%85%A5%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95%23",
+    "heat": 15166000,
+    "rank": 13,
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E6%9C%B1%E4%B8%BD%E8%92%A8%E8%A2%AB%E5%81%B6%E9%81%87%23",
     "board": "今日头条热榜",
     "tokens": [
-     "餐馆",
-     "进入",
-     "奥斯卡",
-     "国际",
-     "影片",
-     "名单"
+     "刘德华",
+     "朱丽蒨",
+     "偶遇"
     ]
    },
    {
-    "title": "女儿高一物化学得很吃力，政史地靠听课分却挺高，我让女儿学文，老公坚决反对让学理，女儿没主意，怎么办？",
+    "title": "武汉这轮暴雪为什么下得又急又大？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2180000,
+    "heat": 2990000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2113292158740572090",
+    "url": "https://www.zhihu.com/question/2116110195482943765",
     "board": "知乎热榜",
     "tokens": [
-     "女儿",
-     "高一",
-     "化学",
-     "吃力",
-     "政史",
-     "地靠",
-     "听课",
-     "女儿"
+     "武汉",
+     "这轮",
+     "暴雪",
+     "下得"
     ]
    },
    {
-    "title": "中国人把毛乌素沙漠种没了",
+    "title": "复联5 滥用死亡",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 430000,
+    "heat": 860000,
     "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%8A%8A%E6%AF%9B%E4%B9%8C%E7%B4%A0%E6%B2%99%E6%BC%A0%E7%A7%8D%E6%B2%A1%E4%BA%86",
+    "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1",
     "board": "微博热搜榜",
     "tokens": [
-     "中国",
-     "毛乌素沙漠"
+     "复联",
+     "滥用",
+     "死亡"
     ]
    },
    {
@@ -597,68 +593,70 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Rotten Tomatoes",
+    "title": "Happy Hump",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=Rotten%20Tomatoes",
+    "url": "https://twitter.com/search?q=Happy%20Hump",
     "board": "X Trending (24h)",
     "tokens": [
-     "Rotten",
-     "Tomatoes"
+     "Happy",
+     "Hump"
     ]
    },
    {
-    "title": "吉林省委常委邱江被查",
+    "title": "高市早苗G20记者会避谈无核三原则",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 15380000,
-    "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%90%89%E6%9E%97%E7%9C%81%E5%A7%94%E5%B8%B8%E5%A7%94%E9%82%B1%E6%B1%9F%E8%A2%AB%E6%9F%A5%23",
+    "heat": 13723000,
+    "rank": 7,
+    "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E8%AE%B0%E8%80%85%E4%BC%9A%E9%81%BF%E8%B0%88%E6%97%A0%E6%A0%B8%E4%B8%89%E5%8E%9F%E5%88%99%23",
     "board": "今日头条热榜",
     "tokens": [
-     "吉林",
-     "省委常委",
-     "邱江"
+     "高市",
+     "早苗",
+     "G20",
+     "记者会",
+     "避谈",
+     "无核",
+     "原则"
     ]
    },
    {
-    "title": "如何评价电影《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）？",
+    "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1960000,
+    "heat": 2010000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2115435359433769225",
+    "url": "https://www.zhihu.com/question/2116234623311206103",
     "board": "知乎热榜",
     "tokens": [
-     "评价",
-     "电影",
-     "复仇者",
-     "联盟",
-     "毁灭",
-     "Avengers",
-     "Doomsday"
+     "红果",
+     "短剧",
+     "试推",
+     "1.9",
+     "元免",
+     "广告",
+     "折算",
+     "每月"
     ]
    },
    {
-    "title": "Astra20分钟还原碎纸文件",
+    "title": "国剧盛典内场",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 370000,
+    "heat": 860000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=Astra20%E5%88%86%E9%92%9F%E8%BF%98%E5%8E%9F%E7%A2%8E%E7%BA%B8%E6%96%87%E4%BB%B6",
+    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E5%86%85%E5%9C%BA",
     "board": "微博热搜榜",
     "tokens": [
-     "Astra20",
-     "分钟",
-     "还原",
-     "碎纸",
-     "文件"
+     "国剧",
+     "盛典"
     ]
    },
    {
@@ -693,71 +691,71 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Bucky Irving",
+    "title": "Pretti",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Bucky%20Irving",
+    "url": "https://twitter.com/search?q=Pretti",
     "board": "X Trending (24h)",
     "tokens": [
-     "Bucky",
-     "Irving"
+     "Pretti"
     ]
    },
    {
-    "title": "武汉积雪已达16厘米",
+    "title": "高市离开后墨西哥女总统表情亮了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 13916000,
-    "rank": 11,
-    "url": "https://so.toutiao.com/search?keyword=%23%E6%AD%A6%E6%B1%89%E7%A7%AF%E9%9B%AA%E5%B7%B2%E8%BE%BE16%E5%8E%98%E7%B1%B3%23",
+    "heat": 12417000,
+    "rank": 10,
+    "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86%23",
     "board": "今日头条热榜",
     "tokens": [
-     "武汉",
-     "积雪",
-     "已达",
-     "厘米"
+     "高市",
+     "离开",
+     "墨西哥",
+     "总统",
+     "表情"
     ]
    },
    {
-    "title": "欢迎来龙餐馆》进入 2027 奥斯卡国际影片初选短名单，你觉得最终入围的概率有多大？",
+    "title": "马斯克旗下 Grok 被指生成儿童性虐待及深度伪造色情内容，SpaceX 被起诉，股价跳水，具体情况如何？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1740000,
+    "heat": 2010000,
     "rank": 7,
-    "url": "https://www.zhihu.com/question/2116401260458988120",
+    "url": "https://www.zhihu.com/question/2108924074198033851",
     "board": "知乎热榜",
     "tokens": [
-     "欢迎",
-     "来龙",
-     "餐馆",
-     "进入",
-     "奥斯卡",
-     "国际",
-     "影片",
-     "初选"
+     "马斯克",
+     "旗下",
+     "Grok",
+     "生成",
+     "儿童",
+     "性虐待",
+     "深度",
+     "伪造"
     ]
    },
    {
-    "title": "龙餐馆进入奥斯卡国际影片短名单",
+    "title": "suk说白小纯越到关键时候越能站起来",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 360000,
+    "heat": 860000,
     "rank": 7,
-    "url": "https://s.weibo.com/weibo?q=%E9%BE%99%E9%A4%90%E9%A6%86%E8%BF%9B%E5%85%A5%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95",
+    "url": "https://s.weibo.com/weibo?q=suk%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B6%8A%E5%88%B0%E5%85%B3%E9%94%AE%E6%97%B6%E5%80%99%E8%B6%8A%E8%83%BD%E7%AB%99%E8%B5%B7%E6%9D%A5",
     "board": "微博热搜榜",
     "tokens": [
-     "餐馆",
-     "进入",
-     "奥斯卡",
-     "国际",
-     "影片",
-     "名单"
+     "suk",
+     "白小纯",
+     "关键",
+     "时候",
+     "越能",
+     "起来"
     ]
    },
    {
@@ -795,70 +793,66 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Matt Able",
+    "title": "Jokic",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 7,
-    "url": "https://twitter.com/search?q=Matt%20Able",
+    "url": "https://twitter.com/search?q=Jokic",
     "board": "X Trending (24h)",
     "tokens": [
-     "Matt",
-     "Able"
+     "Jokic"
     ]
    },
    {
-    "title": "特朗普：乌永远不会加入北约",
+    "title": "国防部第二位80后发言人来了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 12592000,
-    "rank": 8,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B9%8C%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E5%8A%A0%E5%85%A5%E5%8C%97%E7%BA%A6%23",
+    "heat": 11235000,
+    "rank": 5,
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E9%98%B2%E9%83%A8%E7%AC%AC%E4%BA%8C%E4%BD%8D80%E5%90%8E%E5%8F%91%E8%A8%80%E4%BA%BA%E6%9D%A5%E4%BA%86%23",
     "board": "今日头条热榜",
     "tokens": [
-     "特朗普",
-     "永远",
-     "不会",
-     "加入",
-     "北约"
+     "国防部",
+     "第二位",
+     "发言人"
     ]
    },
    {
-    "title": "媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题？",
+    "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1630000,
+    "heat": 1960000,
     "rank": 8,
-    "url": "https://www.zhihu.com/question/2116212930073191320",
+    "url": "https://www.zhihu.com/question/2116243809835152317",
     "board": "知乎热榜",
     "tokens": [
-     "媒体",
-     "四问",
-     "濒死",
-     "病猪",
-     "宰销",
-     "为何",
-     "获得",
-     "合格证"
+     "DeepSeek",
+     "逼近",
+     "tokens",
+     "人眼",
+     "根本",
+     "不了",
+     "这么",
+     "模型"
     ]
    },
    {
-    "title": "1米48妈妈带1米72女儿打针被当小孩",
+    "title": "轻享秋冬好食光",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 350000,
+    "heat": 860000,
     "rank": 8,
-    "url": "https://s.weibo.com/weibo?q=1%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9",
+    "url": "https://s.weibo.com/weibo?q=%E8%BD%BB%E4%BA%AB%E7%A7%8B%E5%86%AC%E5%A5%BD%E9%A3%9F%E5%85%89",
     "board": "微博热搜榜",
     "tokens": [
-     "妈妈",
-     "女儿",
-     "打针",
-     "小孩"
+     "轻享",
+     "秋冬",
+     "食光"
     ]
    },
    {
@@ -898,65 +892,66 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "#WWENXT",
+    "title": "#WednesdayMotivation",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 8,
-    "url": "https://twitter.com/search?q=%23WWENXT",
+    "url": "https://twitter.com/search?q=%23WednesdayMotivation",
     "board": "X Trending (24h)",
     "tokens": [
-     "WWENXT"
+     "WednesdayMotivation"
     ]
    },
    {
-    "title": "抢通冰雪中的生命线",
+    "title": "中原粮仓”韧性足",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 11394000,
+    "heat": 10166000,
     "rank": 9,
-    "url": "https://so.toutiao.com/search?keyword=%23%E6%8A%A2%E9%80%9A%E5%86%B0%E9%9B%AA%E4%B8%AD%E7%9A%84%E7%94%9F%E5%91%BD%E7%BA%BF%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E4%B8%AD%E5%8E%9F%E7%B2%AE%E4%BB%93%E2%80%9D%E9%9F%A7%E6%80%A7%E8%B6%B3%23",
     "board": "今日头条热榜",
     "tokens": [
-     "抢通",
-     "冰雪",
-     "生命线"
+     "中原",
+     "粮仓",
+     "韧性"
     ]
    },
    {
-    "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次 G20 峰会的看点有哪些？",
+    "title": "欢迎来龙餐馆》进入 2027 奥斯卡国际影片初选短名单，你觉得最终入围的概率有多大？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1520000,
+    "heat": 1840000,
     "rank": 9,
-    "url": "https://www.zhihu.com/question/2115872306731946888",
+    "url": "https://www.zhihu.com/question/2116401260458988120",
     "board": "知乎热榜",
     "tokens": [
-     "G20",
-     "峰会",
-     "日至",
-     "美国",
-     "佛罗里达州",
-     "迈阿密",
-     "举行",
-     "此次"
+     "欢迎",
+     "来龙",
+     "餐馆",
+     "进入",
+     "奥斯卡",
+     "国际",
+     "影片",
+     "初选"
     ]
    },
    {
-    "title": "复仇者联盟5",
+    "title": "青稚远点三杀",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 310000,
+    "heat": 860000,
     "rank": 9,
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5",
+    "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%BF%9C%E7%82%B9%E4%B8%89%E6%9D%80",
     "board": "微博热搜榜",
     "tokens": [
-     "复仇者",
-     "联盟"
+     "青稚",
+     "远点",
+     "三杀"
     ]
    },
    {
@@ -996,71 +991,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Doomsday",
+    "title": "Efraín Álvarez",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 9,
-    "url": "https://twitter.com/search?q=Doomsday",
+    "url": "https://twitter.com/search?q=Efra%C3%ADn%20%C3%81lvarez",
     "board": "X Trending (24h)",
     "tokens": [
-     "Doomsday"
+     "Efra",
+     "lvarez"
     ]
    },
    {
-    "title": "莫迪欲握手被特朗普无视",
+    "title": "拉夫罗夫G20现场当面回击默茨",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 10309000,
-    "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%8E%AB%E8%BF%AA%E6%AC%B2%E6%8F%A1%E6%89%8B%E8%A2%AB%E7%89%B9%E6%9C%97%E6%99%AE%E6%97%A0%E8%A7%86%23",
+    "heat": 9199000,
+    "rank": 14,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%8B%89%E5%A4%AB%E7%BD%97%E5%A4%ABG20%E7%8E%B0%E5%9C%BA%E5%BD%93%E9%9D%A2%E5%9B%9E%E5%87%BB%E9%BB%98%E8%8C%A8%23",
     "board": "今日头条热榜",
     "tokens": [
-     "莫迪欲",
-     "握手",
-     "特朗普",
-     "无视"
+     "拉夫罗夫",
+     "G20",
+     "当面",
+     "回击",
+     "默茨"
     ]
    },
    {
-    "title": "英伟达暂停对华出货 L20 、 RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？",
+    "title": "问界新 M7 上市 1 小时大定突破 5800 台，该车型热销的核心原因是什么？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1520000,
+    "heat": 1290000,
     "rank": 10,
-    "url": "https://www.zhihu.com/question/2116175132351910211",
+    "url": "https://www.zhihu.com/question/2116284249565294788",
     "board": "知乎热榜",
     "tokens": [
-     "伟达",
-     "暂停",
-     "对华",
-     "出货",
-     "L20",
-     "RTX",
-     "Pro",
-     "四款"
+     "问界",
+     "M7",
+     "上市",
+     "小时",
+     "大定",
+     "突破",
+     "该车",
+     "热销"
     ]
    },
    {
-    "title": "救援物资陆续抵达会宁地震灾区",
+    "title": "台独遭当头暴击",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 280000,
+    "heat": 860000,
     "rank": 10,
-    "url": "https://s.weibo.com/weibo?q=%E6%95%91%E6%8F%B4%E7%89%A9%E8%B5%84%E9%99%86%E7%BB%AD%E6%8A%B5%E8%BE%BE%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA",
+    "url": "https://s.weibo.com/weibo?q=%E5%8F%B0%E7%8B%AC%E9%81%AD%E5%BD%93%E5%A4%B4%E6%9A%B4%E5%87%BB",
     "board": "微博热搜榜",
     "tokens": [
-     "救援",
-     "物资",
-     "陆续",
-     "抵达",
-     "会宁",
-     "地震",
-     "灾区"
+     "台独",
+     "当头",
+     "暴击"
     ]
    },
    {
@@ -1093,87 +1086,91 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Minnesota",
+    "title": "Edgar",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 10,
-    "url": "https://twitter.com/search?q=Minnesota",
+    "url": "https://twitter.com/search?q=Edgar",
     "board": "X Trending (24h)",
     "tokens": [
-     "Minnesota"
+     "Edgar"
     ]
    }
   ],
   "ranking": [
    {
-    "title": "多位政要晒与习主席同框照",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 25357000,
-    "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%9A%E4%BD%8D%E6%94%BF%E8%A6%81%E6%99%92%E4%B8%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%90%8C%E6%A1%86%E7%85%A7%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "多位",
-     "政要",
-     "主席",
-     "同框照"
-    ]
-   },
-   {
-    "title": "习近平继续出席G20峰会",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904800,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%BB%A7%E7%BB%AD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "习近平",
-     "继续",
-     "出席",
-     "G20",
-     "峰会"
-    ]
-   },
-   {
-    "title": "宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？",
+    "title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6540000,
+    "heat": 19310000,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2116298525655033367",
+    "url": "https://www.zhihu.com/question/2116436456860395057",
     "board": "知乎热榜",
     "tokens": [
-     "宇树",
-     "科技",
-     "公告",
-     "拟用",
-     "闲置",
-     "资金",
-     "理财",
-     "怎样"
+     "美元",
+     "首在",
+     "迈阿密",
+     "举行",
+     "会晤",
+     "信息",
+     "值得",
+     "关注"
     ]
    },
    {
-    "title": "程序员1年迟到2852分钟被辞退",
+    "title": "中美元首迈阿密会晤为何规格特殊",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 16761000,
+    "rank": 1,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BF%88%E9%98%BF%E5%AF%86%E4%BC%9A%E6%99%A4%E4%B8%BA%E4%BD%95%E8%A7%84%E6%A0%BC%E7%89%B9%E6%AE%8A%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "美元",
+     "迈阿密",
+     "会晤",
+     "为何",
+     "规格",
+     "特殊"
+    ]
+   },
+   {
+    "title": "习近平主席为全球增长提供重要指引",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7904100,
+    "rank": 1,
+    "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "习近平",
+     "主席",
+     "全球",
+     "增长",
+     "提供",
+     "重要",
+     "指引"
+    ]
+   },
+   {
+    "title": "TEC无缘刺激杯决赛",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 1140000,
+    "heat": 1270000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E7%A8%8B%E5%BA%8F%E5%91%981%E5%B9%B4%E8%BF%9F%E5%88%B02852%E5%88%86%E9%92%9F%E8%A2%AB%E8%BE%9E%E9%80%80",
+    "url": "https://s.weibo.com/weibo?q=TEC%E6%97%A0%E7%BC%98%E5%88%BA%E6%BF%80%E6%9D%AF%E5%86%B3%E8%B5%9B",
     "board": "微博热搜榜",
     "tokens": [
-     "程序员",
-     "迟到",
-     "分钟",
-     "辞退"
+     "TEC",
+     "无缘",
+     "刺激",
+     "决赛"
     ]
    },
    {
@@ -1234,16 +1231,17 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Pretti",
+    "title": "Bucky Irving",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 1,
-    "url": "https://twitter.com/search?q=Pretti",
+    "url": "https://twitter.com/search?q=Bucky%20Irving",
     "board": "X Trending (24h)",
     "tokens": [
-     "Pretti"
+     "Bucky",
+     "Irving"
     ]
    },
    {
@@ -1280,73 +1278,74 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "特朗普：不支持台湾地区领导人的举动",
+    "title": "华春莹再度担任外交部新闻发言人",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 22944000,
+    "heat": 22625000,
     "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%BA%A6%E6%8B%85%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E6%96%B0%E9%97%BB%E5%8F%91%E8%A8%80%E4%BA%BA%23",
     "board": "今日头条热榜",
     "tokens": [
-     "特朗普",
-     "支持",
-     "台湾地区",
-     "领导人",
-     "举动"
+     "华春莹",
+     "再度",
+     "担任",
+     "外交部",
+     "新闻",
+     "发言人"
     ]
    },
    {
-    "title": "习近平出席特朗普举行的晚宴",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7808500,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E7%9A%84%E6%99%9A%E5%AE%B4&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "习近平",
-     "出席",
-     "特朗普",
-     "举行",
-     "晚宴"
-    ]
-   },
-   {
-    "title": "家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？",
+    "title": "G20 晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2930000,
+    "heat": 11030000,
     "rank": 2,
-    "url": "https://www.zhihu.com/question/2116136901677692748",
+    "url": "https://www.zhihu.com/question/2116267446273438189",
     "board": "知乎热榜",
     "tokens": [
-     "家委会",
-     "计划",
-     "班费",
-     "支出",
-     "老师",
-     "礼物",
-     "校方",
-     "叫停"
+     "G20",
+     "晚宴",
+     "蟹肉",
+     "牛柳",
+     "配海",
+     "鲈鱼",
+     "苹果",
+     "甜点"
     ]
    },
    {
-    "title": "复联5烂番茄创系列最低",
+    "title": "特朗普：与习主席关系比好还好",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7808200,
+    "rank": 2,
+    "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%85%B3%E7%B3%BB%E6%AF%94%E5%A5%BD%E8%BF%98%E5%A5%BD&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "特朗普",
+     "与习",
+     "主席",
+     "关系",
+     "比好",
+     "还好"
+    ]
+   },
+   {
+    "title": "民航局回应充电宝新规",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 850000,
+    "heat": 860000,
     "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%83%82%E7%95%AA%E8%8C%84%E5%88%9B%E7%B3%BB%E5%88%97%E6%9C%80%E4%BD%8E",
+    "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
     "board": "微博热搜榜",
     "tokens": [
-     "复联",
-     "番茄",
-     "系列",
-     "最低"
+     "民航局",
+     "充电",
+     "宝新规"
     ]
    },
    {
@@ -1401,36 +1400,34 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Tamara",
+    "title": "Good Wednesday",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Tamara",
+    "url": "https://twitter.com/search?q=Good%20Wednesday",
     "board": "X Trending (24h)",
     "tokens": [
-     "Tamara"
+     "Good",
+     "Wednesday"
     ]
    },
    {
-    "title": "G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？",
+    "title": "视频丨2026年中美元首四次会晤的精彩瞬间",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34701248",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34709302",
     "board": "澎湃新闻",
     "tokens": [
-     "G20",
-     "领导人",
-     "齐聚",
-     "特朗普",
-     "冬季",
-     "白宫",
-     "海湖",
-     "庄园"
+     "美元",
+     "四次",
+     "会晤",
+     "精彩",
+     "瞬间"
     ]
    },
    {
@@ -1450,72 +1447,73 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "中国经济稳中有进向新向优",
+    "title": "六张网”托起热气腾腾的日子",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 20761000,
+    "heat": 18524000,
     "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%A8%B3%E4%B8%AD%E6%9C%89%E8%BF%9B%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90%23",
     "board": "今日头条热榜",
     "tokens": [
-     "中国",
-     "经济",
-     "稳中有进"
+     "六张",
+     "托起",
+     "热气腾腾",
+     "日子"
     ]
    },
    {
-    "title": "中美元首达成重要共识",
+    "title": "高市离开后墨西哥女总统表情亮了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7712700,
+    "heat": 7713300,
     "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "美元",
-     "达成",
-     "重要",
-     "共识"
+     "高市",
+     "离开",
+     "墨西哥",
+     "总统",
+     "表情"
     ]
    },
    {
-    "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？",
+    "title": "特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2660000,
+    "heat": 3830000,
     "rank": 3,
-    "url": "https://www.zhihu.com/question/2116234623311206103",
+    "url": "https://www.zhihu.com/question/2116511518892356897",
     "board": "知乎热榜",
     "tokens": [
-     "红果",
-     "短剧",
-     "试推",
-     "1.9",
-     "元免",
-     "广告",
-     "折算",
-     "每月"
+     "特朗普",
+     "美方",
+     "对台",
+     "政策",
+     "不变",
+     "支持",
+     "台湾地区",
+     "领导人"
     ]
    },
    {
-    "title": "全国粮食产量连续3年稳超1.4万亿斤",
+    "title": "一图解读11月我国经济运行亮点",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 680000,
+    "heat": 860000,
     "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E7%B2%AE%E9%A3%9F%E4%BA%A7%E9%87%8F%E8%BF%9E%E7%BB%AD3%E5%B9%B4%E7%A8%B3%E8%B6%851.4%E4%B8%87%E4%BA%BF%E6%96%A4",
+    "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%9B%BE%E8%A7%A3%E8%AF%BB11%E6%9C%88%E6%88%91%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%BF%90%E8%A1%8C%E4%BA%AE%E7%82%B9",
     "board": "微博热搜榜",
     "tokens": [
-     "全国",
-     "粮食产量",
-     "连续",
-     "稳超",
-     "1.4",
-     "万亿斤"
+     "一图",
+     "解读",
+     "我国",
+     "经济运行",
+     "亮点"
     ]
    },
    {
@@ -1576,36 +1574,37 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "NCAA",
+    "title": "Joe Judge",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=NCAA",
+    "url": "https://twitter.com/search?q=Joe%20Judge",
     "board": "X Trending (24h)",
     "tokens": [
-     "NCAA"
+     "Joe",
+     "Judge"
     ]
    },
    {
-    "title": "国防部二问高市政府：到底想把日本的未来与地区和平安全引向何方",
+    "title": "特朗普突然结束发言：我要走了，我要和习主席共进晚餐，不能让他等我",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34703284",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34711787",
     "board": "澎湃新闻",
     "tokens": [
-     "国防部",
-     "二问",
-     "市政府",
-     "到底",
-     "日本",
-     "未来",
-     "地区",
-     "和平"
+     "特朗普",
+     "突然",
+     "结束",
+     "发言",
+     "我要",
+     "我要",
+     "主席",
+     "进晚餐"
     ]
    },
    {
@@ -1629,77 +1628,74 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "特朗普：美国愿向中国出口更多芯片",
+    "title": "特朗普点名赖清德 “台独”遭暴击",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 18785000,
+    "heat": 20472000,
     "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E8%B5%96%E6%B8%85%E5%BE%B7+%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D%E9%81%AD%E6%9A%B4%E5%87%BB%23",
     "board": "今日头条热榜",
     "tokens": [
      "特朗普",
-     "美国",
-     "愿向",
-     "中国",
-     "出口",
-     "芯片"
+     "点名",
+     "赖清德",
+     "台独",
+     "遭暴击"
     ]
    },
    {
-    "title": "11月国民经济成绩单公布",
+    "title": "数读消费市场新动向",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7616600,
+    "heat": 7618900,
     "rank": 4,
-    "url": "https://www.baidu.com/s?wd=11%E6%9C%88%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E6%88%90%E7%BB%A9%E5%8D%95%E5%85%AC%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "国民经济",
-     "成绩单",
-     "公布"
+     "数读",
+     "消费市场",
+     "新动向"
     ]
    },
    {
-    "title": "于东来称胖东来保洁月薪达到八、九千元，最低员工工资可能在六千元，为啥胖东来能给保洁开这么高的工资？",
+    "title": "复联 5》烂番茄新鲜度 50%，或成系列最低分，你看后观感如何？这个评级客观吗？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2400000,
+    "heat": 3410000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2116220169064390694",
+    "url": "https://www.zhihu.com/question/2116488076625305727",
     "board": "知乎热榜",
     "tokens": [
-     "东来",
-     "称胖",
-     "东来",
-     "保洁",
-     "月薪",
-     "达到",
-     "九千元",
-     "最低"
+     "复联",
+     "番茄",
+     "新鲜度",
+     "50%",
+     "或成",
+     "系列",
+     "最低",
+     "观感"
     ]
    },
    {
-    "title": "和刘亦菲共赴智界品牌之夜",
+    "title": "闲鱼服务代办可以办哪些事",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 460000,
+    "heat": 860000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E5%92%8C%E5%88%98%E4%BA%A6%E8%8F%B2%E5%85%B1%E8%B5%B4%E6%99%BA%E7%95%8C%E5%93%81%E7%89%8C%E4%B9%8B%E5%A4%9C",
+    "url": "https://s.weibo.com/weibo?q=%E9%97%B2%E9%B1%BC%E6%9C%8D%E5%8A%A1%E4%BB%A3%E5%8A%9E%E5%8F%AF%E4%BB%A5%E5%8A%9E%E5%93%AA%E4%BA%9B%E4%BA%8B",
     "board": "微博热搜榜",
     "tokens": [
-     "刘亦菲",
-     "共赴",
-     "智界",
-     "品牌",
-     "之夜"
+     "闲鱼",
+     "服务",
+     "代办"
     ]
    },
    {
-    "title": "我靠 眼花了？？？？本视频由即梦网页版制 你们的圣诞礼物没了要 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台",
+    "title": "我靠 眼花了？？？本视频由即梦网页版制作 你们的圣诞礼物没了要 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
@@ -1710,7 +1706,7 @@ window.CATCH_DATA = {
     "tokens": [
      "眼花",
      "网页",
-     "版制",
+     "制作",
      "圣诞礼物",
      "AI",
      "电脑",
@@ -1753,37 +1749,37 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Infinity Vision",
+    "title": "Hump Day",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Infinity%20Vision",
+    "url": "https://twitter.com/search?q=Hump%20Day",
     "board": "X Trending (24h)",
     "tokens": [
-     "Infinity",
-     "Vision"
+     "Hump",
+     "Day"
     ]
    },
    {
-    "title": "山西晋中违规访古调查：花几百元可进入未开放国家级文保古建，珍贵壁画可轻易触碰",
+    "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34702668",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
     "board": "澎湃新闻",
     "tokens": [
-     "山西晋",
-     "违规",
-     "访古",
-     "调查",
-     "几百元",
-     "进入",
-     "开放",
-     "国家级"
+     "民航局",
+     "充电",
+     "宝新",
+     "国标",
+     "考虑",
+     "存量",
+     "因素",
+     "广泛"
     ]
    },
    {
@@ -1802,68 +1798,65 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "吉林省委常委邱江被查",
+    "title": "国防部第二位80后发言人来了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 15380000,
+    "heat": 11235000,
     "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%90%89%E6%9E%97%E7%9C%81%E5%A7%94%E5%B8%B8%E5%A7%94%E9%82%B1%E6%B1%9F%E8%A2%AB%E6%9F%A5%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E9%98%B2%E9%83%A8%E7%AC%AC%E4%BA%8C%E4%BD%8D80%E5%90%8E%E5%8F%91%E8%A8%80%E4%BA%BA%E6%9D%A5%E4%BA%86%23",
     "board": "今日头条热榜",
     "tokens": [
-     "吉林",
-     "省委常委",
-     "邱江"
+     "国防部",
+     "第二位",
+     "发言人"
     ]
    },
    {
-    "title": "电脑价格创纪录上涨",
+    "title": "武汉这场雪为何这么大",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7520599,
+    "heat": 7519800,
     "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E5%88%9B%E7%BA%AA%E5%BD%95%E4%B8%8A%E6%B6%A8&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E8%BF%99%E5%9C%BA%E9%9B%AA%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%A4%A7&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "电脑",
-     "价格",
-     "创纪录",
-     "上涨"
+     "武汉",
+     "这场",
+     "为何",
+     "这么"
     ]
    },
    {
-    "title": "女儿高一物化学得很吃力，政史地靠听课分却挺高，我让女儿学文，老公坚决反对让学理，女儿没主意，怎么办？",
+    "title": "武汉这轮暴雪为什么下得又急又大？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2180000,
+    "heat": 2990000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2113292158740572090",
+    "url": "https://www.zhihu.com/question/2116110195482943765",
     "board": "知乎热榜",
     "tokens": [
-     "女儿",
-     "高一",
-     "化学",
-     "吃力",
-     "政史",
-     "地靠",
-     "听课",
-     "女儿"
+     "武汉",
+     "这轮",
+     "暴雪",
+     "下得"
     ]
    },
    {
-    "title": "中国人把毛乌素沙漠种没了",
+    "title": "复联5 滥用死亡",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 430000,
+    "heat": 860000,
     "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%8A%8A%E6%AF%9B%E4%B9%8C%E7%B4%A0%E6%B2%99%E6%BC%A0%E7%A7%8D%E6%B2%A1%E4%BA%86",
+    "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1",
     "board": "微博热搜榜",
     "tokens": [
-     "中国",
-     "毛乌素沙漠"
+     "复联",
+     "滥用",
+     "死亡"
     ]
    },
    {
@@ -1916,105 +1909,100 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Rotten Tomatoes",
+    "title": "Happy Hump",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=Rotten%20Tomatoes",
+    "url": "https://twitter.com/search?q=Happy%20Hump",
     "board": "X Trending (24h)",
     "tokens": [
-     "Rotten",
-     "Tomatoes"
+     "Happy",
+     "Hump"
     ]
    },
    {
-    "title": "言短意长｜地震前已为会宁常住人口投保，给当地政府点赞",
+    "title": "冷门“顶流”｜“一字十万”之后，他更想为甲骨文研究铺路",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34704371",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34704369",
     "board": "澎湃新闻",
     "tokens": [
-     "言短",
-     "意长",
-     "地震",
-     "会宁",
-     "常住人口",
-     "投保",
-     "当地政府",
-     "点赞"
+     "冷门",
+     "顶流",
+     "一字",
+     "十万",
+     "甲骨文",
+     "研究",
+     "铺路"
     ]
    },
    {
-    "title": "龙餐馆进入奥斯卡国际影片短名单",
+    "title": "广东加入下雪群聊",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 16997000,
+    "heat": 7425400,
     "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%BE%99%E9%A4%90%E9%A6%86%E8%BF%9B%E5%85%A5%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "餐馆",
-     "进入",
-     "奥斯卡",
-     "国际",
-     "影片",
-     "名单"
-    ]
-   },
-   {
-    "title": "复联5》口碑崩了",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7423700,
-    "rank": 6,
-    "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E5%8F%A3%E7%A2%91%E5%B4%A9%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%8A%A0%E5%85%A5%E4%B8%8B%E9%9B%AA%E7%BE%A4%E8%81%8A&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "复联",
-     "口碑"
+     "广东",
+     "加入",
+     "下雪",
+     "群聊"
     ]
    },
    {
-    "title": "如何评价电影《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）？",
+    "title": "车船税将进行调整",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 6815000,
+    "rank": 6,
+    "url": "https://so.toutiao.com/search?keyword=%23%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%B0%86%E8%BF%9B%E8%A1%8C%E8%B0%83%E6%95%B4%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "车船税",
+     "调整"
+    ]
+   },
+   {
+    "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你能接受吗？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1960000,
+    "heat": 2010000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2115435359433769225",
+    "url": "https://www.zhihu.com/question/2116234623311206103",
     "board": "知乎热榜",
     "tokens": [
-     "评价",
-     "电影",
-     "复仇者",
-     "联盟",
-     "毁灭",
-     "Avengers",
-     "Doomsday"
+     "红果",
+     "短剧",
+     "试推",
+     "1.9",
+     "元免",
+     "广告",
+     "折算",
+     "每月"
     ]
    },
    {
-    "title": "Astra20分钟还原碎纸文件",
+    "title": "国剧盛典内场",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 370000,
+    "heat": 860000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=Astra20%E5%88%86%E9%92%9F%E8%BF%98%E5%8E%9F%E7%A2%8E%E7%BA%B8%E6%96%87%E4%BB%B6",
+    "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E5%86%85%E5%9C%BA",
     "board": "微博热搜榜",
     "tokens": [
-     "Astra20",
-     "分钟",
-     "还原",
-     "碎纸",
-     "文件"
+     "国剧",
+     "盛典"
     ]
    },
    {
@@ -2069,17 +2057,16 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Bucky Irving",
+    "title": "Pretti",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Bucky%20Irving",
+    "url": "https://twitter.com/search?q=Pretti",
     "board": "X Trending (24h)",
     "tokens": [
-     "Bucky",
-     "Irving"
+     "Pretti"
     ]
    },
    {
@@ -2103,61 +2090,63 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "莫迪欲握手被特朗普无视",
+    "title": "高市早苗G20记者会避谈无核三原则",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 10309000,
+    "heat": 13723000,
     "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%8E%AB%E8%BF%AA%E6%AC%B2%E6%8F%A1%E6%89%8B%E8%A2%AB%E7%89%B9%E6%9C%97%E6%99%AE%E6%97%A0%E8%A7%86%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E8%AE%B0%E8%80%85%E4%BC%9A%E9%81%BF%E8%B0%88%E6%97%A0%E6%A0%B8%E4%B8%89%E5%8E%9F%E5%88%99%23",
     "board": "今日头条热榜",
     "tokens": [
-     "莫迪欲",
-     "握手",
-     "特朗普",
-     "无视"
+     "高市",
+     "早苗",
+     "G20",
+     "记者会",
+     "避谈",
+     "无核",
+     "原则"
     ]
    },
    {
-    "title": "第四套人民币贰角纸币上的姑娘是谁",
+    "title": "不要可怜孩子冷 可怜的是家长”",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7333900,
+    "heat": 7331799,
     "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E7%AC%AC%E5%9B%9B%E5%A5%97%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%B0%E8%A7%92%E7%BA%B8%E5%B8%81%E4%B8%8A%E7%9A%84%E5%A7%91%E5%A8%98%E6%98%AF%E8%B0%81&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7+%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "第四套",
-     "人民币",
-     "贰角",
-     "纸币",
-     "姑娘"
+     "不要",
+     "可怜",
+     "孩子",
+     "可怜",
+     "家长"
     ]
    }
   ],
   "resonance": [
    {
-    "token": "奥斯卡",
+    "token": "G20",
     "platforms": [
      "news",
-     "weibo",
      "zhihu"
     ],
     "count": 3
    },
    {
-    "token": "复仇者",
+    "token": "迈阿密",
     "platforms": [
-     "weibo",
+     "news",
      "zhihu"
     ],
     "count": 2
    },
    {
-    "token": "Doomsday",
+    "token": "特朗普",
     "platforms": [
-     "x",
+     "news",
      "zhihu"
     ],
     "count": 2
@@ -2252,12 +2241,12 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "news": 82968000,
-    "zhihu": 2660000,
-    "weibo": 770000,
-    "douyin": 5000
+    "weibo": 440000,
+    "douyin": 5000,
+    "zhihu": 34170000,
+    "news": 39808800
    },
-   "heat": 86403000,
+   "heat": 74423800,
    "members": [
     {
      "platform": "news",
@@ -3023,29 +3012,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 0,
-    "videos_skipped": 84,
     "collected": 75,
-    "want": 1000,
-    "queries": [
-     "迈阿密",
-     "特朗普",
-     "台湾地区",
-     "领导人",
-     "莫迪欲",
-     "G20",
-     "念多国"
-    ],
-    "cached": 75,
-    "fresh": 0,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 3096,
-    "search_retries": 3,
-    "throttled": true,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 8.0,
@@ -3323,15 +3293,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-01T15:00:00+08:00",
-      "label": "15:00",
-      "total": 240000,
-      "platforms": {
-       "weibo": 240000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-02T16:00:00+08:00",
       "label": "16:00",
       "total": 72411000,
@@ -3574,16 +3535,28 @@ window.CATCH_DATA = {
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-16T23:00:00+08:00",
+      "label": "23:00",
+      "total": 74423800,
+      "platforms": {
+       "weibo": 440000,
+       "douyin": 5000,
+       "zhihu": 34170000,
+       "news": 39808800
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-16T13:05:02.511617+08:00",
+    "updatedAt": "2026-12-16T23:52:23.211293+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 18,
     "level": "低"
    },
-   "summary": "本事件由 4 个平台共振（douyin / news / weibo / zhihu），综合热度约 86,403,000，各平台分项为 news 82968000 + zhihu 2660000 + weibo 770000 + douyin 5000。本轮触发条目共 10 条，热度居前的是「特朗普：不支持台湾地区领导人的举动」等。系统抓取的真实热评样本 75 条，其中 75 条与本事件相关，近 30 天内发布的有 13 条；情绪分布为积极 8.0%、中性 92.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 4 个平台共振（douyin / news / weibo / zhihu），综合热度约 74,423,800，各平台分项为 weibo 440000 + douyin 5000 + zhihu 34170000 + news 39808800。本轮触发条目共 10 条，热度居前的是「特朗普：不支持台湾地区领导人的举动」等。系统抓取的真实热评样本 75 条，其中 75 条与本事件相关，近 30 天内发布的有 13 条；情绪分布为积极 8.0%、中性 92.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -3595,7 +3568,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 86,403,000（news 82968000 + zhihu 2660000 + weibo 770000 + douyin 5000）"
+     "value": "约 74,423,800（weibo 440000 + douyin 5000 + zhihu 34170000 + news 39808800）"
     },
     {
      "label": "触发条目",
@@ -3627,13 +3600,13 @@ window.CATCH_DATA = {
     "methods": []
    },
    "timeline": [],
-   "sourceCount": 16,
+   "sourceCount": 10,
    "resonance": 4,
    "commentRelevance": {
     "tokens": [
      "特朗普",
-     "美联储",
      "领导人",
+     "美联储",
      "央行",
      "峰会",
      "美国"
@@ -3664,11 +3637,10 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "news": 16997000,
-    "zhihu": 1740000,
-    "weibo": 360000
+    "zhihu": 1840000,
+    "news": 4866000
    },
-   "heat": 19097000,
+   "heat": 6706000,
    "members": [
     {
      "platform": "news",
@@ -3697,20 +3669,7 @@ window.CATCH_DATA = {
    ],
    "comments": [],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 0,
-    "videos_skipped": 0,
-    "collected": 0,
-    "want": 1000,
-    "queries": [
-     "奥斯卡"
-    ],
-    "cached": 0,
-    "fresh": 0,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "collected": 0
    },
    "sentiment": {
     "positive": 0.0,
@@ -3790,15 +3749,6 @@ window.CATCH_DATA = {
    "wordcloudBasis": "仅榜单标题（本轮无相关热评）",
    "trend": {
     "series": [
-     {
-      "t": "2026-12-01T15:00:00+08:00",
-      "label": "15:00",
-      "total": 880000,
-      "platforms": {
-       "news": 880000
-      },
-      "type": "measured"
-     },
      {
       "t": "2026-12-02T16:00:00+08:00",
       "label": "16:00",
@@ -4020,16 +3970,26 @@ window.CATCH_DATA = {
        "weibo": 360000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-16T23:00:00+08:00",
+      "label": "23:00",
+      "total": 6706000,
+      "platforms": {
+       "zhihu": 1840000,
+       "news": 4866000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-16T13:05:02.515029+08:00",
+    "updatedAt": "2026-12-16T23:52:23.238252+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 18,
     "level": "低"
    },
-   "summary": "本事件由 3 个平台共振（news / weibo / zhihu），综合热度约 19,097,000，各平台分项为 news 16997000 + zhihu 1740000 + weibo 360000。本轮触发条目共 3 条，热度居前的是「龙餐馆进入奥斯卡国际影片短名单」等。系统抓取的真实热评样本 0 条，其中 0 条与本事件相关，近 30 天内发布的有 0 条；情绪分布为积极 0.0%、中性 0.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 3 个平台共振（news / weibo / zhihu），综合热度约 6,706,000，各平台分项为 zhihu 1840000 + news 4866000。本轮触发条目共 3 条，热度居前的是「龙餐馆进入奥斯卡国际影片短名单」等。系统抓取的真实热评样本 0 条，其中 0 条与本事件相关，近 30 天内发布的有 0 条；情绪分布为积极 0.0%、中性 0.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -4041,7 +4001,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 19,097,000（news 16997000 + zhihu 1740000 + weibo 360000）"
+     "value": "约 6,706,000（zhihu 1840000 + news 4866000）"
     },
     {
      "label": "触发条目",
@@ -4080,13 +4040,13 @@ window.CATCH_DATA = {
      "斯卡国际影片",
      "奥斯卡国际影",
      "际影片短名单",
-     "国际影片短名",
+     "进入奥斯卡国",
+     "卡国际影片短",
      "馆进入奥斯卡",
+     "龙餐馆进入奥",
      "入奥斯卡国际",
      "餐馆进入奥斯",
-     "进入奥斯卡国",
-     "龙餐馆进入奥",
-     "卡国际影片短"
+     "国际影片短名"
     ],
     "total": 0,
     "relevant": 0,
@@ -4114,11 +4074,11 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 3340000,
-    "weibo": 310000,
-    "x": 5000
+    "x": 15000,
+    "zhihu": 16620000,
+    "news": 1627000
    },
-   "heat": 3655000,
+   "heat": 18262000,
    "members": [
     {
      "platform": "zhihu",
@@ -4845,26 +4805,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 0,
-    "videos_skipped": 111,
     "collected": 429,
-    "want": 1000,
-    "queries": [
-     "复仇者",
-     "罗伯特",
-     "唐尼演",
-     "Doomsday"
-    ],
-    "cached": 429,
-    "fresh": 0,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 346,
-    "search_retries": 6,
-    "throttled": true,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 8.0,
@@ -5178,13 +5122,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-01T15:00:00+08:00",
-      "label": "15:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-12-02T16:00:00+08:00",
       "label": "16:00",
       "total": 1635000,
@@ -5408,16 +5345,27 @@ window.CATCH_DATA = {
        "x": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-16T23:00:00+08:00",
+      "label": "23:00",
+      "total": 18262000,
+      "platforms": {
+       "x": 15000,
+       "zhihu": 16620000,
+       "news": 1627000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-16T13:05:02.591538+08:00",
+    "updatedAt": "2026-12-16T23:52:23.346674+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 28,
     "level": "低"
    },
-   "summary": "本事件由 3 个平台共振（weibo / x / zhihu），综合热度约 3,655,000，各平台分项为 zhihu 3340000 + weibo 310000 + x 5000。本轮触发条目共 5 条，热度居前的是「如何评价电影《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）？」等。系统抓取的真实热评样本 429 条，其中 429 条与本事件相关，近 30 天内发布的有 426 条；情绪分布为积极 8.0%、中性 88.3%、消极 3.8%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 3 个平台共振（weibo / x / zhihu），综合热度约 18,262,000，各平台分项为 x 15000 + zhihu 16620000 + news 1627000。本轮触发条目共 5 条，热度居前的是「如何评价电影《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）？」等。系统抓取的真实热评样本 429 条，其中 429 条与本事件相关，近 30 天内发布的有 426 条；情绪分布为积极 8.0%、中性 88.3%、消极 3.8%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -5429,7 +5377,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 3,655,000（zhihu 3340000 + weibo 310000 + x 5000）"
+     "value": "约 18,262,000（x 15000 + zhihu 16620000 + news 1627000）"
     },
     {
      "label": "触发条目",
@@ -5494,11 +5442,8 @@ window.CATCH_DATA = {
     "news",
     "weibo"
    ],
-   "platformHeat": {
-    "news": 5658000,
-    "weibo": 140000
-   },
-   "heat": 5798000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "news",
@@ -5519,23 +5464,7 @@ window.CATCH_DATA = {
    ],
    "comments": [],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 0,
-    "videos_skipped": 23,
-    "collected": 0,
-    "want": 1000,
-    "queries": [
-     "连斯基",
-     "称如能"
-    ],
-    "cached": 0,
-    "fresh": 0,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "search_retries": 1,
-    "throttled": true,
-    "complete": false,
-    "target": 1000
+    "collected": 0
    },
    "sentiment": {
     "positive": 0.0,
@@ -5600,13 +5529,6 @@ window.CATCH_DATA = {
    "wordcloudBasis": "仅榜单标题（本轮无相关热评）",
    "trend": {
     "series": [
-     {
-      "t": "2026-11-29T21:00:00+08:00",
-      "label": "21:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
      {
       "t": "2026-11-30T07:00:00+08:00",
       "label": "07:00",
@@ -5833,16 +5755,23 @@ window.CATCH_DATA = {
        "weibo": 140000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-16T23:00:00+08:00",
+      "label": "23:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-16T13:05:02.594721+08:00",
+    "updatedAt": "2026-12-16T23:52:23.361890+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 18,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 5,798,000，各平台分项为 news 5658000 + weibo 140000。本轮触发条目共 2 条，热度居前的是「泽连斯基称如能停战愿立即下台」等。系统抓取的真实热评样本 0 条，其中 0 条与本事件相关，近 30 天内发布的有 0 条；情绪分布为积极 0.0%、中性 0.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 0，各平台分项为 未拆分。本轮触发条目共 2 条，热度居前的是「泽连斯基称如能停战愿立即下台」等。系统抓取的真实热评样本 0 条，其中 0 条与本事件相关，近 30 天内发布的有 0 条；情绪分布为积极 0.0%、中性 0.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -5854,7 +5783,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 5,798,000（news 5658000 + weibo 140000）"
+     "value": "约 0（未拆分）"
     },
     {
      "label": "触发条目",
@@ -5917,10 +5846,9 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 1520000,
-    "news": 5000
+    "news": 688000
    },
-   "heat": 1525000,
+   "heat": 688000,
    "members": [
     {
      "platform": "zhihu",
@@ -6622,26 +6550,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 1,
-    "videos_skipped": 25,
     "collected": 42,
-    "want": 1000,
-    "queries": [
-     "GPT",
-     "6.3",
-     "年轻人",
-     "操作电脑",
-     "OpenAI"
-    ],
-    "cached": 0,
-    "fresh": 42,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "search_retries": 3,
-    "throttled": true,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 11.9,
@@ -6915,16 +6827,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-11-27T09:00:00+08:00",
-      "label": "09:00",
-      "total": 685000,
-      "platforms": {
-       "zhihu": 680000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-27T22:00:00+08:00",
       "label": "22:00",
       "total": 4766000,
@@ -7151,16 +7053,25 @@ window.CATCH_DATA = {
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-16T23:00:00+08:00",
+      "label": "23:00",
+      "total": 688000,
+      "platforms": {
+       "news": 688000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-16T13:05:02.604716+08:00",
+    "updatedAt": "2026-12-16T23:52:23.396957+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 25,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 1,525,000，各平台分项为 zhihu 1520000 + news 5000。本轮触发条目共 2 条，热度居前的是「GPT-6.3 称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？」等。系统抓取的真实热评样本 42 条，其中 42 条与本事件相关，近 30 天内发布的有 42 条；情绪分布为积极 11.9%、中性 83.3%、消极 4.8%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 688,000，各平台分项为 news 688000。本轮触发条目共 2 条，热度居前的是「GPT-6.3 称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？」等。系统抓取的真实热评样本 42 条，其中 42 条与本事件相关，近 30 天内发布的有 42 条；情绪分布为积极 11.9%、中性 83.3%、消极 4.8%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -7172,7 +7083,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 1,525,000（zhihu 1520000 + news 5000）"
+     "value": "约 688,000（news 688000）"
     },
     {
      "label": "触发条目",
@@ -7226,5 +7137,5 @@ window.CATCH_DATA = {
    "commentsFile": "assets/data/comments/E05.json"
   }
  ],
- "builtAt": "2026-12-16T13:05:58.843639+08:00"
+ "builtAt": "2026-12-16T23:52:24.843639+08:00"
 };
