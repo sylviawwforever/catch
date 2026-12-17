@@ -11,11 +11,10 @@
     "zhihu"
    ],
    "platformHeat": {
-    "news": 63615000,
-    "zhihu": 28850000,
-    "douyin": 5000
+    "zhihu": 31610000,
+    "news": 55529299
    },
-   "heat": 92470000,
+   "heat": 87139299,
    "members": [
     {
      "platform": "news",
@@ -15101,28 +15100,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 22,
-    "videos_skipped": 37,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "特朗普",
-     "台湾地区",
-     "领导人",
-     "赖清德",
-     "遭暴击",
-     "迈阿密",
-     "G20",
-     "记者会"
-    ],
-    "cached": 62,
-    "fresh": 938,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 65,
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 11.3,
@@ -15202,17 +15183,12 @@
     },
     {
      "word": "美国",
-     "weight": 51.0,
+     "weight": 50.0,
      "sentiment": "中性"
     },
     {
      "word": "现在",
      "weight": 37.0,
-     "sentiment": "中性"
-    },
-    {
-     "word": "特朗普",
-     "weight": 35.0,
      "sentiment": "中性"
     },
     {
@@ -15223,6 +15199,11 @@
     {
      "word": "中国",
      "weight": 34.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "特朗普",
+     "weight": 30.0,
      "sentiment": "中性"
     },
     {
@@ -15261,16 +15242,6 @@
      "sentiment": "积极"
     },
     {
-     "word": "川普",
-     "weight": 21.0,
-     "sentiment": "中性"
-    },
-    {
-     "word": "总统",
-     "weight": 21.0,
-     "sentiment": "中性"
-    },
-    {
      "word": "觉得",
      "weight": 21.0,
      "sentiment": "中性"
@@ -15281,7 +15252,17 @@
      "sentiment": "中性"
     },
     {
+     "word": "川普",
+     "weight": 20.0,
+     "sentiment": "中性"
+    },
+    {
      "word": "其实",
+     "weight": 20.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "总统",
      "weight": 20.0,
      "sentiment": "中性"
     },
@@ -15434,17 +15415,6 @@
    "wordcloudBasis": "真实热评 + 榜单标题",
    "trend": {
     "series": [
-     {
-      "t": "2026-12-03T21:00:00+08:00",
-      "label": "21:00",
-      "total": 25000,
-      "platforms": {
-       "weibo": 5000,
-       "douyin": 5000,
-       "news": 15000
-      },
-      "type": "measured"
-     },
      {
       "t": "2026-12-04T17:00:00+08:00",
       "label": "17:00",
@@ -15689,9 +15659,19 @@
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-17T19:00:00+08:00",
+      "label": "19:00",
+      "total": 87139299,
+      "platforms": {
+       "zhihu": 31610000,
+       "news": 55529299
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-17T07:35:36.486836+08:00",
+    "updatedAt": "2026-12-17T19:28:42.742783+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -15703,7 +15683,7 @@
    "phases": [],
    "analysis": {},
    "timeline": [],
-   "sourceCount": 16,
+   "sourceCount": 10,
    "resonance": 3
   },
   {
@@ -15717,11 +15697,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 590000,
-    "weibo": 40000,
     "douyin": 5000
    },
-   "heat": 635000,
+   "heat": 5000,
    "members": [
     {
      "platform": "zhihu",
@@ -30751,23 +30729,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 32,
-    "videos_skipped": 45,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "小时候",
-     "顺其自然",
-     "演白鹿",
-     "臭宝哥"
-    ],
-    "cached": 0,
-    "fresh": 1000,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 19.5,
@@ -31080,17 +31045,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-03T21:00:00+08:00",
-      "label": "21:00",
-      "total": 15000,
-      "platforms": {
-       "weibo": 5000,
-       "douyin": 5000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-04T17:00:00+08:00",
       "label": "17:00",
       "total": 32685000,
@@ -31310,9 +31264,18 @@
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-17T19:00:00+08:00",
+      "label": "19:00",
+      "total": 5000,
+      "platforms": {
+       "douyin": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-17T07:35:36.642258+08:00",
+    "updatedAt": "2026-12-17T19:28:43.058620+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -31337,10 +31300,10 @@
     "weibo"
    ],
    "platformHeat": {
-    "news": 5273000,
-    "weibo": 60000
+    "zhihu": 15880000,
+    "news": 5000
    },
-   "heat": 5333000,
+   "heat": 15885000,
    "members": [
     {
      "platform": "news",
@@ -42515,25 +42478,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 48,
-    "videos_skipped": 399,
     "collected": 743,
-    "want": 1000,
-    "queries": [
-     "发言人",
-     "国防部",
-     "第二位",
-     "华春莹",
-     "外交部",
-     "国家机关"
-    ],
-    "cached": 0,
-    "fresh": 743,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 16.0,
@@ -42846,16 +42794,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-03T21:00:00+08:00",
-      "label": "21:00",
-      "total": 15000,
-      "platforms": {
-       "weibo": 5000,
-       "zhihu": 10000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-04T17:00:00+08:00",
       "label": "17:00",
       "total": 8427000,
@@ -43079,9 +43017,19 @@
        "weibo": 60000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-17T19:00:00+08:00",
+      "label": "19:00",
+      "total": 15885000,
+      "platforms": {
+       "zhihu": 15880000,
+       "news": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-17T07:35:36.748953+08:00",
+    "updatedAt": "2026-12-17T19:28:43.243758+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -43106,10 +43054,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 2600000,
-    "weibo": 280000
+    "zhihu": 14920000
    },
-   "heat": 2880000,
+   "heat": 14920000,
    "members": [
     {
      "platform": "zhihu",
@@ -58139,22 +58086,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 27,
-    "videos_skipped": 24,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "复仇者",
-     "罗伯特",
-     "唐尼演"
-    ],
-    "cached": 429,
-    "fresh": 571,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 8.8,
@@ -58467,17 +58402,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-30T12:00:00+08:00",
-      "label": "12:00",
-      "total": 25908000,
-      "platforms": {
-       "weibo": 510000,
-       "zhihu": 11430000,
-       "news": 13968000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-01T00:00:00+08:00",
       "label": "00:00",
       "total": 2270000,
@@ -58699,9 +58623,18 @@
        "weibo": 280000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-17T19:00:00+08:00",
+      "label": "19:00",
+      "total": 14920000,
+      "platforms": {
+       "zhihu": 14920000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-17T07:35:36.915514+08:00",
+    "updatedAt": "2026-12-17T19:28:43.534684+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -58726,10 +58659,9 @@
     "weibo"
    ],
    "platformHeat": {
-    "news": 2372000,
-    "weibo": 420000
+    "news": 112000
    },
-   "heat": 2792000,
+   "heat": 112000,
    "members": [
     {
      "platform": "news",
@@ -61294,21 +61226,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 23,
-    "videos_skipped": 102,
     "collected": 169,
-    "want": 1000,
-    "queries": [
-     "民航局",
-     "宝新规"
-    ],
-    "cached": 0,
-    "fresh": 169,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 8.9,
@@ -61613,16 +61534,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-11-28T08:00:00+08:00",
-      "label": "08:00",
-      "total": 1170000,
-      "platforms": {
-       "news": 600000,
-       "zhihu": 570000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-11-28T21:00:00+08:00",
       "label": "21:00",
       "total": 6840000,
@@ -61849,9 +61760,18 @@
        "weibo": 420000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-17T19:00:00+08:00",
+      "label": "19:00",
+      "total": 112000,
+      "platforms": {
+       "news": 112000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-17T07:35:36.941967+08:00",
+    "updatedAt": "2026-12-17T19:28:43.603283+08:00",
     "measuredPoints": 24
    },
    "risk": {

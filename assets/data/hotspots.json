@@ -1,54 +1,54 @@
 {
  "text": [
   {
-   "title": "刘德华朱丽蒨被偶遇",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 26095000,
-   "rank": 13,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E6%9C%B1%E4%B8%BD%E8%92%A8%E8%A2%AB%E5%81%B6%E9%81%87%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "刘德华",
-    "朱丽蒨",
-    "偶遇"
-   ]
-  },
-  {
-   "title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 16060000,
-   "rank": 1,
-   "url": "https://www.zhihu.com/question/2116436456860395057",
-   "board": "知乎热榜",
-   "tokens": [
-    "美元",
-    "首在",
-    "迈阿密",
-    "举行",
-    "会晤",
-    "信息",
-    "值得",
-    "关注"
-   ]
-  },
-  {
-   "title": "外卖员回应雪天别点外卖",
+   "title": "荣梓杉被刑拘",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 34810000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96",
+   "url": "https://s.weibo.com/weibo?q=%E8%8D%A3%E6%A2%93%E6%9D%89%E8%A2%AB%E5%88%91%E6%8B%98",
    "board": "微博热搜榜",
    "tokens": [
-    "外卖",
-    "雪天",
-    "别点",
-    "外卖"
+    "荣梓杉",
+    "刑拘"
+   ]
+  },
+  {
+   "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 12670000,
+   "rank": 1,
+   "url": "https://www.zhihu.com/question/2116561077471286361",
+   "board": "知乎热榜",
+   "tokens": [
+    "特朗普",
+    "美国",
+    "愿向",
+    "中国",
+    "出口",
+    "芯片",
+    "双方同意",
+    "芯片"
+   ]
+  },
+  {
+   "title": "菲律宾副总统莎拉被定罪免职",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 12269000,
+   "rank": 2,
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E8%8E%8E%E6%8B%89%E8%A2%AB%E5%AE%9A%E7%BD%AA%E5%85%8D%E8%81%8C%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "菲律宾",
+    "总统",
+    "莎拉",
+    "定罪",
+    "免职"
    ]
   },
   {
@@ -89,68 +89,67 @@
    ]
   },
   {
-   "title": "#SantaChat",
+   "title": "Epstein",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=%23SantaChat",
+   "url": "https://twitter.com/search?q=Epstein",
    "board": "X Trending (24h)",
    "tokens": [
-    "SantaChat"
+    "Epstein"
    ]
   },
   {
-   "title": "特朗普：不支持台湾地区领导人的举动",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 23612000,
-   "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "特朗普",
-    "支持",
-    "台湾地区",
-    "领导人",
-    "举动"
-   ]
-  },
-  {
-   "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 10860000,
-   "rank": 2,
-   "url": "https://www.zhihu.com/question/2116561077471286361",
-   "board": "知乎热榜",
-   "tokens": [
-    "特朗普",
-    "美国",
-    "愿向",
-    "中国",
-    "出口",
-    "芯片",
-    "双方同意",
-    "芯片"
-   ]
-  },
-  {
-   "title": "民航局回应充电宝新规",
+   "title": "白小纯赢了凌杀",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 420000,
+   "heat": 2180000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
+   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B5%A2%E4%BA%86%E5%87%8C%E6%9D%80",
    "board": "微博热搜榜",
    "tokens": [
-    "民航局",
-    "充电",
-    "宝新规"
+    "白小纯",
+    "凌杀"
+   ]
+  },
+  {
+   "title": "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 8490000,
+   "rank": 2,
+   "url": "https://www.zhihu.com/question/2116652239800629161",
+   "board": "知乎热榜",
+   "tokens": [
+    "华春莹",
+    "再度",
+    "出任",
+    "外交部",
+    "新闻",
+    "发言人",
+    "信息",
+    "值得"
+   ]
+  },
+  {
+   "title": "高市在G20告了中国三状被无视",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 11101000,
+   "rank": 6,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E5%9C%A8G20%E5%91%8A%E4%BA%86%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%8A%B6%E8%A2%AB%E6%97%A0%E8%A7%86%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "高市",
+    "G20",
+    "中国",
+    "三状",
+    "无视"
    ]
   },
   {
@@ -187,68 +186,68 @@
    ]
   },
   {
-   "title": "Sonics",
+   "title": "Valeria",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Sonics",
+   "url": "https://twitter.com/search?q=Valeria",
    "board": "X Trending (24h)",
    "tokens": [
-    "Sonics"
+    "Valeria"
    ]
   },
   {
-   "title": "六张网”托起热气腾腾的日子",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 21365000,
-   "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "六张",
-    "托起",
-    "热气腾腾",
-    "日子"
-   ]
-  },
-  {
-   "title": "网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 6100000,
-   "rank": 3,
-   "url": "https://www.zhihu.com/question/2116576005494137742",
-   "board": "知乎热榜",
-   "tokens": [
-    "网红",
-    "白虎",
-    "百万",
-    "乌克兰",
-    "举报",
-    "带走",
-    "主人",
-    "后续"
-   ]
-  },
-  {
-   "title": "两场峰会中国主张如一",
+   "title": "中国在G20发出强音",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 340000,
+   "heat": 1810000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80",
+   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%9C%A8G20%E5%8F%91%E5%87%BA%E5%BC%BA%E9%9F%B3",
    "board": "微博热搜榜",
    "tokens": [
-    "两场",
-    "峰会",
     "中国",
-    "主张"
+    "G20",
+    "发出",
+    "强音"
+   ]
+  },
+  {
+   "title": "保时捷明确 911 永远不会电动化，为什么很多人宁愿「死守油车」也不换电车？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 7500000,
+   "rank": 3,
+   "url": "https://www.zhihu.com/question/2116629751930659541",
+   "board": "知乎热榜",
+   "tokens": [
+    "保时捷",
+    "明确",
+    "永远",
+    "不会",
+    "电动",
+    "很多",
+    "宁愿",
+    "死守"
+   ]
+  },
+  {
+   "title": "一组“三农”成绩单请查收",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 10045000,
+   "rank": 3,
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%80%E7%BB%84%E2%80%9C%E4%B8%89%E5%86%9C%E2%80%9D%E6%88%90%E7%BB%A9%E5%8D%95%E8%AF%B7%E6%9F%A5%E6%94%B6%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "一组",
+    "三农",
+    "成绩单",
+    "查收"
    ]
   },
   {
@@ -289,72 +288,69 @@
    ]
   },
   {
-   "title": "Anna's Archive",
+   "title": "Luka",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=Anna%27s%20Archive",
+   "url": "https://twitter.com/search?q=Luka",
    "board": "X Trending (24h)",
    "tokens": [
-    "Anna",
-    "Archive"
+    "Luka"
    ]
   },
   {
-   "title": "特朗普点名赖清德 “台独”遭暴击",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 19332000,
-   "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E8%B5%96%E6%B8%85%E5%BE%B7+%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D%E9%81%AD%E6%9A%B4%E5%87%BB%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "特朗普",
-    "点名",
-    "赖清德",
-    "台独",
-    "遭暴击"
-   ]
-  },
-  {
-   "title": "怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2090000,
-   "rank": 4,
-   "url": "https://www.zhihu.com/question/2116285932609594302",
-   "board": "知乎热榜",
-   "tokens": [
-    "怎样",
-    "看待",
-    "一年",
-    "多内",
-    "充电",
-    "宝已",
-    "三次",
-    "标准"
-   ]
-  },
-  {
-   "title": "13万华系超级纯电轿车埃安Ray7",
+   "title": "弟媳抚养去世哥哥的5个孩子5年",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 330000,
+   "heat": 1080000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=13%E4%B8%87%E5%8D%8E%E7%B3%BB%E8%B6%85%E7%BA%A7%E7%BA%AF%E7%94%B5%E8%BD%BF%E8%BD%A6%E5%9F%83%E5%AE%89Ray7",
+   "url": "https://s.weibo.com/weibo?q=%E5%BC%9F%E5%AA%B3%E6%8A%9A%E5%85%BB%E5%8E%BB%E4%B8%96%E5%93%A5%E5%93%A5%E7%9A%845%E4%B8%AA%E5%AD%A9%E5%AD%905%E5%B9%B4",
    "board": "微博热搜榜",
    "tokens": [
-    "万华",
-    "超级",
-    "纯电",
-    "轿车",
-    "埃安",
-    "Ray7"
+    "弟媳",
+    "抚养",
+    "去世",
+    "哥哥",
+    "孩子"
+   ]
+  },
+  {
+   "title": "百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5980000,
+   "rank": 4,
+   "url": "https://www.zhihu.com/question/2116551503343382643",
+   "board": "知乎热榜",
+   "tokens": [
+    "百度",
+    "文心",
+    "智能",
+    "平台",
+    "停运",
+    "背后",
+    "有何",
+    "考量"
+   ]
+  },
+  {
+   "title": "快手涉“幽灵外卖”被罚4.17亿",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 9089000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%BF%AB%E6%89%8B%E6%B6%89%E2%80%9C%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96%E2%80%9D%E8%A2%AB%E7%BD%9A4.17%E4%BA%BF%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "手涉",
+    "幽灵",
+    "外卖",
+    "4.17"
    ]
   },
   {
@@ -394,70 +390,65 @@
    ]
   },
   {
-   "title": "Persim Labs",
+   "title": "Luka",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Persim%20Labs",
+   "url": "https://twitter.com/search?q=Luka",
    "board": "X Trending (24h)",
    "tokens": [
-    "Persim",
-    "Labs"
+    "Luka"
    ]
   },
   {
-   "title": "高市离开后墨西哥女总统表情亮了",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 17492000,
-   "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "高市",
-    "离开",
-    "墨西哥",
-    "总统",
-    "表情"
-   ]
-  },
-  {
-   "title": "如何看待《复仇者联盟 5》豆瓣开分 6.3，系列最低，高了还是低了？实至名归吗？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2010000,
-   "rank": 5,
-   "url": "https://www.zhihu.com/question/2116605824663556729",
-   "board": "知乎热榜",
-   "tokens": [
-    "看待",
-    "复仇者",
-    "联盟",
-    "豆瓣",
-    "开分",
-    "6.3",
-    "系列",
-    "最低"
-   ]
-  },
-  {
-   "title": "圆明园出现罕见冰蝴蝶景观",
+   "title": "DeepSeek投资了一位95后",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 330000,
+   "heat": 950000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek%E6%8A%95%E8%B5%84%E4%BA%86%E4%B8%80%E4%BD%8D95%E5%90%8E",
    "board": "微博热搜榜",
    "tokens": [
-    "圆明园",
-    "罕见",
-    "蝴蝶",
-    "景观"
+    "DeepSeek",
+    "投资",
+    "一位"
+   ]
+  },
+  {
+   "title": "2027 总台春晚主题定为「绵绵吉祥 喜气洋洋」，主标识是绵绵吉祥纹，这套设计藏了哪些传统文化巧思？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5900000,
+   "rank": 5,
+   "url": "https://www.zhihu.com/question/2116840044145139771",
+   "board": "知乎热榜",
+   "tokens": [
+    "总台",
+    "春晚",
+    "主题",
+    "定为",
+    "绵绵",
+    "吉祥",
+    "喜气洋洋",
+    "标识"
+   ]
+  },
+  {
+   "title": "新闻联播》正在直播",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 8224000,
+   "rank": 5,
+   "url": "https://so.toutiao.com/search?keyword=%23%E3%80%8A%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD%E3%80%8B%E6%AD%A3%E5%9C%A8%E7%9B%B4%E6%92%AD%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "新闻联播",
+    "正在"
    ]
   },
   {
@@ -490,64 +481,64 @@
    ]
   },
   {
-   "title": "Munoz",
+   "title": "#iskadiyebiri",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Munoz",
+   "url": "https://twitter.com/search?q=%23iskadiyebiri",
    "board": "X Trending (24h)",
    "tokens": [
-    "Munoz"
+    "iskadiyebiri"
    ]
   },
   {
-   "title": "雪天有人点外卖存负罪感 外卖员回应",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 15827000,
-   "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "雪天",
-    "有人",
-    "外卖",
-    "负罪感",
-    "外卖"
-   ]
-  },
-  {
-   "title": "武汉这轮暴雪为什么下得又急又大？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1930000,
-   "rank": 6,
-   "url": "https://www.zhihu.com/question/2116110195482943765",
-   "board": "知乎热榜",
-   "tokens": [
-    "武汉",
-    "这轮",
-    "暴雪",
-    "下得"
-   ]
-  },
-  {
-   "title": "复联5 滥用死亡",
+   "title": "羊年春晚官宣",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 320000,
+   "heat": 840000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1",
+   "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3",
    "board": "微博热搜榜",
    "tokens": [
-    "复联",
-    "滥用",
-    "死亡"
+    "羊年",
+    "春晚",
+    "官宣"
+   ]
+  },
+  {
+   "title": "为什么罗非鱼在中国被嫌弃，在国外却很流行？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5860000,
+   "rank": 6,
+   "url": "https://www.zhihu.com/question/1927066672256229407",
+   "board": "知乎热榜",
+   "tokens": [
+    "罗非鱼",
+    "中国",
+    "嫌弃",
+    "国外",
+    "流行"
+   ]
+  },
+  {
+   "title": "2026中美元首外交的四城印记",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7904400,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=2026%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E5%9B%9B%E5%9F%8E%E5%8D%B0%E8%AE%B0&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "美元",
+    "外交",
+    "四城",
+    "印记"
    ]
   },
   {
@@ -582,66 +573,71 @@
    ]
   },
   {
-   "title": "Trey Nyoni",
+   "title": "Good Thursday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Trey%20Nyoni",
+   "url": "https://twitter.com/search?q=Good%20Thursday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Trey",
-    "Nyoni"
+    "Good",
+    "Thursday"
    ]
   },
   {
-   "title": "60万的保时捷卖13万都没人要",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 14321000,
-   "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%2360%E4%B8%87%E7%9A%84%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%8D%9613%E4%B8%87%E9%83%BD%E6%B2%A1%E4%BA%BA%E8%A6%81%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "保时捷",
-    "没人要"
-   ]
-  },
-  {
-   "title": "特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动，如何理解这一表态？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1230000,
-   "rank": 7,
-   "url": "https://www.zhihu.com/question/2116511518892356897",
-   "board": "知乎热榜",
-   "tokens": [
-    "特朗普",
-    "美方",
-    "对台",
-    "政策",
-    "不变",
-    "支持",
-    "台湾地区",
-    "领导人"
-   ]
-  },
-  {
-   "title": "年度精品国剧",
+   "title": "复联5票房预期已崩溃",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 320000,
+   "heat": 560000,
    "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E5%BA%A6%E7%B2%BE%E5%93%81%E5%9B%BD%E5%89%A7",
+   "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E6%BA%83",
    "board": "微博热搜榜",
    "tokens": [
-    "年度",
-    "精品",
-    "国剧"
+    "复联",
+    "票房",
+    "预期",
+    "崩溃"
+   ]
+  },
+  {
+   "title": "如何评价复旦大学代谢与整合学院李某明带公式造假，随后复旦大学回应举报属实将严肃处理?",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5830000,
+   "rank": 7,
+   "url": "https://www.zhihu.com/question/2116166038517830632",
+   "board": "知乎热榜",
+   "tokens": [
+    "评价",
+    "复旦大学",
+    "代谢",
+    "整合",
+    "学院",
+    "李某",
+    "明带",
+    "公式"
+   ]
+  },
+  {
+   "title": "特朗普对赖清德发出严重警告",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7809100,
+   "rank": 2,
+   "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E8%B5%96%E6%B8%85%E5%BE%B7%E5%8F%91%E5%87%BA%E4%B8%A5%E9%87%8D%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "特朗普",
+    "对赖",
+    "清德",
+    "发出",
+    "严重",
+    "警告"
    ]
   },
   {
@@ -679,69 +675,69 @@
    ]
   },
   {
-   "title": "#floridatwt",
+   "title": "Montague",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=%23floridatwt",
+   "url": "https://twitter.com/search?q=Montague",
    "board": "X Trending (24h)",
    "tokens": [
-    "floridatwt"
+    "Montague"
    ]
   },
   {
-   "title": "金价跌破八百为何金饰不降价",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 12958000,
-   "rank": 21,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%87%91%E4%BB%B7%E8%B7%8C%E7%A0%B4%E5%85%AB%E7%99%BE%E4%B8%BA%E4%BD%95%E9%87%91%E9%A5%B0%E4%B8%8D%E9%99%8D%E4%BB%B7%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "金价",
-    "跌破",
-    "八百",
-    "为何",
-    "金饰",
-    "降价"
-   ]
-  },
-  {
-   "title": "莆田马拉松赛前 5 天封路被指扰民影响送娃上学，赛事管制该如何平衡办赛和民生需求？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1200000,
-   "rank": 8,
-   "url": "https://www.zhihu.com/question/2116254490034697878",
-   "board": "知乎热榜",
-   "tokens": [
-    "莆田",
-    "马拉松赛",
-    "封路",
-    "扰民",
-    "影响",
-    "送娃",
-    "上学",
-    "赛事"
-   ]
-  },
-  {
-   "title": "极氪009光辉顶流云集",
+   "title": "快手被罚4.17亿元",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 310000,
+   "heat": 560000,
    "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=%E6%9E%81%E6%B0%AA009%E5%85%89%E8%BE%89%E9%A1%B6%E6%B5%81%E4%BA%91%E9%9B%86",
+   "url": "https://s.weibo.com/weibo?q=%E5%BF%AB%E6%89%8B%E8%A2%AB%E7%BD%9A4.17%E4%BA%BF%E5%85%83",
    "board": "微博热搜榜",
    "tokens": [
-    "光辉",
-    "顶流",
-    "云集"
+    "快手",
+    "4.17",
+    "亿元"
+   ]
+  },
+  {
+   "title": "英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5770000,
+   "rank": 8,
+   "url": "https://www.zhihu.com/question/2116464003002152082",
+   "board": "知乎热榜",
+   "tokens": [
+    "伟达",
+    "一度",
+    "跌破",
+    "每股",
+    "美元",
+    "股价",
+    "历史",
+    "高点"
+   ]
+  },
+  {
+   "title": "新入职教师发极端思想博文被开除",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7712900,
+   "rank": 3,
+   "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%85%A5%E8%81%8C%E6%95%99%E5%B8%88%E5%8F%91%E6%9E%81%E7%AB%AF%E6%80%9D%E6%83%B3%E5%8D%9A%E6%96%87%E8%A2%AB%E5%BC%80%E9%99%A4&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "新入",
+    "教师",
+    "极端",
+    "思想",
+    "博文",
+    "开除"
    ]
   },
   {
@@ -781,68 +777,69 @@
    ]
   },
   {
-   "title": "quinn hughes",
+   "title": "Lakers",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=quinn%20hughes",
+   "url": "https://twitter.com/search?q=Lakers",
    "board": "X Trending (24h)",
    "tokens": [
-    "quinn",
-    "hughes"
+    "Lakers"
    ]
   },
   {
-   "title": "中原粮仓”韧性足",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 11725000,
-   "rank": 9,
-   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E4%B8%AD%E5%8E%9F%E7%B2%AE%E4%BB%93%E2%80%9D%E9%9F%A7%E6%80%A7%E8%B6%B3%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "中原",
-    "粮仓",
-    "韧性"
-   ]
-  },
-  {
-   "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1160000,
-   "rank": 9,
-   "url": "https://www.zhihu.com/question/2116243809835152317",
-   "board": "知乎热榜",
-   "tokens": [
-    "DeepSeek",
-    "逼近",
-    "tokens",
-    "人眼",
-    "根本",
-    "不了",
-    "这么",
-    "模型"
-   ]
-  },
-  {
-   "title": "白小纯咚咚最后一把连追14分",
+   "title": "统筹好近中远期发展",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 310000,
+   "heat": 550000,
    "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%92%9A%E5%92%9A%E6%9C%80%E5%90%8E%E4%B8%80%E6%8A%8A%E8%BF%9E%E8%BF%BD14%E5%88%86",
+   "url": "https://s.weibo.com/weibo?q=%E7%BB%9F%E7%AD%B9%E5%A5%BD%E8%BF%91%E4%B8%AD%E8%BF%9C%E6%9C%9F%E5%8F%91%E5%B1%95",
    "board": "微博热搜榜",
    "tokens": [
-    "白小纯",
-    "咚咚",
-    "最后",
-    "一把"
+    "统筹",
+    "好近",
+    "中远期",
+    "发展"
+   ]
+  },
+  {
+   "title": "全球变暖正在让毛乌素沙漠消失，为啥大家还认为变暖是坏事？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5220000,
+   "rank": 9,
+   "url": "https://www.zhihu.com/question/2116446911280501135",
+   "board": "知乎热榜",
+   "tokens": [
+    "全球",
+    "变暖",
+    "正在",
+    "毛乌素沙漠",
+    "消失",
+    "为啥",
+    "大家",
+    "变暖"
+   ]
+  },
+  {
+   "title": "体现在全球治理中的大国担当",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7617700,
+   "rank": 4,
+   "url": "https://www.baidu.com/s?wd=%E4%BD%93%E7%8E%B0%E5%9C%A8%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E4%B8%AD%E7%9A%84%E5%A4%A7%E5%9B%BD%E6%8B%85%E5%BD%93&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "体现",
+    "全球",
+    "治理",
+    "大国",
+    "担当"
    ]
   },
   {
@@ -882,71 +879,69 @@
    ]
   },
   {
-   "title": "Florio",
+   "title": "#ConvictSaraDuterte",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=Florio",
+   "url": "https://twitter.com/search?q=%23ConvictSaraDuterte",
    "board": "X Trending (24h)",
    "tokens": [
-    "Florio"
+    "ConvictSaraDuterte"
    ]
   },
   {
-   "title": "男子钓上3斤半大黄鱼3000元卖掉",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 10609000,
-   "rank": 8,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E9%92%93%E4%B8%8A3%E6%96%A4%E5%8D%8A%E5%A4%A7%E9%BB%84%E9%B1%BC3000%E5%85%83%E5%8D%96%E6%8E%89%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "钓上",
-    "斤半",
-    "大黄鱼",
-    "卖掉"
-   ]
-  },
-  {
-   "title": "如何看待 2026 火山引擎 FORCE 原动力大会在上海举办，本次大会有什么亮点？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1090000,
-   "rank": 10,
-   "url": "https://www.zhihu.com/question/2116295842638328344",
-   "board": "知乎热榜",
-   "tokens": [
-    "看待",
-    "火山",
-    "引擎",
-    "FORCE",
-    "原动力",
-    "大会",
-    "上海",
-    "举办"
-   ]
-  },
-  {
-   "title": "小城良方国剧盛典获奖感谢肖战",
+   "title": "羊年春晚彩排的明星",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 300000,
+   "heat": 540000,
    "rank": 10,
-   "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B9%E5%9B%BD%E5%89%A7%E7%9B%9B%E5%85%B8%E8%8E%B7%E5%A5%96%E6%84%9F%E8%B0%A2%E8%82%96%E6%88%98",
+   "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%BD%A9%E6%8E%92%E7%9A%84%E6%98%8E%E6%98%9F",
    "board": "微博热搜榜",
    "tokens": [
-    "小城",
-    "良方",
-    "国剧",
-    "盛典",
-    "获奖",
-    "感谢",
-    "肖战"
+    "羊年",
+    "春晚",
+    "彩排",
+    "明星"
+   ]
+  },
+  {
+   "title": "高市早苗被 35 分钟日美会谈泼冷水，无联合声明与新成果，为何她此次赴美屡遭冷遇？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 4680000,
+   "rank": 10,
+   "url": "https://www.zhihu.com/question/2116796175462557409",
+   "board": "知乎热榜",
+   "tokens": [
+    "高市",
+    "早苗",
+    "分钟",
+    "日美",
+    "会谈",
+    "泼冷水",
+    "联合声明",
+    "成果"
+   ]
+  },
+  {
+   "title": "一颗苹果33元 谁在为水果刺客买单",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7520599,
+   "rank": 5,
+   "url": "https://www.baidu.com/s?wd=%E4%B8%80%E9%A2%97%E8%8B%B9%E6%9E%9C33%E5%85%83+%E8%B0%81%E5%9C%A8%E4%B8%BA%E6%B0%B4%E6%9E%9C%E5%88%BA%E5%AE%A2%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "一颗",
+    "苹果",
+    "水果",
+    "刺客",
+    "买单"
    ]
   },
   {
@@ -979,90 +974,85 @@
    ]
   },
   {
-   "title": "Barack",
+   "title": "Massie",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=Barack",
+   "url": "https://twitter.com/search?q=Massie",
    "board": "X Trending (24h)",
    "tokens": [
-    "Barack"
+    "Massie"
    ]
   }
  ],
  "ranking": [
   {
-   "title": "特朗普：不支持台湾地区领导人的举动",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 23612000,
-   "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "特朗普",
-    "支持",
-    "台湾地区",
-    "领导人",
-    "举动"
-   ]
-  },
-  {
-   "title": "中美元首在迈阿密举行会晤，有哪些信息值得关注？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 16060000,
-   "rank": 1,
-   "url": "https://www.zhihu.com/question/2116436456860395057",
-   "board": "知乎热榜",
-   "tokens": [
-    "美元",
-    "首在",
-    "迈阿密",
-    "举行",
-    "会晤",
-    "信息",
-    "值得",
-    "关注"
-   ]
-  },
-  {
-   "title": "习近平主席为全球增长提供重要指引",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7904500,
-   "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD%E4%B8%BA%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%8F%90%E4%BE%9B%E9%87%8D%E8%A6%81%E6%8C%87%E5%BC%95&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "习近平",
-    "主席",
-    "全球",
-    "增长",
-    "提供",
-    "重要",
-    "指引"
-   ]
-  },
-  {
-   "title": "外卖员回应雪天别点外卖",
+   "title": "荣梓杉被刑拘",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 590000,
+   "heat": 34810000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%E9%9B%AA%E5%A4%A9%E5%88%AB%E7%82%B9%E5%A4%96%E5%8D%96",
+   "url": "https://s.weibo.com/weibo?q=%E8%8D%A3%E6%A2%93%E6%9D%89%E8%A2%AB%E5%88%91%E6%8B%98",
    "board": "微博热搜榜",
    "tokens": [
-    "外卖",
-    "雪天",
-    "别点",
-    "外卖"
+    "荣梓杉",
+    "刑拘"
+   ]
+  },
+  {
+   "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 12670000,
+   "rank": 1,
+   "url": "https://www.zhihu.com/question/2116561077471286361",
+   "board": "知乎热榜",
+   "tokens": [
+    "特朗普",
+    "美国",
+    "愿向",
+    "中国",
+    "出口",
+    "芯片",
+    "双方同意",
+    "芯片"
+   ]
+  },
+  {
+   "title": "2026中美元首外交的四城印记",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7904400,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=2026%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E5%9B%9B%E5%9F%8E%E5%8D%B0%E8%AE%B0&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "美元",
+    "外交",
+    "四城",
+    "印记"
+   ]
+  },
+  {
+   "title": "英伟达价值2亿美元芯片被盗",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7441000,
+   "rank": 1,
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%BB%B7%E5%80%BC2%E4%BA%BF%E7%BE%8E%E5%85%83%E8%8A%AF%E7%89%87%E8%A2%AB%E7%9B%97%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "伟达",
+    "价值",
+    "亿美元",
+    "芯片",
+    "被盗"
    ]
   },
   {
@@ -1085,23 +1075,23 @@
    ]
   },
   {
-   "title": "这严苛的训练，几乎要了我们李在明爷爷的命啊！ #李在明 #翻墙 #直播 #绝食 #万万没想到",
+   "title": "艺高人胆大，惊险避让大货车#行车安全 #大货车事故 #雪地路滑 #道路狭窄",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.douyin.com/video/7719349811165613350",
+   "url": "https://www.douyin.com/video/7719762454636660042",
    "board": "抖音热点榜",
    "tokens": [
-    "严苛",
-    "训练",
-    "几乎",
-    "李在明",
-    "爷爷",
-    "李在明",
-    "翻墙",
-    "绝食"
+    "艺高人胆大",
+    "惊险",
+    "避让",
+    "货车",
+    "行车",
+    "安全",
+    "货车",
+    "事故"
    ]
   },
   {
@@ -1123,34 +1113,36 @@
    ]
   },
   {
-   "title": "#SantaChat",
+   "title": "Epstein",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=%23SantaChat",
+   "url": "https://twitter.com/search?q=Epstein",
    "board": "X Trending (24h)",
    "tokens": [
-    "SantaChat"
+    "Epstein"
    ]
   },
   {
-   "title": "习近平同美国总统特朗普举行会晤",
+   "title": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34708632",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34715316",
    "board": "澎湃新闻",
    "tokens": [
-    "习近平",
-    "美国",
-    "总统",
-    "特朗普",
-    "举行",
-    "会晤"
+    "复旦大学",
+    "副教授",
+    "李某",
+    "论文",
+    "数据",
+    "造假",
+    "举报",
+    "属实"
    ]
   },
   {
@@ -1171,72 +1163,72 @@
    ]
   },
   {
-   "title": "雪天有人点外卖存负罪感 外卖员回应",
+   "title": "菲律宾副总统莎拉被定罪免职",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 15827000,
+   "heat": 12269000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E8%8E%8E%E6%8B%89%E8%A2%AB%E5%AE%9A%E7%BD%AA%E5%85%8D%E8%81%8C%23",
    "board": "今日头条热榜",
    "tokens": [
-    "雪天",
-    "有人",
-    "外卖",
-    "负罪感",
-    "外卖"
+    "菲律宾",
+    "总统",
+    "莎拉",
+    "定罪",
+    "免职"
    ]
   },
   {
-   "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+   "title": "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 10860000,
+   "heat": 8490000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2116561077471286361",
+   "url": "https://www.zhihu.com/question/2116652239800629161",
    "board": "知乎热榜",
    "tokens": [
-    "特朗普",
-    "美国",
-    "愿向",
-    "中国",
-    "出口",
-    "芯片",
-    "双方同意",
-    "芯片"
+    "华春莹",
+    "再度",
+    "出任",
+    "外交部",
+    "新闻",
+    "发言人",
+    "信息",
+    "值得"
    ]
   },
   {
-   "title": "特朗普罕见点名台湾地区领导人",
+   "title": "特朗普对赖清德发出严重警告",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7808300,
+   "heat": 7809100,
    "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E8%B5%96%E6%B8%85%E5%BE%B7%E5%8F%91%E5%87%BA%E4%B8%A5%E9%87%8D%E8%AD%A6%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
     "特朗普",
-    "罕见",
-    "点名",
-    "台湾地区",
-    "领导人"
+    "对赖",
+    "清德",
+    "发出",
+    "严重",
+    "警告"
    ]
   },
   {
-   "title": "民航局回应充电宝新规",
+   "title": "白小纯赢了凌杀",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 420000,
+   "heat": 2180000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E6%B0%91%E8%88%AA%E5%B1%80%E5%9B%9E%E5%BA%94%E5%85%85%E7%94%B5%E5%AE%9D%E6%96%B0%E8%A7%84",
+   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%B5%A2%E4%BA%86%E5%87%8C%E6%9D%80",
    "board": "微博热搜榜",
    "tokens": [
-    "民航局",
-    "充电",
-    "宝新规"
+    "白小纯",
+    "凌杀"
    ]
   },
   {
@@ -1260,21 +1252,23 @@
    ]
   },
   {
-   "title": "唐装不能穿大号的@静姐(栋仔助理) #司仪栋仔",
+   "title": "名创优品竟然上了一个100的跨年夜代金劵，刷到赶紧囤#名创优品 #名创优品团购 #名创优品代金券",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.douyin.com/video/7719322571708351743",
+   "url": "https://www.douyin.com/video/7719454197054233491",
    "board": "抖音热点榜",
    "tokens": [
-    "唐装",
-    "不能",
-    "穿大号",
-    "静姐",
-    "助理",
-    "司仪"
+    "创优",
+    "竟然",
+    "代金",
+    "刷到",
+    "赶紧",
+    "创优",
+    "创优",
+    "团购"
    ]
   },
   {
@@ -1291,33 +1285,31 @@
    ]
   },
   {
-   "title": "Sonics",
+   "title": "Valeria",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Sonics",
+   "url": "https://twitter.com/search?q=Valeria",
    "board": "X Trending (24h)",
    "tokens": [
-    "Sonics"
+    "Valeria"
    ]
   },
   {
-   "title": "视频丨2026年中美元首四次会晤的精彩瞬间",
+   "title": "夜读丨留一盏灯，给晚归的人",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34709302",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34696196",
    "board": "澎湃新闻",
    "tokens": [
-    "美元",
-    "四次",
-    "会晤",
-    "精彩",
-    "瞬间"
+    "夜读",
+    "一盏灯",
+    "晚归"
    ]
   },
   {
@@ -1341,72 +1333,73 @@
    ]
   },
   {
-   "title": "六张网”托起热气腾腾的日子",
+   "title": "一组“三农”成绩单请查收",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 21365000,
+   "heat": 10045000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%80%E7%BB%84%E2%80%9C%E4%B8%89%E5%86%9C%E2%80%9D%E6%88%90%E7%BB%A9%E5%8D%95%E8%AF%B7%E6%9F%A5%E6%94%B6%23",
    "board": "今日头条热榜",
    "tokens": [
-    "六张",
-    "托起",
-    "热气腾腾",
-    "日子"
+    "一组",
+    "三农",
+    "成绩单",
+    "查收"
    ]
   },
   {
-   "title": "高市离开后墨西哥女总统表情亮了",
+   "title": "新入职教师发极端思想博文被开除",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7712400,
+   "heat": 7712900,
    "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%85%A5%E8%81%8C%E6%95%99%E5%B8%88%E5%8F%91%E6%9E%81%E7%AB%AF%E6%80%9D%E6%83%B3%E5%8D%9A%E6%96%87%E8%A2%AB%E5%BC%80%E9%99%A4&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "高市",
-    "离开",
-    "墨西哥",
-    "总统",
-    "表情"
+    "新入",
+    "教师",
+    "极端",
+    "思想",
+    "博文",
+    "开除"
    ]
   },
   {
-   "title": "网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？",
+   "title": "保时捷明确 911 永远不会电动化，为什么很多人宁愿「死守油车」也不换电车？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 6100000,
+   "heat": 7500000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2116576005494137742",
+   "url": "https://www.zhihu.com/question/2116629751930659541",
    "board": "知乎热榜",
    "tokens": [
-    "网红",
-    "白虎",
-    "百万",
-    "乌克兰",
-    "举报",
-    "带走",
-    "主人",
-    "后续"
+    "保时捷",
+    "明确",
+    "永远",
+    "不会",
+    "电动",
+    "很多",
+    "宁愿",
+    "死守"
    ]
   },
   {
-   "title": "两场峰会中国主张如一",
+   "title": "中国在G20发出强音",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 340000,
+   "heat": 1810000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E5%9C%BA%E5%B3%B0%E4%BC%9A%E4%B8%AD%E5%9B%BD%E4%B8%BB%E5%BC%A0%E5%A6%82%E4%B8%80",
+   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%9C%A8G20%E5%8F%91%E5%87%BA%E5%BC%BA%E9%9F%B3",
    "board": "微博热搜榜",
    "tokens": [
-    "两场",
-    "峰会",
     "中国",
-    "主张"
+    "G20",
+    "发出",
+    "强音"
    ]
   },
   {
@@ -1430,23 +1423,23 @@
    ]
   },
   {
-   "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #我的阿尔山",
+   "title": "小黄：我有仇当场就报了！ #行车安全 #默契 #开车 #万万没想到",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.douyin.com/video/7717120170511299433",
+   "url": "https://www.douyin.com/video/7719736752230894857",
    "board": "抖音热点榜",
    "tokens": [
-    "学了",
-    "那么",
-    "多年",
-    "语文",
-    "此情此景",
-    "描述",
-    "大兴安岭",
-    "生态"
+    "小黄",
+    "当场",
+    "行车",
+    "安全",
+    "默契",
+    "开车",
+    "万万",
+    "没想到"
    ]
   },
   {
@@ -1467,37 +1460,34 @@
    ]
   },
   {
-   "title": "Anna's Archive",
+   "title": "Luka",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=Anna%27s%20Archive",
+   "url": "https://twitter.com/search?q=Luka",
    "board": "X Trending (24h)",
    "tokens": [
-    "Anna",
-    "Archive"
+    "Luka"
    ]
   },
   {
-   "title": "特朗普突然结束发言：我要走了，我要和习主席共进晚餐，不能让他等我",
+   "title": "圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34711787",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34715063",
    "board": "澎湃新闻",
    "tokens": [
-    "特朗普",
-    "突然",
-    "结束",
-    "发言",
-    "我要",
-    "我要",
-    "主席",
-    "进晚餐"
+    "圆桌",
+    "全国",
+    "算力",
+    "三峡大坝",
+    "电从",
+    "哪来"
    ]
   },
   {
@@ -1515,73 +1505,73 @@
    ]
   },
   {
-   "title": "特朗普点名赖清德 “台独”遭暴击",
+   "title": "快手涉“幽灵外卖”被罚4.17亿",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 19332000,
+   "heat": 9089000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E8%B5%96%E6%B8%85%E5%BE%B7+%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D%E9%81%AD%E6%9A%B4%E5%87%BB%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%BF%AB%E6%89%8B%E6%B6%89%E2%80%9C%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96%E2%80%9D%E8%A2%AB%E7%BD%9A4.17%E4%BA%BF%23",
    "board": "今日头条热榜",
    "tokens": [
-    "特朗普",
-    "点名",
-    "赖清德",
-    "台独",
-    "遭暴击"
+    "手涉",
+    "幽灵",
+    "外卖",
+    "4.17"
    ]
   },
   {
-   "title": "数读消费市场新动向",
+   "title": "体现在全球治理中的大国担当",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7617400,
+   "heat": 7617700,
    "rank": 4,
-   "url": "https://www.baidu.com/s?wd=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%BD%93%E7%8E%B0%E5%9C%A8%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E4%B8%AD%E7%9A%84%E5%A4%A7%E5%9B%BD%E6%8B%85%E5%BD%93&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "数读",
-    "消费市场",
-    "新动向"
+    "体现",
+    "全球",
+    "治理",
+    "大国",
+    "担当"
    ]
   },
   {
-   "title": "怎样看待一年多内充电宝已迎三次标准变化，成了「年抛」，消费者只能被迫反复买单？商家该负责售后吗？",
+   "title": "百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2090000,
+   "heat": 5980000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2116285932609594302",
+   "url": "https://www.zhihu.com/question/2116551503343382643",
    "board": "知乎热榜",
    "tokens": [
-    "怎样",
-    "看待",
-    "一年",
-    "多内",
-    "充电",
-    "宝已",
-    "三次",
-    "标准"
+    "百度",
+    "文心",
+    "智能",
+    "平台",
+    "停运",
+    "背后",
+    "有何",
+    "考量"
    ]
   },
   {
-   "title": "13万华系超级纯电轿车埃安Ray7",
+   "title": "弟媳抚养去世哥哥的5个孩子5年",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 330000,
+   "heat": 1080000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=13%E4%B8%87%E5%8D%8E%E7%B3%BB%E8%B6%85%E7%BA%A7%E7%BA%AF%E7%94%B5%E8%BD%BF%E8%BD%A6%E5%9F%83%E5%AE%89Ray7",
+   "url": "https://s.weibo.com/weibo?q=%E5%BC%9F%E5%AA%B3%E6%8A%9A%E5%85%BB%E5%8E%BB%E4%B8%96%E5%93%A5%E5%93%A5%E7%9A%845%E4%B8%AA%E5%AD%A9%E5%AD%905%E5%B9%B4",
    "board": "微博热搜榜",
    "tokens": [
-    "万华",
-    "超级",
-    "纯电",
-    "轿车",
-    "埃安",
-    "Ray7"
+    "弟媳",
+    "抚养",
+    "去世",
+    "哥哥",
+    "孩子"
    ]
   },
   {
@@ -1605,21 +1595,23 @@
    ]
   },
   {
-   "title": "会自己转向的大灯#大灯 #汽车 #科普",
+   "title": "家里严重发霉 一直查不到原因怎么办 #漏水检测 #南威工具国人智造#海康微影 #海康热成像#测慧星漏水检测仪",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.douyin.com/video/7719079468370906431",
+   "url": "https://www.douyin.com/video/7719771408453224522",
    "board": "抖音热点榜",
    "tokens": [
-    "自己",
-    "转向",
-    "大灯",
-    "大灯",
-    "汽车",
-    "科普"
+    "家里",
+    "严重",
+    "发霉",
+    "一直",
+    "查不到",
+    "原因",
+    "怎么办",
+    "漏水"
    ]
   },
   {
@@ -1639,37 +1631,36 @@
    ]
   },
   {
-   "title": "Persim Labs",
+   "title": "Luka",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Persim%20Labs",
+   "url": "https://twitter.com/search?q=Luka",
    "board": "X Trending (24h)",
    "tokens": [
-    "Persim",
-    "Labs"
+    "Luka"
    ]
   },
   {
-   "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
+   "title": "从37小时到4小时！70多年数据告诉你，京沪线是怎么把速度提起来的",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34713404",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34694986",
    "board": "澎湃新闻",
    "tokens": [
-    "民航局",
-    "充电",
-    "宝新",
-    "国标",
-    "考虑",
-    "存量",
-    "因素",
-    "广泛"
+    "小时",
+    "小时",
+    "多年",
+    "数据",
+    "告诉",
+    "京沪线",
+    "速度",
+    "起来"
    ]
   },
   {
@@ -1688,71 +1679,69 @@
    ]
   },
   {
-   "title": "三大政策性银行 集体发声",
+   "title": "新闻联播》正在直播",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7521799,
+   "heat": 8224000,
    "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E4%B8%89%E5%A4%A7%E6%94%BF%E7%AD%96%E6%80%A7%E9%93%B6%E8%A1%8C+%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "三大",
-    "政策性",
-    "银行",
-    "集体",
-    "发声"
-   ]
-  },
-  {
-   "title": "国防部第二位80后发言人来了",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 5268000,
-   "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E9%98%B2%E9%83%A8%E7%AC%AC%E4%BA%8C%E4%BD%8D80%E5%90%8E%E5%8F%91%E8%A8%80%E4%BA%BA%E6%9D%A5%E4%BA%86%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E3%80%8A%E6%96%B0%E9%97%BB%E8%81%94%E6%92%AD%E3%80%8B%E6%AD%A3%E5%9C%A8%E7%9B%B4%E6%92%AD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "国防部",
-    "第二位",
-    "发言人"
+    "新闻联播",
+    "正在"
    ]
   },
   {
-   "title": "如何看待《复仇者联盟 5》豆瓣开分 6.3，系列最低，高了还是低了？实至名归吗？",
+   "title": "一颗苹果33元 谁在为水果刺客买单",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7520599,
+   "rank": 5,
+   "url": "https://www.baidu.com/s?wd=%E4%B8%80%E9%A2%97%E8%8B%B9%E6%9E%9C33%E5%85%83+%E8%B0%81%E5%9C%A8%E4%B8%BA%E6%B0%B4%E6%9E%9C%E5%88%BA%E5%AE%A2%E4%B9%B0%E5%8D%95&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "一颗",
+    "苹果",
+    "水果",
+    "刺客",
+    "买单"
+   ]
+  },
+  {
+   "title": "2027 总台春晚主题定为「绵绵吉祥 喜气洋洋」，主标识是绵绵吉祥纹，这套设计藏了哪些传统文化巧思？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2010000,
+   "heat": 5900000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2116605824663556729",
+   "url": "https://www.zhihu.com/question/2116840044145139771",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "复仇者",
-    "联盟",
-    "豆瓣",
-    "开分",
-    "6.3",
-    "系列",
-    "最低"
+    "总台",
+    "春晚",
+    "主题",
+    "定为",
+    "绵绵",
+    "吉祥",
+    "喜气洋洋",
+    "标识"
    ]
   },
   {
-   "title": "圆明园出现罕见冰蝴蝶景观",
+   "title": "DeepSeek投资了一位95后",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 330000,
+   "heat": 950000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E5%9C%86%E6%98%8E%E5%9B%AD%E5%87%BA%E7%8E%B0%E7%BD%95%E8%A7%81%E5%86%B0%E8%9D%B4%E8%9D%B6%E6%99%AF%E8%A7%82",
+   "url": "https://s.weibo.com/weibo?q=DeepSeek%E6%8A%95%E8%B5%84%E4%BA%86%E4%B8%80%E4%BD%8D95%E5%90%8E",
    "board": "微博热搜榜",
    "tokens": [
-    "圆明园",
-    "罕见",
-    "蝴蝶",
-    "景观"
+    "DeepSeek",
+    "投资",
+    "一位"
    ]
   },
   {
@@ -1769,23 +1758,23 @@
    ]
   },
   {
-   "title": "移动舞台声光电派对车，一镜到底#与光同行_Kevin#氛围感拉满的现场 #舞台无处不在 #视觉盛宴#视觉冲击",
+   "title": "臭宝哥的惊喜终于不是惊吓了，妈妈和姥姥看到了比我还开心！相亲对象又一次突袭到我们村口，给我慌的人都没顾得上收拾，和他的散步聊天中说出了心中的顾虑，最后他鼓足勇气主动出击的行为确实让我出乎意料了，或许这次就是我们彼此试探的心意#情感 #惊喜 #人间温暖",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.douyin.com/video/7719140866225686181",
+   "url": "https://www.douyin.com/video/7719767953961296497",
    "board": "抖音热点榜",
    "tokens": [
-    "移动",
-    "舞台",
-    "声光电",
-    "派对",
-    "一镜",
-    "到底",
-    "同行",
-    "Kevin"
+    "臭宝哥",
+    "惊喜",
+    "终于",
+    "惊吓",
+    "妈妈",
+    "姥姥",
+    "开心",
+    "相亲"
    ]
   },
   {
@@ -1805,97 +1794,103 @@
    ]
   },
   {
-   "title": "Munoz",
+   "title": "#iskadiyebiri",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Munoz",
+   "url": "https://twitter.com/search?q=%23iskadiyebiri",
    "board": "X Trending (24h)",
    "tokens": [
-    "Munoz"
+    "iskadiyebiri"
    ]
   },
   {
-   "title": "言短意长｜员工带走一份饭菜的事，何必羞辱式处罚示众",
+   "title": "大外交｜从杭州到迈阿密：多边主义的十年回望与现实考题",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34706389",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34714457",
    "board": "澎湃新闻",
    "tokens": [
-    "言短",
-    "意长",
-    "员工",
-    "带走",
-    "一份",
-    "饭菜",
-    "何必",
-    "羞辱"
+    "外交",
+    "杭州",
+    "迈阿密",
+    "多边",
+    "主义",
+    "十年",
+    "回望",
+    "现实"
    ]
   },
   {
-   "title": "60万的保时捷卖13万都没人要",
+   "title": "高市在G20告了中国三状被无视",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 14321000,
+   "heat": 11101000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%2360%E4%B8%87%E7%9A%84%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%8D%9613%E4%B8%87%E9%83%BD%E6%B2%A1%E4%BA%BA%E8%A6%81%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E5%9C%A8G20%E5%91%8A%E4%BA%86%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%8A%B6%E8%A2%AB%E6%97%A0%E8%A7%86%23",
    "board": "今日头条热榜",
    "tokens": [
-    "保时捷",
-    "没人要"
+    "高市",
+    "G20",
+    "中国",
+    "三状",
+    "无视"
    ]
   },
   {
-   "title": "最后一批00后要成年了",
+   "title": "高市早苗在G20上告了三状没人理",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7425100,
+   "heat": 7425500,
    "rank": 6,
-   "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%90%8E%E4%B8%80%E6%89%B900%E5%90%8E%E8%A6%81%E6%88%90%E5%B9%B4%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%9C%A8G20%E4%B8%8A%E5%91%8A%E4%BA%86%E4%B8%89%E7%8A%B6%E6%B2%A1%E4%BA%BA%E7%90%86&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "最后",
-    "一批",
-    "后要",
-    "成年"
+    "高市",
+    "早苗",
+    "G20",
+    "上告",
+    "三状",
+    "人理"
    ]
   },
   {
-   "title": "武汉这轮暴雪为什么下得又急又大？",
+   "title": "为什么罗非鱼在中国被嫌弃，在国外却很流行？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1930000,
+   "heat": 5860000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2116110195482943765",
+   "url": "https://www.zhihu.com/question/1927066672256229407",
    "board": "知乎热榜",
    "tokens": [
-    "武汉",
-    "这轮",
-    "暴雪",
-    "下得"
+    "罗非鱼",
+    "中国",
+    "嫌弃",
+    "国外",
+    "流行"
    ]
   },
   {
-   "title": "复联5 滥用死亡",
+   "title": "羊年春晚官宣",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 320000,
+   "heat": 840000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1",
+   "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3",
    "board": "微博热搜榜",
    "tokens": [
-    "复联",
-    "滥用",
-    "死亡"
+    "羊年",
+    "春晚",
+    "官宣"
    ]
   },
   {
@@ -1913,23 +1908,23 @@
    ]
   },
   {
-   "title": "驻马店大网红#胖多金的微胖女孩 #涛涛要努力 涛涛大棚婚礼",
+   "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #我的阿尔山",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.douyin.com/video/7719098023200879353",
+   "url": "https://www.douyin.com/video/7717120170511299433",
    "board": "抖音热点榜",
    "tokens": [
-    "驻马店",
-    "大网",
-    "胖多金",
-    "微胖",
-    "女孩",
-    "涛涛",
-    "努力",
-    "涛涛"
+    "学了",
+    "那么",
+    "多年",
+    "语文",
+    "此情此景",
+    "描述",
+    "大兴安岭",
+    "生态"
    ]
   },
   {
@@ -1950,70 +1945,72 @@
    ]
   },
   {
-   "title": "Trey Nyoni",
+   "title": "Good Thursday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Trey%20Nyoni",
+   "url": "https://twitter.com/search?q=Good%20Thursday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Trey",
-    "Nyoni"
+    "Good",
+    "Thursday"
    ]
   },
   {
-   "title": "冷门“顶流”｜“一字十万”之后，他更想为甲骨文研究铺路",
+   "title": "马上评｜杜英哲一审被判无期，艺考培训不能沦为“隐秘角落”",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34704369",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34713108",
    "board": "澎湃新闻",
    "tokens": [
-    "冷门",
-    "顶流",
-    "一字",
-    "十万",
-    "甲骨文",
-    "研究",
-    "铺路"
+    "马上",
+    "杜英哲",
+    "一审",
+    "被判",
+    "无期",
+    "艺考",
+    "培训",
+    "不能"
    ]
   },
   {
-   "title": "高市离开后墨西哥女总统表情亮了",
+   "title": "涉幽灵外卖 快手被罚没4.17亿元",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 17492000,
+   "heat": 7329299,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "高市",
-    "离开",
-    "墨西哥",
-    "总统",
-    "表情"
-   ]
-  },
-  {
-   "title": "不要可怜孩子冷 可怜的是家长”",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7331100,
-   "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7+%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%B6%89%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96+%E5%BF%AB%E6%89%8B%E8%A2%AB%E7%BD%9A%E6%B2%A14.17%E4%BA%BF%E5%85%83&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "不要",
-    "可怜",
-    "孩子",
-    "可怜",
-    "家长"
+    "幽灵",
+    "外卖",
+    "快手",
+    "罚没",
+    "4.17",
+    "亿元"
+   ]
+  },
+  {
+   "title": "学者：不该再让古特雷斯心情沉重下去",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 6092000,
+   "rank": 7,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%AD%A6%E8%80%85%EF%BC%9A%E4%B8%8D%E8%AF%A5%E5%86%8D%E8%AE%A9%E5%8F%A4%E7%89%B9%E9%9B%B7%E6%96%AF%E5%BF%83%E6%83%85%E6%B2%89%E9%87%8D%E4%B8%8B%E5%8E%BB%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "学者",
+    "不该",
+    "特雷斯",
+    "心情沉重",
+    "下去"
    ]
   }
  ],
@@ -2024,21 +2021,21 @@
     "news",
     "zhihu"
    ],
-   "count": 4
+   "count": 2
   },
   {
-   "token": "领导人",
+   "token": "G20",
    "platforms": [
     "news",
-    "zhihu"
+    "weibo"
    ],
    "count": 2
   },
   {
-   "token": "台湾地区",
+   "token": "4.17",
    "platforms": [
     "news",
-    "zhihu"
+    "weibo"
    ],
    "count": 2
   }
