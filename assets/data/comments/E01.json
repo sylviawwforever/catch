@@ -1174,7 +1174,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "游客来了 消费就来了 饭店 旅店 美食街 什么地方走一圈都得花钱",
@@ -12513,7 +12513,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "他滴膀胱，他滴膀胱，滴了当啷整一裤裆～滴答滴答滴答滴答憋滴慌～",
