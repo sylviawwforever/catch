@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-18T18:57:45.882139+08:00",
- "issueDate": "2026-12-18",
- "issueNo": "028",
- "dateLabel": "2026 年 12 月 18 日",
- "weekday": "星期五",
- "mode": "hourly",
- "lastFullRun": "2026-12-18",
- "durationSec": 68.5,
+ "generatedAt": "2026-12-19T01:02:18.405797+08:00",
+ "issueDate": "2026-12-19",
+ "issueNo": "029",
+ "dateLabel": "2026 年 12 月 19 日",
+ "weekday": "星期六",
+ "mode": "full",
+ "lastFullRun": "2026-12-19",
+ "durationSec": 1396.4,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
-   "items": 51,
+   "items": 52,
    "ok": true,
    "error": null,
    "name": "微博",
@@ -52,7 +52,7 @@
   },
   "news": {
    "source": "tophub.today · news",
-   "items": 143,
+   "items": 134,
    "ok": true,
    "error": null,
    "name": "新闻",
@@ -60,7 +60,7 @@
   },
   "bili": {
    "source": "B站公开搜索与评论接口",
-   "items": 3816,
+   "items": 3669,
    "ok": true,
    "error": null,
    "name": "哔哩哔哩",
@@ -77,28 +77,28 @@
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-18T18:57:45.882206+08:00",
+  "generatedAt": "2026-12-19T01:02:18.405833+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
  "slangStatus": {
   "source": "近 7 天公开热榜逐日归档 · 微博 / 抖音 / 知乎 / 百度 / 今日头条",
-  "window": "2026-12-12 ~ 2026-12-18",
+  "window": "2026-12-13 ~ 2026-12-19",
   "days": 7,
-  "corpus": 1902,
-  "candidates": 260,
-  "items": 3,
+  "corpus": 2027,
+  "candidates": 278,
+  "items": 4,
   "ok": true,
-  "note": "7 天 × 5 平台，候选 260 词，经可复用句式与百科类别仲裁后收录 3 词"
+  "note": "7 天 × 5 平台，候选 278 词，经可复用句式与百科类别仲裁后收录 4 词"
  },
  "commentTarget": 1000,
  "eventsPerDay": 5,
  "counts": {
   "hotItems": 60,
   "events": 5,
-  "comments": 3816,
-  "rawScanned": 348,
-  "slang": 3
+  "comments": 3669,
+  "rawScanned": 340,
+  "slang": 4
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
 }
