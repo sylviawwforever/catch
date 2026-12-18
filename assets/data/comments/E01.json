@@ -1191,7 +1191,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "哈尔滨人表示，会吃，去的基本都是本地人常去的地方，不过其中有几个成网红了，价格会贵而且量会少，排队时间也长",
@@ -1837,7 +1837,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @-爱吃小曲奇- :分量不大的店在东北是开不起来的，所以……没有一人份的铁锅炖[笑哭]",
@@ -3197,7 +3197,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "你在宅一个月再下楼[doge]",
@@ -3282,7 +3282,7 @@
    "sentiment": "中性",
    "score": 0.6,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @Foggedftw :你跟踪我了？",
@@ -4676,7 +4676,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "证明确实刷锅了，干净又卫生",
@@ -6308,7 +6308,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "这广场舞有点神秘了。",
@@ -7396,7 +7396,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "首先我是唯物主义者其次我要回家[大哭]",
@@ -8348,7 +8348,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "你这妖气有点浓啊[笑哭][doge_金箍]",
@@ -9691,7 +9691,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "雾霾一来，在户外，我嘴里感觉有细小颗粒的异物。鼻子里都是灰。",
@@ -12530,7 +12530,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "@弦寒不是咸寒",
@@ -12547,7 +12547,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "@是雨水唉",
@@ -12564,7 +12564,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @计划_有变 :罕见了[孤独摇滚!剧场总集篇_思考]",
