@@ -4914,7 +4914,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "[笑哭][笑哭][笑哭][笑哭]",
@@ -4931,7 +4931,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "这一轮扫黑除恶就是网络主播类的，应该也快了",
@@ -7413,7 +7413,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "一次性交易转运珠",
