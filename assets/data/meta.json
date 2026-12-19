@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-19T09:55:25.209217+08:00",
+ "generatedAt": "2026-12-19T18:29:27.389578+08:00",
  "issueDate": "2026-12-19",
  "issueNo": "029",
  "dateLabel": "2026 年 12 月 19 日",
  "weekday": "星期六",
  "mode": "hourly",
  "lastFullRun": "2026-12-19",
- "durationSec": 41.9,
+ "durationSec": 73.6,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
-   "items": 50,
+   "items": 51,
    "ok": true,
    "error": null,
    "name": "微博",
@@ -18,7 +18,7 @@
   },
   "douyin": {
    "source": "tophub.today · douyin",
-   "items": 41,
+   "items": 40,
    "ok": true,
    "error": null,
    "name": "抖音",
@@ -36,8 +36,8 @@
   },
   "x": {
    "source": "trends24.in · X 24h 趋势",
-   "items": 50,
-   "ok": true,
+   "items": 0,
+   "ok": false,
    "error": null,
    "name": "X",
    "emoji": "✳️"
@@ -52,7 +52,7 @@
   },
   "news": {
    "source": "tophub.today · news",
-   "items": 124,
+   "items": 142,
    "ok": true,
    "error": null,
    "name": "新闻",
@@ -70,14 +70,15 @@
  },
  "partial": true,
  "failedPlatforms": [
-  "xhs"
+  "xhs",
+  "x"
  ],
  "degradedPlatforms": [
   "xhs",
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-19T09:55:25.209344+08:00",
+  "generatedAt": "2026-12-19T18:29:27.389721+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
@@ -97,7 +98,7 @@
   "hotItems": 60,
   "events": 5,
   "comments": 3669,
-  "rawScanned": 328,
+  "rawScanned": 296,
   "slang": 4
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
