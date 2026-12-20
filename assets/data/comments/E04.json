@@ -6869,7 +6869,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @从烛光到星海 :NAS（Network Attached Storage，网络附加存储）最初的定位很纯粹：就是一台专门用来在网络上共享文件的“专用文件服务器”。\n\n要跑大量东西的话，那叫服务器，就不能一个2-10w功耗的纯nas + 你的主机服务器？非要压力nas？",
@@ -14111,7 +14111,7 @@
    "sentiment": "中性",
    "score": -0.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "178买的",
