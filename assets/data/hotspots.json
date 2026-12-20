@@ -5,7 +5,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 48920000,
+   "heat": 19990000,
    "rank": 1,
    "url": "https://www.zhihu.com/question/2118024555562399668",
    "board": "知乎热榜",
@@ -25,7 +25,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 13333000,
+   "heat": 14443000,
    "rank": 1,
    "url": "https://so.toutiao.com/search?keyword=%2360%E4%BA%BA%E6%B6%89%E5%AE%B0%E9%94%80%E7%97%85%E7%8C%AA%E8%A2%AB%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD%23",
    "board": "今日头条热榜",
@@ -38,19 +38,17 @@
    ]
   },
   {
-   "title": "AG花花 直播间ID",
+   "title": "PEL 领域",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1470000,
+   "heat": 600000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=AG%E8%8A%B1%E8%8A%B1+%E7%9B%B4%E6%92%AD%E9%97%B4ID",
+   "url": "https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F",
    "board": "微博热搜榜",
    "tokens": [
-    "AG",
-    "花花",
-    "直播间",
-    "ID"
+    "PEL",
+    "领域"
    ]
   },
   {
@@ -91,68 +89,61 @@
    ]
   },
   {
-   "title": "Good Sunday",
+   "title": "Arsenal",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Good%20Sunday",
+   "url": "https://twitter.com/search?q=Arsenal",
    "board": "X Trending (24h)",
    "tokens": [
-    "Good",
-    "Sunday"
+    "Arsenal"
    ]
   },
   {
-   "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
+   "title": "现在怎么没有 C919 的消息了？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 42320000,
+   "heat": 4220000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2117593105037893837",
+   "url": "https://www.zhihu.com/question/2116273621509337573",
    "board": "知乎热榜",
    "tokens": [
-    "看待",
-    "Blacklight",
-    "中国工程院",
-    "院士",
-    "清华",
-    "信息",
-    "科学技术",
-    "学院"
+    "现在",
+    "C919"
    ]
   },
   {
-   "title": "宝宝看到妈妈输液瓶快空了跑去找护士",
+   "title": "大睡理论”火到国外",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 12064000,
+   "heat": 13068000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%AE%9D%E5%AE%9D%E7%9C%8B%E5%88%B0%E5%A6%88%E5%A6%88%E8%BE%93%E6%B6%B2%E7%93%B6%E5%BF%AB%E7%A9%BA%E4%BA%86%E8%B7%91%E5%8E%BB%E6%89%BE%E6%8A%A4%E5%A3%AB%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E2%80%9D%E7%81%AB%E5%88%B0%E5%9B%BD%E5%A4%96%23",
    "board": "今日头条热榜",
    "tokens": [
-    "宝宝",
-    "妈妈",
-    "输液瓶",
-    "快空",
-    "护士"
+    "大睡",
+    "理论",
+    "火到",
+    "国外"
    ]
   },
   {
-   "title": "星光大赏",
+   "title": "佘诗曼母亲去世",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1090000,
+   "heat": 240000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F",
+   "url": "https://s.weibo.com/weibo?q=%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96",
    "board": "微博热搜榜",
    "tokens": [
-    "星光",
-    "大赏"
+    "佘诗曼",
+    "母亲",
+    "去世"
    ]
   },
   {
@@ -189,36 +180,37 @@
    ]
   },
   {
-   "title": "Protect College Sports Act",
+   "title": "Cam Ward",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Protect%20College%20Sports%20Act",
+   "url": "https://twitter.com/search?q=Cam%20Ward",
    "board": "X Trending (24h)",
    "tokens": [
-    "Protect",
-    "College",
-    "Sports",
-    "Act"
+    "Cam",
+    "Ward"
    ]
   },
   {
-   "title": "DeepSeek 3FS 出来了，大伙咋评价？",
+   "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 12860000,
+   "heat": 2580000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2117401071240990943",
+   "url": "https://www.zhihu.com/question/2117440171943663079",
    "board": "知乎热榜",
    "tokens": [
-    "DeepSeek",
-    "3FS",
-    "出来",
-    "大伙",
-    "评价"
+    "郭帆",
+    "透露",
+    "流浪",
+    "地球",
+    "赶工",
+    "此前",
+    "片片",
+    "晚上"
    ]
   },
   {
@@ -226,7 +218,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 10916000,
+   "heat": 11825000,
    "rank": 3,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%96%E5%AA%92%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E2%80%9C%E4%B8%89%E5%86%9C%E2%80%9D%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80%23",
    "board": "今日头条热榜",
@@ -242,20 +234,21 @@
    ]
   },
   {
-   "title": "我国能源家底更加殷实",
+   "title": "持续筑牢农业农村发展基础",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 810000,
+   "heat": 180000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%B6%E5%BA%95%E6%9B%B4%E5%8A%A0%E6%AE%B7%E5%AE%9E",
+   "url": "https://s.weibo.com/weibo?q=%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80",
    "board": "微博热搜榜",
    "tokens": [
-    "我国",
-    "能源",
-    "家底",
-    "更加",
-    "殷实"
+    "持续",
+    "筑牢",
+    "农业",
+    "农村",
+    "发展",
+    "基础"
    ]
   },
   {
@@ -296,64 +289,71 @@
    ]
   },
   {
-   "title": "#AskFFT",
+   "title": "Tee Higgins",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=%23AskFFT",
+   "url": "https://twitter.com/search?q=Tee%20Higgins",
    "board": "X Trending (24h)",
    "tokens": [
-    "AskFFT"
+    "Tee",
+    "Higgins"
    ]
   },
   {
-   "title": "现在怎么没有 C919 的消息了？",
+   "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3460000,
+   "heat": 2560000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2116273621509337573",
+   "url": "https://www.zhihu.com/question/2117593105037893837",
    "board": "知乎热榜",
    "tokens": [
-    "现在",
-    "C919"
+    "看待",
+    "Blacklight",
+    "中国工程院",
+    "院士",
+    "清华",
+    "信息",
+    "科学技术",
+    "学院"
    ]
   },
   {
-   "title": "马思纯星光大赏氛围感拉满",
+   "title": "男子肝癌治好6年却因一颗鸡蛋出事",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 9877000,
-   "rank": 12,
-   "url": "https://so.toutiao.com/search?keyword=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1%23",
+   "heat": 10700000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E8%82%9D%E7%99%8C%E6%B2%BB%E5%A5%BD6%E5%B9%B4%E5%8D%B4%E5%9B%A0%E4%B8%80%E9%A2%97%E9%B8%A1%E8%9B%8B%E5%87%BA%E4%BA%8B%23",
    "board": "今日头条热榜",
    "tokens": [
-    "马思纯",
-    "星光",
-    "大赏",
-    "氛围",
-    "感拉满"
+    "肝癌",
+    "治好",
+    "一颗",
+    "鸡蛋",
+    "出事"
    ]
   },
   {
-   "title": "林允摔倒台下艺人的反应",
+   "title": "沈腾黄景瑜知道自己闯祸了吗",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 810000,
+   "heat": 170000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E6%9E%97%E5%85%81%E6%91%94%E5%80%92%E5%8F%B0%E4%B8%8B%E8%89%BA%E4%BA%BA%E7%9A%84%E5%8F%8D%E5%BA%94",
+   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E9%97%AF%E7%A5%B8%E4%BA%86%E5%90%97",
    "board": "微博热搜榜",
    "tokens": [
-    "林允",
-    "摔倒",
-    "台下",
-    "艺人",
-    "反应"
+    "沈腾",
+    "黄景",
+    "知道",
+    "自己",
+    "闯祸"
    ]
   },
   {
@@ -393,69 +393,63 @@
    ]
   },
   {
-   "title": "PCSA",
+   "title": "TMAC",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=PCSA",
+   "url": "https://twitter.com/search?q=TMAC",
    "board": "X Trending (24h)",
    "tokens": [
-    "PCSA"
+    "TMAC"
    ]
   },
   {
-   "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
+   "title": "有没有大佬能预测一下 3 年后的 AI？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2570000,
+   "heat": 1950000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2117440171943663079",
+   "url": "https://www.zhihu.com/question/2103450588117726759",
    "board": "知乎热榜",
    "tokens": [
-    "郭帆",
-    "透露",
-    "流浪",
-    "地球",
-    "赶工",
-    "此前",
-    "片片",
-    "晚上"
+    "有没有",
+    "大佬",
+    "预测",
+    "一下",
+    "AI"
    ]
   },
   {
-   "title": "奥司他韦或增危重流感患者死亡风险",
+   "title": "刘德华演唱会女儿现身捧场",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8937000,
-   "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%A5%E5%8F%B8%E4%BB%96%E9%9F%A6%E6%88%96%E5%A2%9E%E5%8D%B1%E9%87%8D%E6%B5%81%E6%84%9F%E6%82%A3%E8%80%85%E6%AD%BB%E4%BA%A1%E9%A3%8E%E9%99%A9%23",
+   "heat": 9681000,
+   "rank": 12,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%A5%B3%E5%84%BF%E7%8E%B0%E8%BA%AB%E6%8D%A7%E5%9C%BA%23",
    "board": "今日头条热榜",
    "tokens": [
-    "奥司",
-    "危重",
-    "流感",
-    "患者",
-    "死亡",
-    "风险"
+    "刘德华",
+    "演唱会",
+    "女儿",
+    "现身",
+    "捧场"
    ]
   },
   {
-   "title": "AG领域被禁赛",
+   "title": "曼联",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 790000,
+   "heat": 150000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E8%A2%AB%E7%A6%81%E8%B5%9B",
+   "url": "https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%94",
    "board": "微博热搜榜",
    "tokens": [
-    "AG",
-    "领域",
-    "禁赛"
+    "曼联"
    ]
   },
   {
@@ -488,36 +482,36 @@
    ]
   },
   {
-   "title": "#SundayVibes",
+   "title": "Rashford",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=%23SundayVibes",
+   "url": "https://twitter.com/search?q=Rashford",
    "board": "X Trending (24h)",
    "tokens": [
-    "SundayVibes"
+    "Rashford"
    ]
   },
   {
-   "title": "如果太阳熄灭 1 秒钟的话，地球上会在 8 分 20 秒后黑一秒钟吗？",
+   "title": "日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2000000,
+   "heat": 1530000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2116914100223604266",
+   "url": "https://www.zhihu.com/question/2117885096623727917",
    "board": "知乎热榜",
    "tokens": [
-    "如果",
-    "太阳",
-    "熄灭",
-    "秒钟",
-    "的话",
-    "地球",
-    "上会",
-    "一秒钟"
+    "日本",
+    "上空",
+    "大量",
+    "乌鸦",
+    "惊叹",
+    "宛如",
+    "末日",
+    "可能"
    ]
   },
   {
@@ -525,8 +519,8 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8087000,
-   "rank": 4,
+   "heat": 8760000,
+   "rank": 5,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%85%BB%E8%80%81%E9%87%91%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%23",
    "board": "今日头条热榜",
    "tokens": [
@@ -537,17 +531,20 @@
    ]
   },
   {
-   "title": "青稚战胜吒宝",
+   "title": "林允摔倒台下艺人的反应",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 780000,
+   "heat": 150000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%88%98%E8%83%9C%E5%90%92%E5%AE%9D",
+   "url": "https://s.weibo.com/weibo?q=%E6%9E%97%E5%85%81%E6%91%94%E5%80%92%E5%8F%B0%E4%B8%8B%E8%89%BA%E4%BA%BA%E7%9A%84%E5%8F%8D%E5%BA%94",
    "board": "微博热搜榜",
    "tokens": [
-    "青稚",
-    "战胜"
+    "林允",
+    "摔倒",
+    "台下",
+    "艺人",
+    "反应"
    ]
   },
   {
@@ -582,70 +579,69 @@
    ]
   },
   {
-   "title": "Antti Niemi",
+   "title": "#KeepPounding",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Antti%20Niemi",
+   "url": "https://twitter.com/search?q=%23KeepPounding",
    "board": "X Trending (24h)",
    "tokens": [
-    "Antti",
-    "Niemi"
+    "KeepPounding"
    ]
   },
   {
-   "title": "日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？",
+   "title": "如何评价托比版蜘蛛侠在《复仇者联盟 5》中的谢幕？是否有复活的可能？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1800000,
+   "heat": 1470000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/2117885096623727917",
+   "url": "https://www.zhihu.com/question/2116950676517413877",
    "board": "知乎热榜",
    "tokens": [
-    "日本",
-    "上空",
-    "大量",
-    "乌鸦",
-    "惊叹",
-    "宛如",
-    "末日",
-    "可能"
+    "评价",
+    "托比",
+    "蜘蛛侠",
+    "复仇者",
+    "联盟",
+    "谢幕",
+    "是否",
+    "复活"
    ]
   },
   {
-   "title": "聚合力 稳预期 谋共赢",
+   "title": "马思纯星光大赏氛围感拉满",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7904000,
-   "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E8%81%9A%E5%90%88%E5%8A%9B+%E7%A8%B3%E9%A2%84%E6%9C%9F+%E8%B0%8B%E5%85%B1%E8%B5%A2&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
+   "heat": 7926000,
+   "rank": 13,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%A9%AC%E6%80%9D%E7%BA%AF%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1%23",
+   "board": "今日头条热榜",
    "tokens": [
-    "聚合力",
-    "预期",
-    "谋共赢"
+    "马思纯",
+    "星光",
+    "大赏",
+    "氛围",
+    "感拉满"
    ]
   },
   {
-   "title": "顾客酒店放HIV试剂敲诈被刑拘",
+   "title": "87版红楼梦晴雯扮演者去世",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 770000,
+   "heat": 140000,
    "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E9%A1%BE%E5%AE%A2%E9%85%92%E5%BA%97%E6%94%BEHIV%E8%AF%95%E5%89%82%E6%95%B2%E8%AF%88%E8%A2%AB%E5%88%91%E6%8B%98",
+   "url": "https://s.weibo.com/weibo?q=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96",
    "board": "微博热搜榜",
    "tokens": [
-    "顾客",
-    "酒店",
-    "HIV",
-    "试剂",
-    "敲诈",
-    "刑拘"
+    "红楼梦",
+    "晴雯",
+    "扮演者",
+    "去世"
    ]
   },
   {
@@ -683,70 +679,64 @@
    ]
   },
   {
-   "title": "La Granja VIP",
+   "title": "#ARSMUN",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=La%20Granja%20VIP",
+   "url": "https://twitter.com/search?q=%23ARSMUN",
    "board": "X Trending (24h)",
    "tokens": [
-    "La",
-    "Granja",
-    "VIP"
+    "ARSMUN"
    ]
   },
   {
-   "title": "如何评价智谱预计将在 12 月推出约 3 万亿参数的 GLM-5.5？",
+   "title": "即将年满 42 岁的詹姆斯在 76 人还能高效砍下 21+7+6，他靠什么保持这种竞技状态？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1750000,
+   "heat": 1460000,
    "rank": 8,
-   "url": "https://www.zhihu.com/question/2108247722511943426",
+   "url": "https://www.zhihu.com/question/2117340632666657137",
    "board": "知乎热榜",
    "tokens": [
-    "评价",
-    "智谱",
-    "预计",
-    "推出",
-    "万亿",
-    "参数",
-    "GLM",
-    "5.5"
+    "即将",
+    "年满",
+    "詹姆斯",
+    "高效",
+    "保持",
+    "这种",
+    "竞技状态"
    ]
   },
   {
-   "title": "濒死病猪事件60人被采取刑事强制措施",
+   "title": "聚合力 稳预期 谋共赢",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7808400,
-   "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news",
+   "heat": 7904299,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=%E8%81%9A%E5%90%88%E5%8A%9B+%E7%A8%B3%E9%A2%84%E6%9C%9F+%E8%B0%8B%E5%85%B1%E8%B5%A2&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "濒死",
-    "病猪",
-    "采取",
-    "刑事",
-    "强制措施"
+    "聚合力",
+    "预期",
+    "谋共赢"
    ]
   },
   {
-   "title": "AG领域道歉",
+   "title": "十日终焉",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 760000,
+   "heat": 110000,
    "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E9%81%93%E6%AD%89",
+   "url": "https://s.weibo.com/weibo?q=%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89",
    "board": "微博热搜榜",
    "tokens": [
-    "AG",
-    "领域",
-    "道歉"
+    "十日",
+    "终焉"
    ]
   },
   {
@@ -786,67 +776,66 @@
    ]
   },
   {
-   "title": "#DisneyxInfoldToxicCollab",
+   "title": "Manchester United",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=%23DisneyxInfoldToxicCollab",
+   "url": "https://twitter.com/search?q=Manchester%20United",
    "board": "X Trending (24h)",
    "tokens": [
-    "DisneyxInfoldToxicCollab"
+    "Manchester",
+    "United"
    ]
   },
   {
-   "title": "如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？",
+   "title": "DeepSeek 3FS 出来了，大伙咋评价？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1720000,
+   "heat": 1430000,
    "rank": 9,
-   "url": "https://www.zhihu.com/question/2116521570369921858",
+   "url": "https://www.zhihu.com/question/2117401071240990943",
    "board": "知乎热榜",
    "tokens": [
-    "评价",
-    "罗伯特",
-    "唐尼",
-    "复仇者",
-    "联盟",
-    "饰演",
-    "毁灭",
-    "博士"
+    "DeepSeek",
+    "3FS",
+    "出来",
+    "大伙",
+    "评价"
    ]
   },
   {
-   "title": "冷到超级加“被”！0℃线直抵南岭",
+   "title": "濒死病猪事件60人被采取刑事强制措施",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7712600,
-   "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E5%86%B7%E5%88%B0%E8%B6%85%E7%BA%A7%E5%8A%A0%E2%80%9C%E8%A2%AB%E2%80%9D%EF%BC%810%E2%84%83%E7%BA%BF%E7%9B%B4%E6%8A%B5%E5%8D%97%E5%B2%AD&sa=fyb_news&rsv_dl=fyb_news",
+   "heat": 7807900,
+   "rank": 2,
+   "url": "https://www.baidu.com/s?wd=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "冷到",
-    "超级",
-    "直抵",
-    "南岭"
+    "濒死",
+    "病猪",
+    "采取",
+    "刑事",
+    "强制措施"
    ]
   },
   {
-   "title": "星光大赏座位图",
+   "title": "过得好本身就得罪人",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 750000,
+   "heat": 100000,
    "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%BA%A7%E4%BD%8D%E5%9B%BE",
+   "url": "https://s.weibo.com/weibo?q=%E8%BF%87%E5%BE%97%E5%A5%BD%E6%9C%AC%E8%BA%AB%E5%B0%B1%E5%BE%97%E7%BD%AA%E4%BA%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "星光",
-    "大赏",
-    "座位"
+    "过得",
+    "本身",
+    "得罪人"
    ]
   },
   {
@@ -886,82 +875,79 @@
    ]
   },
   {
-   "title": "#LaDSEnablesToxicFandom",
+   "title": "Maguire",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=%23LaDSEnablesToxicFandom",
+   "url": "https://twitter.com/search?q=Maguire",
    "board": "X Trending (24h)",
    "tokens": [
-    "LaDSEnablesToxicFandom"
+    "Maguire"
    ]
   },
   {
-   "title": "高校要求学生直播带货到晚 10 点，这种「教学改革」真能学到知识吗？会带来哪些问题？",
+   "title": "歼 -20A 完成无战机实现过的垂直环形机动，该动作实战价值体现在哪些方面？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 1440000,
+   "heat": 1230000,
    "rank": 10,
-   "url": "https://www.zhihu.com/question/2117712232524014122",
+   "url": "https://www.zhihu.com/question/2116598015242913551",
    "board": "知乎热榜",
    "tokens": [
-    "高校",
-    "要求",
-    "学生",
-    "带货到",
-    "这种",
-    "教学改革",
-    "真能",
-    "学到"
+    "20A",
+    "完成",
+    "战机",
+    "实现",
+    "垂直",
+    "环形",
+    "机动",
+    "动作"
    ]
   },
   {
-   "title": "如何理解“两个更好统筹”",
+   "title": "冷到超级加“被”！0℃线直抵南岭",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7619500,
-   "rank": 4,
-   "url": "https://www.baidu.com/s?wd=%E5%A6%82%E4%BD%95%E7%90%86%E8%A7%A3%E2%80%9C%E4%B8%A4%E4%B8%AA%E6%9B%B4%E5%A5%BD%E7%BB%9F%E7%AD%B9%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "heat": 7712500,
+   "rank": 3,
+   "url": "https://www.baidu.com/s?wd=%E5%86%B7%E5%88%B0%E8%B6%85%E7%BA%A7%E5%8A%A0%E2%80%9C%E8%A2%AB%E2%80%9D%EF%BC%810%E2%84%83%E7%BA%BF%E7%9B%B4%E6%8A%B5%E5%8D%97%E5%B2%AD&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "理解",
-    "两个",
-    "更好",
-    "统筹"
+    "冷到",
+    "超级",
+    "直抵",
+    "南岭"
    ]
   },
   {
-   "title": "吴小姐韩代发文",
+   "title": "考研",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 740000,
+   "heat": 100000,
    "rank": 10,
-   "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E5%8F%91%E6%96%87",
+   "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94",
    "board": "微博热搜榜",
    "tokens": [
-    "吴小姐",
-    "韩代",
-    "发文"
+    "考研"
    ]
   },
   {
-   "title": "水上闯关总决赛",
+   "title": "目前见过最离谱的 #四级",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 10,
-   "url": "https://www.douyin.com/video/7718309538436412281",
+   "url": "https://www.douyin.com/video/7718393424878024099",
    "board": "抖音视频总榜",
    "tokens": [
-    "水上",
-    "闯关",
-    "总决赛"
+    "离谱",
+    "四级"
    ]
   },
   {
@@ -980,21 +966,16 @@
    ]
   },
   {
-   "title": "#上海叠纸游戏文化投毒未成年",
+   "title": "Konsa",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=%23%E4%B8%8A%E6%B5%B7%E5%8F%A0%E7%BA%B8%E6%B8%B8%E6%88%8F%E6%96%87%E5%8C%96%E6%8A%95%E6%AF%92%E6%9C%AA%E6%88%90%E5%B9%B4",
+   "url": "https://twitter.com/search?q=Konsa",
    "board": "X Trending (24h)",
    "tokens": [
-    "上海",
-    "叠纸",
-    "游戏",
-    "文化",
-    "投毒",
-    "未成年"
+    "Konsa"
    ]
   }
  ],
@@ -1004,7 +985,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 48920000,
+   "heat": 19990000,
    "rank": 1,
    "url": "https://www.zhihu.com/question/2118024555562399668",
    "board": "知乎热榜",
@@ -1024,7 +1005,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 13333000,
+   "heat": 14443000,
    "rank": 1,
    "url": "https://so.toutiao.com/search?keyword=%2360%E4%BA%BA%E6%B6%89%E5%AE%B0%E9%94%80%E7%97%85%E7%8C%AA%E8%A2%AB%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD%23",
    "board": "今日头条热榜",
@@ -1041,7 +1022,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7904000,
+   "heat": 7904299,
    "rank": 1,
    "url": "https://www.baidu.com/s?wd=%E8%81%9A%E5%90%88%E5%8A%9B+%E7%A8%B3%E9%A2%84%E6%9C%9F+%E8%B0%8B%E5%85%B1%E8%B5%A2&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1052,19 +1033,17 @@
    ]
   },
   {
-   "title": "AG花花 直播间ID",
+   "title": "PEL 领域",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1470000,
+   "heat": 600000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=AG%E8%8A%B1%E8%8A%B1+%E7%9B%B4%E6%92%AD%E9%97%B4ID",
+   "url": "https://s.weibo.com/weibo?q=PEL+%E9%A2%86%E5%9F%9F",
    "board": "微博热搜榜",
    "tokens": [
-    "AG",
-    "花花",
-    "直播间",
-    "ID"
+    "PEL",
+    "领域"
    ]
   },
   {
@@ -1125,35 +1104,36 @@
    ]
   },
   {
-   "title": "Good Sunday",
+   "title": "Arsenal",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Good%20Sunday",
+   "url": "https://twitter.com/search?q=Arsenal",
    "board": "X Trending (24h)",
    "tokens": [
-    "Good",
-    "Sunday"
+    "Arsenal"
    ]
   },
   {
-   "title": "停赛10场、罚款10万元！CBA重罚陈广川",
+   "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34743873",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
    "board": "澎湃新闻",
    "tokens": [
-    "停赛",
-    "罚款",
-    "万元",
-    "CBA",
-    "重罚",
-    "广川"
+    "黑龙江",
+    "省委",
+    "省政府",
+    "哈尔滨市",
+    "有关",
+    "企业",
+    "宰销",
+    "濒死"
    ]
   },
   {
@@ -1177,40 +1157,19 @@
    ]
   },
   {
-   "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 42320000,
-   "rank": 2,
-   "url": "https://www.zhihu.com/question/2117593105037893837",
-   "board": "知乎热榜",
-   "tokens": [
-    "看待",
-    "Blacklight",
-    "中国工程院",
-    "院士",
-    "清华",
-    "信息",
-    "科学技术",
-    "学院"
-   ]
-  },
-  {
-   "title": "宝宝看到妈妈输液瓶快空了跑去找护士",
+   "title": "大睡理论”火到国外",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 12064000,
+   "heat": 13068000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%AE%9D%E5%AE%9D%E7%9C%8B%E5%88%B0%E5%A6%88%E5%A6%88%E8%BE%93%E6%B6%B2%E7%93%B6%E5%BF%AB%E7%A9%BA%E4%BA%86%E8%B7%91%E5%8E%BB%E6%89%BE%E6%8A%A4%E5%A3%AB%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E5%A4%A7%E7%9D%A1%E7%90%86%E8%AE%BA%E2%80%9D%E7%81%AB%E5%88%B0%E5%9B%BD%E5%A4%96%23",
    "board": "今日头条热榜",
    "tokens": [
-    "宝宝",
-    "妈妈",
-    "输液瓶",
-    "快空",
-    "护士"
+    "大睡",
+    "理论",
+    "火到",
+    "国外"
    ]
   },
   {
@@ -1218,7 +1177,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7808400,
+   "heat": 7807900,
    "rank": 2,
    "url": "https://www.baidu.com/s?wd=%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E4%BA%8B%E4%BB%B660%E4%BA%BA%E8%A2%AB%E9%87%87%E5%8F%96%E5%88%91%E4%BA%8B%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1231,17 +1190,32 @@
    ]
   },
   {
-   "title": "星光大赏",
+   "title": "现在怎么没有 C919 的消息了？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 4220000,
+   "rank": 2,
+   "url": "https://www.zhihu.com/question/2116273621509337573",
+   "board": "知乎热榜",
+   "tokens": [
+    "现在",
+    "C919"
+   ]
+  },
+  {
+   "title": "佘诗曼母亲去世",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1090000,
+   "heat": 240000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F",
+   "url": "https://s.weibo.com/weibo?q=%E4%BD%98%E8%AF%97%E6%9B%BC%E6%AF%8D%E4%BA%B2%E5%8E%BB%E4%B8%96",
    "board": "微博热搜榜",
    "tokens": [
-    "星光",
-    "大赏"
+    "佘诗曼",
+    "母亲",
+    "去世"
    ]
   },
   {
@@ -1298,39 +1272,37 @@
    ]
   },
   {
-   "title": "Protect College Sports Act",
+   "title": "Cam Ward",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Protect%20College%20Sports%20Act",
+   "url": "https://twitter.com/search?q=Cam%20Ward",
    "board": "X Trending (24h)",
    "tokens": [
-    "Protect",
-    "College",
-    "Sports",
-    "Act"
+    "Cam",
+    "Ward"
    ]
   },
   {
-   "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+   "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34748120",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
    "board": "澎湃新闻",
    "tokens": [
-    "黑龙江",
-    "省委",
-    "省政府",
-    "哈尔滨市",
-    "有关",
-    "企业",
-    "宰销",
-    "濒死"
+    "国家",
+    "适当",
+    "提高",
+    "城乡居民",
+    "基础",
+    "养老金",
+    "退休",
+    "人员"
    ]
   },
   {
@@ -1353,28 +1325,11 @@
    ]
   },
   {
-   "title": "DeepSeek 3FS 出来了，大伙咋评价？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 12860000,
-   "rank": 3,
-   "url": "https://www.zhihu.com/question/2117401071240990943",
-   "board": "知乎热榜",
-   "tokens": [
-    "DeepSeek",
-    "3FS",
-    "出来",
-    "大伙",
-    "评价"
-   ]
-  },
-  {
    "title": "外媒关注中国持续筑牢“三农”发展基础",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 10916000,
+   "heat": 11825000,
    "rank": 3,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%96%E5%AA%92%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E2%80%9C%E4%B8%89%E5%86%9C%E2%80%9D%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80%23",
    "board": "今日头条热榜",
@@ -1394,7 +1349,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7712600,
+   "heat": 7712500,
    "rank": 3,
    "url": "https://www.baidu.com/s?wd=%E5%86%B7%E5%88%B0%E8%B6%85%E7%BA%A7%E5%8A%A0%E2%80%9C%E8%A2%AB%E2%80%9D%EF%BC%810%E2%84%83%E7%BA%BF%E7%9B%B4%E6%8A%B5%E5%8D%97%E5%B2%AD&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1406,20 +1361,41 @@
    ]
   },
   {
-   "title": "我国能源家底更加殷实",
+   "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 2580000,
+   "rank": 3,
+   "url": "https://www.zhihu.com/question/2117440171943663079",
+   "board": "知乎热榜",
+   "tokens": [
+    "郭帆",
+    "透露",
+    "流浪",
+    "地球",
+    "赶工",
+    "此前",
+    "片片",
+    "晚上"
+   ]
+  },
+  {
+   "title": "持续筑牢农业农村发展基础",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 810000,
+   "heat": 180000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%B6%E5%BA%95%E6%9B%B4%E5%8A%A0%E6%AE%B7%E5%AE%9E",
+   "url": "https://s.weibo.com/weibo?q=%E6%8C%81%E7%BB%AD%E7%AD%91%E7%89%A2%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E5%8F%91%E5%B1%95%E5%9F%BA%E7%A1%80",
    "board": "微博热搜榜",
    "tokens": [
-    "我国",
-    "能源",
-    "家底",
-    "更加",
-    "殷实"
+    "持续",
+    "筑牢",
+    "农业",
+    "农村",
+    "发展",
+    "基础"
    ]
   },
   {
@@ -1476,36 +1452,37 @@
    ]
   },
   {
-   "title": "#AskFFT",
+   "title": "Tee Higgins",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=%23AskFFT",
+   "url": "https://twitter.com/search?q=Tee%20Higgins",
    "board": "X Trending (24h)",
    "tokens": [
-    "AskFFT"
+    "Tee",
+    "Higgins"
    ]
   },
   {
-   "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+   "title": "哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34746144",
    "board": "澎湃新闻",
    "tokens": [
-    "国家",
-    "适当",
-    "提高",
-    "城乡居民",
-    "基础",
-    "养老金",
-    "退休",
-    "人员"
+    "哈尔滨市",
+    "政府",
+    "谈后",
+    "黑龙江省",
+    "召开",
+    "会议",
+    "严惩",
+    "违法犯罪"
    ]
   },
   {
@@ -1529,19 +1506,20 @@
    ]
   },
   {
-   "title": "养老金明年将适当提高",
+   "title": "男子肝癌治好6年却因一颗鸡蛋出事",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8087000,
+   "heat": 10700000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%85%BB%E8%80%81%E9%87%91%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E8%82%9D%E7%99%8C%E6%B2%BB%E5%A5%BD6%E5%B9%B4%E5%8D%B4%E5%9B%A0%E4%B8%80%E9%A2%97%E9%B8%A1%E8%9B%8B%E5%87%BA%E4%BA%8B%23",
    "board": "今日头条热榜",
    "tokens": [
-    "养老金",
-    "明年",
-    "适当",
-    "提高"
+    "肝癌",
+    "治好",
+    "一颗",
+    "鸡蛋",
+    "出事"
    ]
   },
   {
@@ -1549,7 +1527,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7619500,
+   "heat": 7616799,
    "rank": 4,
    "url": "https://www.baidu.com/s?wd=%E5%A6%82%E4%BD%95%E7%90%86%E8%A7%A3%E2%80%9C%E4%B8%A4%E4%B8%AA%E6%9B%B4%E5%A5%BD%E7%BB%9F%E7%AD%B9%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1561,34 +1539,40 @@
    ]
   },
   {
-   "title": "现在怎么没有 C919 的消息了？",
+   "title": "如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3460000,
+   "heat": 2560000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2116273621509337573",
+   "url": "https://www.zhihu.com/question/2117593105037893837",
    "board": "知乎热榜",
    "tokens": [
-    "现在",
-    "C919"
+    "看待",
+    "Blacklight",
+    "中国工程院",
+    "院士",
+    "清华",
+    "信息",
+    "科学技术",
+    "学院"
    ]
   },
   {
-   "title": "林允摔倒台下艺人的反应",
+   "title": "沈腾黄景瑜知道自己闯祸了吗",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 810000,
+   "heat": 170000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E6%9E%97%E5%85%81%E6%91%94%E5%80%92%E5%8F%B0%E4%B8%8B%E8%89%BA%E4%BA%BA%E7%9A%84%E5%8F%8D%E5%BA%94",
+   "url": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E9%BB%84%E6%99%AF%E7%91%9C%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E9%97%AF%E7%A5%B8%E4%BA%86%E5%90%97",
    "board": "微博热搜榜",
    "tokens": [
-    "林允",
-    "摔倒",
-    "台下",
-    "艺人",
-    "反应"
+    "沈腾",
+    "黄景",
+    "知道",
+    "自己",
+    "闯祸"
    ]
   },
   {
@@ -1648,36 +1632,36 @@
    ]
   },
   {
-   "title": "PCSA",
+   "title": "TMAC",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=PCSA",
+   "url": "https://twitter.com/search?q=TMAC",
    "board": "X Trending (24h)",
    "tokens": [
-    "PCSA"
+    "TMAC"
    ]
   },
   {
-   "title": "哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
+   "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34746144",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34746640",
    "board": "澎湃新闻",
    "tokens": [
-    "哈尔滨市",
-    "政府",
-    "谈后",
-    "黑龙江省",
-    "召开",
-    "会议",
-    "严惩",
-    "违法犯罪"
+    "内塔尼亚胡",
+    "呼吁",
+    "推翻",
+    "以色列",
+    "新政府",
+    "特拉维夫",
+    "爆反",
+    "政府"
    ]
   },
   {
@@ -1699,11 +1683,27 @@
    ]
   },
   {
+   "title": "养老金明年将适当提高",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 8760000,
+   "rank": 5,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%85%BB%E8%80%81%E9%87%91%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "养老金",
+    "明年",
+    "适当",
+    "提高"
+   ]
+  },
+  {
    "title": "87版红楼梦晴雯饰演者安雯去世",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7520100,
+   "heat": 7522000,
    "rank": 5,
    "url": "https://www.baidu.com/s?wd=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E9%A5%B0%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1716,55 +1716,33 @@
    ]
   },
   {
-   "title": "男子肝癌治好6年却因一颗鸡蛋出事",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 6621000,
-   "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%94%B7%E5%AD%90%E8%82%9D%E7%99%8C%E6%B2%BB%E5%A5%BD6%E5%B9%B4%E5%8D%B4%E5%9B%A0%E4%B8%80%E9%A2%97%E9%B8%A1%E8%9B%8B%E5%87%BA%E4%BA%8B%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "肝癌",
-    "治好",
-    "一颗",
-    "鸡蛋",
-    "出事"
-   ]
-  },
-  {
-   "title": "郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？",
+   "title": "有没有大佬能预测一下 3 年后的 AI？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2570000,
+   "heat": 1950000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2117440171943663079",
+   "url": "https://www.zhihu.com/question/2103450588117726759",
    "board": "知乎热榜",
    "tokens": [
-    "郭帆",
-    "透露",
-    "流浪",
-    "地球",
-    "赶工",
-    "此前",
-    "片片",
-    "晚上"
+    "有没有",
+    "大佬",
+    "预测",
+    "一下",
+    "AI"
    ]
   },
   {
-   "title": "AG领域被禁赛",
+   "title": "曼联",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 790000,
+   "heat": 150000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E8%A2%AB%E7%A6%81%E8%B5%9B",
+   "url": "https://s.weibo.com/weibo?q=%E6%9B%BC%E8%81%94",
    "board": "微博热搜榜",
    "tokens": [
-    "AG",
-    "领域",
-    "禁赛"
+    "曼联"
    ]
   },
   {
@@ -1817,36 +1795,52 @@
    ]
   },
   {
-   "title": "#SundayVibes",
+   "title": "Rashford",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=%23SundayVibes",
+   "url": "https://twitter.com/search?q=Rashford",
    "board": "X Trending (24h)",
    "tokens": [
-    "SundayVibes"
+    "Rashford"
    ]
   },
   {
-   "title": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
+   "title": "卸任国家文物局副局长4年后，胡冰通报被查",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34746640",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34748002",
    "board": "澎湃新闻",
    "tokens": [
-    "内塔尼亚胡",
-    "呼吁",
-    "推翻",
-    "以色列",
-    "新政府",
-    "特拉维夫",
-    "爆反",
-    "政府"
+    "卸任",
+    "国家文物局",
+    "副局长",
+    "胡冰",
+    "被查"
+   ]
+  },
+  {
+   "title": "黑龙江提级调查宰销濒死病猪问题",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7424900,
+   "rank": 6,
+   "url": "https://www.baidu.com/s?wd=%E9%BB%91%E9%BE%99%E6%B1%9F%E6%8F%90%E7%BA%A7%E8%B0%83%E6%9F%A5%E5%AE%B0%E9%94%80%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E9%97%AE%E9%A2%98&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "黑龙江",
+    "提级",
+    "调查",
+    "宰销",
+    "濒死",
+    "病猪",
+    "问题"
    ]
   },
   {
@@ -1854,7 +1848,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8937000,
+   "heat": 7172000,
    "rank": 6,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%A5%E5%8F%B8%E4%BB%96%E9%9F%A6%E6%88%96%E5%A2%9E%E5%8D%B1%E9%87%8D%E6%B5%81%E6%84%9F%E6%82%A3%E8%80%85%E6%AD%BB%E4%BA%A1%E9%A3%8E%E9%99%A9%23",
    "board": "今日头条热榜",
@@ -1868,54 +1862,40 @@
    ]
   },
   {
-   "title": "沈腾孙红雷退场偷感好重",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7428000,
-   "rank": 6,
-   "url": "https://www.baidu.com/s?wd=%E6%B2%88%E8%85%BE%E5%AD%99%E7%BA%A2%E9%9B%B7%E9%80%80%E5%9C%BA%E5%81%B7%E6%84%9F%E5%A5%BD%E9%87%8D&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "沈腾",
-    "孙红雷",
-    "退场",
-    "偷感",
-    "好重"
-   ]
-  },
-  {
-   "title": "如果太阳熄灭 1 秒钟的话，地球上会在 8 分 20 秒后黑一秒钟吗？",
+   "title": "日本上空出现大量乌鸦，网友惊叹宛如末日，可能是受前几日北海道地震影响吗？乌鸦聚群可能还出于哪些原因？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2000000,
+   "heat": 1530000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2116914100223604266",
+   "url": "https://www.zhihu.com/question/2117885096623727917",
    "board": "知乎热榜",
    "tokens": [
-    "如果",
-    "太阳",
-    "熄灭",
-    "秒钟",
-    "的话",
-    "地球",
-    "上会",
-    "一秒钟"
+    "日本",
+    "上空",
+    "大量",
+    "乌鸦",
+    "惊叹",
+    "宛如",
+    "末日",
+    "可能"
    ]
   },
   {
-   "title": "青稚战胜吒宝",
+   "title": "林允摔倒台下艺人的反应",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 780000,
+   "heat": 150000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E6%88%98%E8%83%9C%E5%90%92%E5%AE%9D",
+   "url": "https://s.weibo.com/weibo?q=%E6%9E%97%E5%85%81%E6%91%94%E5%80%92%E5%8F%B0%E4%B8%8B%E8%89%BA%E4%BA%BA%E7%9A%84%E5%8F%8D%E5%BA%94",
    "board": "微博热搜榜",
    "tokens": [
-    "青稚",
-    "战胜"
+    "林允",
+    "摔倒",
+    "台下",
+    "艺人",
+    "反应"
    ]
   },
   {
@@ -1970,69 +1950,68 @@
    ]
   },
   {
-   "title": "Antti Niemi",
+   "title": "#KeepPounding",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Antti%20Niemi",
+   "url": "https://twitter.com/search?q=%23KeepPounding",
    "board": "X Trending (24h)",
    "tokens": [
-    "Antti",
-    "Niemi"
+    "KeepPounding"
    ]
   },
   {
-   "title": "卸任国家文物局副局长4年后，胡冰通报被查",
+   "title": "上澎湃新闻@国务院，为政府工作报告提建议",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34748002",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34743028",
    "board": "澎湃新闻",
    "tokens": [
-    "卸任",
-    "国家文物局",
-    "副局长",
-    "胡冰",
-    "被查"
+    "澎湃",
+    "新闻",
+    "国务院",
+    "政府",
+    "工作",
+    "报告",
+    "建议"
    ]
   },
   {
-   "title": "海关查获爆炸式铆钉100万个",
+   "title": "梅拉尼娅发G20合影高市早苗只露头发",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7331000,
+   "heat": 7329900,
    "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%85%B3%E6%9F%A5%E8%8E%B7%E7%88%86%E7%82%B8%E5%BC%8F%E9%93%86%E9%92%89100%E4%B8%87%E4%B8%AA&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E6%A2%85%E6%8B%89%E5%B0%BC%E5%A8%85%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "海关",
-    "查获",
-    "爆炸式",
-    "铆钉",
-    "万个"
+    "拉尼",
+    "G20",
+    "合影",
+    "高市",
+    "早苗",
+    "只露",
+    "头发"
    ]
   },
   {
-   "title": "曝扎卢日内有意参与乌总统选举",
+   "title": "红薯应该怎么吃",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 3288000,
+   "heat": 6490000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%9B%9D%E6%89%8E%E5%8D%A2%E6%97%A5%E5%86%85%E6%9C%89%E6%84%8F%E5%8F%82%E4%B8%8E%E4%B9%8C%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E7%BA%A2%E8%96%AF%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E5%90%83%23",
    "board": "今日头条热榜",
    "tokens": [
-    "曝扎",
-    "卢日",
-    "有意",
-    "参与",
-    "总统",
-    "选举"
+    "红薯",
+    "应该"
    ]
   }
  ],
@@ -2055,25 +2034,19 @@
    "mentions": 12,
    "days": 6,
    "dayList": [
-    "2026-12-14",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "platforms": [
     "抖音"
    ],
    "platformCount": 1,
-   "variants": 5,
+   "variants": 4,
    "samples": [
-    {
-     "platform": "抖音",
-     "day": "2026-12-14",
-     "title": "快点来到我身边手势舞太甜了",
-     "url": "https://www.douyin.com/search/%E5%BF%AB%E7%82%B9%E6%9D%A5%E5%88%B0%E6%88%91%E8%BA%AB%E8%BE%B9%E6%89%8B%E5%8A%BF%E8%88%9E%E5%A4%AA%E7%94%9C%E4%BA%86"
-    },
     {
      "platform": "抖音",
      "day": "2026-12-16",
@@ -2085,9 +2058,54 @@
      "day": "2026-12-17",
      "title": "甜妹都来挑战兔帽分屏手势舞",
      "url": "https://www.douyin.com/search/%E7%94%9C%E5%A6%B9%E9%83%BD%E6%9D%A5%E6%8C%91%E6%88%98%E5%85%94%E5%B8%BD%E5%88%86%E5%B1%8F%E6%89%8B%E5%8A%BF%E8%88%9E"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-18",
+     "title": "mejalo手势舞挑战",
+     "url": "https://www.douyin.com/search/mejalo%E6%89%8B%E5%8A%BF%E8%88%9E%E6%8C%91%E6%88%98"
     }
    ],
    "url": "https://baike.baidu.com/item/%E5%8A%BF%E8%88%9E"
+  },
+  {
+   "word": "在做",
+   "desc": "近 7 天在微博、百度等平台热榜被反复提及，共 4 次，覆盖 2 天、2 个平台；在热榜中以「伤腰特别狠的姿势很多人每天都在做、发烧难受的那几天免疫系统在做什么」等不同句式出现，属当下在流通的可套用表达。",
+   "defSource": "本轮据近 7 天热榜语境归纳",
+   "kind": "新词（百科未收录）",
+   "mentions": 4,
+   "days": 2,
+   "dayList": [
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "platforms": [
+    "微博",
+    "百度"
+   ],
+   "platformCount": 2,
+   "variants": 2,
+   "samples": [
+    {
+     "platform": "微博",
+     "day": "2026-12-20",
+     "title": "伤腰特别狠的姿势 很多人每天都在做",
+     "url": "https://s.weibo.com/weibo?q=%E4%BC%A4%E8%85%B0%E7%89%B9%E5%88%AB%E7%8B%A0%E7%9A%84%E5%A7%BF%E5%8A%BF%20%E5%BE%88%E5%A4%9A%E4%BA%BA%E6%AF%8F%E5%A4%A9%E9%83%BD%E5%9C%A8%E5%81%9A&t=31&band_rank=24&Refer=top"
+    },
+    {
+     "platform": "百度",
+     "day": "2026-12-20",
+     "title": "发烧难受的那几天 免疫系统在做什么",
+     "url": "https://www.baidu.com/s?wd=%E5%8F%91%E7%83%A7%E9%9A%BE%E5%8F%97%E7%9A%84%E9%82%A3%E5%87%A0%E5%A4%A9%2B%E5%85%8D%E7%96%AB%E7%B3%BB%E7%BB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88"
+    },
+    {
+     "platform": "百度",
+     "day": "2026-12-20",
+     "title": "发烧难受的那几天免疫系统在做什么",
+     "url": "https://www.baidu.com/s?wd=%E5%8F%91%E7%83%A7%E9%9A%BE%E5%8F%97%E7%9A%84%E9%82%A3%E5%87%A0%E5%A4%A9%E5%85%8D%E7%96%AB%E7%B3%BB%E7%BB%9F%E5%9C%A8%E5%81%9A%E4%BB%80%E4%B9%88"
+    }
+   ],
+   "url": "https://baike.baidu.com/item/%E5%9C%A8%E5%81%9A"
   },
   {
    "word": "吐槽",
