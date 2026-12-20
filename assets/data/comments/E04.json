@@ -6172,7 +6172,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "D4 双8不超200，双16不超400 \nD5双8不超300 双16不超600，这才是正常价格，不管降多低，只要不到这价格这就是溢价",
@@ -6886,7 +6886,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "装新机的才难受，内存这东西还不能不买",
@@ -8025,7 +8025,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "萌新求带",
@@ -10099,7 +10099,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "网盘那速度[笑哭]",
@@ -10116,7 +10116,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "你们的网络附属存储为什么非要干这么多的事儿？又要解码，又要转码，恨不得还要跑AI。。。咋不让你们的NAS直接远程串流打游戏呢。。。",
@@ -10133,7 +10133,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @_在人间凑数 :七彩虹除了显卡其他都不咋地 这种二线东西我都是pdd买的可以无条件退款[doge]",
@@ -14145,7 +14145,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "内存这么贵吗？",
@@ -14264,7 +14264,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @18厘米的鲨鱼 :148 哪里买？我去买，都买了快 6 年了 也没碰到 148 的",

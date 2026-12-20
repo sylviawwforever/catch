@@ -11,11 +11,10 @@
     "zhihu"
    ],
    "platformHeat": {
-    "weibo": 670000,
-    "zhihu": 10260000,
-    "news": 13766000
+    "zhihu": 61120000,
+    "news": 2917000
    },
-   "heat": 24696000,
+   "heat": 64037000,
    "members": [
     {
      "platform": "zhihu",
@@ -15369,16 +15368,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-09T06:00:00+08:00",
-      "label": "06:00",
-      "total": 31389000,
-      "platforms": {
-       "news": 30229000,
-       "zhihu": 1160000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-09T15:00:00+08:00",
       "label": "15:00",
       "total": 19418700,
@@ -15623,9 +15612,19 @@
        "news": 13766000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-20T18:00:00+08:00",
+      "label": "18:00",
+      "total": 64037000,
+      "platforms": {
+       "zhihu": 61120000,
+       "news": 2917000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-20T09:41:29.317732+08:00",
+    "updatedAt": "2026-12-20T18:37:30.513104+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -15650,10 +15649,9 @@
     "weibo"
    ],
    "platformHeat": {
-    "weibo": 190000,
-    "news": 25854099
+    "news": 6309000
    },
-   "heat": 26044099,
+   "heat": 6309000,
    "members": [
     {
      "platform": "news",
@@ -19787,16 +19785,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-09T06:00:00+08:00",
-      "label": "06:00",
-      "total": 17270000,
-      "platforms": {
-       "zhihu": 17230000,
-       "weibo": 40000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-09T15:00:00+08:00",
       "label": "15:00",
       "total": 6810000,
@@ -20019,9 +20007,18 @@
        "news": 25854099
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-20T18:00:00+08:00",
+      "label": "18:00",
+      "total": 6309000,
+      "platforms": {
+       "news": 6309000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-20T09:41:29.380682+08:00",
+    "updatedAt": "2026-12-20T18:37:30.590401+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -20046,9 +20043,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 10260000
+    "zhihu": 61120000
    },
-   "heat": 10260000,
+   "heat": 61120000,
    "members": [
     {
      "platform": "news",
@@ -23716,16 +23713,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-09T06:00:00+08:00",
-      "label": "06:00",
-      "total": 8949000,
-      "platforms": {
-       "news": 7919000,
-       "zhihu": 1030000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-09T15:00:00+08:00",
       "label": "15:00",
       "total": 5680000,
@@ -23942,9 +23929,18 @@
        "zhihu": 10260000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-20T18:00:00+08:00",
+      "label": "18:00",
+      "total": 61120000,
+      "platforms": {
+       "zhihu": 61120000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-20T09:41:29.451674+08:00",
+    "updatedAt": "2026-12-20T18:37:30.678145+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -23968,11 +23964,8 @@
     "news",
     "zhihu"
    ],
-   "platformHeat": {
-    "zhihu": 750000,
-    "news": 5000
-   },
-   "heat": 755000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "zhihu",
@@ -39310,13 +39303,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-06T22:00:00+08:00",
-      "label": "22:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-12-07T07:00:00+08:00",
       "label": "07:00",
       "total": 4191000,
@@ -39539,9 +39525,16 @@
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-20T18:00:00+08:00",
+      "label": "18:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-20T09:41:29.706868+08:00",
+    "updatedAt": "2026-12-20T18:37:30.998823+08:00",
     "measuredPoints": 24
    },
    "risk": {
