@@ -86,7 +86,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "马老师说青稚《他才21岁》，说完才意识到白小纯也很小，然后找补了一句，但我听到前半句已经咯噔了，更别说白小纯",
@@ -732,7 +732,7 @@
    "sentiment": "中性",
    "score": -0.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "而且当时青稚说想去微博打，微博2选1选了青雉，打算把野猫挂上去和青雉换，再补差价，最后没成野猫流拍变成流浪猫了[笑哭]最无辜的受害猫出现了",
@@ -2279,7 +2279,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "我感觉观赏性还挺好的，但是仅限于第一视角看选手直操，第三视角看全局确实挺无聊",
@@ -2466,7 +2466,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "是的，自我意识过剩，傲慢，又不能自洽。",
@@ -4030,7 +4030,7 @@
    "sentiment": "中性",
    "score": -0.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "话说白小纯要是一直偏头痛可以去检查一下心脏，卵圆孔未闭是常见病，1/4人都有，会引起偏头痛，但很难联系起来查到病因。他天天熬大夜日夜有点颠倒，心脏负荷本来也大。",

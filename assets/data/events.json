@@ -9,8 +9,10 @@
     "news",
     "zhihu"
    ],
-   "platformHeat": {},
-   "heat": 0,
+   "platformHeat": {
+    "news": 5000
+   },
+   "heat": 5000,
    "members": [
     {
      "platform": "zhihu",
@@ -4998,16 +5000,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-11T19:00:00+08:00",
-      "label": "19:00",
-      "total": 7053800,
-      "platforms": {
-       "zhihu": 2380000,
-       "news": 4673800
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-12T17:00:00+08:00",
       "label": "17:00",
       "total": 1960000,
@@ -5248,9 +5240,18 @@
       "total": 0,
       "platforms": {},
       "type": "measured"
+     },
+     {
+      "t": "2026-12-21T20:00:00+08:00",
+      "label": "20:00",
+      "total": 5000,
+      "platforms": {
+       "news": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-21T09:49:50.793831+08:00",
+    "updatedAt": "2026-12-21T20:37:36.597489+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -5275,10 +5276,9 @@
     "weibo"
    ],
    "platformHeat": {
-    "weibo": 230000,
-    "news": 17903600
+    "news": 113000
    },
-   "heat": 18133600,
+   "heat": 113000,
    "members": [
     {
      "platform": "news",
@@ -20616,13 +20616,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-11T19:00:00+08:00",
-      "label": "19:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-12-12T17:00:00+08:00",
       "label": "17:00",
       "total": 785000,
@@ -20847,9 +20840,18 @@
        "news": 17903600
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-21T20:00:00+08:00",
+      "label": "20:00",
+      "total": 113000,
+      "platforms": {
+       "news": 113000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-21T09:49:50.980375+08:00",
+    "updatedAt": "2026-12-21T20:37:36.775728+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -20874,10 +20876,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 3310000,
-    "news": 5096100
+    "zhihu": 5830000
    },
-   "heat": 8406100,
+   "heat": 5830000,
    "members": [
     {
      "platform": "zhihu",
@@ -26960,13 +26961,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-11T19:00:00+08:00",
-      "label": "19:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-12-12T17:00:00+08:00",
       "label": "17:00",
       "total": 7036000,
@@ -27185,9 +27179,18 @@
        "news": 5096100
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-21T20:00:00+08:00",
+      "label": "20:00",
+      "total": 5830000,
+      "platforms": {
+       "zhihu": 5830000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-21T09:49:51.059732+08:00",
+    "updatedAt": "2026-12-21T20:37:36.854837+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -27212,9 +27215,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "weibo": 350000
+    "weibo": 150000
    },
-   "heat": 350000,
+   "heat": 150000,
    "members": [
     {
      "platform": "zhihu",
@@ -42560,16 +42563,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-10T09:00:00+08:00",
-      "label": "09:00",
-      "total": 840000,
-      "platforms": {
-       "zhihu": 780000,
-       "weibo": 60000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-12T17:00:00+08:00",
       "label": "17:00",
       "total": 5196000,
@@ -42784,9 +42777,18 @@
        "weibo": 350000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-21T20:00:00+08:00",
+      "label": "20:00",
+      "total": 150000,
+      "platforms": {
+       "weibo": 150000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-21T09:49:51.357515+08:00",
+    "updatedAt": "2026-12-21T20:37:37.151197+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -55539,16 +55541,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-04T17:00:00+08:00",
-      "label": "17:00",
-      "total": 3904000,
-      "platforms": {
-       "news": 3574000,
-       "weibo": 330000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-07T07:00:00+08:00",
       "label": "07:00",
       "total": 65000,
@@ -55766,9 +55758,16 @@
       "total": 0,
       "platforms": {},
       "type": "measured"
+     },
+     {
+      "t": "2026-12-21T20:00:00+08:00",
+      "label": "20:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-21T09:49:51.513343+08:00",
+    "updatedAt": "2026-12-21T20:37:37.301764+08:00",
     "measuredPoints": 24
    },
    "risk": {
