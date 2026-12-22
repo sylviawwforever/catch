@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-22T20:26:50.403172+08:00",
- "issueDate": "2026-12-22",
- "issueNo": "032",
- "dateLabel": "2026 年 12 月 22 日",
- "weekday": "星期二",
- "mode": "hourly",
- "lastFullRun": "2026-12-22",
- "durationSec": 73.0,
+ "generatedAt": "2026-12-23T06:05:56.579123+08:00",
+ "issueDate": "2026-12-23",
+ "issueNo": "033",
+ "dateLabel": "2026 年 12 月 23 日",
+ "weekday": "星期三",
+ "mode": "full",
+ "lastFullRun": "2026-12-23",
+ "durationSec": 1003.7,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
@@ -18,7 +18,7 @@
   },
   "douyin": {
    "source": "tophub.today · douyin",
-   "items": 43,
+   "items": 41,
    "ok": true,
    "error": null,
    "name": "抖音",
@@ -36,8 +36,8 @@
   },
   "x": {
    "source": "trends24.in · X 24h 趋势",
-   "items": 0,
-   "ok": false,
+   "items": 50,
+   "ok": true,
    "error": null,
    "name": "X",
    "emoji": "✳️"
@@ -52,7 +52,7 @@
   },
   "news": {
    "source": "tophub.today · news",
-   "items": 142,
+   "items": 124,
    "ok": true,
    "error": null,
    "name": "新闻",
@@ -60,7 +60,7 @@
   },
   "bili": {
    "source": "B站公开搜索与评论接口",
-   "items": 2990,
+   "items": 2611,
    "ok": true,
    "error": null,
    "name": "哔哩哔哩",
@@ -70,36 +70,35 @@
  },
  "partial": true,
  "failedPlatforms": [
-  "xhs",
-  "x"
+  "xhs"
  ],
  "degradedPlatforms": [
   "xhs",
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-22T20:26:50.403278+08:00",
+  "generatedAt": "2026-12-23T06:05:56.579165+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
  "slangStatus": {
   "source": "近 7 天公开热榜逐日归档 · 微博 / 抖音 / 知乎 / 百度 / 今日头条",
-  "window": "2026-12-16 ~ 2026-12-22",
+  "window": "2026-12-17 ~ 2026-12-23",
   "days": 7,
-  "corpus": 3530,
-  "candidates": 519,
-  "items": 4,
+  "corpus": 3785,
+  "candidates": 565,
+  "items": 3,
   "ok": true,
-  "note": "7 天 × 5 平台，候选 519 词，经可复用句式与百科类别仲裁后收录 4 词"
+  "note": "7 天 × 5 平台，候选 565 词，经可复用句式与百科类别仲裁后收录 3 词"
  },
  "commentTarget": 1000,
  "eventsPerDay": 5,
  "counts": {
   "hotItems": 60,
-  "events": 5,
-  "comments": 2990,
-  "rawScanned": 300,
-  "slang": 4
+  "events": 4,
+  "comments": 2611,
+  "rawScanned": 330,
+  "slang": 3
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
 }
