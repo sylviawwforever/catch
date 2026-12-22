@@ -188,7 +188,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "西方以为的学生名单：白左反对派\n实际上的学生名单：每天一杯水，强壮塞族人",
@@ -443,7 +443,7 @@
    "sentiment": "中性",
    "score": -0.24,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "你也要学李在明？要不过两年也翻一次墙？正好身高更高[笑哭]",
@@ -783,7 +783,7 @@
    "sentiment": "中性",
    "score": -0.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "注意安全[热]",
@@ -1208,7 +1208,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "必须要确认尸体后再算作死亡，之前都只能算算失踪\n因为直接算作死亡的话，容易出现死而复生的情况[笑哭]",
@@ -2211,7 +2211,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "欧盟万万没想到这世上还有收了钱还不办事的人间险恶而塞尔维亚就是这种",
@@ -2789,7 +2789,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @邪恶的小怪兽8号 :皮尤等民调机构，bbc等国际媒体。每年都推出世界主要国家受欢迎程度全球排名，在各国都有标志性参考价值。 孤陋寡闻",
@@ -3469,7 +3469,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @清海升眀月 :差不多的代指，其实更符合的是大帝和老卢",
@@ -3486,7 +3486,7 @@
    "sentiment": "消极",
    "score": -1.2,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "没确认的都报失踪，善后再报死亡",
@@ -4387,7 +4387,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "看了好多次了，每次后面都会有人哭，问题这些事发生的时间还很近。",
@@ -5016,7 +5016,7 @@
    "sentiment": "中性",
    "score": -0.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @魔鬼鱼女士的小鱼苗 : 稳定多灾多难也是稳定",
