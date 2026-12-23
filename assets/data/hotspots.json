@@ -1,73 +1,70 @@
 {
  "text": [
   {
-   "title": "为什么中国人能占据着世界最好的一块土地？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 14620000,
-   "rank": 1,
-   "url": "https://www.zhihu.com/question/623567368",
-   "board": "知乎热榜",
-   "tokens": [
-    "中国",
-    "人能",
-    "占据",
-    "世界",
-    "最好",
-    "一块",
-    "土地"
-   ]
-  },
-  {
-   "title": "追觅部分产品在京东近半价清仓",
+   "title": "上海：打车改革阵痛期请大家谅解",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 13419000,
+   "heat": 12105000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%8A%E6%B5%B7%EF%BC%9A%E6%89%93%E8%BD%A6%E6%94%B9%E9%9D%A9%E9%98%B5%E7%97%9B%E6%9C%9F%E8%AF%B7%E5%A4%A7%E5%AE%B6%E8%B0%85%E8%A7%A3%23",
    "board": "今日头条热榜",
    "tokens": [
-    "追觅",
-    "部分",
-    "产品",
-    "京东",
-    "半价",
-    "清仓"
+    "上海",
+    "打车",
+    "改革",
+    "阵痛期",
+    "大家",
+    "谅解"
    ]
   },
   {
-   "title": "中国半导体行业协会呼吁反制",
+   "title": "成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 6940000,
+   "rank": 1,
+   "url": "https://www.zhihu.com/question/2118671348075713768",
+   "board": "知乎热榜",
+   "tokens": [
+    "成都",
+    "市民",
+    "捞鱼",
+    "古钱币",
+    "呼吁",
+    "捡拾",
+    "市民",
+    "主动"
+   ]
+  },
+  {
+   "title": "微博时尚盛典红毯",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1300000,
+   "heat": 1960000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6",
+   "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%97%B6%E5%B0%9A%E7%9B%9B%E5%85%B8%E7%BA%A2%E6%AF%AF",
    "board": "微博热搜榜",
    "tokens": [
-    "中国",
-    "半导体",
-    "行业协会",
-    "呼吁",
-    "反制"
+    "时尚",
+    "盛典",
+    "红毯"
    ]
   },
   {
-   "title": "英国佬最屈辱的一集#柯基",
+   "title": "狗狗 #湘潭",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
-   "rank": 2,
-   "url": "https://www.douyin.com/video/7721252120120545786",
+   "rank": 1,
+   "url": "https://www.douyin.com/video/7721577875937963347",
    "board": "抖音视频总榜",
    "tokens": [
-    "英国",
-    "屈辱",
-    "一集",
-    "柯基"
+    "狗狗",
+    "湘潭"
    ]
   },
   {
@@ -89,84 +86,88 @@
    ]
   },
   {
-   "title": "Clint Eastwood",
+   "title": "#DreaminaCreateAdsForLess",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Clint%20Eastwood",
+   "url": "https://twitter.com/search?q=%23DreaminaCreateAdsForLess",
    "board": "X Trending (24h)",
    "tokens": [
-    "Clint",
-    "Eastwood"
+    "DreaminaCreateAdsForLess"
    ]
   },
   {
-   "title": "如何看待人大高瓴「AI 天才」董冠 t(卡比) 多篇论文涉嫌造假？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 4920000,
-   "rank": 2,
-   "url": "https://www.zhihu.com/question/2118432967085265126",
-   "board": "知乎热榜",
-   "tokens": [
-    "看待",
-    "人大",
-    "高瓴",
-    "AI",
-    "天才",
-    "董冠",
-    "卡比",
-    "多篇"
-   ]
-  },
-  {
-   "title": "吴京妻子谢楠发文后秒删",
+   "title": "潘石屹夫人被点名申报个税",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 12142000,
+   "heat": 10953000,
    "rank": 12,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%90%B4%E4%BA%AC%E5%A6%BB%E5%AD%90%E8%B0%A2%E6%A5%A0%E5%8F%91%E6%96%87%E5%90%8E%E7%A7%92%E5%88%A0%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%BD%98%E7%9F%B3%E5%B1%B9%E5%A4%AB%E4%BA%BA%E8%A2%AB%E7%82%B9%E5%90%8D%E7%94%B3%E6%8A%A5%E4%B8%AA%E7%A8%8E%23",
    "board": "今日头条热榜",
    "tokens": [
-    "吴京",
-    "妻子",
-    "谢楠",
-    "发文"
+    "潘石屹",
+    "夫人",
+    "点名",
+    "申报"
    ]
   },
   {
-   "title": "逼生3胎男子称心疼妻子熬夜上班",
+   "title": "如何看待耿同学最新视频说：生物学这门学科，AI 来了也得造假，且具备博士「造假」水平？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5210000,
+   "rank": 2,
+   "url": "https://www.zhihu.com/question/2117213981614134163",
+   "board": "知乎热榜",
+   "tokens": [
+    "看待",
+    "同学",
+    "最新",
+    "生物学",
+    "这门",
+    "学科",
+    "AI",
+    "造假"
+   ]
+  },
+  {
+   "title": "国台办回应台南设安倍晋三铜像",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1270000,
+   "heat": 1610000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E9%80%BC%E7%94%9F3%E8%83%8E%E7%94%B7%E5%AD%90%E7%A7%B0%E5%BF%83%E7%96%BC%E5%A6%BB%E5%AD%90%E7%86%AC%E5%A4%9C%E4%B8%8A%E7%8F%AD",
+   "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%8F%B0%E5%8D%97%E8%AE%BE%E5%AE%89%E5%80%8D%E6%99%8B%E4%B8%89%E9%93%9C%E5%83%8F",
    "board": "微博热搜榜",
    "tokens": [
-    "逼生",
-    "心疼",
-    "妻子",
-    "熬夜",
-    "上班"
+    "国台办",
+    "台南",
+    "安倍晋三",
+    "铜像"
    ]
   },
   {
-   "title": "狗狗 #湘潭",
+   "title": "今天就是冬至了 祝你冬至快乐 #冬至 #冬至大如年人间小团圆 #祝福 #萌宠独白玩法挑战 #抖音玩法合伙人计划",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.douyin.com/video/7721577875937963347",
+   "url": "https://www.douyin.com/video/7721787715525076706",
    "board": "抖音视频总榜",
    "tokens": [
-    "狗狗",
-    "湘潭"
+    "今天",
+    "冬至",
+    "冬至",
+    "快乐",
+    "冬至",
+    "冬至",
+    "大如年",
+    "人间"
    ]
   },
   {
@@ -183,91 +184,88 @@
    ]
   },
   {
-   "title": "Gran Torino",
+   "title": "Clint Eastwood",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Gran%20Torino",
+   "url": "https://twitter.com/search?q=Clint%20Eastwood",
    "board": "X Trending (24h)",
    "tokens": [
-    "Gran",
-    "Torino"
+    "Clint",
+    "Eastwood"
    ]
   },
   {
-   "title": "宫百万主人否认「畏罪潜逃」，称「回来只是为了更好的应诉，回国期间所有动物均有人照顾」，这说法可信吗？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 4750000,
-   "rank": 3,
-   "url": "https://www.zhihu.com/question/2118746932877252450",
-   "board": "知乎热榜",
-   "tokens": [
-    "百万",
-    "主人",
-    "否认",
-    "畏罪潜逃",
-    "回来",
-    "只是",
-    "为了",
-    "更好"
-   ]
-  },
-  {
-   "title": "这组数据太提气",
+   "title": "信仰，是奔赴一线的坐标",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 10986000,
+   "heat": 9911000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%99%E7%BB%84%E6%95%B0%E6%8D%AE%E5%A4%AA%E6%8F%90%E6%B0%94%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%BF%A1%E4%BB%B0%EF%BC%8C%E6%98%AF%E5%A5%94%E8%B5%B4%E4%B8%80%E7%BA%BF%E7%9A%84%E5%9D%90%E6%A0%87%23",
    "board": "今日头条热榜",
    "tokens": [
-    "这组",
-    "数据",
-    "提气"
+    "信仰",
+    "奔赴",
+    "一线",
+    "坐标"
    ]
   },
   {
-   "title": "我国邮政快递市场规模持续壮大",
+   "title": "英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 3880000,
+   "rank": 3,
+   "url": "https://www.zhihu.com/question/2118749022332768486",
+   "board": "知乎热榜",
+   "tokens": [
+    "英特尔",
+    "字节",
+    "阿里",
+    "腾讯",
+    "万颗",
+    "AI",
+    "芯片",
+    "采购"
+   ]
+  },
+  {
+   "title": "热雪新疆e起来",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1220000,
+   "heat": 1470000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E9%82%AE%E6%94%BF%E5%BF%AB%E9%80%92%E5%B8%82%E5%9C%BA%E8%A7%84%E6%A8%A1%E6%8C%81%E7%BB%AD%E5%A3%AE%E5%A4%A7",
+   "url": "https://s.weibo.com/weibo?q=%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5",
    "board": "微博热搜榜",
    "tokens": [
-    "我国",
-    "邮政",
-    "快递",
-    "市场",
-    "规模",
-    "持续",
-    "壮大"
+    "热雪",
+    "新疆",
+    "起来"
    ]
   },
   {
-   "title": "婚礼现场 #婚礼现场记录 @艳红IFBB PRO（12.20婚礼） @Ifbb Pro李笑雄（12.20婚礼） 祝阿雄和红姐新婚快乐🎊",
+   "title": "出师表》 这是故事的第一段，上台背了两句发现忘记自我介绍了，“嗯一下，尴尬一笑”，从容的从头开始，报幕结束又发现忘记加年龄了，赶紧补上，为了更丝滑的过渡到背诵，自己又加了一个“开……版本过低，升级后可展示全部信息",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.douyin.com/video/7721306399943146722",
+   "url": "https://www.douyin.com/video/7721580120025222886",
    "board": "抖音视频总榜",
    "tokens": [
-    "婚礼",
-    "婚礼",
-    "记录",
-    "艳红",
-    "IFBB",
-    "PRO",
-    "12.20",
-    "婚礼"
+    "出师表",
+    "这是",
+    "故事",
+    "第一段",
+    "上台",
+    "两句",
+    "忘记",
+    "自我介绍"
    ]
   },
   {
@@ -288,89 +286,88 @@
    ]
   },
   {
-   "title": "The Good",
+   "title": "#LADS3rdAnniversaryWedding",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=The%20Good",
+   "url": "https://twitter.com/search?q=%23LADS3rdAnniversaryWedding",
    "board": "X Trending (24h)",
    "tokens": [
-    "The",
-    "Good"
+    "LADS3rdAnniversaryWedding"
    ]
   },
   {
-   "title": "京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 3970000,
-   "rank": 4,
-   "url": "https://www.zhihu.com/question/2118758650030453546",
-   "board": "知乎热榜",
-   "tokens": [
-    "京东",
-    "集团",
-    "科技",
-    "注资",
-    "双方",
-    "这笔",
-    "交易",
-    "得到"
-   ]
-  },
-  {
-   "title": "刘强东为何救俞浩于水火",
+   "title": "陕北版孙小果”郭二娃被执行死刑",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 9941000,
-   "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E4%B8%BA%E4%BD%95%E6%95%91%E4%BF%9E%E6%B5%A9%E4%BA%8E%E6%B0%B4%E7%81%AB%23",
+   "heat": 8967000,
+   "rank": 2,
+   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E9%99%95%E5%8C%97%E7%89%88%E5%AD%99%E5%B0%8F%E6%9E%9C%E2%80%9D%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23",
    "board": "今日头条热榜",
    "tokens": [
-    "刘强",
-    "为何",
-    "俞浩于",
-    "水火"
+    "陕北",
+    "版孙小果",
+    "郭二娃",
+    "执行",
+    "死刑"
    ]
   },
   {
-   "title": "钦文Go千问Go",
+   "title": "上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 3350000,
+   "rank": 4,
+   "url": "https://www.zhihu.com/question/2118721138108916437",
+   "board": "知乎热榜",
+   "tokens": [
+    "上海",
+    "出租车",
+    "新规",
+    "实施",
+    "司机",
+    "称努",
+    "努力",
+    "千元"
+   ]
+  },
+  {
+   "title": "寻常处见非凡",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1210000,
+   "heat": 1460000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E9%92%A6%E6%96%87Go%E5%8D%83%E9%97%AEGo",
+   "url": "https://s.weibo.com/weibo?q=%E5%AF%BB%E5%B8%B8%E5%A4%84%E8%A7%81%E9%9D%9E%E5%87%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "钦文",
-    "Go",
-    "千问",
-    "Go"
+    "寻常",
+    "处见",
+    "非凡"
    ]
   },
   {
-   "title": "张飞在此，通通散开 #生活服务热点中心 #爸爸带娃 #父女搞笑日常 #亲子时光 #骗你生女儿",
+   "title": "王甜心提醒您：冬至别忘了吃饺子#红油饺子 #王甜心",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.douyin.com/video/7720957368875470257",
+   "url": "https://www.douyin.com/video/7721798471167432905",
    "board": "抖音视频总榜",
    "tokens": [
-    "张飞",
-    "通通",
-    "散开",
-    "生活",
-    "服务",
-    "热点",
-    "中心",
-    "爸爸"
+    "甜心",
+    "提醒您",
+    "冬至",
+    "别忘了",
+    "吃饺子",
+    "红油",
+    "饺子",
+    "甜心"
    ]
   },
   {
@@ -390,87 +387,86 @@
    ]
   },
   {
-   "title": "Unforgiven",
+   "title": "#LoveandDeepspace",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Unforgiven",
+   "url": "https://twitter.com/search?q=%23LoveandDeepspace",
    "board": "X Trending (24h)",
    "tokens": [
-    "Unforgiven"
+    "LoveandDeepspace"
    ]
   },
   {
-   "title": "如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2940000,
-   "rank": 5,
-   "url": "https://www.zhihu.com/question/2116654968073613612",
-   "board": "知乎热榜",
-   "tokens": [
-    "评价",
-    "莫言",
-    "作品",
-    "檀香",
-    "更名",
-    "甲乙丙丁"
-   ]
-  },
-  {
-   "title": "特朗普称打伊朗是一次完美攻击",
+   "title": "评论员：市场情绪已到达冰点",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8995000,
-   "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%89%93%E4%BC%8A%E6%9C%97%E6%98%AF%E4%B8%80%E6%AC%A1%E5%AE%8C%E7%BE%8E%E6%94%BB%E5%87%BB%23",
+   "heat": 8114000,
+   "rank": 13,
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E5%B8%82%E5%9C%BA%E6%83%85%E7%BB%AA%E5%B7%B2%E5%88%B0%E8%BE%BE%E5%86%B0%E7%82%B9%23",
    "board": "今日头条热榜",
    "tokens": [
-    "特朗普",
-    "伊朗",
-    "一次",
-    "完美",
-    "攻击"
+    "评论员",
+    "市场",
+    "情绪",
+    "到达",
+    "冰点"
    ]
   },
   {
-   "title": "女子靠邻居地暖过冬家里17度",
+   "title": "明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 2830000,
+   "rank": 5,
+   "url": "https://www.zhihu.com/question/2117207175315579434",
+   "board": "知乎热榜",
+   "tokens": [
+    "明年",
+    "万部",
+    "全新",
+    "手机",
+    "二手",
+    "存储芯片",
+    "看待",
+    "新机"
+   ]
+  },
+  {
+   "title": "潘石屹",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1200000,
+   "heat": 1440000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E9%9D%A0%E9%82%BB%E5%B1%85%E5%9C%B0%E6%9A%96%E8%BF%87%E5%86%AC%E5%AE%B6%E9%87%8C17%E5%BA%A6",
+   "url": "https://s.weibo.com/weibo?q=%E6%BD%98%E7%9F%B3%E5%B1%B9",
    "board": "微博热搜榜",
    "tokens": [
-    "邻居",
-    "地暖",
-    "过冬",
-    "家里"
+    "潘石屹"
    ]
   },
   {
-   "title": "My name is咪咪咪咪 咪咪 咪咪。#猫咪 #被猫咪萌化了 #咪咪咪咪咪咪 #铲屎官日常 #萌宠出道计划",
+   "title": "我忙着结婚，小孩哥们忙着ufc #婚礼现场 #有意义的婚礼环节 #危险动作请勿模仿",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.douyin.com/video/7721352733328885110",
+   "url": "https://www.douyin.com/video/7721697592476685413",
    "board": "抖音视频总榜",
    "tokens": [
-    "My",
-    "name",
-    "is",
-    "咪咪",
-    "咪咪",
-    "咪咪",
-    "咪咪",
-    "猫咪"
+    "结婚",
+    "小孩",
+    "哥们",
+    "ufc",
+    "婚礼",
+    "意义",
+    "婚礼",
+    "环节"
    ]
   },
   {
@@ -490,84 +486,91 @@
    ]
   },
   {
-   "title": "Carmel",
+   "title": "Good Wednesday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Carmel",
+   "url": "https://twitter.com/search?q=Good%20Wednesday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Carmel"
+    "Good",
+    "Wednesday"
    ]
   },
   {
-   "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2470000,
-   "rank": 6,
-   "url": "https://www.zhihu.com/question/2118996238175691929",
-   "board": "知乎热榜",
-   "tokens": [
-    "美国国会",
-    "通过",
-    "出口",
-    "管制",
-    "现代化",
-    "法案",
-    "意味着"
-   ]
-  },
-  {
-   "title": "内塔尼亚胡上特朗普最爱节目批以新总理",
+   "title": "习近平对全国老干部工作作出重要指示",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8139000,
-   "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8A%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%80%E7%88%B1%E8%8A%82%E7%9B%AE%E6%89%B9%E4%BB%A5%E6%96%B0%E6%80%BB%E7%90%86%23",
-   "board": "今日头条热榜",
+   "heat": 7904400,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E5%85%A8%E5%9B%BD%E8%80%81%E5%B9%B2%E9%83%A8%E5%B7%A5%E4%BD%9C%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
    "tokens": [
-    "内塔尼亚胡",
-    "特朗普",
-    "节目",
-    "批以",
-    "总理"
+    "习近平",
+    "全国",
+    "老干部",
+    "工作",
+    "作出",
+    "重要",
+    "指示"
    ]
   },
   {
-   "title": "女子存款少1700元涉事行长已道歉",
+   "title": "学生因上课吃馒头被停学一个月，家长质疑处罚过重，官方通报「不合规」，学校已道歉，这个处罚是否过重了？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 2740000,
+   "rank": 6,
+   "url": "https://www.zhihu.com/question/2119043961385903949",
+   "board": "知乎热榜",
+   "tokens": [
+    "学生",
+    "上课",
+    "馒头",
+    "停学",
+    "一个月",
+    "家长",
+    "质疑",
+    "处罚"
+   ]
+  },
+  {
+   "title": "郭二娃被执行死刑",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 680000,
+   "heat": 1430000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%AD%98%E6%AC%BE%E5%B0%911700%E5%85%83%E6%B6%89%E4%BA%8B%E8%A1%8C%E9%95%BF%E5%B7%B2%E9%81%93%E6%AD%89",
+   "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
    "board": "微博热搜榜",
    "tokens": [
-    "存款",
-    "涉事",
-    "行长",
-    "道歉"
+    "郭二娃",
+    "执行",
+    "死刑"
    ]
   },
   {
-   "title": "我那么喜欢你，却得不到，太痛了",
+   "title": "残缺的玉叫做王 两撇一捺叫做狂 #大雨的sd卡 #文王",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 7,
-   "url": "https://www.douyin.com/video/7720506958788372042",
+   "url": "https://www.douyin.com/video/7721782605674237888",
    "board": "抖音视频总榜",
    "tokens": [
-    "那么",
-    "喜欢",
-    "得不到",
-    "太痛"
+    "残缺",
+    "叫做",
+    "两撇",
+    "一捺",
+    "叫做",
+    "大雨",
+    "sd",
+    "文王"
    ]
   },
   {
@@ -588,88 +591,91 @@
    ]
   },
   {
-   "title": "Million Dollar Baby",
+   "title": "Christmas Eve Eve",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Million%20Dollar%20Baby",
+   "url": "https://twitter.com/search?q=Christmas%20Eve%20Eve",
    "board": "X Trending (24h)",
    "tokens": [
-    "Million",
-    "Dollar",
-    "Baby"
+    "Christmas",
+    "Eve",
+    "Eve"
    ]
   },
   {
-   "title": "为啥小孩会被叫做 「 吞金巨兽 」，「 行走的碎钞机 」?",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2240000,
-   "rank": 7,
-   "url": "https://www.zhihu.com/question/495647821",
-   "board": "知乎热榜",
-   "tokens": [
-    "为啥",
-    "小孩",
-    "叫做",
-    "吞金",
-    "巨兽",
-    "行走",
-    "钞机"
-   ]
-  },
-  {
-   "title": "看中国元首外交的格局与担当",
+   "title": "中国半导体行业协会：不要再抱幻想",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7904100,
-   "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E6%A0%BC%E5%B1%80%E4%B8%8E%E6%8B%85%E5%BD%93&sa=fyb_news&rsv_dl=fyb_news",
+   "heat": 7807900,
+   "rank": 2,
+   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%EF%BC%9A%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8A%B1%E5%B9%BB%E6%83%B3&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
     "中国",
-    "元首",
-    "外交",
-    "格局",
-    "担当"
+    "半导体",
+    "行业协会",
+    "不要",
+    "幻想"
    ]
   },
   {
-   "title": "追觅年收入400亿怎么就崩了",
+   "title": "女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 2600000,
+   "rank": 7,
+   "url": "https://www.zhihu.com/question/2118728539071570388",
+   "board": "知乎热榜",
+   "tokens": [
+    "柜员",
+    "两次",
+    "清点",
+    "点钞机",
+    "背后",
+    "找回",
+    "银行",
+    "震动"
+   ]
+  },
+  {
+   "title": "白小纯听到走慢点的反应",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 610000,
+   "heat": 1420000,
    "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E8%BF%BD%E8%A7%85%E5%B9%B4%E6%94%B6%E5%85%A5400%E4%BA%BF%E6%80%8E%E4%B9%88%E5%B0%B1%E5%B4%A9%E4%BA%86",
+   "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E8%B5%B0%E6%85%A2%E7%82%B9%E7%9A%84%E5%8F%8D%E5%BA%94",
    "board": "微博热搜榜",
    "tokens": [
-    "追觅",
-    "年收入"
+    "白小纯",
+    "听到",
+    "慢点",
+    "反应"
    ]
   },
   {
-   "title": "约炮的六大陷阱，越早知道少踩坑。。。 #认知提升 #知识科普 #心理学",
+   "title": "冬至的第一条祝福 我想送给你 【本视频由PixVerseV7制作】#PixVerseV7 #PixVersecreator #萌 #小猫日常 #小泡与团子",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 8,
-   "url": "https://www.douyin.com/video/7721380424995360010",
+   "url": "https://www.douyin.com/video/7721852697364849316",
    "board": "抖音视频总榜",
    "tokens": [
-    "约炮",
-    "六大",
-    "陷阱",
-    "知道",
-    "认知",
-    "提升",
-    "知识",
-    "科普"
+    "冬至",
+    "第一条",
+    "祝福",
+    "送给",
+    "PixVerseV7",
+    "制作",
+    "PixVerseV7",
+    "PixVersecreator"
    ]
   },
   {
@@ -689,53 +695,51 @@
    ]
   },
   {
-   "title": "#WWENXT",
+   "title": "Happy Festivus",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 7,
-   "url": "https://twitter.com/search?q=%23WWENXT",
+   "url": "https://twitter.com/search?q=Happy%20Festivus",
    "board": "X Trending (24h)",
    "tokens": [
-    "WWENXT"
+    "Happy",
+    "Festivus"
    ]
   },
   {
-   "title": "一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2120000,
-   "rank": 8,
-   "url": "https://www.zhihu.com/question/2118015290172891290",
-   "board": "知乎热榜",
-   "tokens": [
-    "乘客",
-    "乘坐",
-    "绿皮",
-    "火车",
-    "车厢",
-    "连接处",
-    "有人",
-    "吸烟"
-   ]
-  },
-  {
-   "title": "马拉多纳死亡案宣判：6名医护人员获刑",
+   "title": "胡衡华被双开",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7809299,
-   "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88%E5%AE%A3%E5%88%A4%EF%BC%9A6%E5%90%8D%E5%8C%BB%E6%8A%A4%E4%BA%BA%E5%91%98%E8%8E%B7%E5%88%91&sa=fyb_news&rsv_dl=fyb_news",
+   "heat": 7714400,
+   "rank": 3,
+   "url": "https://www.baidu.com/s?wd=%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "马拉多纳",
-    "死亡",
-    "宣判",
-    "医护人员",
-    "获刑"
+    "胡衡华",
+    "双开"
+   ]
+  },
+  {
+   "title": "董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 2530000,
+   "rank": 8,
+   "url": "https://www.zhihu.com/question/2040848980054111703",
+   "board": "知乎热榜",
+   "tokens": [
+    "董卓",
+    "进京",
+    "三千",
+    "满朝",
+    "文武",
+    "没人敢",
+    "出来",
+    "反抗"
    ]
   },
   {
@@ -743,7 +747,7 @@
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 510000,
+   "heat": 1400000,
    "rank": 8,
    "url": "https://s.weibo.com/weibo?q=%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E5%B0%8F%E5%AE%9D%E7%9B%92%E6%89%93%E5%BC%80%E6%9C%89%E6%83%8A%E5%96%9C",
    "board": "微博热搜榜",
@@ -756,23 +760,23 @@
    ]
   },
   {
-   "title": "女人 你很不错#模仿 #帅哥 #反差 #搞笑 #我要上热门 @DOU+小助手",
+   "title": "冬至了 快艾特你朋友来吃饺子 #冬至 #饺子 #冬至吃饺子不冻耳朵#冬至饺子版本又更新了",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 9,
-   "url": "https://www.douyin.com/video/7721380863850263779",
+   "url": "https://www.douyin.com/video/7721796465416864886",
    "board": "抖音视频总榜",
    "tokens": [
-    "女人",
-    "不错",
-    "模仿",
-    "帅哥",
-    "反差",
-    "搞笑",
-    "我要",
-    "热门"
+    "冬至",
+    "快艾特",
+    "朋友",
+    "吃饺子",
+    "冬至",
+    "饺子",
+    "冬至",
+    "吃饺子"
    ]
   },
   {
@@ -792,87 +796,81 @@
    ]
   },
   {
-   "title": "The Outlaw Josey Wales",
+   "title": "Dirty Harry",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 8,
-   "url": "https://twitter.com/search?q=The%20Outlaw%20Josey%20Wales",
+   "url": "https://twitter.com/search?q=Dirty%20Harry",
    "board": "X Trending (24h)",
    "tokens": [
-    "The",
-    "Outlaw",
-    "Josey",
-    "Wales"
+    "Dirty",
+    "Harry"
    ]
   },
   {
-   "title": "两度获得奥斯卡最佳导演奖的克林特·伊斯特伍德去世，享年 96 岁，你对他的电影有哪些难忘的回忆？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2070000,
-   "rank": 9,
-   "url": "https://www.zhihu.com/question/2119011995034960923",
-   "board": "知乎热榜",
-   "tokens": [
-    "两度",
-    "获得",
-    "奥斯卡",
-    "最佳",
-    "导演奖",
-    "克林特",
-    "伊斯",
-    "特伍德"
-   ]
-  },
-  {
-   "title": "交警怒吼“快走开” 10秒后车祸发生",
+   "title": "追寻天空",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7713099,
-   "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E4%BA%A4%E8%AD%A6%E6%80%92%E5%90%BC%E2%80%9C%E5%BF%AB%E8%B5%B0%E5%BC%80%E2%80%9D+10%E7%A7%92%E5%90%8E%E8%BD%A6%E7%A5%B8%E5%8F%91%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news",
+   "heat": 7617900,
+   "rank": 4,
+   "url": "https://www.baidu.com/s?wd=%E8%BF%BD%E5%AF%BB%E5%A4%A9%E7%A9%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "交警",
-    "怒吼",
-    "走开",
-    "车祸",
-    "发生"
+    "追寻",
+    "天空"
    ]
   },
   {
-   "title": "王楚然 出圈",
+   "title": "中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 2490000,
+   "rank": 9,
+   "url": "https://www.zhihu.com/question/2119010909972719116",
+   "board": "知乎热榜",
+   "tokens": [
+    "中国",
+    "半导体",
+    "行业",
+    "呼吁",
+    "业界",
+    "放弃",
+    "幻想",
+    "团结"
+   ]
+  },
+  {
+   "title": "微博时尚盛典",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 470000,
+   "heat": 1400000,
    "rank": 9,
-   "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6+%E5%87%BA%E5%9C%88",
+   "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%97%B6%E5%B0%9A%E7%9B%9B%E5%85%B8",
    "board": "微博热搜榜",
    "tokens": [
-    "王楚然"
+    "时尚",
+    "盛典"
    ]
   },
   {
-   "title": "我她妈炸崩了。#乐队 #模拟游戏 #抽风 #恋爱教学",
+   "title": "英国佬最屈辱的一集#柯基",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 10,
-   "url": "https://www.douyin.com/video/7721494584609896305",
+   "url": "https://www.douyin.com/video/7721252120120545786",
    "board": "抖音视频总榜",
    "tokens": [
-    "妈炸崩",
-    "乐队",
-    "模拟游戏",
-    "抽风",
-    "恋爱",
-    "教学"
+    "英国",
+    "屈辱",
+    "一集",
+    "柯基"
    ]
   },
   {
@@ -893,88 +891,86 @@
    ]
   },
   {
-   "title": "Play Misty for Me",
+   "title": "#socaltwt",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 9,
-   "url": "https://twitter.com/search?q=Play%20Misty%20for%20Me",
+   "url": "https://twitter.com/search?q=%23socaltwt",
    "board": "X Trending (24h)",
    "tokens": [
-    "Play",
-    "Misty",
-    "for",
-    "Me"
+    "socaltwt"
    ]
   },
   {
-   "title": "刘德华的《恭喜发财》每年都能流行，本质原因是什么？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2040000,
-   "rank": 10,
-   "url": "https://www.zhihu.com/question/2006875676368737778",
-   "board": "知乎热榜",
-   "tokens": [
-    "刘德华",
-    "恭喜发财",
-    "每年",
-    "流行",
-    "本质",
-    "原因"
-   ]
-  },
-  {
-   "title": "这组数据太提气",
+   "title": "学生课堂吃馒头被停课1个月 官方通报",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7619200,
-   "rank": 4,
-   "url": "https://www.baidu.com/s?wd=%E8%BF%99%E7%BB%84%E6%95%B0%E6%8D%AE%E5%A4%AA%E6%8F%90%E6%B0%94&sa=fyb_news&rsv_dl=fyb_news",
+   "heat": 7521500,
+   "rank": 5,
+   "url": "https://www.baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E8%AF%BE%E5%A0%82%E5%90%83%E9%A6%92%E5%A4%B4%E8%A2%AB%E5%81%9C%E8%AF%BE1%E4%B8%AA%E6%9C%88+%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "这组",
-    "数据",
-    "提气"
+    "学生",
+    "课堂",
+    "馒头",
+    "停课"
    ]
   },
   {
-   "title": "小孩最大的挫折可能来自父母",
+   "title": "外国网友送修 96GB 内存电脑，折腾四个月却因内存涨价只能重新配到 32GB，这样的售后合理吗？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 2460000,
+   "rank": 10,
+   "url": "https://www.zhihu.com/question/2116633910323046255",
+   "board": "知乎热榜",
+   "tokens": [
+    "外国",
+    "送修",
+    "96GB",
+    "内存",
+    "电脑",
+    "折腾",
+    "四个",
+    "内存"
+   ]
+  },
+  {
+   "title": "晒完被子躺下爸爸就走了",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 430000,
+   "heat": 1350000,
    "rank": 10,
-   "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E5%AD%A9%E6%9C%80%E5%A4%A7%E7%9A%84%E6%8C%AB%E6%8A%98%E5%8F%AF%E8%83%BD%E6%9D%A5%E8%87%AA%E7%88%B6%E6%AF%8D",
+   "url": "https://s.weibo.com/weibo?q=%E6%99%92%E5%AE%8C%E8%A2%AB%E5%AD%90%E8%BA%BA%E4%B8%8B%E7%88%B8%E7%88%B8%E5%B0%B1%E8%B5%B0%E4%BA%86",
    "board": "微博热搜榜",
    "tokens": [
-    "小孩",
-    "最大",
-    "挫折",
-    "可能",
-    "来自",
-    "父母"
+    "被子",
+    "爸爸"
    ]
   },
   {
-   "title": "你连称为我对手的资格都没有 #大雨的sd卡 #文王",
+   "title": "把好看的风景分享给你 愿你天天开心 永远幸福没烦恼 #星空 #治愈系 #星轨 yp：@废柴充能中",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 11,
-   "url": "https://www.douyin.com/video/7721413920204469696",
+   "url": "https://www.douyin.com/video/7721751071537939369",
    "board": "抖音视频总榜",
    "tokens": [
-    "称为",
-    "对手",
-    "资格",
-    "大雨",
-    "sd",
-    "文王"
+    "好看",
+    "风景",
+    "分享",
+    "天天开心",
+    "永远",
+    "幸福",
+    "烦恼",
+    "星空"
    ]
   },
   {
@@ -993,89 +989,105 @@
    ]
   },
   {
-   "title": "Rawhide",
+   "title": "Gran Torino",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=Rawhide",
+   "url": "https://twitter.com/search?q=Gran%20Torino",
    "board": "X Trending (24h)",
    "tokens": [
-    "Rawhide"
+    "Gran",
+    "Torino"
    ]
   }
  ],
  "ranking": [
   {
-   "title": "为什么中国人能占据着世界最好的一块土地？",
+   "title": "上海：打车改革阵痛期请大家谅解",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 12105000,
+   "rank": 1,
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%8A%E6%B5%B7%EF%BC%9A%E6%89%93%E8%BD%A6%E6%94%B9%E9%9D%A9%E9%98%B5%E7%97%9B%E6%9C%9F%E8%AF%B7%E5%A4%A7%E5%AE%B6%E8%B0%85%E8%A7%A3%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "上海",
+    "打车",
+    "改革",
+    "阵痛期",
+    "大家",
+    "谅解"
+   ]
+  },
+  {
+   "title": "习近平对全国老干部工作作出重要指示",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7904400,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E5%85%A8%E5%9B%BD%E8%80%81%E5%B9%B2%E9%83%A8%E5%B7%A5%E4%BD%9C%E4%BD%9C%E5%87%BA%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "习近平",
+    "全国",
+    "老干部",
+    "工作",
+    "作出",
+    "重要",
+    "指示"
+   ]
+  },
+  {
+   "title": "成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 14620000,
+   "heat": 6940000,
    "rank": 1,
-   "url": "https://www.zhihu.com/question/623567368",
+   "url": "https://www.zhihu.com/question/2118671348075713768",
    "board": "知乎热榜",
    "tokens": [
-    "中国",
-    "人能",
-    "占据",
-    "世界",
-    "最好",
-    "一块",
-    "土地"
+    "成都",
+    "市民",
+    "捞鱼",
+    "古钱币",
+    "呼吁",
+    "捡拾",
+    "市民",
+    "主动"
    ]
   },
   {
-   "title": "追觅部分产品在京东近半价清仓",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 13419000,
-   "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%BD%E8%A7%85%E9%83%A8%E5%88%86%E4%BA%A7%E5%93%81%E5%9C%A8%E4%BA%AC%E4%B8%9C%E8%BF%91%E5%8D%8A%E4%BB%B7%E6%B8%85%E4%BB%93%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "追觅",
-    "部分",
-    "产品",
-    "京东",
-    "半价",
-    "清仓"
-   ]
-  },
-  {
-   "title": "看中国元首外交的格局与担当",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7904100,
-   "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E7%9C%8B%E4%B8%AD%E5%9B%BD%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E6%A0%BC%E5%B1%80%E4%B8%8E%E6%8B%85%E5%BD%93&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "中国",
-    "元首",
-    "外交",
-    "格局",
-    "担当"
-   ]
-  },
-  {
-   "title": "中国半导体行业协会呼吁反制",
+   "title": "微博时尚盛典红毯",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1300000,
+   "heat": 1960000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%91%BC%E5%90%81%E5%8F%8D%E5%88%B6",
+   "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%97%B6%E5%B0%9A%E7%9B%9B%E5%85%B8%E7%BA%A2%E6%AF%AF",
    "board": "微博热搜榜",
    "tokens": [
-    "中国",
-    "半导体",
-    "行业协会",
-    "呼吁",
-    "反制"
+    "时尚",
+    "盛典",
+    "红毯"
+   ]
+  },
+  {
+   "title": "狗狗 #湘潭",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 1,
+   "url": "https://www.douyin.com/video/7721577875937963347",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "狗狗",
+    "湘潭"
    ]
   },
   {
@@ -1111,37 +1123,36 @@
    ]
   },
   {
-   "title": "Clint Eastwood",
+   "title": "#DreaminaCreateAdsForLess",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Clint%20Eastwood",
+   "url": "https://twitter.com/search?q=%23DreaminaCreateAdsForLess",
    "board": "X Trending (24h)",
    "tokens": [
-    "Clint",
-    "Eastwood"
+    "DreaminaCreateAdsForLess"
    ]
   },
   {
-   "title": "联合国或迎史上首位女领导人，获推为代理秘书长的波拉德是谁？",
+   "title": "美国著名导演、演员克林特·伊斯特伍德去世，享年96岁",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34758292",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34766856",
    "board": "澎湃新闻",
    "tokens": [
-    "联合国",
-    "迎史",
-    "首位",
-    "领导人",
-    "推为",
-    "代理",
-    "秘书长",
-    "拉德"
+    "美国",
+    "著名",
+    "导演",
+    "演员",
+    "克林特",
+    "伊斯",
+    "特伍德",
+    "去世"
    ]
   },
   {
@@ -1163,90 +1174,73 @@
    ]
   },
   {
-   "title": "特朗普称打伊朗是一次完美攻击",
+   "title": "陕北版孙小果”郭二娃被执行死刑",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8995000,
+   "heat": 8967000,
    "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%89%93%E4%BC%8A%E6%9C%97%E6%98%AF%E4%B8%80%E6%AC%A1%E5%AE%8C%E7%BE%8E%E6%94%BB%E5%87%BB%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E2%80%9C%E9%99%95%E5%8C%97%E7%89%88%E5%AD%99%E5%B0%8F%E6%9E%9C%E2%80%9D%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23",
    "board": "今日头条热榜",
    "tokens": [
-    "特朗普",
-    "伊朗",
-    "一次",
-    "完美",
-    "攻击"
+    "陕北",
+    "版孙小果",
+    "郭二娃",
+    "执行",
+    "死刑"
    ]
   },
   {
-   "title": "马拉多纳死亡案宣判：6名医护人员获刑",
+   "title": "中国半导体行业协会：不要再抱幻想",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7809299,
+   "heat": 7807900,
    "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88%E5%AE%A3%E5%88%A4%EF%BC%9A6%E5%90%8D%E5%8C%BB%E6%8A%A4%E4%BA%BA%E5%91%98%E8%8E%B7%E5%88%91&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%EF%BC%9A%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8A%B1%E5%B9%BB%E6%83%B3&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "马拉多纳",
-    "死亡",
-    "宣判",
-    "医护人员",
-    "获刑"
+    "中国",
+    "半导体",
+    "行业协会",
+    "不要",
+    "幻想"
    ]
   },
   {
-   "title": "如何看待人大高瓴「AI 天才」董冠 t(卡比) 多篇论文涉嫌造假？",
+   "title": "如何看待耿同学最新视频说：生物学这门学科，AI 来了也得造假，且具备博士「造假」水平？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4920000,
+   "heat": 5210000,
    "rank": 2,
-   "url": "https://www.zhihu.com/question/2118432967085265126",
+   "url": "https://www.zhihu.com/question/2117213981614134163",
    "board": "知乎热榜",
    "tokens": [
     "看待",
-    "人大",
-    "高瓴",
+    "同学",
+    "最新",
+    "生物学",
+    "这门",
+    "学科",
     "AI",
-    "天才",
-    "董冠",
-    "卡比",
-    "多篇"
+    "造假"
    ]
   },
   {
-   "title": "逼生3胎男子称心疼妻子熬夜上班",
+   "title": "国台办回应台南设安倍晋三铜像",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1270000,
+   "heat": 1610000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=%E9%80%BC%E7%94%9F3%E8%83%8E%E7%94%B7%E5%AD%90%E7%A7%B0%E5%BF%83%E7%96%BC%E5%A6%BB%E5%AD%90%E7%86%AC%E5%A4%9C%E4%B8%8A%E7%8F%AD",
+   "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%8F%B0%E5%8D%97%E8%AE%BE%E5%AE%89%E5%80%8D%E6%99%8B%E4%B8%89%E9%93%9C%E5%83%8F",
    "board": "微博热搜榜",
    "tokens": [
-    "逼生",
-    "心疼",
-    "妻子",
-    "熬夜",
-    "上班"
-   ]
-  },
-  {
-   "title": "英国佬最屈辱的一集#柯基",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 0,
-   "rank": 2,
-   "url": "https://www.douyin.com/video/7721252120120545786",
-   "board": "抖音视频总榜",
-   "tokens": [
-    "英国",
-    "屈辱",
-    "一集",
-    "柯基"
+    "国台办",
+    "台南",
+    "安倍晋三",
+    "铜像"
    ]
   },
   {
@@ -1283,36 +1277,37 @@
    ]
   },
   {
-   "title": "Gran Torino",
+   "title": "Clint Eastwood",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=Gran%20Torino",
+   "url": "https://twitter.com/search?q=Clint%20Eastwood",
    "board": "X Trending (24h)",
    "tokens": [
-    "Gran",
-    "Torino"
+    "Clint",
+    "Eastwood"
    ]
   },
   {
-   "title": "求解户籍登记疑难：如何兜住一个没有户口的孩子？",
+   "title": "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34753471",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34759084",
    "board": "澎湃新闻",
    "tokens": [
-    "求解",
-    "户籍",
-    "登记",
-    "疑难",
-    "兜住",
-    "户口",
-    "孩子"
+    "外资",
+    "集体",
+    "出手",
+    "上海",
+    "扫楼",
+    "外资",
+    "积极",
+    "寻找机会"
    ]
   },
   {
@@ -1333,88 +1328,88 @@
    ]
   },
   {
-   "title": "这组数据太提气",
+   "title": "信仰，是奔赴一线的坐标",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 10986000,
+   "heat": 9911000,
    "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%99%E7%BB%84%E6%95%B0%E6%8D%AE%E5%A4%AA%E6%8F%90%E6%B0%94%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%BF%A1%E4%BB%B0%EF%BC%8C%E6%98%AF%E5%A5%94%E8%B5%B4%E4%B8%80%E7%BA%BF%E7%9A%84%E5%9D%90%E6%A0%87%23",
    "board": "今日头条热榜",
    "tokens": [
-    "这组",
-    "数据",
-    "提气"
+    "信仰",
+    "奔赴",
+    "一线",
+    "坐标"
    ]
   },
   {
-   "title": "交警怒吼“快走开” 10秒后车祸发生",
+   "title": "胡衡华被双开",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7713099,
+   "heat": 7714400,
    "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E4%BA%A4%E8%AD%A6%E6%80%92%E5%90%BC%E2%80%9C%E5%BF%AB%E8%B5%B0%E5%BC%80%E2%80%9D+10%E7%A7%92%E5%90%8E%E8%BD%A6%E7%A5%B8%E5%8F%91%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "交警",
-    "怒吼",
-    "走开",
-    "车祸",
-    "发生"
+    "胡衡华",
+    "双开"
    ]
   },
   {
-   "title": "宫百万主人否认「畏罪潜逃」，称「回来只是为了更好的应诉，回国期间所有动物均有人照顾」，这说法可信吗？",
+   "title": "英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 4750000,
+   "heat": 3880000,
    "rank": 3,
-   "url": "https://www.zhihu.com/question/2118746932877252450",
+   "url": "https://www.zhihu.com/question/2118749022332768486",
    "board": "知乎热榜",
    "tokens": [
-    "百万",
-    "主人",
-    "否认",
-    "畏罪潜逃",
-    "回来",
-    "只是",
-    "为了",
-    "更好"
+    "英特尔",
+    "字节",
+    "阿里",
+    "腾讯",
+    "万颗",
+    "AI",
+    "芯片",
+    "采购"
    ]
   },
   {
-   "title": "我国邮政快递市场规模持续壮大",
+   "title": "热雪新疆e起来",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1220000,
+   "heat": 1470000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E9%82%AE%E6%94%BF%E5%BF%AB%E9%80%92%E5%B8%82%E5%9C%BA%E8%A7%84%E6%A8%A1%E6%8C%81%E7%BB%AD%E5%A3%AE%E5%A4%A7",
+   "url": "https://s.weibo.com/weibo?q=%E7%83%AD%E9%9B%AA%E6%96%B0%E7%96%86e%E8%B5%B7%E6%9D%A5",
    "board": "微博热搜榜",
    "tokens": [
-    "我国",
-    "邮政",
-    "快递",
-    "市场",
-    "规模",
-    "持续",
-    "壮大"
+    "热雪",
+    "新疆",
+    "起来"
    ]
   },
   {
-   "title": "狗狗 #湘潭",
+   "title": "今天就是冬至了 祝你冬至快乐 #冬至 #冬至大如年人间小团圆 #祝福 #萌宠独白玩法挑战 #抖音玩法合伙人计划",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.douyin.com/video/7721577875937963347",
+   "url": "https://www.douyin.com/video/7721787715525076706",
    "board": "抖音视频总榜",
    "tokens": [
-    "狗狗",
-    "湘潭"
+    "今天",
+    "冬至",
+    "冬至",
+    "快乐",
+    "冬至",
+    "冬至",
+    "大如年",
+    "人间"
    ]
   },
   {
@@ -1455,37 +1450,32 @@
    ]
   },
   {
-   "title": "The Good",
+   "title": "#LADS3rdAnniversaryWedding",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=The%20Good",
+   "url": "https://twitter.com/search?q=%23LADS3rdAnniversaryWedding",
    "board": "X Trending (24h)",
    "tokens": [
-    "The",
-    "Good"
+    "LADS3rdAnniversaryWedding"
    ]
   },
   {
-   "title": "人民日报再评宰销濒死猪肉事件：病猪事件追责升级，更要查透责任链",
+   "title": "马上评｜让世界看见“我们的节日”",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34758775",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34767544",
    "board": "澎湃新闻",
    "tokens": [
-    "人民日报",
-    "再评",
-    "宰销",
-    "濒死",
-    "猪肉",
-    "病猪",
-    "追责",
-    "升级"
+    "马上",
+    "世界",
+    "看见",
+    "节日"
    ]
   },
   {
@@ -1505,90 +1495,88 @@
    ]
   },
   {
-   "title": "刘强东为何救俞浩于水火",
+   "title": "追寻天空",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 9941000,
+   "heat": 7617900,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%88%98%E5%BC%BA%E4%B8%9C%E4%B8%BA%E4%BD%95%E6%95%91%E4%BF%9E%E6%B5%A9%E4%BA%8E%E6%B0%B4%E7%81%AB%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "刘强",
-    "为何",
-    "俞浩于",
-    "水火"
-   ]
-  },
-  {
-   "title": "这组数据太提气",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7619200,
-   "rank": 4,
-   "url": "https://www.baidu.com/s?wd=%E8%BF%99%E7%BB%84%E6%95%B0%E6%8D%AE%E5%A4%AA%E6%8F%90%E6%B0%94&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E8%BF%BD%E5%AF%BB%E5%A4%A9%E7%A9%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "这组",
-    "数据",
-    "提气"
+    "追寻",
+    "天空"
    ]
   },
   {
-   "title": "京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？",
+   "title": "航天员返回后为何比在太空瘦",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7342000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%88%AA%E5%A4%A9%E5%91%98%E8%BF%94%E5%9B%9E%E5%90%8E%E4%B8%BA%E4%BD%95%E6%AF%94%E5%9C%A8%E5%A4%AA%E7%A9%BA%E7%98%A6%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "航天员",
+    "返回",
+    "为何",
+    "太空"
+   ]
+  },
+  {
+   "title": "上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3970000,
+   "heat": 3350000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2118758650030453546",
+   "url": "https://www.zhihu.com/question/2118721138108916437",
    "board": "知乎热榜",
    "tokens": [
-    "京东",
-    "集团",
-    "科技",
-    "注资",
-    "双方",
-    "这笔",
-    "交易",
-    "得到"
+    "上海",
+    "出租车",
+    "新规",
+    "实施",
+    "司机",
+    "称努",
+    "努力",
+    "千元"
    ]
   },
   {
-   "title": "钦文Go千问Go",
+   "title": "寻常处见非凡",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1210000,
+   "heat": 1460000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E9%92%A6%E6%96%87Go%E5%8D%83%E9%97%AEGo",
+   "url": "https://s.weibo.com/weibo?q=%E5%AF%BB%E5%B8%B8%E5%A4%84%E8%A7%81%E9%9D%9E%E5%87%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "钦文",
-    "Go",
-    "千问",
-    "Go"
+    "寻常",
+    "处见",
+    "非凡"
    ]
   },
   {
-   "title": "婚礼现场 #婚礼现场记录 @艳红IFBB PRO（12.20婚礼） @Ifbb Pro李笑雄（12.20婚礼） 祝阿雄和红姐新婚快乐🎊",
+   "title": "出师表》 这是故事的第一段，上台背了两句发现忘记自我介绍了，“嗯一下，尴尬一笑”，从容的从头开始，报幕结束又发现忘记加年龄了，赶紧补上，为了更丝滑的过渡到背诵，自己又加了一个“开……版本过低，升级后可展示全部信息",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.douyin.com/video/7721306399943146722",
+   "url": "https://www.douyin.com/video/7721580120025222886",
    "board": "抖音视频总榜",
    "tokens": [
-    "婚礼",
-    "婚礼",
-    "记录",
-    "艳红",
-    "IFBB",
-    "PRO",
-    "12.20",
-    "婚礼"
+    "出师表",
+    "这是",
+    "故事",
+    "第一段",
+    "上台",
+    "两句",
+    "忘记",
+    "自我介绍"
    ]
   },
   {
@@ -1628,36 +1616,36 @@
    ]
   },
   {
-   "title": "Unforgiven",
+   "title": "#LoveandDeepspace",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=Unforgiven",
+   "url": "https://twitter.com/search?q=%23LoveandDeepspace",
    "board": "X Trending (24h)",
    "tokens": [
-    "Unforgiven"
+    "LoveandDeepspace"
    ]
   },
   {
-   "title": "中国乒协：周雨比赛中两次摔拍并对裁判员出言不逊，被禁赛1年",
+   "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34761188",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34763541",
    "board": "澎湃新闻",
    "tokens": [
-    "中国",
-    "乒协",
-    "周雨",
-    "比赛",
-    "两次",
-    "裁判员",
-    "出言不逊",
-    "禁赛"
+    "部门",
+    "发文",
+    "支持",
+    "民营企业",
+    "参与",
+    "国家",
+    "重大项目",
+    "建设"
    ]
   },
   {
@@ -1676,91 +1664,88 @@
    ]
   },
   {
-   "title": "内塔尼亚胡上特朗普最爱节目批以新总理",
+   "title": "学生课堂吃馒头被停课1个月 官方通报",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8139000,
+   "heat": 7521500,
    "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8A%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%80%E7%88%B1%E8%8A%82%E7%9B%AE%E6%89%B9%E4%BB%A5%E6%96%B0%E6%80%BB%E7%90%86%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "内塔尼亚胡",
-    "特朗普",
-    "节目",
-    "批以",
-    "总理"
-   ]
-  },
-  {
-   "title": "外资集体出手上海“扫楼”",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7522700,
-   "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E5%A4%96%E8%B5%84%E9%9B%86%E4%BD%93%E5%87%BA%E6%89%8B%E4%B8%8A%E6%B5%B7%E2%80%9C%E6%89%AB%E6%A5%BC%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E8%AF%BE%E5%A0%82%E5%90%83%E9%A6%92%E5%A4%B4%E8%A2%AB%E5%81%9C%E8%AF%BE1%E4%B8%AA%E6%9C%88+%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "外资",
-    "集体",
-    "出手",
-    "上海",
-    "扫楼"
+    "学生",
+    "课堂",
+    "馒头",
+    "停课"
    ]
   },
   {
-   "title": "如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？",
+   "title": "胡衡华被双开：搞家族式腐败",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 6011000,
+   "rank": 5,
+   "url": "https://so.toutiao.com/search?keyword=%23%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80%EF%BC%9A%E6%90%9E%E5%AE%B6%E6%97%8F%E5%BC%8F%E8%85%90%E8%B4%A5%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "胡衡华",
+    "双开",
+    "家族式",
+    "腐败"
+   ]
+  },
+  {
+   "title": "明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2940000,
+   "heat": 2830000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2116654968073613612",
+   "url": "https://www.zhihu.com/question/2117207175315579434",
    "board": "知乎热榜",
    "tokens": [
-    "评价",
-    "莫言",
-    "作品",
-    "檀香",
-    "更名",
-    "甲乙丙丁"
+    "明年",
+    "万部",
+    "全新",
+    "手机",
+    "二手",
+    "存储芯片",
+    "看待",
+    "新机"
    ]
   },
   {
-   "title": "女子靠邻居地暖过冬家里17度",
+   "title": "潘石屹",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1200000,
+   "heat": 1440000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E9%9D%A0%E9%82%BB%E5%B1%85%E5%9C%B0%E6%9A%96%E8%BF%87%E5%86%AC%E5%AE%B6%E9%87%8C17%E5%BA%A6",
+   "url": "https://s.weibo.com/weibo?q=%E6%BD%98%E7%9F%B3%E5%B1%B9",
    "board": "微博热搜榜",
    "tokens": [
-    "邻居",
-    "地暖",
-    "过冬",
-    "家里"
+    "潘石屹"
    ]
   },
   {
-   "title": "张飞在此，通通散开 #生活服务热点中心 #爸爸带娃 #父女搞笑日常 #亲子时光 #骗你生女儿",
+   "title": "王甜心提醒您：冬至别忘了吃饺子#红油饺子 #王甜心",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.douyin.com/video/7720957368875470257",
+   "url": "https://www.douyin.com/video/7721798471167432905",
    "board": "抖音视频总榜",
    "tokens": [
-    "张飞",
-    "通通",
-    "散开",
-    "生活",
-    "服务",
-    "热点",
-    "中心",
-    "爸爸"
+    "甜心",
+    "提醒您",
+    "冬至",
+    "别忘了",
+    "吃饺子",
+    "红油",
+    "饺子",
+    "甜心"
    ]
   },
   {
@@ -1800,125 +1785,125 @@
    ]
   },
   {
-   "title": "Carmel",
+   "title": "Good Wednesday",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=Carmel",
+   "url": "https://twitter.com/search?q=Good%20Wednesday",
    "board": "X Trending (24h)",
    "tokens": [
-    "Carmel"
+    "Good",
+    "Wednesday"
    ]
   },
   {
-   "title": "马上评｜河道淘宝不是“万人考古”，出土文物理应上交",
+   "title": "马上测｜拆解高仿假黄金：能蒙过光谱仪，火熔检测现原形",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34760226",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34761179",
    "board": "澎湃新闻",
    "tokens": [
     "马上",
-    "河道",
-    "淘宝",
-    "万人",
-    "考古",
-    "出土文物",
-    "理应",
-    "上交"
+    "拆解",
+    "高仿",
+    "黄金",
+    "能蒙过",
+    "光谱仪",
+    "火熔",
+    "检测"
    ]
   },
   {
-   "title": "女子不缴暖气费靠蹭邻居暖气过冬",
+   "title": "美国人口开始入不敷出",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7428300,
+   "heat": 7429299,
    "rank": 6,
-   "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BA%BA%E5%8F%A3%E5%BC%80%E5%A7%8B%E5%85%A5%E4%B8%8D%E6%95%B7%E5%87%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "不缴",
-    "暖气费",
-    "邻居",
-    "暖气",
-    "过冬"
+    "美国",
+    "人口",
+    "开始",
+    "入不敷出"
    ]
   },
   {
-   "title": "孟晚舟夫妇现身刘德华演唱会",
+   "title": "渐冻症患者哭着说蔡磊配享太庙",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 6664000,
+   "heat": 4921000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%AD%9F%E6%99%9A%E8%88%9F%E5%A4%AB%E5%A6%87%E7%8E%B0%E8%BA%AB%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%B8%90%E5%86%BB%E7%97%87%E6%82%A3%E8%80%85%E5%93%AD%E7%9D%80%E8%AF%B4%E8%94%A1%E7%A3%8A%E9%85%8D%E4%BA%AB%E5%A4%AA%E5%BA%99%23",
    "board": "今日头条热榜",
    "tokens": [
-    "孟晚",
-    "夫妇",
-    "现身",
-    "刘德华",
-    "演唱会"
+    "渐冻症",
+    "患者",
+    "蔡磊",
+    "配享",
+    "太庙"
    ]
   },
   {
-   "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+   "title": "学生因上课吃馒头被停学一个月，家长质疑处罚过重，官方通报「不合规」，学校已道歉，这个处罚是否过重了？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2470000,
+   "heat": 2740000,
    "rank": 6,
-   "url": "https://www.zhihu.com/question/2118996238175691929",
+   "url": "https://www.zhihu.com/question/2119043961385903949",
    "board": "知乎热榜",
    "tokens": [
-    "美国国会",
-    "通过",
-    "出口",
-    "管制",
-    "现代化",
-    "法案",
-    "意味着"
+    "学生",
+    "上课",
+    "馒头",
+    "停学",
+    "一个月",
+    "家长",
+    "质疑",
+    "处罚"
    ]
   },
   {
-   "title": "女子存款少1700元涉事行长已道歉",
+   "title": "郭二娃被执行死刑",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 680000,
+   "heat": 1430000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%AD%98%E6%AC%BE%E5%B0%911700%E5%85%83%E6%B6%89%E4%BA%8B%E8%A1%8C%E9%95%BF%E5%B7%B2%E9%81%93%E6%AD%89",
+   "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
    "board": "微博热搜榜",
    "tokens": [
-    "存款",
-    "涉事",
-    "行长",
-    "道歉"
+    "郭二娃",
+    "执行",
+    "死刑"
    ]
   },
   {
-   "title": "My name is咪咪咪咪 咪咪 咪咪。#猫咪 #被猫咪萌化了 #咪咪咪咪咪咪 #铲屎官日常 #萌宠出道计划",
+   "title": "我忙着结婚，小孩哥们忙着ufc #婚礼现场 #有意义的婚礼环节 #危险动作请勿模仿",
    "platform": "douyin",
    "platformName": "抖音",
    "emoji": "🎵",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.douyin.com/video/7721352733328885110",
+   "url": "https://www.douyin.com/video/7721697592476685413",
    "board": "抖音视频总榜",
    "tokens": [
-    "My",
-    "name",
-    "is",
-    "咪咪",
-    "咪咪",
-    "咪咪",
-    "咪咪",
-    "猫咪"
+    "结婚",
+    "小孩",
+    "哥们",
+    "ufc",
+    "婚礼",
+    "意义",
+    "婚礼",
+    "环节"
    ]
   },
   {
@@ -1959,98 +1944,120 @@
    ]
   },
   {
-   "title": "Million Dollar Baby",
+   "title": "Christmas Eve Eve",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Million%20Dollar%20Baby",
+   "url": "https://twitter.com/search?q=Christmas%20Eve%20Eve",
    "board": "X Trending (24h)",
    "tokens": [
-    "Million",
-    "Dollar",
-    "Baby"
+    "Christmas",
+    "Eve",
+    "Eve"
    ]
   },
   {
-   "title": "外资集体出手上海“扫楼”？更多外资“正积极寻找机会”",
+   "title": "马上评｜恶意差评攻击，能不能定“破坏生产经营罪”？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34759084",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34761510",
    "board": "澎湃新闻",
    "tokens": [
-    "外资",
-    "集体",
-    "出手",
-    "上海",
-    "扫楼",
-    "外资",
-    "积极",
-    "寻找机会"
+    "马上",
+    "恶意",
+    "差评",
+    "攻击",
+    "不能",
+    "破坏",
+    "生产",
+    "经营"
    ]
   },
   {
-   "title": "女孩表演时滑板不见了 临场反应获赞",
+   "title": "上海：打车改革阵痛期不便请谅解",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7329900,
+   "heat": 7333500,
    "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E8%A1%A8%E6%BC%94%E6%97%B6%E6%BB%91%E6%9D%BF%E4%B8%8D%E8%A7%81%E4%BA%86+%E4%B8%B4%E5%9C%BA%E5%8F%8D%E5%BA%94%E8%8E%B7%E8%B5%9E&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%EF%BC%9A%E6%89%93%E8%BD%A6%E6%94%B9%E9%9D%A9%E9%98%B5%E7%97%9B%E6%9C%9F%E4%B8%8D%E4%BE%BF%E8%AF%B7%E8%B0%85%E8%A7%A3&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "女孩",
-    "表演",
-    "滑板",
-    "不见",
-    "临场",
-    "反应",
-    "获赞"
+    "上海",
+    "打车",
+    "改革",
+    "阵痛期",
+    "不便",
+    "请谅解"
    ]
   },
   {
-   "title": "台南安倍铜像放山上区 刺客也姓山上",
+   "title": "香港航天员在轨189天意味着什么",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 5456000,
+   "heat": 5439000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%8F%B0%E5%8D%97%E5%AE%89%E5%80%8D%E9%93%9C%E5%83%8F%E6%94%BE%E5%B1%B1%E4%B8%8A%E5%8C%BA+%E5%88%BA%E5%AE%A2%E4%B9%9F%E5%A7%93%E5%B1%B1%E4%B8%8A%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%A6%99%E6%B8%AF%E8%88%AA%E5%A4%A9%E5%91%98%E5%9C%A8%E8%BD%A8189%E5%A4%A9%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%23",
    "board": "今日头条热榜",
    "tokens": [
-    "台南",
-    "安倍",
-    "铜像",
-    "山上",
-    "刺客",
-    "山上"
+    "香港",
+    "航天员",
+    "意味着"
    ]
   },
   {
-   "title": "为啥小孩会被叫做 「 吞金巨兽 」，「 行走的碎钞机 」?",
+   "title": "女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2240000,
+   "heat": 2600000,
    "rank": 7,
-   "url": "https://www.zhihu.com/question/495647821",
+   "url": "https://www.zhihu.com/question/2118728539071570388",
    "board": "知乎热榜",
    "tokens": [
-    "为啥",
-    "小孩",
-    "叫做",
-    "吞金",
-    "巨兽",
-    "行走",
-    "钞机"
+    "柜员",
+    "两次",
+    "清点",
+    "点钞机",
+    "背后",
+    "找回",
+    "银行",
+    "震动"
    ]
   }
  ],
- "resonance": [],
+ "resonance": [
+  {
+   "token": "潘石屹",
+   "platforms": [
+    "news",
+    "weibo"
+   ],
+   "count": 2
+  },
+  {
+   "token": "郭二娃",
+   "platforms": [
+    "news",
+    "weibo"
+   ],
+   "count": 2
+  },
+  {
+   "token": "半导体",
+   "platforms": [
+    "news",
+    "zhihu"
+   ],
+   "count": 2
+  }
+ ],
  "slang": [
   {
    "word": "博主",
