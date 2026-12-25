@@ -11,11 +11,11 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 5450000,
-    "weibo": 50000,
+    "weibo": 170000,
+    "zhihu": 6070000,
     "news": 5000
    },
-   "heat": 5505000,
+   "heat": 6245000,
    "members": [
     {
      "platform": "zhihu",
@@ -11265,21 +11265,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 75,
-    "videos_skipped": 41,
     "collected": 748,
-    "want": 1000,
-    "queries": [
-     "10CE",
-     "孟加拉国"
-    ],
-    "cached": 0,
-    "fresh": 748,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 15.1,
@@ -11592,16 +11581,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-18T05:00:00+08:00",
-      "label": "05:00",
-      "total": 16444000,
-      "platforms": {
-       "news": 16354000,
-       "weibo": 90000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-18T09:00:00+08:00",
       "label": "09:00",
       "total": 12479000,
@@ -11829,9 +11808,20 @@
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-25T10:00:00+08:00",
+      "label": "10:00",
+      "total": 6245000,
+      "platforms": {
+       "weibo": 170000,
+       "zhihu": 6070000,
+       "news": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-25T06:06:44.867581+08:00",
+    "updatedAt": "2026-12-25T10:55:12.867117+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -11856,10 +11846,11 @@
     "zhihu"
    ],
    "platformHeat": {
-    "news": 13612000,
-    "zhihu": 950000
+    "weibo": 100000,
+    "zhihu": 2260000,
+    "news": 22493800
    },
-   "heat": 14562000,
+   "heat": 24853800,
    "members": [
     {
      "platform": "news",
@@ -24781,22 +24772,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 78,
-    "videos_skipped": 32,
     "collected": 860,
-    "want": 1000,
-    "queries": [
-     "特朗普",
-     "美国众议院"
-    ],
-    "cached": 62,
-    "fresh": 798,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 13,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 14.9,
@@ -25109,16 +25088,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-18T05:00:00+08:00",
-      "label": "05:00",
-      "total": 7512000,
-      "platforms": {
-       "news": 6652000,
-       "zhihu": 860000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-18T09:00:00+08:00",
       "label": "09:00",
       "total": 35323200,
@@ -25333,9 +25302,20 @@
        "zhihu": 950000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-25T10:00:00+08:00",
+      "label": "10:00",
+      "total": 24853800,
+      "platforms": {
+       "weibo": 100000,
+       "zhihu": 2260000,
+       "news": 22493800
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-25T06:06:44.973422+08:00",
+    "updatedAt": "2026-12-25T10:55:13.067159+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -25360,10 +25340,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "news": 8241000,
-    "zhihu": 1870000
+    "zhihu": 790000
    },
-   "heat": 10111000,
+   "heat": 790000,
    "members": [
     {
      "platform": "news",
@@ -26278,23 +26257,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 4,
-    "videos_skipped": 217,
     "collected": 59,
-    "want": 1000,
-    "queries": [
-     "市场竞争",
-     "越来越",
-     "普通人"
-    ],
-    "cached": 0,
-    "fresh": 59,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 424,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 16.9,
@@ -26579,16 +26545,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-18T05:00:00+08:00",
-      "label": "05:00",
-      "total": 4429000,
-      "platforms": {
-       "news": 4329000,
-       "weibo": 100000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-18T09:00:00+08:00",
       "label": "09:00",
       "total": 11616000,
@@ -26801,9 +26757,18 @@
        "zhihu": 1870000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-25T10:00:00+08:00",
+      "label": "10:00",
+      "total": 790000,
+      "platforms": {
+       "zhihu": 790000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-25T06:06:44.985234+08:00",
+    "updatedAt": "2026-12-25T10:55:13.126933+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -26828,10 +26793,11 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 2050000,
-    "weibo": 50000
+    "weibo": 190000,
+    "zhihu": 3000000,
+    "news": 3970400
    },
-   "heat": 2100000,
+   "heat": 7160400,
    "members": [
     {
      "platform": "zhihu",
@@ -26852,21 +26818,7 @@
    ],
    "comments": [],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 0,
-    "videos_skipped": 154,
-    "collected": 0,
-    "want": 1000,
-    "queries": [
-     "吴永辉",
-     "负责人"
-    ],
-    "cached": 0,
-    "fresh": 0,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "collected": 0
    },
    "sentiment": {
     "positive": 0.0,
@@ -26966,16 +26918,6 @@
    "wordcloudBasis": "仅榜单标题（本轮无相关热评）",
    "trend": {
     "series": [
-     {
-      "t": "2026-12-18T05:00:00+08:00",
-      "label": "05:00",
-      "total": 2245000,
-      "platforms": {
-       "zhihu": 2240000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
      {
       "t": "2026-12-18T09:00:00+08:00",
       "label": "09:00",
@@ -27186,9 +27128,20 @@
        "weibo": 50000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-25T10:00:00+08:00",
+      "label": "10:00",
+      "total": 7160400,
+      "platforms": {
+       "weibo": 190000,
+       "zhihu": 3000000,
+       "news": 3970400
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-25T06:06:44.988250+08:00",
+    "updatedAt": "2026-12-25T10:55:13.156489+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -27212,11 +27165,8 @@
     "news",
     "weibo"
    ],
-   "platformHeat": {
-    "news": 2036000,
-    "weibo": 50000
-   },
-   "heat": 2086000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "news",
@@ -31978,20 +31928,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 48,
-    "videos_skipped": 3,
     "collected": 316,
-    "want": 1000,
-    "queries": [
-     "赵丽颖"
-    ],
-    "cached": 0,
-    "fresh": 316,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 19.3,
@@ -32304,16 +32244,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-14T04:00:00+08:00",
-      "label": "04:00",
-      "total": 6685000,
-      "platforms": {
-       "zhihu": 6680000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-14T18:00:00+08:00",
       "label": "18:00",
       "total": 3590000,
@@ -32524,9 +32454,16 @@
        "weibo": 50000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-25T10:00:00+08:00",
+      "label": "10:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-25T06:06:45.045234+08:00",
+    "updatedAt": "2026-12-25T10:55:13.264932+08:00",
     "measuredPoints": 24
    },
    "risk": {
