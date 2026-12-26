@@ -1,14 +1,14 @@
 /* CATCH · 自动生成，请勿手工修改 —— 由 tools/build_site.py 装配 */
 window.CATCH_DATA = {
  "meta": {
-  "generatedAt": "2026-12-26T06:12:15.582143+08:00",
+  "generatedAt": "2026-12-26T10:47:21.384554+08:00",
   "issueDate": "2026-12-26",
   "issueNo": "036",
   "dateLabel": "2026 年 12 月 26 日",
   "weekday": "星期六",
-  "mode": "full",
+  "mode": "hourly",
   "lastFullRun": "2026-12-26",
-  "durationSec": 1309.3,
+  "durationSec": 40.7,
   "platformStatus": {
    "weibo": {
     "source": "tophub.today · weibo",
@@ -20,7 +20,7 @@ window.CATCH_DATA = {
    },
    "douyin": {
     "source": "tophub.today · douyin",
-    "items": 45,
+    "items": 44,
     "ok": true,
     "error": null,
     "name": "抖音",
@@ -79,7 +79,7 @@ window.CATCH_DATA = {
    "bili"
   ],
   "freshness": {
-   "generatedAt": "2026-12-26T06:12:15.582180+08:00",
+   "generatedAt": "2026-12-26T10:47:21.384656+08:00",
    "maxExpectedAgeMinutes": 90,
    "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
   },
@@ -99,7 +99,7 @@ window.CATCH_DATA = {
    "hotItems": 60,
    "events": 5,
    "comments": 2655,
-   "rawScanned": 332,
+   "rawScanned": 331,
    "slang": 5
   },
   "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
@@ -107,39 +107,39 @@ window.CATCH_DATA = {
  "hotspots": {
   "text": [
    {
-    "title": "警方通报 22 岁女子许某某高坠死亡，排除刑案可能，哪些信息值得关注？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 9130000,
-    "rank": 1,
-    "url": "https://www.zhihu.com/question/2119907334008992310",
-    "board": "知乎热榜",
-    "tokens": [
-     "警方",
-     "某某",
-     "高坠",
-     "死亡",
-     "排除",
-     "刑案",
-     "可能",
-     "信息"
-    ]
-   },
-   {
-    "title": "中共中央政治局召开民主生活会",
+    "title": "解放军重装运输大场面来了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7904000,
+    "heat": 9248000,
     "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E6%B0%91%E4%B8%BB%E7%94%9F%E6%B4%BB%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E8%A7%A3%E6%94%BE%E5%86%9B%E9%87%8D%E8%A3%85%E8%BF%90%E8%BE%93%E5%A4%A7%E5%9C%BA%E9%9D%A2%E6%9D%A5%E4%BA%86%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "中共中央政治局",
-     "召开",
-     "民主",
-     "生活"
+     "解放军",
+     "重装",
+     "运输",
+     "场面"
+    ]
+   },
+   {
+    "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 4650000,
+    "rank": 1,
+    "url": "https://www.zhihu.com/question/2119833953964253442",
+    "board": "知乎热榜",
+    "tokens": [
+     "SpaceX",
+     "员工",
+     "病痛",
+     "轻生",
+     "家属",
+     "称其",
+     "每周",
+     "工作"
     ]
    },
    {
@@ -147,7 +147,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 215000,
+    "heat": 1163000,
     "rank": 1,
     "url": "https://s.weibo.com/weibo?q=%E4%BB%A5%E5%AE%9E%E9%99%85%E8%A1%8C%E5%8A%A8%E8%BF%8E%E6%8E%A5%E5%85%9A%E7%9A%84%E4%BA%8C%E5%8D%81%E4%B8%80%E5%A4%A7%E8%83%9C%E5%88%A9%E5%8F%AC%E5%BC%80",
     "board": "微博热搜榜",
@@ -197,52 +197,55 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Christmas",
+    "title": "Josh Allen",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 1,
-    "url": "https://twitter.com/search?q=Christmas",
+    "url": "https://twitter.com/search?q=Josh%20Allen",
     "board": "X Trending (24h)",
     "tokens": [
-     "Christmas"
+     "Josh",
+     "Allen"
     ]
    },
    {
-    "title": "如何评价剧版《哈利·波特与魔法石》第一集《大难不死的男孩》？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 4450000,
-    "rank": 2,
-    "url": "https://www.zhihu.com/question/2119825755693650295",
-    "board": "知乎热榜",
-    "tokens": [
-     "评价",
-     "剧版",
-     "哈利",
-     "波特",
-     "魔法石",
-     "第一集",
-     "大难不死",
-     "男孩"
-    ]
-   },
-   {
-    "title": "高铁半小时都市圈 要变了",
+    "title": "各地游客齐聚韶山缅怀毛泽东",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7808600,
+    "heat": 8368000,
     "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E9%AB%98%E9%93%81%E5%8D%8A%E5%B0%8F%E6%97%B6%E9%83%BD%E5%B8%82%E5%9C%88+%E8%A6%81%E5%8F%98%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%90%84%E5%9C%B0%E6%B8%B8%E5%AE%A2%E9%BD%90%E8%81%9A%E9%9F%B6%E5%B1%B1%E7%BC%85%E6%80%80%E6%AF%9B%E6%B3%BD%E4%B8%9C%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "高铁",
-     "半小时",
-     "都市",
-     "要变"
+     "各地",
+     "游客",
+     "齐聚",
+     "韶山",
+     "缅怀",
+     "毛泽东"
+    ]
+   },
+   {
+    "title": "2627 赛季 NBA 常规赛 76 人 126:104 湖人，詹姆斯布朗尼上演首次父子对决，如何评价这场比赛？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 1870000,
+    "rank": 2,
+    "url": "https://www.zhihu.com/question/2120039646151324386",
+    "board": "知乎热榜",
+    "tokens": [
+     "赛季",
+     "NBA",
+     "常规赛",
+     "湖人",
+     "詹姆斯",
+     "布朗",
+     "上演",
+     "首次"
     ]
    },
    {
@@ -250,7 +253,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 215000,
+    "heat": 1163000,
     "rank": 2,
     "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86",
     "board": "微博热搜榜",
@@ -294,70 +297,67 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Packers",
+    "title": "Broncos",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Packers",
+    "url": "https://twitter.com/search?q=Broncos",
     "board": "X Trending (24h)",
     "tokens": [
-     "Packers"
+     "Broncos"
     ]
    },
    {
-    "title": "Anthropic 被曝「焚书」训练 AI，在东亚收书超 850 吨，扫后即焚式训练会对人类文明造成什么伤害？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 3740000,
-    "rank": 3,
-    "url": "https://www.zhihu.com/question/2119802131851101542",
-    "board": "知乎热榜",
-    "tokens": [
-     "Anthropic",
-     "焚书",
-     "训练",
-     "AI",
-     "东亚",
-     "收书超",
-     "扫后",
-     "焚式"
-    ]
-   },
-   {
-    "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+    "title": "老百姓的事就是大事",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7737000,
-    "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1%23",
-    "board": "今日头条热榜",
+    "heat": 7904100,
+    "rank": 1,
+    "url": "https://www.baidu.com/s?wd=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
     "tokens": [
-     "女生",
-     "担心",
-     "哥嫂",
-     "绝户",
-     "提前",
-     "立遗嘱"
+     "老百姓",
+     "大事"
     ]
    },
    {
-    "title": "麦当劳回应河南餐厅暂停营业",
+    "title": "复仇者联盟 5 毁灭之日》猎鹰看似送人头实则抢极品 ID，这一设计有哪些巧思？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 1690000,
+    "rank": 3,
+    "url": "https://www.zhihu.com/question/2118281782281892036",
+    "board": "知乎热榜",
+    "tokens": [
+     "复仇者",
+     "联盟",
+     "毁灭",
+     "猎鹰",
+     "看似",
+     "人头",
+     "实则",
+     "极品"
+    ]
+   },
+   {
+    "title": "詹姆斯布朗尼首次父子对决",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 66000,
+    "heat": 865000,
     "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A",
+    "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AF%E5%B8%83%E6%9C%97%E5%B0%BC%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
     "board": "微博热搜榜",
     "tokens": [
-     "麦当劳",
-     "河南",
-     "餐厅",
-     "暂停营业"
+     "詹姆斯",
+     "布朗",
+     "首次",
+     "父子",
+     "对决"
     ]
    },
    {
@@ -394,69 +394,68 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Packers",
+    "title": "Bills",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=Packers",
+    "url": "https://twitter.com/search?q=Bills",
     "board": "X Trending (24h)",
     "tokens": [
-     "Packers"
+     "Bills"
     ]
    },
    {
-    "title": "薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1440000,
-    "rank": 4,
-    "url": "https://www.zhihu.com/question/2119554293661562872",
-    "board": "知乎热榜",
-    "tokens": [
-     "薛记",
-     "红薯",
-     "韩国",
-     "游客",
-     "追捧",
-     "突然",
-     "走红",
-     "国内"
-    ]
-   },
-   {
-    "title": "事关股市 央行最新发声",
+    "title": "车船税即将调整 你家车受影响吗",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7713000,
-    "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E4%BA%8B%E5%85%B3%E8%82%A1%E5%B8%82+%E5%A4%AE%E8%A1%8C%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7809299,
+    "rank": 2,
+    "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "事关",
-     "股市",
-     "央行",
-     "最新",
-     "发声"
+     "车船税",
+     "即将",
+     "调整",
+     "你家",
+     "车受",
+     "影响"
     ]
    },
    {
-    "title": "探访武夷山国家公园",
+    "title": "River 称经「GPT-6.3 Astra」数千万次模拟，要解决 40 万亿美债只有取消美联储，你怎么看？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 1560000,
+    "rank": 4,
+    "url": "https://www.zhihu.com/question/2119782644141528806",
+    "board": "知乎热榜",
+    "tokens": [
+     "River",
+     "称经",
+     "GPT",
+     "6.3",
+     "Astra",
+     "数千万",
+     "模拟",
+     "解决"
+    ]
+   },
+   {
+    "title": "我是家乡代言人",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 55000,
+    "heat": 654000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%AD%A6%E5%A4%B7%E5%B1%B1%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
+    "url": "https://s.weibo.com/weibo?q=%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA",
     "board": "微博热搜榜",
     "tokens": [
-     "探访",
-     "武夷山",
-     "国家",
-     "公园"
+     "家乡",
+     "代言人"
     ]
    },
    {
@@ -491,52 +490,56 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Zaire Franklin",
+    "title": "Bo Nix",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Zaire%20Franklin",
+    "url": "https://twitter.com/search?q=Bo%20Nix",
     "board": "X Trending (24h)",
     "tokens": [
-     "Zaire",
-     "Franklin"
+     "Bo",
+     "Nix"
     ]
    },
    {
-    "title": "泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1420000,
-    "rank": 5,
-    "url": "https://www.zhihu.com/question/2117032628033413345",
-    "board": "知乎热榜",
-    "tokens": [
-     "泡泡",
-     "玛特",
-     "旗下",
-     "星星",
-     "成为",
-     "羊年",
-     "春晚",
-     "吉祥物"
-    ]
-   },
-   {
-    "title": "明年 国家的钱这样花",
+    "title": "妈妈陪读职高孩子 爸爸第一个反对",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7618700,
-    "rank": 4,
-    "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4+%E5%9B%BD%E5%AE%B6%E7%9A%84%E9%92%B1%E8%BF%99%E6%A0%B7%E8%8A%B1&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7711900,
+    "rank": 3,
+    "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "明年",
-     "国家",
-     "这样"
+     "妈妈",
+     "陪读",
+     "职高",
+     "孩子",
+     "爸爸",
+     "第一个",
+     "反对"
+    ]
+   },
+   {
+    "title": "钱永刚教授提出家长要先搞清孩子是不是读书的料，读书并非越多越好，该观点值得普通家庭借鉴吗？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 1400000,
+    "rank": 5,
+    "url": "https://www.zhihu.com/question/2119724684799431350",
+    "board": "知乎热榜",
+    "tokens": [
+     "钱永刚",
+     "教授",
+     "提出",
+     "家长",
+     "搞清",
+     "孩子",
+     "是不是",
+     "读书"
     ]
    },
    {
@@ -544,7 +547,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 52000,
+    "heat": 424000,
     "rank": 5,
     "url": "https://s.weibo.com/weibo?q=%E6%9D%A5%E4%BD%99%E9%A2%9D%E5%AE%9D%E6%8A%BD%E5%90%91%E9%87%8E%E5%91%A8%E8%BE%B9%E6%96%B0%E5%B9%B4%E6%9A%B4%E5%AF%8C",
     "board": "微博热搜榜",
@@ -593,64 +596,71 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Watson",
+    "title": "Pat Bryant",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=Watson",
+    "url": "https://twitter.com/search?q=Pat%20Bryant",
     "board": "X Trending (24h)",
     "tokens": [
-     "Watson"
+     "Pat",
+     "Bryant"
     ]
    },
    {
-    "title": "后会友期》大结局马天宇张萌没和好，如何看待他们的选择？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1420000,
-    "rank": 6,
-    "url": "https://www.zhihu.com/question/2119774451172762511",
-    "board": "知乎热榜",
-    "tokens": [
-     "会友",
-     "大结局",
-     "天宇",
-     "张萌",
-     "看待",
-     "选择"
-    ]
-   },
-   {
-    "title": "中国不得不防！韩国已发出警报",
+    "title": "2026这些突破振奋人心",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7524100,
-    "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E5%BE%97%E4%B8%8D%E9%98%B2%EF%BC%81%E9%9F%A9%E5%9B%BD%E5%B7%B2%E5%8F%91%E5%87%BA%E8%AD%A6%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7617700,
+    "rank": 4,
+    "url": "https://www.baidu.com/s?wd=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "中国",
-     "不得不",
-     "韩国",
-     "发出",
-     "警报"
+     "这些",
+     "突破",
+     "振奋人心"
     ]
    },
    {
-    "title": "厉娜 想和好",
+    "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 1190000,
+    "rank": 6,
+    "url": "https://www.zhihu.com/question/2119730504316490898",
+    "board": "知乎热榜",
+    "tokens": [
+     "特朗普",
+     "几周",
+     "决定",
+     "是否",
+     "古巴",
+     "采取",
+     "军事行动",
+     "动机"
+    ]
+   },
+   {
+    "title": "人类简史作者预言AI两种结局",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 52000,
+    "heat": 424000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C+%E6%83%B3%E5%92%8C%E5%A5%BD",
+    "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80",
     "board": "微博热搜榜",
     "tokens": [
-     "厉娜"
+     "人类",
+     "简史",
+     "作者",
+     "预言",
+     "AI",
+     "两种",
+     "结局"
     ]
    },
    {
@@ -686,68 +696,66 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "#GBvsCHI",
+    "title": "Lakers",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=%23GBvsCHI",
+    "url": "https://twitter.com/search?q=Lakers",
     "board": "X Trending (24h)",
     "tokens": [
-     "GBvsCHI"
+     "Lakers"
     ]
    },
    {
-    "title": "女子体检发现肺结节未在意，两年后确诊肺癌且已失去手术机会，发现肺结节要注意什么？怎样避免转移扩散？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1400000,
-    "rank": 7,
-    "url": "https://www.zhihu.com/question/2119719802243768685",
-    "board": "知乎热榜",
-    "tokens": [
-     "体检",
-     "结节",
-     "在意",
-     "两年",
-     "确诊",
-     "肺癌",
-     "失去",
-     "手术"
-    ]
-   },
-   {
-    "title": "478名涉诈犯罪嫌疑人在缅甸被抓",
+    "title": "信心从“向上箭头”里读出来",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7428300,
-    "rank": 6,
-    "url": "https://www.baidu.com/s?wd=478%E5%90%8D%E6%B6%89%E8%AF%88%E7%8A%AF%E7%BD%AA%E5%AB%8C%E7%96%91%E4%BA%BA%E5%9C%A8%E7%BC%85%E7%94%B8%E8%A2%AB%E6%8A%93&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "heat": 7572000,
+    "rank": 3,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%BF%A1%E5%BF%83%E4%BB%8E%E2%80%9C%E5%90%91%E4%B8%8A%E7%AE%AD%E5%A4%B4%E2%80%9D%E9%87%8C%E8%AF%BB%E5%87%BA%E6%9D%A5%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "名涉",
-     "犯罪",
-     "嫌疑人",
-     "缅甸"
+     "信心",
+     "向上",
+     "箭头",
+     "读出来"
     ]
    },
    {
-    "title": "金晨曾回应庆余年2叶灵儿换角事件",
+    "title": "李隆基真的喜欢杨玉环嘛？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 1130000,
+    "rank": 7,
+    "url": "https://www.zhihu.com/question/335721751",
+    "board": "知乎热榜",
+    "tokens": [
+     "李隆基",
+     "真的",
+     "喜欢",
+     "杨玉环"
+    ]
+   },
+   {
+    "title": "中国AI公司拒绝向Anthropic授权",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 48000,
+    "heat": 420000,
     "rank": 7,
-    "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6",
+    "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83",
     "board": "微博热搜榜",
     "tokens": [
-     "金晨",
-     "余年",
-     "叶灵儿",
-     "换角"
+     "中国",
+     "AI",
+     "公司",
+     "拒绝",
+     "Anthropic",
+     "授权"
     ]
    },
    {
@@ -787,67 +795,64 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Spurs",
+    "title": "Packers",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 7,
-    "url": "https://twitter.com/search?q=Spurs",
+    "url": "https://twitter.com/search?q=Packers",
     "board": "X Trending (24h)",
     "tokens": [
-     "Spurs"
+     "Packers"
     ]
    },
    {
-    "title": "新加坡一印度籍司机说想见外星人，驾驶大巴车横冲直撞，致 45 辆车受损，如何评价此事？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1340000,
-    "rank": 8,
-    "url": "https://www.zhihu.com/question/2119522648602456794",
-    "board": "知乎热榜",
-    "tokens": [
-     "新加坡",
-     "印度籍",
-     "司机",
-     "想见",
-     "外星人",
-     "驾驶",
-     "大巴车",
-     "横冲直撞"
-    ]
-   },
-   {
-    "title": "人民日报评上海打车新规",
+    "title": "女生担心被哥嫂吃绝户提前立遗嘱",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7331600,
-    "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7520700,
+    "rank": 5,
+    "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "人民日报",
-     "上海",
-     "打车",
-     "新规"
+     "女生",
+     "担心",
+     "哥嫂",
+     "绝户",
+     "提前",
+     "立遗嘱"
     ]
    },
    {
-    "title": "黄多多 小孩装大人",
+    "title": "换个后视镜花了近 6000 元，为什么新能源车买得起修不起？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 1110000,
+    "rank": 8,
+    "url": "https://www.zhihu.com/question/2033307761728075474",
+    "board": "知乎热榜",
+    "tokens": [
+     "换个",
+     "后视镜",
+     "新能源",
+     "买得起",
+     "修不起"
+    ]
+   },
+   {
+    "title": "厉娜 想和好",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 46000,
+    "heat": 408000,
     "rank": 8,
-    "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E5%A4%9A%E5%A4%9A+%E5%B0%8F%E5%AD%A9%E8%A3%85%E5%A4%A7%E4%BA%BA",
+    "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C+%E6%83%B3%E5%92%8C%E5%A5%BD",
     "board": "微博热搜榜",
     "tokens": [
-     "多多",
-     "小孩",
-     "大人"
+     "厉娜"
     ]
    },
    {
@@ -885,68 +890,70 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Wemby",
+    "title": "Sean Payton",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 8,
-    "url": "https://twitter.com/search?q=Wemby",
+    "url": "https://twitter.com/search?q=Sean%20Payton",
     "board": "X Trending (24h)",
     "tokens": [
-     "Wemby"
+     "Sean",
+     "Payton"
     ]
    },
    {
-    "title": "我国有没有希望将塔克拉玛干沙漠也完全消灭？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1270000,
-    "rank": 9,
-    "url": "https://www.zhihu.com/question/1905368242043754264",
-    "board": "知乎热榜",
-    "tokens": [
-     "我国",
-     "有没有",
-     "希望",
-     "塔克拉玛干沙漠",
-     "完全",
-     "消灭"
-    ]
-   },
-   {
-    "title": "马斯克：明年AI将几乎全方面超越人类",
+    "title": "安雯账号发讣告：丧事从简 谢绝吊唁",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7232900,
-    "rank": 8,
-    "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%87%A0%E4%B9%8E%E5%85%A8%E6%96%B9%E9%9D%A2%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7424299,
+    "rank": 6,
+    "url": "https://www.baidu.com/s?wd=%E5%AE%89%E9%9B%AF%E8%B4%A6%E5%8F%B7%E5%8F%91%E8%AE%A3%E5%91%8A%EF%BC%9A%E4%B8%A7%E4%BA%8B%E4%BB%8E%E7%AE%80+%E8%B0%A2%E7%BB%9D%E5%90%8A%E5%94%81&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "马斯克",
-     "明年",
-     "AI",
-     "几乎",
-     "超越",
-     "人类"
+     "安雯",
+     "账号",
+     "讣告",
+     "丧事",
+     "从简",
+     "谢绝",
+     "吊唁"
     ]
    },
    {
-    "title": "人民日报评上海打车新规",
+    "title": "华谊要拍 AI 电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI 电影能救华谊吗？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 990000,
+    "rank": 9,
+    "url": "https://www.zhihu.com/question/2119483626358300932",
+    "board": "知乎热榜",
+    "tokens": [
+     "华谊",
+     "AI",
+     "电影",
+     "持械",
+     "入唐",
+     "此前",
+     "连续",
+     "亏损"
+    ]
+   },
+   {
+    "title": "紫色大丽花",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 43000,
+    "heat": 350000,
     "rank": 9,
-    "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84",
+    "url": "https://s.weibo.com/weibo?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1",
     "board": "微博热搜榜",
     "tokens": [
-     "人民日报",
-     "上海",
-     "打车",
-     "新规"
+     "紫色",
+     "大丽花"
     ]
    },
    {
@@ -987,70 +994,68 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Knicks",
+    "title": "#BUFvsDEN",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 9,
-    "url": "https://twitter.com/search?q=Knicks",
+    "url": "https://twitter.com/search?q=%23BUFvsDEN",
     "board": "X Trending (24h)",
     "tokens": [
-     "Knicks"
+     "BUFvsDEN"
     ]
    },
    {
-    "title": "如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1170000,
-    "rank": 10,
-    "url": "https://www.zhihu.com/question/2119751514507964566",
-    "board": "知乎热榜",
-    "tokens": [
-     "看待",
-     "京东",
-     "年终奖",
-     "计划",
-     "采销",
-     "全年",
-     "平均",
-     "90%"
-    ]
-   },
-   {
-    "title": "下班捎同事回家出事故被索赔",
+    "title": "央企原董事长、原总经理同日被查",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7143400,
-    "rank": 9,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%8B%E7%8F%AD%E6%8D%8E%E5%90%8C%E4%BA%8B%E5%9B%9E%E5%AE%B6%E5%87%BA%E4%BA%8B%E6%95%85%E8%A2%AB%E7%B4%A2%E8%B5%94&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7328400,
+    "rank": 7,
+    "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E4%BC%81%E5%8E%9F%E8%91%A3%E4%BA%8B%E9%95%BF%E3%80%81%E5%8E%9F%E6%80%BB%E7%BB%8F%E7%90%86%E5%90%8C%E6%97%A5%E8%A2%AB%E6%9F%A5&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "下班",
-     "同事",
-     "回家",
-     "事故",
-     "索赔"
+     "央企原",
+     "董事长",
+     "总经理",
+     "同日",
+     "被查"
     ]
    },
    {
-    "title": "22岁离世女生是经管优秀毕业生",
+    "title": "詹姆斯被曝将退出未来篮球联赛投资，继续履行与耐克的合约，为何会做出与杜兰特不同的选择？后续走向如何？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 880000,
+    "rank": 10,
+    "url": "https://www.zhihu.com/question/2118636017808942882",
+    "board": "知乎热榜",
+    "tokens": [
+     "詹姆斯",
+     "退出",
+     "未来",
+     "篮球联赛",
+     "投资",
+     "继续",
+     "履行",
+     "耐克"
+    ]
+   },
+   {
+    "title": "詹姆斯vs詹姆斯",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 43000,
+    "heat": 292000,
     "rank": 10,
-    "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E7%A6%BB%E4%B8%96%E5%A5%B3%E7%94%9F%E6%98%AF%E7%BB%8F%E7%AE%A1%E4%BC%98%E7%A7%80%E6%AF%95%E4%B8%9A%E7%94%9F",
+    "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AFvs%E8%A9%B9%E5%A7%86%E6%96%AF",
     "board": "微博热搜榜",
     "tokens": [
-     "离世",
-     "女生",
-     "经管",
-     "优秀",
-     "毕业生"
+     "詹姆斯",
+     "vs",
+     "詹姆斯"
     ]
    },
    {
@@ -1089,71 +1094,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Jordan Love",
+    "title": "Zaire Franklin",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 10,
-    "url": "https://twitter.com/search?q=Jordan%20Love",
+    "url": "https://twitter.com/search?q=Zaire%20Franklin",
     "board": "X Trending (24h)",
     "tokens": [
-     "Jordan",
-     "Love"
+     "Zaire",
+     "Franklin"
     ]
    }
   ],
   "ranking": [
    {
-    "title": "警方通报 22 岁女子许某某高坠死亡，排除刑案可能，哪些信息值得关注？",
+    "title": "解放军重装运输大场面来了",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 9248000,
+    "rank": 1,
+    "url": "https://so.toutiao.com/search?keyword=%23%E8%A7%A3%E6%94%BE%E5%86%9B%E9%87%8D%E8%A3%85%E8%BF%90%E8%BE%93%E5%A4%A7%E5%9C%BA%E9%9D%A2%E6%9D%A5%E4%BA%86%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "解放军",
+     "重装",
+     "运输",
+     "场面"
+    ]
+   },
+   {
+    "title": "老百姓的事就是大事",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7904100,
+    "rank": 1,
+    "url": "https://www.baidu.com/s?wd=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "老百姓",
+     "大事"
+    ]
+   },
+   {
+    "title": "SpaceX 一员工病痛中轻生，其家属称其每周工作 80 小时无时间接受治疗，哪些信息值得关注？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 9130000,
+    "heat": 4650000,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2119907334008992310",
+    "url": "https://www.zhihu.com/question/2119833953964253442",
     "board": "知乎热榜",
     "tokens": [
-     "警方",
-     "某某",
-     "高坠",
-     "死亡",
-     "排除",
-     "刑案",
-     "可能",
-     "信息"
-    ]
-   },
-   {
-    "title": "中共中央政治局召开民主生活会",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904000,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E6%B0%91%E4%B8%BB%E7%94%9F%E6%B4%BB%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "中共中央政治局",
-     "召开",
-     "民主",
-     "生活"
-    ]
-   },
-   {
-    "title": "娃哈哈为何走到停产边缘",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7001000,
-    "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A8%83%E5%93%88%E5%93%88%E4%B8%BA%E4%BD%95%E8%B5%B0%E5%88%B0%E5%81%9C%E4%BA%A7%E8%BE%B9%E7%BC%98%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "娃哈哈",
-     "为何",
-     "停产",
-     "边缘"
+     "SpaceX",
+     "员工",
+     "病痛",
+     "轻生",
+     "家属",
+     "称其",
+     "每周",
+     "工作"
     ]
    },
    {
@@ -1161,7 +1164,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 215000,
+    "heat": 1163000,
     "rank": 1,
     "url": "https://s.weibo.com/weibo?q=%E4%BB%A5%E5%AE%9E%E9%99%85%E8%A1%8C%E5%8A%A8%E8%BF%8E%E6%8E%A5%E5%85%9A%E7%9A%84%E4%BA%8C%E5%8D%81%E4%B8%80%E5%A4%A7%E8%83%9C%E5%88%A9%E5%8F%AC%E5%BC%80",
     "board": "微博热搜榜",
@@ -1193,22 +1196,21 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "新郎的经典语录：后面还有吗？😂@静姐(栋仔助理) #司仪栋仔",
+    "title": "哎呀，崩溃了崩溃了。#拼豆#拼豆翻车",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 1,
-    "url": "https://www.douyin.com/video/7722684620437057407",
+    "url": "https://www.douyin.com/video/7720939181035767803",
     "board": "抖音热点榜",
     "tokens": [
-     "新郎",
-     "经典语录",
-     "后面",
-     "还有",
-     "静姐",
-     "助理",
-     "司仪"
+     "哎呀",
+     "崩溃",
+     "崩溃",
+     "拼豆",
+     "拼豆",
+     "翻车"
     ]
    },
    {
@@ -1230,16 +1232,17 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Christmas",
+    "title": "Josh Allen",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 1,
-    "url": "https://twitter.com/search?q=Christmas",
+    "url": "https://twitter.com/search?q=Josh%20Allen",
     "board": "X Trending (24h)",
     "tokens": [
-     "Christmas"
+     "Josh",
+     "Allen"
     ]
    },
    {
@@ -1263,69 +1266,77 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "麦田怪圈的真相是什么？",
+    "title": "把红楼梦前 80 回喂给DeepSeek，它会写出如何的后续？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 1,
-    "url": "https://daily.zhihu.com/story/9794891",
+    "url": "https://daily.zhihu.com/story/9794909",
     "board": "知乎日报",
     "tokens": [
-     "麦田",
-     "怪圈",
-     "真相"
+     "红楼梦",
+     "喂给",
+     "DeepSeek",
+     "它会",
+     "写出",
+     "后续"
     ]
    },
    {
-    "title": "高铁半小时都市圈 要变了",
+    "title": "各地游客齐聚韶山缅怀毛泽东",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7808600,
+    "heat": 8368000,
     "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E9%AB%98%E9%93%81%E5%8D%8A%E5%B0%8F%E6%97%B6%E9%83%BD%E5%B8%82%E5%9C%88+%E8%A6%81%E5%8F%98%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "高铁",
-     "半小时",
-     "都市",
-     "要变"
-    ]
-   },
-   {
-    "title": "奥迪A3跌破10万",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 5732000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%A5%E8%BF%AAA3%E8%B7%8C%E7%A0%B410%E4%B8%87%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%90%84%E5%9C%B0%E6%B8%B8%E5%AE%A2%E9%BD%90%E8%81%9A%E9%9F%B6%E5%B1%B1%E7%BC%85%E6%80%80%E6%AF%9B%E6%B3%BD%E4%B8%9C%23",
     "board": "今日头条热榜",
     "tokens": [
-     "奥迪",
-     "A3",
-     "跌破"
+     "各地",
+     "游客",
+     "齐聚",
+     "韶山",
+     "缅怀",
+     "毛泽东"
     ]
    },
    {
-    "title": "如何评价剧版《哈利·波特与魔法石》第一集《大难不死的男孩》？",
+    "title": "车船税即将调整 你家车受影响吗",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7809299,
+    "rank": 2,
+    "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "车船税",
+     "即将",
+     "调整",
+     "你家",
+     "车受",
+     "影响"
+    ]
+   },
+   {
+    "title": "2627 赛季 NBA 常规赛 76 人 126:104 湖人，詹姆斯布朗尼上演首次父子对决，如何评价这场比赛？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 4450000,
+    "heat": 1870000,
     "rank": 2,
-    "url": "https://www.zhihu.com/question/2119825755693650295",
+    "url": "https://www.zhihu.com/question/2120039646151324386",
     "board": "知乎热榜",
     "tokens": [
-     "评价",
-     "剧版",
-     "哈利",
-     "波特",
-     "魔法石",
-     "第一集",
-     "大难不死",
-     "男孩"
+     "赛季",
+     "NBA",
+     "常规赛",
+     "湖人",
+     "詹姆斯",
+     "布朗",
+     "上演",
+     "首次"
     ]
    },
    {
@@ -1333,7 +1344,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 215000,
+    "heat": 1163000,
     "rank": 2,
     "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86",
     "board": "微博热搜榜",
@@ -1364,17 +1375,22 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "陪朋友相亲",
+    "title": "新郎的经典语录：后面还有吗？😂@静姐(栋仔助理) #司仪栋仔",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.douyin.com/video/7721672910910110794",
+    "url": "https://www.douyin.com/video/7722684620437057407",
     "board": "抖音热点榜",
     "tokens": [
-     "朋友",
-     "相亲"
+     "新郎",
+     "经典语录",
+     "后面",
+     "还有",
+     "静姐",
+     "助理",
+     "司仪"
     ]
    },
    {
@@ -1391,125 +1407,123 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Packers",
+    "title": "Broncos",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Packers",
+    "url": "https://twitter.com/search?q=Broncos",
     "board": "X Trending (24h)",
     "tokens": [
-     "Packers"
+     "Broncos"
     ]
    },
    {
-    "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流",
+    "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34787473",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34788248",
     "board": "澎湃新闻",
     "tokens": [
-     "证监会",
-     "资本",
-     "市场",
-     "改革",
-     "发展",
-     "稳定",
-     "工作",
-     "央行"
+     "深圳",
+     "警方",
+     "某某",
+     "高坠",
+     "死亡",
+     "排除",
+     "刑案",
+     "可能"
     ]
    },
    {
-    "title": "虎皮鹦鹉为什么在中国野外没有形成种群？",
+    "title": "有没有哪些东西是学的晚就不用学了的？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 2,
-    "url": "https://daily.zhihu.com/story/9794900",
+    "url": "https://daily.zhihu.com/story/9794919",
     "board": "知乎日报",
     "tokens": [
-     "虎皮",
-     "鹦鹉",
-     "中国",
-     "野外",
-     "形成",
-     "种群"
+     "有没有",
+     "东西",
+     "不用"
     ]
    },
    {
-    "title": "事关股市 央行最新发声",
+    "title": "妈妈陪读职高孩子 爸爸第一个反对",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7713000,
+    "heat": 7711900,
     "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E4%BA%8B%E5%85%B3%E8%82%A1%E5%B8%82+%E5%A4%AE%E8%A1%8C%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "事关",
-     "股市",
-     "央行",
-     "最新",
-     "发声"
+     "妈妈",
+     "陪读",
+     "职高",
+     "孩子",
+     "爸爸",
+     "第一个",
+     "反对"
     ]
    },
    {
-    "title": "中国乡村何以成为旅游范本",
+    "title": "信心从“向上箭头”里读出来",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 6335000,
+    "heat": 7572000,
     "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BD%E4%B9%A1%E6%9D%91%E4%BD%95%E4%BB%A5%E6%88%90%E4%B8%BA%E6%97%85%E6%B8%B8%E8%8C%83%E6%9C%AC%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%BF%A1%E5%BF%83%E4%BB%8E%E2%80%9C%E5%90%91%E4%B8%8A%E7%AE%AD%E5%A4%B4%E2%80%9D%E9%87%8C%E8%AF%BB%E5%87%BA%E6%9D%A5%23",
     "board": "今日头条热榜",
     "tokens": [
-     "中国",
-     "乡村",
-     "何以",
-     "成为",
-     "旅游",
-     "范本"
+     "信心",
+     "向上",
+     "箭头",
+     "读出来"
     ]
    },
    {
-    "title": "Anthropic 被曝「焚书」训练 AI，在东亚收书超 850 吨，扫后即焚式训练会对人类文明造成什么伤害？",
+    "title": "复仇者联盟 5 毁灭之日》猎鹰看似送人头实则抢极品 ID，这一设计有哪些巧思？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3740000,
+    "heat": 1690000,
     "rank": 3,
-    "url": "https://www.zhihu.com/question/2119802131851101542",
+    "url": "https://www.zhihu.com/question/2118281782281892036",
     "board": "知乎热榜",
     "tokens": [
-     "Anthropic",
-     "焚书",
-     "训练",
-     "AI",
-     "东亚",
-     "收书超",
-     "扫后",
-     "焚式"
+     "复仇者",
+     "联盟",
+     "毁灭",
+     "猎鹰",
+     "看似",
+     "人头",
+     "实则",
+     "极品"
     ]
    },
    {
-    "title": "麦当劳回应河南餐厅暂停营业",
+    "title": "詹姆斯布朗尼首次父子对决",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 66000,
+    "heat": 865000,
     "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A",
+    "url": "https://s.weibo.com/weibo?q=%E8%A9%B9%E5%A7%86%E6%96%AF%E5%B8%83%E6%9C%97%E5%B0%BC%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
     "board": "微博热搜榜",
     "tokens": [
-     "麦当劳",
-     "河南",
-     "餐厅",
-     "暂停营业"
+     "詹姆斯",
+     "布朗",
+     "首次",
+     "父子",
+     "对决"
     ]
    },
    {
@@ -1529,23 +1543,17 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "名创优品竟然上了一个100的跨年夜代金劵，刷到赶紧囤#名创优品 #名创优品团购 #名创优品代金券",
+    "title": "陪朋友相亲",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.douyin.com/video/7719454197054233491",
+    "url": "https://www.douyin.com/video/7721672910910110794",
     "board": "抖音热点榜",
     "tokens": [
-     "创优",
-     "竟然",
-     "代金",
-     "刷到",
-     "赶紧",
-     "创优",
-     "创优",
-     "团购"
+     "朋友",
+     "相亲"
     ]
    },
    {
@@ -1566,125 +1574,117 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Packers",
+    "title": "Bills",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=Packers",
+    "url": "https://twitter.com/search?q=Bills",
     "board": "X Trending (24h)",
     "tokens": [
-     "Packers"
+     "Bills"
     ]
    },
    {
-    "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
+    "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34788248",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34787473",
     "board": "澎湃新闻",
     "tokens": [
-     "深圳",
-     "警方",
-     "某某",
-     "高坠",
-     "死亡",
-     "排除",
-     "刑案",
-     "可能"
+     "证监会",
+     "资本",
+     "市场",
+     "改革",
+     "发展",
+     "稳定",
+     "工作",
+     "央行"
     ]
    },
    {
-    "title": "明朝状元试卷 2460 字无一涂改，古代的状元放到如今，是什么水平？",
+    "title": "黄土高原地区为什么要住窑洞？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://daily.zhihu.com/story/9794904",
+    "url": "https://daily.zhihu.com/story/9794922",
     "board": "知乎日报",
     "tokens": [
-     "明朝",
-     "状元",
-     "试卷",
-     "涂改",
-     "古代",
-     "状元",
-     "放到",
-     "如今"
+     "黄土高原地区",
+     "窑洞"
     ]
    },
    {
-    "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+    "title": "2026这些突破振奋人心",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7737000,
+    "heat": 7617700,
     "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "女生",
-     "担心",
-     "哥嫂",
-     "绝户",
-     "提前",
-     "立遗嘱"
-    ]
-   },
-   {
-    "title": "明年 国家的钱这样花",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7618700,
-    "rank": 4,
-    "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4+%E5%9B%BD%E5%AE%B6%E7%9A%84%E9%92%B1%E8%BF%99%E6%A0%B7%E8%8A%B1&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "明年",
-     "国家",
-     "这样"
+     "这些",
+     "突破",
+     "振奋人心"
     ]
    },
    {
-    "title": "薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？",
+    "title": "詹姆斯父子圣诞大战同场对决",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 6199000,
+    "rank": 4,
+    "url": "https://so.toutiao.com/search?keyword=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%9C%A3%E8%AF%9E%E5%A4%A7%E6%88%98%E5%90%8C%E5%9C%BA%E5%AF%B9%E5%86%B3%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "詹姆斯",
+     "父子",
+     "圣诞",
+     "大战",
+     "同场",
+     "对决"
+    ]
+   },
+   {
+    "title": "River 称经「GPT-6.3 Astra」数千万次模拟，要解决 40 万亿美债只有取消美联储，你怎么看？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1440000,
+    "heat": 1560000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2119554293661562872",
+    "url": "https://www.zhihu.com/question/2119782644141528806",
     "board": "知乎热榜",
     "tokens": [
-     "薛记",
-     "红薯",
-     "韩国",
-     "游客",
-     "追捧",
-     "突然",
-     "走红",
-     "国内"
+     "River",
+     "称经",
+     "GPT",
+     "6.3",
+     "Astra",
+     "数千万",
+     "模拟",
+     "解决"
     ]
    },
    {
-    "title": "探访武夷山国家公园",
+    "title": "我是家乡代言人",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 55000,
+    "heat": 654000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%AD%A6%E5%A4%B7%E5%B1%B1%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
+    "url": "https://s.weibo.com/weibo?q=%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA",
     "board": "微博热搜榜",
     "tokens": [
-     "探访",
-     "武夷山",
-     "国家",
-     "公园"
+     "家乡",
+     "代言人"
     ]
    },
    {
@@ -1739,69 +1739,68 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Zaire Franklin",
+    "title": "Bo Nix",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Zaire%20Franklin",
+    "url": "https://twitter.com/search?q=Bo%20Nix",
     "board": "X Trending (24h)",
     "tokens": [
-     "Zaire",
-     "Franklin"
+     "Bo",
+     "Nix"
     ]
    },
    {
-    "title": "最低零下7℃！上海这波降温为何来得这么猛",
+    "title": "国家邮政局对中通快递开展行政约谈",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34786531",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34787139",
     "board": "澎湃新闻",
     "tokens": [
-     "最低",
-     "零下",
-     "上海",
-     "这波",
-     "降温",
-     "为何",
-     "来得",
-     "这么"
+     "国家邮政局",
+     "中通",
+     "快递",
+     "开展",
+     "行政"
     ]
    },
    {
-    "title": "瞎扯 · 如何正确地吐槽",
+    "title": "牛吃草的时候，会不会把毛毛虫吃下去？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://daily.zhihu.com/story/9794905",
+    "url": "https://daily.zhihu.com/story/9794929",
     "board": "知乎日报",
     "tokens": [
-     "瞎扯",
-     "正确",
-     "地吐槽"
+     "时候",
+     "不会",
+     "毛毛虫",
+     "下去"
     ]
    },
    {
-    "title": "中国不得不防！韩国已发出警报",
+    "title": "女生担心被哥嫂吃绝户提前立遗嘱",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7524100,
+    "heat": 7520700,
     "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E5%BE%97%E4%B8%8D%E9%98%B2%EF%BC%81%E9%9F%A9%E5%9B%BD%E5%B7%B2%E5%8F%91%E5%87%BA%E8%AD%A6%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "中国",
-     "不得不",
-     "韩国",
-     "发出",
-     "警报"
+     "女生",
+     "担心",
+     "哥嫂",
+     "绝户",
+     "提前",
+     "立遗嘱"
     ]
    },
    {
@@ -1809,7 +1808,7 @@ window.CATCH_DATA = {
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 4693000,
+    "heat": 5609000,
     "rank": 5,
     "url": "https://so.toutiao.com/search?keyword=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23",
     "board": "今日头条热榜",
@@ -1821,23 +1820,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？",
+    "title": "钱永刚教授提出家长要先搞清孩子是不是读书的料，读书并非越多越好，该观点值得普通家庭借鉴吗？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1420000,
+    "heat": 1400000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2117032628033413345",
+    "url": "https://www.zhihu.com/question/2119724684799431350",
     "board": "知乎热榜",
     "tokens": [
-     "泡泡",
-     "玛特",
-     "旗下",
-     "星星",
-     "成为",
-     "羊年",
-     "春晚",
-     "吉祥物"
+     "钱永刚",
+     "教授",
+     "提出",
+     "家长",
+     "搞清",
+     "孩子",
+     "是不是",
+     "读书"
     ]
    },
    {
@@ -1845,7 +1844,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 52000,
+    "heat": 424000,
     "rank": 5,
     "url": "https://s.weibo.com/weibo?q=%E6%9D%A5%E4%BD%99%E9%A2%9D%E5%AE%9D%E6%8A%BD%E5%90%91%E9%87%8E%E5%91%A8%E8%BE%B9%E6%96%B0%E5%B9%B4%E6%9A%B4%E5%AF%8C",
     "board": "微博热搜榜",
@@ -1878,23 +1877,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "婚宴结束，送别娘家人新娘哭了😭😭😭#婚礼现场 #出嫁 #结婚",
+    "title": "相亲对象终于露出他的庐山真面目了，给他紧张的路都说不好了！在这个比较重物质的时代，能够遇见一位真诚且能懂彼此 能理解对方的人很不容易，从之前抵触相亲的我到现在慢慢接受，我终于明白了自己内心想要的是什么，这个过程没有刻意只有顺其自然的发展，舒服就是最好的形容词！#相亲记 #情感 #人间温暖",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.douyin.com/video/7722518597100799474",
+    "url": "https://www.douyin.com/video/7723173479172435299",
     "board": "抖音热点榜",
     "tokens": [
-     "婚宴",
-     "结束",
-     "送别",
-     "娘家人",
-     "新娘",
-     "婚礼",
-     "出嫁",
-     "结婚"
+     "相亲",
+     "对象",
+     "终于",
+     "露出",
+     "庐山真面目",
+     "紧张",
+     "不好",
+     "比较"
     ]
    },
    {
@@ -1914,99 +1913,113 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Watson",
+    "title": "Pat Bryant",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=Watson",
+    "url": "https://twitter.com/search?q=Pat%20Bryant",
     "board": "X Trending (24h)",
     "tokens": [
-     "Watson"
+     "Pat",
+     "Bryant"
     ]
    },
    {
-    "title": "言短意长｜“马车专业刚毕业，汽车已来了”作文题有新意",
+    "title": "最低零下7℃！上海这波降温为何来得这么猛",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34783540",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34786531",
     "board": "澎湃新闻",
     "tokens": [
-     "言短",
-     "意长",
-     "马车",
-     "专业",
-     "毕业",
-     "汽车",
-     "已来",
-     "作文题"
+     "最低",
+     "零下",
+     "上海",
+     "这波",
+     "降温",
+     "为何",
+     "来得",
+     "这么"
     ]
    },
    {
-    "title": "478名涉诈犯罪嫌疑人在缅甸被抓",
+    "title": "安雯账号发讣告：丧事从简 谢绝吊唁",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7428300,
+    "heat": 7424299,
     "rank": 6,
-    "url": "https://www.baidu.com/s?wd=478%E5%90%8D%E6%B6%89%E8%AF%88%E7%8A%AF%E7%BD%AA%E5%AB%8C%E7%96%91%E4%BA%BA%E5%9C%A8%E7%BC%85%E7%94%B8%E8%A2%AB%E6%8A%93&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%AE%89%E9%9B%AF%E8%B4%A6%E5%8F%B7%E5%8F%91%E8%AE%A3%E5%91%8A%EF%BC%9A%E4%B8%A7%E4%BA%8B%E4%BB%8E%E7%AE%80+%E8%B0%A2%E7%BB%9D%E5%90%8A%E5%94%81&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "名涉",
-     "犯罪",
-     "嫌疑人",
-     "缅甸"
+     "安雯",
+     "账号",
+     "讣告",
+     "丧事",
+     "从简",
+     "谢绝",
+     "吊唁"
     ]
    },
    {
-    "title": "血管干净的人有何特征",
+    "title": "四川一博主在哈尔滨玩一趟后买房定居",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 5187000,
+    "heat": 5076000,
     "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%A1%80%E7%AE%A1%E5%B9%B2%E5%87%80%E7%9A%84%E4%BA%BA%E6%9C%89%E4%BD%95%E7%89%B9%E5%BE%81%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%8D%9A%E4%B8%BB%E5%9C%A8%E5%93%88%E5%B0%94%E6%BB%A8%E7%8E%A9%E4%B8%80%E8%B6%9F%E5%90%8E%E4%B9%B0%E6%88%BF%E5%AE%9A%E5%B1%85%23",
     "board": "今日头条热榜",
     "tokens": [
-     "血管",
-     "干净",
-     "有何",
-     "特征"
+     "四川",
+     "一博主",
+     "哈尔滨",
+     "一趟",
+     "买房",
+     "定居"
     ]
    },
    {
-    "title": "后会友期》大结局马天宇张萌没和好，如何看待他们的选择？",
+    "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1420000,
+    "heat": 1190000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2119774451172762511",
+    "url": "https://www.zhihu.com/question/2119730504316490898",
     "board": "知乎热榜",
     "tokens": [
-     "会友",
-     "大结局",
-     "天宇",
-     "张萌",
-     "看待",
-     "选择"
+     "特朗普",
+     "几周",
+     "决定",
+     "是否",
+     "古巴",
+     "采取",
+     "军事行动",
+     "动机"
     ]
    },
    {
-    "title": "厉娜 想和好",
+    "title": "人类简史作者预言AI两种结局",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 52000,
+    "heat": 424000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C+%E6%83%B3%E5%92%8C%E5%A5%BD",
+    "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E4%BD%9C%E8%80%85%E9%A2%84%E8%A8%80AI%E4%B8%A4%E7%A7%8D%E7%BB%93%E5%B1%80",
     "board": "微博热搜榜",
     "tokens": [
-     "厉娜"
+     "人类",
+     "简史",
+     "作者",
+     "预言",
+     "AI",
+     "两种",
+     "结局"
     ]
    },
    {
@@ -2025,22 +2038,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "民间摔跤精彩片段！#看一遍笑一遍 #民间娱乐",
+    "title": "星火音乐周」明星嘉宾官宣🎤 本周六和@英语老师晓艳 不见不散！ #曹格 #成都欢乐谷闪耀欢禧节#成都欢乐谷新区开业",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.douyin.com/video/7722338684762509233",
+    "url": "https://www.douyin.com/video/7722684133256684367",
     "board": "抖音热点榜",
     "tokens": [
-     "民间",
-     "摔跤",
-     "精彩",
-     "看一遍",
-     "一遍",
-     "民间",
-     "娱乐"
+     "星火",
+     "音乐",
+     "明星",
+     "嘉宾",
+     "官宣",
+     "周六",
+     "英语老师",
+     "晓艳"
     ]
    },
    {
@@ -2061,80 +2075,82 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "#GBvsCHI",
+    "title": "Lakers",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=%23GBvsCHI",
+    "url": "https://twitter.com/search?q=Lakers",
     "board": "X Trending (24h)",
     "tokens": [
-     "GBvsCHI"
+     "Lakers"
     ]
    },
    {
-    "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+    "title": "见微知沪｜上海内环最大小区业委会诉物业案重审判决，带来哪些启示？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34783298",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34787940",
     "board": "澎湃新闻",
     "tokens": [
-     "硕博",
-     "培养",
-     "模式",
-     "学位",
-     "急需",
-     "高层次",
-     "人才培养",
-     "专项"
+     "微知",
+     "上海",
+     "内环",
+     "最大",
+     "小区",
+     "业委会",
+     "物业",
+     "重审"
     ]
    },
    {
-    "title": "人民日报评上海打车新规",
+    "title": "央企原董事长、原总经理同日被查",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7331600,
+    "heat": 7328400,
     "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E4%BC%81%E5%8E%9F%E8%91%A3%E4%BA%8B%E9%95%BF%E3%80%81%E5%8E%9F%E6%80%BB%E7%BB%8F%E7%90%86%E5%90%8C%E6%97%A5%E8%A2%AB%E6%9F%A5&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "人民日报",
-     "上海",
-     "打车",
-     "新规"
+     "央企原",
+     "董事长",
+     "总经理",
+     "同日",
+     "被查"
     ]
    },
    {
-    "title": "特朗普为何表态将签芯片法案",
+    "title": "过去一周胡衡华等被双开 中纪委发声",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 4246000,
+    "heat": 4593000,
     "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BA%E4%BD%95%E8%A1%A8%E6%80%81%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%87%E5%8E%BB%E4%B8%80%E5%91%A8%E8%83%A1%E8%A1%A1%E5%8D%8E%E7%AD%89%E8%A2%AB%E5%8F%8C%E5%BC%80+%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0%23",
     "board": "今日头条热榜",
     "tokens": [
-     "特朗普",
-     "为何",
-     "表态",
-     "芯片",
-     "法案"
+     "过去",
+     "一周",
+     "胡衡华",
+     "双开",
+     "中纪委",
+     "发声"
     ]
    }
   ],
   "resonance": [
    {
-    "token": "人民日报",
+    "token": "詹姆斯",
     "platforms": [
-     "news",
-     "weibo"
+     "weibo",
+     "zhihu"
     ],
-    "count": 2
+    "count": 4
    }
   ],
   "slang": [
@@ -2333,10 +2349,10 @@ window.CATCH_DATA = {
     "news"
    ],
    "platformHeat": {
-    "news": 6418000,
-    "douyin": 5000
+    "douyin": 5000,
+    "news": 125000
    },
-   "heat": 6423000,
+   "heat": 130000,
    "members": [
     {
      "platform": "news",
@@ -3046,22 +3062,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 27,
-    "videos_skipped": 88,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "羽绒服",
-     "一两万",
-     "巴宝莉"
-    ],
-    "cached": 703,
-    "fresh": 297,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 17.7,
@@ -3375,17 +3379,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T00:00:00+08:00",
-      "label": "00:00",
-      "total": 8293000,
-      "platforms": {
-       "news": 6303000,
-       "zhihu": 1460000,
-       "weibo": 530000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T04:00:00+08:00",
       "label": "04:00",
       "total": 34490600,
@@ -3613,16 +3606,26 @@ window.CATCH_DATA = {
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-26T10:00:00+08:00",
+      "label": "10:00",
+      "total": 130000,
+      "platforms": {
+       "douyin": 5000,
+       "news": 125000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-26T06:02:21.697316+08:00",
+    "updatedAt": "2026-12-26T10:47:20.852247+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 25,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（douyin / news），综合热度约 6,423,000，各平台分项为 news 6418000 + douyin 5000。本轮触发条目共 3 条，热度居前的是「299元和2999元的羽绒服差在哪」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 530 条；情绪分布为积极 17.7%、中性 79.8%、消极 2.5%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（douyin / news），综合热度约 130,000，各平台分项为 douyin 5000 + news 125000。本轮触发条目共 3 条，热度居前的是「299元和2999元的羽绒服差在哪」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 530 条；情绪分布为积极 17.7%、中性 79.8%、消极 2.5%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -3634,7 +3637,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 6,423,000（news 6418000 + douyin 5000）"
+     "value": "约 130,000（douyin 5000 + news 125000）"
     },
     {
      "label": "触发条目",
@@ -3698,10 +3701,10 @@ window.CATCH_DATA = {
     "weibo"
    ],
    "platformHeat": {
-    "news": 4693000,
-    "weibo": 43000
+    "weibo": 203000,
+    "news": 9802600
    },
-   "heat": 4736000,
+   "heat": 10005600,
    "members": [
     {
      "platform": "news",
@@ -4403,20 +4406,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 25,
-    "videos_skipped": 4,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "人民日报"
-    ],
-    "cached": 0,
-    "fresh": 1000,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 11.1,
@@ -4730,16 +4723,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T00:00:00+08:00",
-      "label": "00:00",
-      "total": 5030000,
-      "platforms": {
-       "news": 4670000,
-       "weibo": 360000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T04:00:00+08:00",
       "label": "04:00",
       "total": 3007000,
@@ -4955,16 +4938,26 @@ window.CATCH_DATA = {
        "weibo": 43000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-26T10:00:00+08:00",
+      "label": "10:00",
+      "total": 10005600,
+      "platforms": {
+       "weibo": 203000,
+       "news": 9802600
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-26T06:02:21.846612+08:00",
+    "updatedAt": "2026-12-26T10:47:21.079798+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 29,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 4,736,000，各平台分项为 news 4693000 + weibo 43000。本轮触发条目共 2 条，热度居前的是「人民日报评上海打车新规」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 108 条；情绪分布为积极 11.1%、中性 85.2%、消极 3.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 10,005,600，各平台分项为 weibo 203000 + news 9802600。本轮触发条目共 2 条，热度居前的是「人民日报评上海打车新规」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 108 条；情绪分布为积极 11.1%、中性 85.2%、消极 3.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -4976,7 +4969,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 4,736,000（news 4693000 + weibo 43000）"
+     "value": "约 10,005,600（weibo 203000 + news 9802600）"
     },
     {
      "label": "触发条目",
@@ -5012,12 +5005,12 @@ window.CATCH_DATA = {
    "resonance": 2,
    "commentRelevance": {
     "tokens": [
-     "上海打车新规",
      "日报评上海打",
-     "民日报评上海",
+     "上海打车新规",
+     "评上海打车新",
      "报评上海打车",
-     "人民日报评上",
-     "评上海打车新"
+     "民日报评上海",
+     "人民日报评上"
     ],
     "total": 1000,
     "relevant": 1000,
@@ -5044,10 +5037,9 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "news": 2330000,
-    "zhihu": 720000
+    "zhihu": 570000
    },
-   "heat": 3050000,
+   "heat": 570000,
    "members": [
     {
      "platform": "news",
@@ -5749,21 +5741,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 33,
-    "videos_skipped": 109,
     "collected": 215,
-    "want": 1000,
-    "queries": [
-     "意味着",
-     "LLM"
-    ],
-    "cached": 0,
-    "fresh": 215,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 20.5,
@@ -6069,16 +6050,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T00:00:00+08:00",
-      "label": "00:00",
-      "total": 2923000,
-      "platforms": {
-       "news": 2563000,
-       "weibo": 360000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T04:00:00+08:00",
       "label": "04:00",
       "total": 837000,
@@ -6290,16 +6261,25 @@ window.CATCH_DATA = {
        "zhihu": 720000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-26T10:00:00+08:00",
+      "label": "10:00",
+      "total": 570000,
+      "platforms": {
+       "zhihu": 570000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-26T06:02:21.884972+08:00",
+    "updatedAt": "2026-12-26T10:47:21.155131+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 25,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 3,050,000，各平台分项为 news 2330000 + zhihu 720000。本轮触发条目共 2 条，热度居前的是「对美稀土磁体出口创新高意味着什么」等。系统抓取的真实热评样本 215 条，其中 215 条与本事件相关，近 30 天内发布的有 112 条；情绪分布为积极 20.5%、中性 77.7%、消极 1.8%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 570,000，各平台分项为 zhihu 570000。本轮触发条目共 2 条，热度居前的是「对美稀土磁体出口创新高意味着什么」等。系统抓取的真实热评样本 215 条，其中 215 条与本事件相关，近 30 天内发布的有 112 条；情绪分布为积极 20.5%、中性 77.7%、消极 1.8%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -6311,7 +6291,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 3,050,000（news 2330000 + zhihu 720000）"
+     "value": "约 570,000（zhihu 570000）"
     },
     {
      "label": "触发条目",
@@ -6374,10 +6354,11 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 1170000,
-    "news": 702000
+    "douyin": 5000,
+    "zhihu": 4140000,
+    "news": 7627700
    },
-   "heat": 1872000,
+   "heat": 11772700,
    "members": [
     {
      "platform": "zhihu",
@@ -7079,20 +7060,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 20,
-    "videos_skipped": 3,
     "collected": 167,
-    "want": 1000,
-    "queries": [
-     "年终奖"
-    ],
-    "cached": 0,
-    "fresh": 167,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 18.7,
@@ -7398,16 +7369,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T00:00:00+08:00",
-      "label": "00:00",
-      "total": 1715000,
-      "platforms": {
-       "zhihu": 1710000,
-       "douyin": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T04:00:00+08:00",
       "label": "04:00",
       "total": 4122000,
@@ -7617,16 +7578,27 @@ window.CATCH_DATA = {
        "news": 702000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-26T10:00:00+08:00",
+      "label": "10:00",
+      "total": 11772700,
+      "platforms": {
+       "douyin": 5000,
+       "zhihu": 4140000,
+       "news": 7627700
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-26T06:02:21.922274+08:00",
+    "updatedAt": "2026-12-26T10:47:21.234509+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 25,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 1,872,000，各平台分项为 zhihu 1170000 + news 702000。本轮触发条目共 2 条，热度居前的是「如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？」等。系统抓取的真实热评样本 167 条，其中 167 条与本事件相关，近 30 天内发布的有 75 条；情绪分布为积极 18.7%、中性 78.7%、消极 2.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 11,772,700，各平台分项为 douyin 5000 + zhihu 4140000 + news 7627700。本轮触发条目共 2 条，热度居前的是「如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？」等。系统抓取的真实热评样本 167 条，其中 167 条与本事件相关，近 30 天内发布的有 75 条；情绪分布为积极 18.7%、中性 78.7%、消极 2.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -7638,7 +7610,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 1,872,000（zhihu 1170000 + news 702000）"
+     "value": "约 11,772,700（douyin 5000 + zhihu 4140000 + news 7627700）"
     },
     {
      "label": "触发条目",
@@ -7702,10 +7674,9 @@ window.CATCH_DATA = {
     "weibo"
    ],
    "platformHeat": {
-    "news": 575000,
-    "weibo": 250000
+    "weibo": 1264000
    },
-   "heat": 825000,
+   "heat": 1264000,
    "members": [
     {
      "platform": "news",
@@ -8415,22 +8386,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 40,
-    "videos_skipped": 164,
     "collected": 273,
-    "want": 1000,
-    "queries": [
-     "节目组",
-     "辛芷蕾",
-     "李宇春"
-    ],
-    "cached": 0,
-    "fresh": 273,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 14.0,
@@ -8744,16 +8703,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-16T13:00:00+08:00",
-      "label": "13:00",
-      "total": 1525000,
-      "platforms": {
-       "zhihu": 1520000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-16T23:00:00+08:00",
       "label": "23:00",
       "total": 688000,
@@ -8959,16 +8908,25 @@ window.CATCH_DATA = {
        "weibo": 250000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-26T10:00:00+08:00",
+      "label": "10:00",
+      "total": 1264000,
+      "platforms": {
+       "weibo": 1264000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-26T06:02:21.974618+08:00",
+    "updatedAt": "2026-12-26T10:47:21.332999+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 22,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 825,000，各平台分项为 news 575000 + weibo 250000。本轮触发条目共 3 条，热度居前的是「辛芷蕾发现节目组用自己车急喊别刮」等。系统抓取的真实热评样本 273 条，其中 240 条与本事件相关，近 30 天内发布的有 233 条；情绪分布为积极 14.0%、中性 84.0%、消极 2.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 1,264,000，各平台分项为 weibo 1264000。本轮触发条目共 3 条，热度居前的是「辛芷蕾发现节目组用自己车急喊别刮」等。系统抓取的真实热评样本 273 条，其中 240 条与本事件相关，近 30 天内发布的有 233 条；情绪分布为积极 14.0%、中性 84.0%、消极 2.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -8980,7 +8938,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 825,000（news 575000 + weibo 250000）"
+     "value": "约 1,264,000（weibo 1264000）"
     },
     {
      "label": "触发条目",
@@ -9016,8 +8974,8 @@ window.CATCH_DATA = {
    "resonance": 2,
    "commentRelevance": {
     "tokens": [
-     "辛芷蕾",
-     "节目组"
+     "节目组",
+     "辛芷蕾"
     ],
     "total": 273,
     "relevant": 240,
@@ -9035,5 +8993,5 @@ window.CATCH_DATA = {
    "commentsFile": "assets/data/comments/E05.json"
   }
  ],
- "builtAt": "2026-12-26T06:12:17.117039+08:00"
+ "builtAt": "2026-12-26T10:47:23.287658+08:00"
 };
