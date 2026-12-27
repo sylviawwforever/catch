@@ -1,17 +1,18 @@
 /* CATCH · 自动生成，请勿手工修改 —— 由 tools/build_site.py 装配 */
 window.CATCH_DATA = {
  "meta": {
-  "generatedAt": "2026-12-27T05:01:55.163010+08:00",
+  "generatedAt": "2026-12-27T10:18:03.118608+08:00",
   "issueDate": "2026-12-27",
   "issueNo": "037",
   "dateLabel": "2026 年 12 月 27 日",
   "weekday": "星期日",
-  "mode": "full",
+  "mode": "hourly",
   "lastFullRun": "2026-12-27",
-  "durationSec": 1371.0,
+  "durationSec": 76.5,
   "platformStatus": {
    "weibo": {
-    "source": "tophub.today · weibo",
+    "source": "GitHub 每日热榜归档 · weibo（tophub 暂不可用）",
+    "fallback": true,
     "items": 50,
     "ok": true,
     "error": null,
@@ -19,8 +20,9 @@ window.CATCH_DATA = {
     "emoji": "🐦"
    },
    "douyin": {
-    "source": "tophub.today · douyin",
-    "items": 44,
+    "source": "GitHub 每日热榜归档 · douyin（tophub 暂不可用）",
+    "fallback": true,
+    "items": 50,
     "ok": true,
     "error": null,
     "name": "抖音",
@@ -28,8 +30,8 @@ window.CATCH_DATA = {
    },
    "xhs": {
     "source": "tophub 小红书热榜",
-    "items": 13,
-    "ok": true,
+    "items": 0,
+    "ok": false,
     "error": null,
     "needs_login": true,
     "note": "小红书 CLI 登录态已失效；执行 `xhs login` 可解锁真实笔记与评论抓取",
@@ -38,23 +40,25 @@ window.CATCH_DATA = {
    },
    "x": {
     "source": "trends24.in · X 24h 趋势",
-    "items": 50,
-    "ok": true,
+    "items": 0,
+    "ok": false,
     "error": null,
     "name": "X",
     "emoji": "✳️"
    },
    "zhihu": {
-    "source": "tophub.today · zhihu",
-    "items": 50,
+    "source": "GitHub 每日热榜归档 · zhihu（tophub 暂不可用）",
+    "fallback": true,
+    "items": 12,
     "ok": true,
     "error": null,
     "name": "知乎",
     "emoji": "💡"
    },
    "news": {
-    "source": "tophub.today · news",
-    "items": 124,
+    "source": "GitHub 每日热榜归档 · news（tophub 暂不可用）",
+    "fallback": true,
+    "items": 50,
     "ok": true,
     "error": null,
     "name": "新闻",
@@ -72,14 +76,15 @@ window.CATCH_DATA = {
   },
   "partial": true,
   "failedPlatforms": [
-   "xhs"
+   "xhs",
+   "x"
   ],
   "degradedPlatforms": [
    "xhs",
    "bili"
   ],
   "freshness": {
-   "generatedAt": "2026-12-27T05:01:55.163050+08:00",
+   "generatedAt": "2026-12-27T10:18:03.118675+08:00",
    "maxExpectedAgeMinutes": 90,
    "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
   },
@@ -99,7 +104,7 @@ window.CATCH_DATA = {
    "hotItems": 60,
    "events": 5,
    "comments": 4722,
-   "rawScanned": 331,
+   "rawScanned": 162,
    "slang": 5
   },
   "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
@@ -107,14 +112,66 @@ window.CATCH_DATA = {
  "hotspots": {
   "text": [
    {
+    "title": "青稚调侃以后不缺果盘吃了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%B0%83%E4%BE%83%E4%BB%A5%E5%90%8E%E4%B8%8D%E7%BC%BA%E6%9E%9C%E7%9B%98%E5%90%83%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "青稚",
+     "调侃",
+     "以后",
+     "不缺",
+     "果盘"
+    ]
+   },
+   {
+    "title": "伊朗警告美国勿发动攻击",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E8%AD%A6%E5%91%8A%E7%BE%8E%E5%9B%BD%E5%8B%BF%E5%8F%91%E5%8A%A8%E6%94%BB%E5%87%BB",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "伊朗",
+     "警告",
+     "美国",
+     "发动",
+     "攻击"
+    ]
+   },
+   {
+    "title": "疑遭霸凌跳楼女员工同事发声",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.zhihu.com/search?q=%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E8%B7%B3%E6%A5%BC%E5%A5%B3%E5%91%98%E5%B7%A5%E5%90%8C%E4%BA%8B%E5%8F%91%E5%A3%B0",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "疑遭",
+     "霸凌",
+     "跳楼",
+     "员工",
+     "同事",
+     "发声"
+    ]
+   },
+   {
     "title": "超市39.9元一斤卤牛腱子竟是纯猪肉",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 17094000,
+    "heat": 0,
     "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%B6%85%E5%B8%8239.9%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E7%89%9B%E8%85%B1%E5%AD%90%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89%23",
-    "board": "今日头条热榜",
+    "url": "https://www.toutiao.com/trending/7723555302344032819/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723555302344032819%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B6%85%E5%B8%8239.9%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E7%89%9B%E8%85%B1%E5%AD%90%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89%22%7D&rank=&style_id=40132&topic_id=7723555302344032819",
+    "board": "今日头条热榜(每日归档)",
     "tokens": [
      "超市",
      "39.9",
@@ -125,236 +182,14 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "怎样看待《人类简史》作者预言 AI 两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 3160000,
-    "rank": 1,
-    "url": "https://www.zhihu.com/question/2119983621339665916",
-    "board": "知乎热榜",
-    "tokens": [
-     "怎样",
-     "看待",
-     "人类",
-     "简史",
-     "作者",
-     "预言",
-     "AI",
-     "两种"
-    ]
-   },
-   {
-    "title": "百年变局下的三道必答题",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 419000,
-    "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E7%99%BE%E5%B9%B4%E5%8F%98%E5%B1%80%E4%B8%8B%E7%9A%84%E4%B8%89%E9%81%93%E5%BF%85%E7%AD%94%E9%A2%98",
-    "board": "微博热搜榜",
-    "tokens": [
-     "百年",
-     "变局",
-     "三道",
-     "必答题"
-    ]
-   },
-   {
-    "title": "随手拍的没想到火了，好多人私信问河豚和豆包碗里吃的是什么猫粮，我在这里统一回复一下，吃的是whycat冻干三拼猫粮，冻干被吃完了，就剩猫粮了，含肉量高营养也很高，适口性也比较好，有……版本过低，升级后可展示全部信息",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.douyin.com/video/7722938483953861291",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "随手",
-     "没想到",
-     "好多",
-     "私信",
-     "河豚",
-     "豆包",
-     "这里",
-     "统一"
-    ]
-   },
-   {
-    "title": "用万能旅行拍照姿势美美出片",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-    "board": "小红书热榜",
-    "tokens": [
-     "万能",
-     "旅行",
-     "拍照",
-     "姿势",
-     "美美",
-     "出片"
-    ]
-   },
-   {
-    "title": "Cuba",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://twitter.com/search?q=Cuba",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Cuba"
-    ]
-   },
-   {
-    "title": "22岁乡镇女教师厕所烧炭身亡",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 15467000,
-    "rank": 12,
-    "url": "https://so.toutiao.com/search?keyword=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "乡镇",
-     "教师",
-     "厕所",
-     "烧炭",
-     "身亡"
-    ]
-   },
-   {
-    "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2410000,
-    "rank": 2,
-    "url": "https://www.zhihu.com/question/2119826990555517875",
-    "board": "知乎热榜",
-    "tokens": [
-     "评价",
-     "DeepSeek",
-     "DeepSWE",
-     "所得",
-     "分中",
-     "分为",
-     "阳性",
-     "修正"
-    ]
-   },
-   {
-    "title": "青稚调侃以后不缺果盘吃了",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 419000,
-    "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%B0%83%E4%BE%83%E4%BB%A5%E5%90%8E%E4%B8%8D%E7%BC%BA%E6%9E%9C%E7%9B%98%E5%90%83%E4%BA%86",
-    "board": "微博热搜榜",
-    "tokens": [
-     "青稚",
-     "调侃",
-     "以后",
-     "不缺",
-     "果盘"
-    ]
-   },
-   {
-    "title": "我尽量学会很压抑 入乡随俗了动物朋友#万兽之王演唱会 #薛之谦",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.douyin.com/video/7722895593324927417",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "尽量",
-     "学会",
-     "压抑",
-     "入乡随俗",
-     "动物",
-     "朋友",
-     "万兽之王",
-     "演唱会"
-    ]
-   },
-   {
-    "title": "我拍到了海鸥雨",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "海鸥"
-    ]
-   },
-   {
-    "title": "Isak",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://twitter.com/search?q=Isak",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Isak"
-    ]
-   },
-   {
-    "title": "2026年这些纪录被刷新",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 13995000,
-    "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%232026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "这些",
-     "纪录",
-     "刷新"
-    ]
-   },
-   {
-    "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2160000,
-    "rank": 3,
-    "url": "https://www.zhihu.com/question/2120075837743685781",
-    "board": "知乎热榜",
-    "tokens": [
-     "麦当劳",
-     "中国",
-     "河南",
-     "餐厅",
-     "暂停营业",
-     "终止",
-     "迈乐加",
-     "公司"
-    ]
-   },
-   {
     "title": "多家银企直联账户遭AI攻击",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 217000,
-    "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23&t=31&band_rank=2&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "多家",
      "银企",
@@ -365,53 +200,32 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "谁懂啊！土豆第一次去宠物店洗澡，紧张到自己捂住耳朵，生怕水灌进去，胆小又可爱😂 #柴犬 #土豆的日常 #狗狗洗澡 #土豆和来财的日常",
+    "title": "庆祝2026的每一个时刻",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 3,
-    "url": "https://www.douyin.com/video/7722794868691639922",
-    "board": "抖音视频总榜",
+    "rank": 2,
+    "url": "https://www.douyin.com/search/%E5%BA%86%E7%A5%9D2026%E7%9A%84%E6%AF%8F%E4%B8%80%E4%B8%AA%E6%97%B6%E5%88%BB",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "土豆",
-     "第一次",
-     "宠物店",
-     "洗澡",
-     "紧张",
-     "自己",
-     "捂住",
-     "耳朵"
+     "庆祝",
+     "时刻"
     ]
    },
    {
-    "title": "超日常美食教程速来get",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
+    "title": "警方通报22岁女子许某某坠亡案",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
     "heat": 0,
-    "rank": 3,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
-    "board": "小红书热榜",
+    "rank": 2,
+    "url": "https://www.zhihu.com/search?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A522%E5%B2%81%E5%A5%B3%E5%AD%90%E8%AE%B8%E6%9F%90%E6%9F%90%E5%9D%A0%E4%BA%A1%E6%A1%88",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "日常",
-     "美食",
-     "教程",
-     "速来",
-     "get"
-    ]
-   },
-   {
-    "title": "Kwanzaa",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://twitter.com/search?q=Kwanzaa",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Kwanzaa"
+     "警方",
+     "某某",
+     "坠亡案"
     ]
    },
    {
@@ -419,10 +233,10 @@ window.CATCH_DATA = {
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 12663000,
+    "heat": 0,
     "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E%23",
-    "board": "今日头条热榜",
+    "url": "https://www.toutiao.com/trending/7723598258932551206/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723598258932551206%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E%22%7D&rank=&style_id=40132&topic_id=7723598258932551206",
+    "board": "今日头条热榜(每日归档)",
     "tokens": [
      "大批",
      "美军",
@@ -433,32 +247,14 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "在四年多的俄乌战争中，俄罗斯🇷🇺为什么始终打不下乌克兰🇺🇦？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1340000,
-    "rank": 4,
-    "url": "https://www.zhihu.com/question/2095485091183063581",
-    "board": "知乎热榜",
-    "tokens": [
-     "四年",
-     "战争",
-     "俄罗斯",
-     "始终",
-     "不下",
-     "乌克兰"
-    ]
-   },
-   {
     "title": "元旦临近各地消费市场暖意浓",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 187000,
-    "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E4%B8%B4%E8%BF%91%E5%90%84%E5%9C%B0%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%9A%96%E6%84%8F%E6%B5%93",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%85%83%E6%97%A6%E4%B8%B4%E8%BF%91%E5%90%84%E5%9C%B0%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%9A%96%E6%84%8F%E6%B5%93%23&t=31&band_rank=3&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "元旦",
      "临近",
@@ -468,81 +264,51 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "小朋友的快乐时刻",
+    "title": "七部门出招给民企“撑腰”",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 4,
-    "url": "https://www.douyin.com/video/7720908111201427323",
-    "board": "抖音视频总榜",
+    "rank": 3,
+    "url": "https://www.douyin.com/search/%E4%B8%83%E9%83%A8%E9%97%A8%E5%87%BA%E6%8B%9B%E7%BB%99%E6%B0%91%E4%BC%81%E2%80%9C%E6%92%91%E8%85%B0%E2%80%9D",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "小朋友",
-     "快乐",
-     "时刻"
+     "部门",
+     "出招",
+     "民企",
+     "撑腰"
     ]
    },
    {
-    "title": "你可以永远相信赛里木湖的美景",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
-    "board": "小红书热榜",
-    "tokens": [
-     "永远",
-     "相信",
-     "赛里木湖",
-     "美景"
-    ]
-   },
-   {
-    "title": "Liverpool",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://twitter.com/search?q=Liverpool",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Liverpool"
-    ]
-   },
-   {
-    "title": "金饰价逼近1100元",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 11458000,
-    "rank": 21,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%87%91%E9%A5%B0%E4%BB%B7%E9%80%BC%E8%BF%911100%E5%85%83%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "金饰",
-     "逼近"
-    ]
-   },
-   {
-    "title": "黄健翔批评少儿足球直播乱象，董路回应「欲加之罪何患无辞」，双方核心争议是什么？",
+    "title": "黄霄雲拿工作人员脑袋当蛋糕底座",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 900000,
-    "rank": 5,
-    "url": "https://www.zhihu.com/question/2118764293353166785",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.zhihu.com/search?q=%E9%BB%84%E9%9C%84%E9%9B%B2%E6%8B%BF%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%84%91%E8%A2%8B%E5%BD%93%E8%9B%8B%E7%B3%95%E5%BA%95%E5%BA%A7",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "黄健翔",
-     "批评",
-     "少儿",
-     "足球",
-     "乱象",
-     "董路",
-     "欲加之罪",
-     "何患无辞"
+     "黄霄",
+     "工作人员",
+     "脑袋",
+     "蛋糕",
+     "底座"
+    ]
+   },
+   {
+    "title": "2026年这些纪录被刷新",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.toutiao.com/trending/7723578316179164699/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723578316179164699%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0%22%7D&rank=&style_id=40132&topic_id=7723578316179164699",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "这些",
+     "纪录",
+     "刷新"
     ]
    },
    {
@@ -550,10 +316,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 159000,
-    "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86&t=31&band_rank=4&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "华晨",
      "肋骨",
@@ -561,87 +327,51 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "约会前先看：自愿约会也有 6 大风险 #青春期教育 #性教育 #心理安全 #法律风险 #性健康",
+    "title": "四川泸州地震",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 5,
-    "url": "https://www.douyin.com/video/7722803698417585449",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "约会",
-     "前先",
-     "自愿",
-     "约会",
-     "风险",
-     "青春期",
-     "教育",
-     "教育"
-    ]
-   },
-   {
-    "title": "我的家庭旅行更像是打副本",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
-    "board": "小红书热榜",
-    "tokens": [
-     "家庭",
-     "旅行",
-     "像是",
-     "副本"
-    ]
-   },
-   {
-    "title": "Northwestern",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://twitter.com/search?q=Northwestern",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Northwestern"
-    ]
-   },
-   {
-    "title": "中国AI公司拒绝向Anthropic授权",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 10368000,
     "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23",
-    "board": "今日头条热榜",
+    "url": "https://www.douyin.com/search/%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "中国",
-     "AI",
-     "公司",
-     "拒绝",
-     "Anthropic",
-     "授权"
+     "四川",
+     "泸州",
+     "地震"
     ]
    },
    {
-    "title": "目前你看过最夯的红果短剧是哪一部？",
+    "title": "男童4个月开始看手机4岁仍不会说话",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 780000,
-    "rank": 6,
-    "url": "https://www.zhihu.com/question/2102129179626050061",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.zhihu.com/search?q=%E7%94%B7%E7%AB%A54%E4%B8%AA%E6%9C%88%E5%BC%80%E5%A7%8B%E7%9C%8B%E6%89%8B%E6%9C%BA4%E5%B2%81%E4%BB%8D%E4%B8%8D%E4%BC%9A%E8%AF%B4%E8%AF%9D",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "看过",
-     "最夯",
-     "红果",
-     "短剧",
-     "哪一部"
+     "男童",
+     "开始",
+     "手机",
+     "不会",
+     "说话"
+    ]
+   },
+   {
+    "title": "焚书”训AI美国公司遭抵制",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.toutiao.com/trending/7722720017770430474/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722720017770430474%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E7%84%9A%E4%B9%A6%E2%80%9D%E8%AE%ADAI%E7%BE%8E%E5%9B%BD%E5%85%AC%E5%8F%B8%E9%81%AD%E6%8A%B5%E5%88%B6%22%7D&rank=&style_id=40132&topic_id=7722720017770430474",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "焚书",
+     "AI",
+     "美国公司",
+     "抵制"
     ]
    },
    {
@@ -649,10 +379,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 150000,
-    "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23&t=31&band_rank=5&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "幽门",
      "螺杆菌",
@@ -662,81 +392,56 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "丑样子",
+    "title": "2027年公历与2021年完全重合",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 6,
-    "url": "https://www.douyin.com/video/7722688274851176911",
-    "board": "抖音视频总榜",
+    "rank": 5,
+    "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%AC%E5%8E%86%E4%B8%8E2021%E5%B9%B4%E5%AE%8C%E5%85%A8%E9%87%8D%E5%90%88",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "样子"
+     "公历",
+     "完全",
+     "重合"
     ]
    },
    {
-    "title": "原来古诗词里的河南真的存在",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "原来",
-     "古诗词",
-     "河南",
-     "真的",
-     "存在"
-    ]
-   },
-   {
-    "title": "Boxing Day",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://twitter.com/search?q=Boxing%20Day",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Boxing",
-     "Day"
-    ]
-   },
-   {
-    "title": "总在凌晨2-4点醒？可能是身体在求救",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 9381000,
-    "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82-4%E7%82%B9%E9%86%92%EF%BC%9F%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "总在",
-     "凌晨",
-     "点醒",
-     "可能",
-     "身体",
-     "求救"
-    ]
-   },
-   {
-    "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
+    "title": "潘石屹妻子被点名申报离岸信托个税",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 760000,
-    "rank": 7,
-    "url": "https://www.zhihu.com/question/1954971259898159605",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.zhihu.com/search?q=%E6%BD%98%E7%9F%B3%E5%B1%B9%E5%A6%BB%E5%AD%90%E8%A2%AB%E7%82%B9%E5%90%8D%E7%94%B3%E6%8A%A5%E7%A6%BB%E5%B2%B8%E4%BF%A1%E6%89%98%E4%B8%AA%E7%A8%8E",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "每次",
-     "DeepSeek",
-     "谢谢",
-     "毛病"
+     "潘石屹",
+     "妻子",
+     "点名",
+     "申报",
+     "离岸",
+     "信托"
+    ]
+   },
+   {
+    "title": "伊朗再现定点暗杀 冲突退回灰色地带",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.toutiao.com/trending/7723581447340035627/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723581447340035627%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E5%86%8D%E7%8E%B0%E5%AE%9A%E7%82%B9%E6%9A%97%E6%9D%80%2B%E5%86%B2%E7%AA%81%E9%80%80%E5%9B%9E%E7%81%B0%E8%89%B2%E5%9C%B0%E5%B8%A6%22%7D&rank=&style_id=40132&topic_id=7723581447340035627",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "伊朗",
+     "再现",
+     "定点",
+     "暗杀",
+     "冲突",
+     "退回",
+     "灰色",
+     "地带"
     ]
    },
    {
@@ -744,10 +449,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 147000,
-    "rank": 7,
-    "url": "https://s.weibo.com/weibo?q=%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%9C%A8%E9%80%83%E5%85%AC%E4%B8%BB%E9%81%93%E6%AD%89",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%9C%A8%E9%80%83%E5%85%AC%E4%B8%BB%E9%81%93%E6%AD%89%23&t=31&band_rank=6&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "迪士尼",
      "公主",
@@ -755,189 +460,53 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "麻绳专挑细处断 #沈春阳 #情根儿 #翻唱 #搞笑 #精神状态belike",
+    "title": "北京首钢128:104胜广东东阳光",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 7,
-    "url": "https://www.douyin.com/video/7722797518912170058",
-    "board": "抖音视频总榜",
+    "rank": 6,
+    "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2128:104%E8%83%9C%E5%B9%BF%E4%B8%9C%E4%B8%9C%E9%98%B3%E5%85%89",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "麻绳",
-     "专挑细",
-     "处断",
-     "春阳",
-     "根儿",
-     "翻唱",
-     "搞笑",
-     "精神状态"
+     "北京",
+     "首钢",
+     "广东",
+     "阳光"
     ]
    },
    {
-    "title": "蒸出了奶香爆米花馒头",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 7,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4",
-    "board": "小红书热榜",
-    "tokens": [
-     "蒸出",
-     "奶香",
-     "爆米花",
-     "馒头"
-    ]
-   },
-   {
-    "title": "Darren England",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 7,
-    "url": "https://twitter.com/search?q=Darren%20England",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Darren",
-     "England"
-    ]
-   },
-   {
-    "title": "娃哈哈停摆43天谁受影响最大",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 8488000,
-    "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A8%83%E5%93%88%E5%93%88%E5%81%9C%E6%91%8643%E5%A4%A9%E8%B0%81%E5%8F%97%E5%BD%B1%E5%93%8D%E6%9C%80%E5%A4%A7%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "娃哈哈",
-     "停摆",
-     "影响",
-     "最大"
-    ]
-   },
-   {
-    "title": "为什么民国时期对文人的管理感觉不那么严？",
+    "title": "媒体发文驳经济寒冬论",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 740000,
-    "rank": 8,
-    "url": "https://www.zhihu.com/question/405367667",
-    "board": "知乎热榜",
-    "tokens": [
-     "民国时期",
-     "文人",
-     "管理",
-     "感觉",
-     "那么"
-    ]
-   },
-   {
-    "title": "凯锐思全球品牌代言人华晨宇",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 137000,
-    "rank": 8,
-    "url": "https://s.weibo.com/weibo?q=%E5%87%AF%E9%94%90%E6%80%9D%E5%85%A8%E7%90%83%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80%E4%BA%BA%E5%8D%8E%E6%99%A8%E5%AE%87",
-    "board": "微博热搜榜",
-    "tokens": [
-     "凯锐思",
-     "全球",
-     "品牌",
-     "代言人",
-     "华晨"
-    ]
-   },
-   {
-    "title": "圣诞快乐 #圣诞快乐 #圣诞节听圣诞星 圣诞节给大家准备的圣诞礼物",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
     "heat": 0,
-    "rank": 8,
-    "url": "https://www.douyin.com/video/7723039796265025201",
-    "board": "抖音视频总榜",
+    "rank": 6,
+    "url": "https://www.zhihu.com/search?q=%E5%AA%92%E4%BD%93%E5%8F%91%E6%96%87%E9%A9%B3%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "圣诞快乐",
-     "圣诞快乐",
-     "圣诞节",
-     "圣诞",
-     "圣诞节",
-     "大家",
-     "准备",
-     "圣诞礼物"
+     "媒体",
+     "发文",
+     "经济",
+     "寒冬"
     ]
    },
    {
-    "title": "这可能是江西最被低估的一座山",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 8,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E5%8F%AF%E8%83%BD%E6%98%AF%E6%B1%9F%E8%A5%BF%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E5%BA%A7%E5%B1%B1",
-    "board": "小红书热榜",
-    "tokens": [
-     "可能",
-     "江西",
-     "低估",
-     "一座"
-    ]
-   },
-   {
-    "title": "Hull City",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 8,
-    "url": "https://twitter.com/search?q=Hull%20City",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Hull",
-     "City"
-    ]
-   },
-   {
-    "title": "三兴三旺 这就是人民群众的美好愿望",
+    "title": "父母为让孩子早点入睡在黑暗中装睡",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7904299,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%89%E5%85%B4%E4%B8%89%E6%97%BA+%E8%BF%99%E5%B0%B1%E6%98%AF%E4%BA%BA%E6%B0%91%E7%BE%A4%E4%BC%97%E7%9A%84%E7%BE%8E%E5%A5%BD%E6%84%BF%E6%9C%9B&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://www.toutiao.com/trending/7721578407456899593/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721578407456899593%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%88%B6%E6%AF%8D%E4%B8%BA%E8%AE%A9%E5%AD%A9%E5%AD%90%E6%97%A9%E7%82%B9%E5%85%A5%E7%9D%A1%E5%9C%A8%E9%BB%91%E6%9A%97%E4%B8%AD%E8%A3%85%E7%9D%A1%22%7D&rank=&style_id=40132&topic_id=7721578407456899593",
+    "board": "今日头条热榜(每日归档)",
     "tokens": [
-     "三兴三旺",
-     "人民",
-     "群众",
-     "美好愿望"
-    ]
-   },
-   {
-    "title": "怎样看待原点星辉发布开源新引擎，引入 MITNC 协议，成中国首家拒绝向 Anthropic 授权的 AI 公司？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 660000,
-    "rank": 9,
-    "url": "https://www.zhihu.com/question/2120161975770675166",
-    "board": "知乎热榜",
-    "tokens": [
-     "怎样",
-     "看待",
-     "原点",
-     "星辉",
-     "开源",
-     "引擎",
-     "引入",
-     "MITNC"
+     "父母",
+     "孩子",
+     "早点",
+     "入睡",
+     "黑暗",
+     "装睡"
     ]
    },
    {
@@ -945,93 +514,62 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 137000,
-    "rank": 9,
-    "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C+%E5%94%B1%E5%8A%9F",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%20%E5%94%B1%E5%8A%9F&t=31&band_rank=7&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "厉娜",
      "唱功"
     ]
    },
    {
-    "title": "靠谱的👟👔找旺仔家的鞋工厂💯 这种怎么搞？",
+    "title": "王楚钦2:1击败向鹏",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 10,
-    "url": "https://www.douyin.com/video/7722564867059705576",
-    "board": "抖音视频总榜",
+    "rank": 7,
+    "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E5%87%BB%E8%B4%A5%E5%90%91%E9%B9%8F",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "找旺",
-     "仔家",
-     "工厂",
-     "这种"
+     "王楚",
+     "击败",
+     "向鹏"
     ]
    },
    {
-    "title": "海边日落赴一场温柔约会",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 9,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E8%BE%B9%E6%97%A5%E8%90%BD%E8%B5%B4%E4%B8%80%E5%9C%BA%E6%B8%A9%E6%9F%94%E7%BA%A6%E4%BC%9A",
-    "board": "小红书热榜",
-    "tokens": [
-     "海边",
-     "日落",
-     "一场",
-     "温柔",
-     "约会"
-    ]
-   },
-   {
-    "title": "Venezuela",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 9,
-    "url": "https://twitter.com/search?q=Venezuela",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Venezuela"
-    ]
-   },
-   {
-    "title": "2027年日历和2021年一模一样",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7809400,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "日历",
-     "一模一样"
-    ]
-   },
-   {
-    "title": "追光新片《林冲：风雪山神庙》带给你的感受如何？值得期待吗？",
+    "title": "港中深经管学院《致同学和校友一封信》",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 590000,
-    "rank": 10,
-    "url": "https://www.zhihu.com/question/2120196455315005775",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.zhihu.com/search?q=%E6%B8%AF%E4%B8%AD%E6%B7%B1%E7%BB%8F%E7%AE%A1%E5%AD%A6%E9%99%A2%E3%80%8A%E8%87%B4%E5%90%8C%E5%AD%A6%E5%92%8C%E6%A0%A1%E5%8F%8B%E4%B8%80%E5%B0%81%E4%BF%A1%E3%80%8B",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "追光",
-     "新片",
-     "林冲",
-     "风雪",
-     "山神庙",
-     "带给",
-     "感受",
-     "值得"
+     "港中深",
+     "经管",
+     "学院",
+     "同学",
+     "校友",
+     "一封信"
+    ]
+   },
+   {
+    "title": "妈妈被女儿当众说丑崩溃",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.toutiao.com/trending/7723422597874205235/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723422597874205235%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A6%88%E5%A6%88%E8%A2%AB%E5%A5%B3%E5%84%BF%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%22%7D&rank=&style_id=40132&topic_id=7723422597874205235",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "妈妈",
+     "女儿",
+     "当众",
+     "崩溃"
     ]
    },
    {
@@ -1039,10 +577,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 101000,
-    "rank": 10,
-    "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%23&t=31&band_rank=8&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "我国",
      "近一半",
@@ -1052,567 +590,436 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "咕咕嘎嘎从天而降～ 本视频由即梦网页版制作 #即梦AI #即梦电脑版还是太全面了 #一站式AI创作工作台#谁能拒绝从天而降的圣诞萌宝 #咕咕嘎嘎",
+    "title": "奶呼呼零食大赏",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.douyin.com/search/%E5%A5%B6%E5%91%BC%E5%91%BC%E9%9B%B6%E9%A3%9F%E5%A4%A7%E8%B5%8F",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "呼呼",
+     "零食",
+     "大赏"
+    ]
+   },
+   {
+    "title": "浙大孙俊涵称解决JEPA难题",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.zhihu.com/search?q=%E6%B5%99%E5%A4%A7%E5%AD%99%E4%BF%8A%E6%B6%B5%E7%A7%B0%E8%A7%A3%E5%86%B3JEPA%E9%9A%BE%E9%A2%98",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "浙大",
+     "孙俊涵",
+     "解决",
+     "JEPA",
+     "难题"
+    ]
+   },
+   {
+    "title": "李敏毛新宇等赴毛主席纪念堂缅怀",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.toutiao.com/trending/7723517711703736859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723517711703736859%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%8E%E6%95%8F%E6%AF%9B%E6%96%B0%E5%AE%87%E7%AD%89%E8%B5%B4%E6%AF%9B%E4%B8%BB%E5%B8%AD%E7%BA%AA%E5%BF%B5%E5%A0%82%E7%BC%85%E6%80%80%22%7D&rank=&style_id=40132&topic_id=7723517711703736859",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "李敏",
+     "毛新宇",
+     "毛主席纪念堂",
+     "缅怀"
+    ]
+   },
+   {
+    "title": "suk绷不住了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://s.weibo.com/weibo?q=suk%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86&t=31&band_rank=9&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "suk",
+     "不住"
+    ]
+   },
+   {
+    "title": "掘金116:108战胜勇士",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.douyin.com/search/%E6%8E%98%E9%87%91116:108%E6%88%98%E8%83%9C%E5%8B%87%E5%A3%AB",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "掘金",
+     "战胜",
+     "勇士"
+    ]
+   },
+   {
+    "title": "Claude智能体失控瞒报数月",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.zhihu.com/search?q=Claude%E6%99%BA%E8%83%BD%E4%BD%93%E5%A4%B1%E6%8E%A7%E7%9E%92%E6%8A%A5%E6%95%B0%E6%9C%88",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "Claude",
+     "智能",
+     "失控",
+     "瞒报",
+     "数月"
+    ]
+   },
+   {
+    "title": "娃哈哈停摆43天谁受影响最大",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.toutiao.com/trending/7723615935675764251/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723615935675764251%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A8%83%E5%93%88%E5%93%88%E5%81%9C%E6%91%8643%E5%A4%A9%E8%B0%81%E5%8F%97%E5%BD%B1%E5%93%8D%E6%9C%80%E5%A4%A7%22%7D&rank=&style_id=40132&topic_id=7723615935675764251",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "娃哈哈",
+     "停摆",
+     "影响",
+     "最大"
+    ]
+   },
+   {
+    "title": "一年一度笑声大会选手发文质疑节目组",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%AC%91%E5%A3%B0%E5%A4%A7%E4%BC%9A%E9%80%89%E6%89%8B%E5%8F%91%E6%96%87%E8%B4%A8%E7%96%91%E8%8A%82%E7%9B%AE%E7%BB%84%23&t=31&band_rank=10&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "一年一度",
+     "笑声",
+     "大会",
+     "选手",
+     "发文",
+     "质疑",
+     "节目组"
+    ]
+   },
+   {
+    "title": "秋冬女生的年度风格穿搭",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "秋冬",
+     "女生",
+     "年度",
+     "风格"
+    ]
+   },
+   {
+    "title": "孟加拉国官宣采购20架歼10",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.zhihu.com/search?q=%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E5%AE%98%E5%AE%A3%E9%87%87%E8%B4%AD20%E6%9E%B6%E6%AD%BC10",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "孟加拉国",
+     "官宣",
+     "采购"
+    ]
+   },
+   {
+    "title": "最高法明确少数业主无权单独解聘物业",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.toutiao.com/trending/7722760301305053734/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722760301305053734%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%80%E9%AB%98%E6%B3%95%E6%98%8E%E7%A1%AE%E5%B0%91%E6%95%B0%E4%B8%9A%E4%B8%BB%E6%97%A0%E6%9D%83%E5%8D%95%E7%8B%AC%E8%A7%A3%E8%81%98%E7%89%A9%E4%B8%9A%22%7D&rank=&style_id=40132&topic_id=7722760301305053734",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "最高",
+     "明确",
+     "少数",
+     "业主",
+     "无权",
+     "单独",
+     "解聘",
+     "物业"
+    ]
+   },
+   {
+    "title": "一个综艺咋闹成这样了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%92%8B%E9%97%B9%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%23&t=31&band_rank=11&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "综艺",
+     "闹成",
+     "这样"
+    ]
+   },
+   {
+    "title": "小个子韩系跨年穿搭预备备",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 11,
-    "url": "https://www.douyin.com/video/7722891279982215601",
-    "board": "抖音视频总榜",
+    "url": "https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E9%9F%A9%E7%B3%BB%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD%E9%A2%84%E5%A4%87%E5%A4%87",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "咕咕",
-     "嘎嘎",
-     "从天而降",
-     "网页",
-     "制作",
-     "AI",
-     "电脑",
-     "全面"
+     "小个子",
+     "韩系",
+     "预备"
     ]
    },
    {
-    "title": "我创造了新型遛狗法",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 10,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E5%88%9B%E9%80%A0%E4%BA%86%E6%96%B0%E5%9E%8B%E9%81%9B%E7%8B%97%E6%B3%95",
-    "board": "小红书热榜",
-    "tokens": [
-     "创造",
-     "新型",
-     "遛狗"
-    ]
-   },
-   {
-    "title": "Virginia",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 10,
-    "url": "https://twitter.com/search?q=Virginia",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Virginia"
-    ]
-   }
-  ],
-  "ranking": [
-   {
-    "title": "超市39.9元一斤卤牛腱子竟是纯猪肉",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 17094000,
-    "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%B6%85%E5%B8%8239.9%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E7%89%9B%E8%85%B1%E5%AD%90%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "超市",
-     "39.9",
-     "一斤",
-     "牛腱",
-     "竟是",
-     "猪肉"
-    ]
-   },
-   {
-    "title": "三兴三旺 这就是人民群众的美好愿望",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904299,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E4%B8%89%E5%85%B4%E4%B8%89%E6%97%BA+%E8%BF%99%E5%B0%B1%E6%98%AF%E4%BA%BA%E6%B0%91%E7%BE%A4%E4%BC%97%E7%9A%84%E7%BE%8E%E5%A5%BD%E6%84%BF%E6%9C%9B&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "三兴三旺",
-     "人民",
-     "群众",
-     "美好愿望"
-    ]
-   },
-   {
-    "title": "怎样看待《人类简史》作者预言 AI 两种结局，数万亿美元泡沫彻底破裂或超级智能降临人类彻底‌失去控制权？",
+    "title": "金晨直播称午餐肉像假的",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3160000,
-    "rank": 1,
-    "url": "https://www.zhihu.com/question/2119983621339665916",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.zhihu.com/search?q=%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "怎样",
-     "看待",
-     "人类",
-     "简史",
-     "作者",
-     "预言",
-     "AI",
-     "两种"
+     "金晨",
+     "午餐肉"
     ]
    },
    {
-    "title": "百年变局下的三道必答题",
+    "title": "专家辟谣2027是无春年不宜婚嫁",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.toutiao.com/trending/7723229963591352383/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723229963591352383%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A32027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%22%7D&rank=&style_id=40132&topic_id=7723229963591352383",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "专家",
+     "辟谣",
+     "无春年",
+     "不宜",
+     "婚嫁"
+    ]
+   },
+   {
+    "title": "虹桥机场千余叫车仅35名司机",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 419000,
-    "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E7%99%BE%E5%B9%B4%E5%8F%98%E5%B1%80%E4%B8%8B%E7%9A%84%E4%B8%89%E9%81%93%E5%BF%85%E7%AD%94%E9%A2%98",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%99%B9%E6%A1%A5%E6%9C%BA%E5%9C%BA%E5%8D%83%E4%BD%99%E5%8F%AB%E8%BD%A6%E4%BB%8535%E5%90%8D%E5%8F%B8%E6%9C%BA%23&t=31&band_rank=12&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
-     "百年",
-     "变局",
-     "三道",
-     "必答题"
+     "虹桥机场",
+     "千余",
+     "叫车",
+     "司机"
     ]
    },
    {
-    "title": "随手拍的没想到火了，好多人私信问河豚和豆包碗里吃的是什么猫粮，我在这里统一回复一下，吃的是whycat冻干三拼猫粮，冻干被吃完了，就剩猫粮了，含肉量高营养也很高，适口性也比较好，有……版本过低，升级后可展示全部信息",
+    "title": "普京签署总统令征兵28.6万人",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 1,
-    "url": "https://www.douyin.com/video/7722938483953861291",
-    "board": "抖音视频总榜",
+    "rank": 12,
+    "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%AD%BE%E7%BD%B2%E6%80%BB%E7%BB%9F%E4%BB%A4%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "随手",
-     "没想到",
-     "好多",
-     "私信",
-     "河豚",
-     "豆包",
-     "这里",
-     "统一"
+     "普京",
+     "签署",
+     "总统令",
+     "征兵",
+     "28.6",
+     "万人"
     ]
    },
    {
-    "title": "哎呀，崩溃了崩溃了。#拼豆#拼豆翻车",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.douyin.com/video/7720939181035767803",
-    "board": "抖音热点榜",
-    "tokens": [
-     "哎呀",
-     "崩溃",
-     "崩溃",
-     "拼豆",
-     "拼豆",
-     "翻车"
-    ]
-   },
-   {
-    "title": "用万能旅行拍照姿势美美出片",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-    "board": "小红书热榜",
-    "tokens": [
-     "万能",
-     "旅行",
-     "拍照",
-     "姿势",
-     "美美",
-     "出片"
-    ]
-   },
-   {
-    "title": "Cuba",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://twitter.com/search?q=Cuba",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Cuba"
-    ]
-   },
-   {
-    "title": "工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34790469",
-    "board": "澎湃新闻",
-    "tokens": [
-     "工作",
-     "不好",
-     "强身健体",
-     "找准",
-     "新动向",
-     "三谈",
-     "警惕",
-     "所谓"
-    ]
-   },
-   {
-    "title": "把红楼梦前 80 回喂给DeepSeek，它会写出如何的后续？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://daily.zhihu.com/story/9794909",
-    "board": "知乎日报",
-    "tokens": [
-     "红楼梦",
-     "喂给",
-     "DeepSeek",
-     "它会",
-     "写出",
-     "后续"
-    ]
-   },
-   {
-    "title": "大批美军机飞抵古巴附近的佛州",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 12663000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "大批",
-     "美军",
-     "飞抵",
-     "古巴",
-     "附近",
-     "佛州"
-    ]
-   },
-   {
-    "title": "2027年日历和2021年一模一样",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7809400,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E6%97%A5%E5%8E%86%E5%92%8C2021%E5%B9%B4%E4%B8%80%E6%A8%A1%E4%B8%80%E6%A0%B7&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "日历",
-     "一模一样"
-    ]
-   },
-   {
-    "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
+    "title": "女生怕被哥嫂吃绝户立遗嘱",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2410000,
-    "rank": 2,
-    "url": "https://www.zhihu.com/question/2119826990555517875",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.zhihu.com/search?q=%E5%A5%B3%E7%94%9F%E6%80%95%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E7%AB%8B%E9%81%97%E5%98%B1",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "评价",
-     "DeepSeek",
-     "DeepSWE",
-     "所得",
-     "分中",
-     "分为",
-     "阳性",
-     "修正"
+     "生怕",
+     "哥嫂",
+     "绝户",
+     "立遗嘱"
     ]
    },
    {
-    "title": "青稚调侃以后不缺果盘吃了",
+    "title": "22岁乡镇女教师厕所烧炭身亡",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.toutiao.com/trending/7723449834128018963/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723449834128018963%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2222%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7723449834128018963",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "乡镇",
+     "教师",
+     "厕所",
+     "烧炭",
+     "身亡"
+    ]
+   },
+   {
+    "title": "黄晓明 闹太套去你的",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 419000,
-    "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E8%B0%83%E4%BE%83%E4%BB%A5%E5%90%8E%E4%B8%8D%E7%BC%BA%E6%9E%9C%E7%9B%98%E5%90%83%E4%BA%86",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%99%93%E6%98%8E%20%E9%97%B9%E5%A4%AA%E5%A5%97%E5%8E%BB%E4%BD%A0%E7%9A%84&t=31&band_rank=13&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
-     "青稚",
-     "调侃",
-     "以后",
-     "不缺",
-     "果盘"
+     "黄晓明",
+     "闹太套"
     ]
    },
    {
-    "title": "我尽量学会很压抑 入乡随俗了动物朋友#万兽之王演唱会 #薛之谦",
+    "title": "有关草莓的四个真相",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 2,
-    "url": "https://www.douyin.com/video/7722895593324927417",
-    "board": "抖音视频总榜",
+    "rank": 13,
+    "url": "https://www.douyin.com/search/%E6%9C%89%E5%85%B3%E8%8D%89%E8%8E%93%E7%9A%84%E5%9B%9B%E4%B8%AA%E7%9C%9F%E7%9B%B8",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "尽量",
-     "学会",
-     "压抑",
-     "入乡随俗",
-     "动物",
-     "朋友",
-     "万兽之王",
+     "有关",
+     "草莓",
+     "四个",
+     "真相"
+    ]
+   },
+   {
+    "title": "楼上楼下因噪音纠纷3年报警250多次",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.toutiao.com/trending/7723523218557796914/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723523218557796914%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1%22%7D&rank=&style_id=40132&topic_id=7723523218557796914",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "楼上楼下",
+     "噪音",
+     "纠纷",
+     "报警",
+     "多次"
+    ]
+   },
+   {
+    "title": "白小纯转会挂牌",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BD%AC%E4%BC%9A%E6%8C%82%E7%89%8C%23&t=31&band_rank=14&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "白小纯",
+     "转会",
+     "挂牌"
+    ]
+   },
+   {
+    "title": "火影阳之力鸣人技能初爆料",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E5%88%9D%E7%88%86%E6%96%99",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "火影",
+     "阳之力",
+     "技能",
+     "爆料"
+    ]
+   },
+   {
+    "title": "台评论员：大陆可用稀土反制美国",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.toutiao.com/trending/7723577121113883162/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723577121113883162%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B0%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E5%A4%A7%E9%99%86%E5%8F%AF%E7%94%A8%E7%A8%80%E5%9C%9F%E5%8F%8D%E5%88%B6%E7%BE%8E%E5%9B%BD%22%7D&rank=&style_id=40132&topic_id=7723577121113883162",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "评论员",
+     "大陆",
+     "可用",
+     "稀土",
+     "反制",
+     "美国"
+    ]
+   },
+   {
+    "title": "孙凡清演技",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%87%A1%E6%B8%85%E6%BC%94%E6%8A%80&t=31&band_rank=15&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "孙凡清",
+     "演技"
+    ]
+   },
+   {
+    "title": "王嘉尔广州演唱会",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%B9%BF%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "王嘉尔",
+     "广州",
      "演唱会"
-    ]
-   },
-   {
-    "title": "新郎的经典语录：后面还有吗？😂@静姐(栋仔助理) #司仪栋仔",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.douyin.com/video/7722684620437057407",
-    "board": "抖音热点榜",
-    "tokens": [
-     "新郎",
-     "经典语录",
-     "后面",
-     "还有",
-     "静姐",
-     "助理",
-     "司仪"
-    ]
-   },
-   {
-    "title": "我拍到了海鸥雨",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "海鸥"
-    ]
-   },
-   {
-    "title": "Isak",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://twitter.com/search?q=Isak",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Isak"
-    ]
-   },
-   {
-    "title": "沉案有声｜入室抢婴案受害人姜甲儒妈妈：浇灌枯苗，一场余生的修复",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34777148",
-    "board": "澎湃新闻",
-    "tokens": [
-     "沉案",
-     "有声",
-     "入室",
-     "婴案",
-     "受害人",
-     "姜甲儒",
-     "妈妈",
-     "浇灌"
-    ]
-   },
-   {
-    "title": "有没有哪些东西是学的晚就不用学了的？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://daily.zhihu.com/story/9794919",
-    "board": "知乎日报",
-    "tokens": [
-     "有没有",
-     "东西",
-     "不用"
-    ]
-   },
-   {
-    "title": "2026年这些纪录被刷新",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 13995000,
-    "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%232026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "这些",
-     "纪录",
-     "刷新"
-    ]
-   },
-   {
-    "title": "多家中国公司出手抵制Anthropic",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7712800,
-    "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E5%87%BA%E6%89%8B%E6%8A%B5%E5%88%B6Anthropic&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "多家",
-     "中国",
-     "公司",
-     "出手",
-     "抵制",
-     "Anthropic"
-    ]
-   },
-   {
-    "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2160000,
-    "rank": 3,
-    "url": "https://www.zhihu.com/question/2120075837743685781",
-    "board": "知乎热榜",
-    "tokens": [
-     "麦当劳",
-     "中国",
-     "河南",
-     "餐厅",
-     "暂停营业",
-     "终止",
-     "迈乐加",
-     "公司"
-    ]
-   },
-   {
-    "title": "多家银企直联账户遭AI攻击",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 217000,
-    "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB",
-    "board": "微博热搜榜",
-    "tokens": [
-     "多家",
-     "银企",
-     "直联",
-     "账户",
-     "AI",
-     "攻击"
-    ]
-   },
-   {
-    "title": "谁懂啊！土豆第一次去宠物店洗澡，紧张到自己捂住耳朵，生怕水灌进去，胆小又可爱😂 #柴犬 #土豆的日常 #狗狗洗澡 #土豆和来财的日常",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.douyin.com/video/7722794868691639922",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "土豆",
-     "第一次",
-     "宠物店",
-     "洗澡",
-     "紧张",
-     "自己",
-     "捂住",
-     "耳朵"
-    ]
-   },
-   {
-    "title": "陪朋友相亲",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.douyin.com/video/7721672910910110794",
-    "board": "抖音热点榜",
-    "tokens": [
-     "朋友",
-     "相亲"
-    ]
-   },
-   {
-    "title": "超日常美食教程速来get",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
-    "board": "小红书热榜",
-    "tokens": [
-     "日常",
-     "美食",
-     "教程",
-     "速来",
-     "get"
-    ]
-   },
-   {
-    "title": "Kwanzaa",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://twitter.com/search?q=Kwanzaa",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Kwanzaa"
-    ]
-   },
-   {
-    "title": "马上评｜“最帅院士”出圈，不如关注科学本身",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34793164",
-    "board": "澎湃新闻",
-    "tokens": [
-     "马上",
-     "最帅",
-     "院士",
-     "不如",
-     "关注",
-     "科学",
-     "本身"
-    ]
-   },
-   {
-    "title": "黄土高原地区为什么要住窑洞？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://daily.zhihu.com/story/9794922",
-    "board": "知乎日报",
-    "tokens": [
-     "黄土高原地区",
-     "窑洞"
     ]
    },
    {
@@ -1620,10 +1027,10 @@ window.CATCH_DATA = {
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 10368000,
-    "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23",
-    "board": "今日头条热榜",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.toutiao.com/trending/7723045829933727782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723045829933727782%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7723045829933727782",
+    "board": "今日头条热榜(每日归档)",
     "tokens": [
      "中国",
      "AI",
@@ -1634,39 +1041,186 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "30项硬举措！护航民营经济再出招",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7618900,
-    "rank": 4,
-    "url": "https://www.baidu.com/s?wd=30%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%EF%BC%81%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E5%86%8D%E5%87%BA%E6%8B%9B&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "title": "感觉林一快被冻哭了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 16,
+    "url": "https://s.weibo.com/weibo?q=%E6%84%9F%E8%A7%89%E6%9E%97%E4%B8%80%E5%BF%AB%E8%A2%AB%E5%86%BB%E5%93%AD%E4%BA%86&t=31&band_rank=16&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
-     "项硬",
-     "举措",
-     "护航",
-     "民营",
-     "经济",
-     "出招"
+     "感觉",
+     "林一快"
     ]
    },
    {
-    "title": "在四年多的俄乌战争中，俄罗斯🇷🇺为什么始终打不下乌克兰🇺🇦？",
+    "title": "迪温琴佐复出",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 16,
+    "url": "https://www.douyin.com/search/%E8%BF%AA%E6%B8%A9%E7%90%B4%E4%BD%90%E5%A4%8D%E5%87%BA",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "迪温琴",
+     "复出"
+    ]
+   },
+   {
+    "title": "日本同意多承担超50%驻日美军经费",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 16,
+    "url": "https://www.toutiao.com/trending/7723178297035342345/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723178297035342345%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%90%8C%E6%84%8F%E5%A4%9A%E6%89%BF%E6%8B%85%E8%B6%8550%25%E9%A9%BB%E6%97%A5%E7%BE%8E%E5%86%9B%E7%BB%8F%E8%B4%B9%22%7D&rank=&style_id=40132&topic_id=7723178297035342345",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "日本",
+     "同意",
+     "承担",
+     "50%",
+     "日美军",
+     "经费"
+    ]
+   }
+  ],
+  "ranking": [
+   {
+    "title": "青稚调侃以后不缺果盘吃了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%B0%83%E4%BE%83%E4%BB%A5%E5%90%8E%E4%B8%8D%E7%BC%BA%E6%9E%9C%E7%9B%98%E5%90%83%E4%BA%86%23&t=31&band_rank=1&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "青稚",
+     "调侃",
+     "以后",
+     "不缺",
+     "果盘"
+    ]
+   },
+   {
+    "title": "伊朗警告美国勿发动攻击",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.douyin.com/search/%E4%BC%8A%E6%9C%97%E8%AD%A6%E5%91%8A%E7%BE%8E%E5%9B%BD%E5%8B%BF%E5%8F%91%E5%8A%A8%E6%94%BB%E5%87%BB",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "伊朗",
+     "警告",
+     "美国",
+     "发动",
+     "攻击"
+    ]
+   },
+   {
+    "title": "疑遭霸凌跳楼女员工同事发声",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1340000,
-    "rank": 4,
-    "url": "https://www.zhihu.com/question/2095485091183063581",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.zhihu.com/search?q=%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E8%B7%B3%E6%A5%BC%E5%A5%B3%E5%91%98%E5%B7%A5%E5%90%8C%E4%BA%8B%E5%8F%91%E5%A3%B0",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "四年",
-     "战争",
-     "俄罗斯",
-     "始终",
-     "不下",
-     "乌克兰"
+     "疑遭",
+     "霸凌",
+     "跳楼",
+     "员工",
+     "同事",
+     "发声"
+    ]
+   },
+   {
+    "title": "超市39.9元一斤卤牛腱子竟是纯猪肉",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.toutiao.com/trending/7723555302344032819/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723555302344032819%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B6%85%E5%B8%8239.9%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E7%89%9B%E8%85%B1%E5%AD%90%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89%22%7D&rank=&style_id=40132&topic_id=7723555302344032819",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "超市",
+     "39.9",
+     "一斤",
+     "牛腱",
+     "竟是",
+     "猪肉"
+    ]
+   },
+   {
+    "title": "多家银企直联账户遭AI攻击",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%AE%B6%E9%93%B6%E4%BC%81%E7%9B%B4%E8%81%94%E8%B4%A6%E6%88%B7%E9%81%ADAI%E6%94%BB%E5%87%BB%23&t=31&band_rank=2&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "多家",
+     "银企",
+     "直联",
+     "账户",
+     "AI",
+     "攻击"
+    ]
+   },
+   {
+    "title": "庆祝2026的每一个时刻",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.douyin.com/search/%E5%BA%86%E7%A5%9D2026%E7%9A%84%E6%AF%8F%E4%B8%80%E4%B8%AA%E6%97%B6%E5%88%BB",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "庆祝",
+     "时刻"
+    ]
+   },
+   {
+    "title": "警方通报22岁女子许某某坠亡案",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.zhihu.com/search?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A522%E5%B2%81%E5%A5%B3%E5%AD%90%E8%AE%B8%E6%9F%90%E6%9F%90%E5%9D%A0%E4%BA%A1%E6%A1%88",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "警方",
+     "某某",
+     "坠亡案"
+    ]
+   },
+   {
+    "title": "大批美军机飞抵古巴附近的佛州",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.toutiao.com/trending/7723598258932551206/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723598258932551206%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A7%E6%89%B9%E7%BE%8E%E5%86%9B%E6%9C%BA%E9%A3%9E%E6%8A%B5%E5%8F%A4%E5%B7%B4%E9%99%84%E8%BF%91%E7%9A%84%E4%BD%9B%E5%B7%9E%22%7D&rank=&style_id=40132&topic_id=7723598258932551206",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "大批",
+     "美军",
+     "飞抵",
+     "古巴",
+     "附近",
+     "佛州"
     ]
    },
    {
@@ -1674,10 +1228,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 187000,
-    "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E4%B8%B4%E8%BF%91%E5%90%84%E5%9C%B0%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%9A%96%E6%84%8F%E6%B5%93",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%85%83%E6%97%A6%E4%B8%B4%E8%BF%91%E5%90%84%E5%9C%B0%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%9A%96%E6%84%8F%E6%B5%93%23&t=31&band_rank=3&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "元旦",
      "临近",
@@ -1687,154 +1241,51 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "小朋友的快乐时刻",
+    "title": "七部门出招给民企“撑腰”",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 4,
-    "url": "https://www.douyin.com/video/7720908111201427323",
-    "board": "抖音视频总榜",
+    "rank": 3,
+    "url": "https://www.douyin.com/search/%E4%B8%83%E9%83%A8%E9%97%A8%E5%87%BA%E6%8B%9B%E7%BB%99%E6%B0%91%E4%BC%81%E2%80%9C%E6%92%91%E8%85%B0%E2%80%9D",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "小朋友",
-     "快乐",
-     "时刻"
+     "部门",
+     "出招",
+     "民企",
+     "撑腰"
     ]
    },
    {
-    "title": "学了那么多年语文 此情此景如何描述#大兴安岭 #生态放养 #不冻河 #水下摄影 #我的阿尔山",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.douyin.com/video/7717120170511299433",
-    "board": "抖音热点榜",
-    "tokens": [
-     "学了",
-     "那么",
-     "多年",
-     "语文",
-     "此情此景",
-     "描述",
-     "大兴安岭",
-     "生态"
-    ]
-   },
-   {
-    "title": "你可以永远相信赛里木湖的美景",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
-    "board": "小红书热榜",
-    "tokens": [
-     "永远",
-     "相信",
-     "赛里木湖",
-     "美景"
-    ]
-   },
-   {
-    "title": "Liverpool",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://twitter.com/search?q=Liverpool",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Liverpool"
-    ]
-   },
-   {
-    "title": "魔都眼｜排队近四小时看朱瞻基真迹，“八大山人”展何以火爆",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34787990",
-    "board": "澎湃新闻",
-    "tokens": [
-     "排队",
-     "近四",
-     "小时",
-     "朱瞻基",
-     "真迹",
-     "八大山人",
-     "何以",
-     "火爆"
-    ]
-   },
-   {
-    "title": "牛吃草的时候，会不会把毛毛虫吃下去？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://daily.zhihu.com/story/9794929",
-    "board": "知乎日报",
-    "tokens": [
-     "时候",
-     "不会",
-     "毛毛虫",
-     "下去"
-    ]
-   },
-   {
-    "title": "娃哈哈停摆43天谁受影响最大",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 8488000,
-    "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A8%83%E5%93%88%E5%93%88%E5%81%9C%E6%91%8643%E5%A4%A9%E8%B0%81%E5%8F%97%E5%BD%B1%E5%93%8D%E6%9C%80%E5%A4%A7%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "娃哈哈",
-     "停摆",
-     "影响",
-     "最大"
-    ]
-   },
-   {
-    "title": "18层楼14个楼层有鞋柜",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7521700,
-    "rank": 5,
-    "url": "https://www.baidu.com/s?wd=18%E5%B1%82%E6%A5%BC14%E4%B8%AA%E6%A5%BC%E5%B1%82%E6%9C%89%E9%9E%8B%E6%9F%9C&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "层楼",
-     "楼层",
-     "鞋柜"
-    ]
-   },
-   {
-    "title": "黄健翔批评少儿足球直播乱象，董路回应「欲加之罪何患无辞」，双方核心争议是什么？",
+    "title": "黄霄雲拿工作人员脑袋当蛋糕底座",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 900000,
-    "rank": 5,
-    "url": "https://www.zhihu.com/question/2118764293353166785",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.zhihu.com/search?q=%E9%BB%84%E9%9C%84%E9%9B%B2%E6%8B%BF%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%84%91%E8%A2%8B%E5%BD%93%E8%9B%8B%E7%B3%95%E5%BA%95%E5%BA%A7",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "黄健翔",
-     "批评",
-     "少儿",
-     "足球",
-     "乱象",
-     "董路",
-     "欲加之罪",
-     "何患无辞"
+     "黄霄",
+     "工作人员",
+     "脑袋",
+     "蛋糕",
+     "底座"
+    ]
+   },
+   {
+    "title": "2026年这些纪录被刷新",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.toutiao.com/trending/7723578316179164699/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723578316179164699%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222026%E5%B9%B4%E8%BF%99%E4%BA%9B%E7%BA%AA%E5%BD%95%E8%A2%AB%E5%88%B7%E6%96%B0%22%7D&rank=&style_id=40132&topic_id=7723578316179164699",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "这些",
+     "纪录",
+     "刷新"
     ]
    },
    {
@@ -1842,10 +1293,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 159000,
-    "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86&t=31&band_rank=4&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "华晨",
      "肋骨",
@@ -1853,144 +1304,51 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "约会前先看：自愿约会也有 6 大风险 #青春期教育 #性教育 #心理安全 #法律风险 #性健康",
+    "title": "四川泸州地震",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 5,
-    "url": "https://www.douyin.com/video/7722803698417585449",
-    "board": "抖音视频总榜",
+    "rank": 4,
+    "url": "https://www.douyin.com/search/%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "约会",
-     "前先",
-     "自愿",
-     "约会",
-     "风险",
-     "青春期",
-     "教育",
-     "教育"
+     "四川",
+     "泸州",
+     "地震"
     ]
    },
    {
-    "title": "相亲对象终于露出他的庐山真面目了，给他紧张的路都说不好了！在这个比较重物质的时代，能够遇见一位真诚且能懂彼此 能理解对方的人很不容易，从之前抵触相亲的我到现在慢慢接受，我终于明白了自己内心想要的是什么，这个过程没有刻意只有顺其自然的发展，舒服就是最好的形容词！#相亲记 #情感 #人间温暖",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.douyin.com/video/7723173479172435299",
-    "board": "抖音热点榜",
-    "tokens": [
-     "相亲",
-     "对象",
-     "终于",
-     "露出",
-     "庐山真面目",
-     "紧张",
-     "不好",
-     "比较"
-    ]
-   },
-   {
-    "title": "我的家庭旅行更像是打副本",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
-    "board": "小红书热榜",
-    "tokens": [
-     "家庭",
-     "旅行",
-     "像是",
-     "副本"
-    ]
-   },
-   {
-    "title": "Northwestern",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://twitter.com/search?q=Northwestern",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Northwestern"
-    ]
-   },
-   {
-    "title": "言短意长丨网红“孤独树”被连根拔起，谁该为失序的流量买单？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34792326",
-    "board": "澎湃新闻",
-    "tokens": [
-     "言短",
-     "意长",
-     "网红",
-     "孤独",
-     "连根拔起",
-     "失序",
-     "流量",
-     "买单"
-    ]
-   },
-   {
-    "title": "总在凌晨2-4点醒？可能是身体在求救",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 9381000,
-    "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82-4%E7%82%B9%E9%86%92%EF%BC%9F%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "总在",
-     "凌晨",
-     "点醒",
-     "可能",
-     "身体",
-     "求救"
-    ]
-   },
-   {
-    "title": "39.9元一斤的卤牛肉竟是纯猪肉",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7427200,
-    "rank": 6,
-    "url": "https://www.baidu.com/s?wd=39.9%E5%85%83%E4%B8%80%E6%96%A4%E7%9A%84%E5%8D%A4%E7%89%9B%E8%82%89%E7%AB%9F%E6%98%AF%E7%BA%AF%E7%8C%AA%E8%82%89&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "39.9",
-     "一斤",
-     "牛肉",
-     "竟是",
-     "猪肉"
-    ]
-   },
-   {
-    "title": "目前你看过最夯的红果短剧是哪一部？",
+    "title": "男童4个月开始看手机4岁仍不会说话",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 780000,
-    "rank": 6,
-    "url": "https://www.zhihu.com/question/2102129179626050061",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.zhihu.com/search?q=%E7%94%B7%E7%AB%A54%E4%B8%AA%E6%9C%88%E5%BC%80%E5%A7%8B%E7%9C%8B%E6%89%8B%E6%9C%BA4%E5%B2%81%E4%BB%8D%E4%B8%8D%E4%BC%9A%E8%AF%B4%E8%AF%9D",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "看过",
-     "最夯",
-     "红果",
-     "短剧",
-     "哪一部"
+     "男童",
+     "开始",
+     "手机",
+     "不会",
+     "说话"
+    ]
+   },
+   {
+    "title": "焚书”训AI美国公司遭抵制",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.toutiao.com/trending/7722720017770430474/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722720017770430474%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E7%84%9A%E4%B9%A6%E2%80%9D%E8%AE%ADAI%E7%BE%8E%E5%9B%BD%E5%85%AC%E5%8F%B8%E9%81%AD%E6%8A%B5%E5%88%B6%22%7D&rank=&style_id=40132&topic_id=7722720017770430474",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "焚书",
+     "AI",
+     "美国公司",
+     "抵制"
     ]
    },
    {
@@ -1998,10 +1356,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 150000,
-    "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E5%90%8D%E7%AC%AC%E4%B8%80%23&t=31&band_rank=5&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "幽门",
      "螺杆菌",
@@ -2011,103 +1369,539 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "丑样子",
+    "title": "2027年公历与2021年完全重合",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%AC%E5%8E%86%E4%B8%8E2021%E5%B9%B4%E5%AE%8C%E5%85%A8%E9%87%8D%E5%90%88",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "公历",
+     "完全",
+     "重合"
+    ]
+   },
+   {
+    "title": "潘石屹妻子被点名申报离岸信托个税",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.zhihu.com/search?q=%E6%BD%98%E7%9F%B3%E5%B1%B9%E5%A6%BB%E5%AD%90%E8%A2%AB%E7%82%B9%E5%90%8D%E7%94%B3%E6%8A%A5%E7%A6%BB%E5%B2%B8%E4%BF%A1%E6%89%98%E4%B8%AA%E7%A8%8E",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "潘石屹",
+     "妻子",
+     "点名",
+     "申报",
+     "离岸",
+     "信托"
+    ]
+   },
+   {
+    "title": "伊朗再现定点暗杀 冲突退回灰色地带",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.toutiao.com/trending/7723581447340035627/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723581447340035627%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E5%86%8D%E7%8E%B0%E5%AE%9A%E7%82%B9%E6%9A%97%E6%9D%80%2B%E5%86%B2%E7%AA%81%E9%80%80%E5%9B%9E%E7%81%B0%E8%89%B2%E5%9C%B0%E5%B8%A6%22%7D&rank=&style_id=40132&topic_id=7723581447340035627",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "伊朗",
+     "再现",
+     "定点",
+     "暗杀",
+     "冲突",
+     "退回",
+     "灰色",
+     "地带"
+    ]
+   },
+   {
+    "title": "迪士尼在逃公主道歉",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%9C%A8%E9%80%83%E5%85%AC%E4%B8%BB%E9%81%93%E6%AD%89%23&t=31&band_rank=6&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "迪士尼",
+     "公主",
+     "道歉"
+    ]
+   },
+   {
+    "title": "北京首钢128:104胜广东东阳光",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.douyin.com/video/7722688274851176911",
-    "board": "抖音视频总榜",
+    "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2128:104%E8%83%9C%E5%B9%BF%E4%B8%9C%E4%B8%9C%E9%98%B3%E5%85%89",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "样子"
+     "北京",
+     "首钢",
+     "广东",
+     "阳光"
     ]
    },
    {
-    "title": "星火音乐周」明星嘉宾官宣🎤 本周六和@英语老师晓艳 不见不散！ #曹格 #成都欢乐谷闪耀欢禧节#成都欢乐谷新区开业",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
+    "title": "媒体发文驳经济寒冬论",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.douyin.com/video/7722684133256684367",
-    "board": "抖音热点榜",
+    "url": "https://www.zhihu.com/search?q=%E5%AA%92%E4%BD%93%E5%8F%91%E6%96%87%E9%A9%B3%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "星火",
-     "音乐",
-     "明星",
-     "嘉宾",
-     "官宣",
-     "周六",
-     "英语老师",
-     "晓艳"
+     "媒体",
+     "发文",
+     "经济",
+     "寒冬"
     ]
    },
    {
-    "title": "原来古诗词里的河南真的存在",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "原来",
-     "古诗词",
-     "河南",
-     "真的",
-     "存在"
-    ]
-   },
-   {
-    "title": "Boxing Day",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://twitter.com/search?q=Boxing%20Day",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Boxing",
-     "Day"
-    ]
-   },
-   {
-    "title": "弦外｜我在槟榔加工厂看见的乱象、遇见的女工们",
+    "title": "父母为让孩子早点入睡在黑暗中装睡",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34788107",
-    "board": "澎湃新闻",
+    "url": "https://www.toutiao.com/trending/7721578407456899593/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721578407456899593%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%88%B6%E6%AF%8D%E4%B8%BA%E8%AE%A9%E5%AD%A9%E5%AD%90%E6%97%A9%E7%82%B9%E5%85%A5%E7%9D%A1%E5%9C%A8%E9%BB%91%E6%9A%97%E4%B8%AD%E8%A3%85%E7%9D%A1%22%7D&rank=&style_id=40132&topic_id=7721578407456899593",
+    "board": "今日头条热榜(每日归档)",
     "tokens": [
-     "槟榔",
-     "加工厂",
-     "看见",
-     "乱象",
-     "遇见",
-     "女工"
+     "父母",
+     "孩子",
+     "早点",
+     "入睡",
+     "黑暗",
+     "装睡"
     ]
    },
    {
-    "title": "乌克兰征兵中心现多名白发新兵",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7681000,
+    "title": "厉娜 唱功",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
     "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B9%8C%E5%85%8B%E5%85%B0%E5%BE%81%E5%85%B5%E4%B8%AD%E5%BF%83%E7%8E%B0%E5%A4%9A%E5%90%8D%E7%99%BD%E5%8F%91%E6%96%B0%E5%85%B5%23",
-    "board": "今日头条热榜",
+    "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%20%E5%94%B1%E5%8A%9F&t=31&band_rank=7&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
-     "乌克兰",
+     "厉娜",
+     "唱功"
+    ]
+   },
+   {
+    "title": "王楚钦2:1击败向鹏",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62:1%E5%87%BB%E8%B4%A5%E5%90%91%E9%B9%8F",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "王楚",
+     "击败",
+     "向鹏"
+    ]
+   },
+   {
+    "title": "港中深经管学院《致同学和校友一封信》",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.zhihu.com/search?q=%E6%B8%AF%E4%B8%AD%E6%B7%B1%E7%BB%8F%E7%AE%A1%E5%AD%A6%E9%99%A2%E3%80%8A%E8%87%B4%E5%90%8C%E5%AD%A6%E5%92%8C%E6%A0%A1%E5%8F%8B%E4%B8%80%E5%B0%81%E4%BF%A1%E3%80%8B",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "港中深",
+     "经管",
+     "学院",
+     "同学",
+     "校友",
+     "一封信"
+    ]
+   },
+   {
+    "title": "妈妈被女儿当众说丑崩溃",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.toutiao.com/trending/7723422597874205235/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723422597874205235%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A6%88%E5%A6%88%E8%A2%AB%E5%A5%B3%E5%84%BF%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%22%7D&rank=&style_id=40132&topic_id=7723422597874205235",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "妈妈",
+     "女儿",
+     "当众",
+     "崩溃"
+    ]
+   },
+   {
+    "title": "我国近一半人感染幽门螺杆菌",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E8%BF%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E6%84%9F%E6%9F%93%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%23&t=31&band_rank=8&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "我国",
+     "近一半",
+     "感染",
+     "幽门",
+     "螺杆菌"
+    ]
+   },
+   {
+    "title": "奶呼呼零食大赏",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.douyin.com/search/%E5%A5%B6%E5%91%BC%E5%91%BC%E9%9B%B6%E9%A3%9F%E5%A4%A7%E8%B5%8F",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "呼呼",
+     "零食",
+     "大赏"
+    ]
+   },
+   {
+    "title": "浙大孙俊涵称解决JEPA难题",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.zhihu.com/search?q=%E6%B5%99%E5%A4%A7%E5%AD%99%E4%BF%8A%E6%B6%B5%E7%A7%B0%E8%A7%A3%E5%86%B3JEPA%E9%9A%BE%E9%A2%98",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "浙大",
+     "孙俊涵",
+     "解决",
+     "JEPA",
+     "难题"
+    ]
+   },
+   {
+    "title": "李敏毛新宇等赴毛主席纪念堂缅怀",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.toutiao.com/trending/7723517711703736859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723517711703736859%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%8E%E6%95%8F%E6%AF%9B%E6%96%B0%E5%AE%87%E7%AD%89%E8%B5%B4%E6%AF%9B%E4%B8%BB%E5%B8%AD%E7%BA%AA%E5%BF%B5%E5%A0%82%E7%BC%85%E6%80%80%22%7D&rank=&style_id=40132&topic_id=7723517711703736859",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "李敏",
+     "毛新宇",
+     "毛主席纪念堂",
+     "缅怀"
+    ]
+   },
+   {
+    "title": "suk绷不住了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://s.weibo.com/weibo?q=suk%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86&t=31&band_rank=9&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "suk",
+     "不住"
+    ]
+   },
+   {
+    "title": "掘金116:108战胜勇士",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.douyin.com/search/%E6%8E%98%E9%87%91116:108%E6%88%98%E8%83%9C%E5%8B%87%E5%A3%AB",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "掘金",
+     "战胜",
+     "勇士"
+    ]
+   },
+   {
+    "title": "Claude智能体失控瞒报数月",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.zhihu.com/search?q=Claude%E6%99%BA%E8%83%BD%E4%BD%93%E5%A4%B1%E6%8E%A7%E7%9E%92%E6%8A%A5%E6%95%B0%E6%9C%88",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "Claude",
+     "智能",
+     "失控",
+     "瞒报",
+     "数月"
+    ]
+   },
+   {
+    "title": "娃哈哈停摆43天谁受影响最大",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.toutiao.com/trending/7723615935675764251/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723615935675764251%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A8%83%E5%93%88%E5%93%88%E5%81%9C%E6%91%8643%E5%A4%A9%E8%B0%81%E5%8F%97%E5%BD%B1%E5%93%8D%E6%9C%80%E5%A4%A7%22%7D&rank=&style_id=40132&topic_id=7723615935675764251",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "娃哈哈",
+     "停摆",
+     "影响",
+     "最大"
+    ]
+   },
+   {
+    "title": "一年一度笑声大会选手发文质疑节目组",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%AC%91%E5%A3%B0%E5%A4%A7%E4%BC%9A%E9%80%89%E6%89%8B%E5%8F%91%E6%96%87%E8%B4%A8%E7%96%91%E8%8A%82%E7%9B%AE%E7%BB%84%23&t=31&band_rank=10&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "一年一度",
+     "笑声",
+     "大会",
+     "选手",
+     "发文",
+     "质疑",
+     "节目组"
+    ]
+   },
+   {
+    "title": "秋冬女生的年度风格穿搭",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "秋冬",
+     "女生",
+     "年度",
+     "风格"
+    ]
+   },
+   {
+    "title": "孟加拉国官宣采购20架歼10",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.zhihu.com/search?q=%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E5%AE%98%E5%AE%A3%E9%87%87%E8%B4%AD20%E6%9E%B6%E6%AD%BC10",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "孟加拉国",
+     "官宣",
+     "采购"
+    ]
+   },
+   {
+    "title": "最高法明确少数业主无权单独解聘物业",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.toutiao.com/trending/7722760301305053734/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722760301305053734%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%80%E9%AB%98%E6%B3%95%E6%98%8E%E7%A1%AE%E5%B0%91%E6%95%B0%E4%B8%9A%E4%B8%BB%E6%97%A0%E6%9D%83%E5%8D%95%E7%8B%AC%E8%A7%A3%E8%81%98%E7%89%A9%E4%B8%9A%22%7D&rank=&style_id=40132&topic_id=7722760301305053734",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "最高",
+     "明确",
+     "少数",
+     "业主",
+     "无权",
+     "单独",
+     "解聘",
+     "物业"
+    ]
+   },
+   {
+    "title": "一个综艺咋闹成这样了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E4%B8%AA%E7%BB%BC%E8%89%BA%E5%92%8B%E9%97%B9%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%23&t=31&band_rank=11&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "综艺",
+     "闹成",
+     "这样"
+    ]
+   },
+   {
+    "title": "小个子韩系跨年穿搭预备备",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E9%9F%A9%E7%B3%BB%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD%E9%A2%84%E5%A4%87%E5%A4%87",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "小个子",
+     "韩系",
+     "预备"
+    ]
+   },
+   {
+    "title": "金晨直播称午餐肉像假的",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.zhihu.com/search?q=%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "金晨",
+     "午餐肉"
+    ]
+   },
+   {
+    "title": "专家辟谣2027是无春年不宜婚嫁",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.toutiao.com/trending/7723229963591352383/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723229963591352383%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A32027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%22%7D&rank=&style_id=40132&topic_id=7723229963591352383",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "专家",
+     "辟谣",
+     "无春年",
+     "不宜",
+     "婚嫁"
+    ]
+   },
+   {
+    "title": "虹桥机场千余叫车仅35名司机",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%99%B9%E6%A1%A5%E6%9C%BA%E5%9C%BA%E5%8D%83%E4%BD%99%E5%8F%AB%E8%BD%A6%E4%BB%8535%E5%90%8D%E5%8F%B8%E6%9C%BA%23&t=31&band_rank=12&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "虹桥机场",
+     "千余",
+     "叫车",
+     "司机"
+    ]
+   },
+   {
+    "title": "普京签署总统令征兵28.6万人",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%AD%BE%E7%BD%B2%E6%80%BB%E7%BB%9F%E4%BB%A4%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "普京",
+     "签署",
+     "总统令",
      "征兵",
-     "中心",
-     "多名",
-     "白发",
-     "新兵"
+     "28.6",
+     "万人"
+    ]
+   },
+   {
+    "title": "女生怕被哥嫂吃绝户立遗嘱",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.zhihu.com/search?q=%E5%A5%B3%E7%94%9F%E6%80%95%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E7%AB%8B%E9%81%97%E5%98%B1",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "生怕",
+     "哥嫂",
+     "绝户",
+     "立遗嘱"
+    ]
+   },
+   {
+    "title": "22岁乡镇女教师厕所烧炭身亡",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.toutiao.com/trending/7723449834128018963/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723449834128018963%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2222%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%22%7D&rank=&style_id=40132&topic_id=7723449834128018963",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "乡镇",
+     "教师",
+     "厕所",
+     "烧炭",
+     "身亡"
+    ]
+   },
+   {
+    "title": "黄晓明 闹太套去你的",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%99%93%E6%98%8E%20%E9%97%B9%E5%A4%AA%E5%A5%97%E5%8E%BB%E4%BD%A0%E7%9A%84&t=31&band_rank=13&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "黄晓明",
+     "闹太套"
+    ]
+   },
+   {
+    "title": "有关草莓的四个真相",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.douyin.com/search/%E6%9C%89%E5%85%B3%E8%8D%89%E8%8E%93%E7%9A%84%E5%9B%9B%E4%B8%AA%E7%9C%9F%E7%9B%B8",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "有关",
+     "草莓",
+     "四个",
+     "真相"
     ]
    },
    {
@@ -2115,16 +1909,158 @@ window.CATCH_DATA = {
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7330200,
-    "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.toutiao.com/trending/7723523218557796914/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723523218557796914%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A5%BC%E4%B8%8A%E6%A5%BC%E4%B8%8B%E5%9B%A0%E5%99%AA%E9%9F%B3%E7%BA%A0%E7%BA%B73%E5%B9%B4%E6%8A%A5%E8%AD%A6250%E5%A4%9A%E6%AC%A1%22%7D&rank=&style_id=40132&topic_id=7723523218557796914",
+    "board": "今日头条热榜(每日归档)",
     "tokens": [
      "楼上楼下",
      "噪音",
      "纠纷",
      "报警",
      "多次"
+    ]
+   },
+   {
+    "title": "白小纯转会挂牌",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BD%AC%E4%BC%9A%E6%8C%82%E7%89%8C%23&t=31&band_rank=14&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "白小纯",
+     "转会",
+     "挂牌"
+    ]
+   },
+   {
+    "title": "火影阳之力鸣人技能初爆料",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E5%88%9D%E7%88%86%E6%96%99",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "火影",
+     "阳之力",
+     "技能",
+     "爆料"
+    ]
+   },
+   {
+    "title": "台评论员：大陆可用稀土反制美国",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.toutiao.com/trending/7723577121113883162/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723577121113883162%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B0%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E5%A4%A7%E9%99%86%E5%8F%AF%E7%94%A8%E7%A8%80%E5%9C%9F%E5%8F%8D%E5%88%B6%E7%BE%8E%E5%9B%BD%22%7D&rank=&style_id=40132&topic_id=7723577121113883162",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "评论员",
+     "大陆",
+     "可用",
+     "稀土",
+     "反制",
+     "美国"
+    ]
+   },
+   {
+    "title": "孙凡清演技",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%87%A1%E6%B8%85%E6%BC%94%E6%8A%80&t=31&band_rank=15&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "孙凡清",
+     "演技"
+    ]
+   },
+   {
+    "title": "王嘉尔广州演唱会",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%B9%BF%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "王嘉尔",
+     "广州",
+     "演唱会"
+    ]
+   },
+   {
+    "title": "中国AI公司拒绝向Anthropic授权",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.toutiao.com/trending/7723045829933727782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723045829933727782%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7723045829933727782",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "中国",
+     "AI",
+     "公司",
+     "拒绝",
+     "Anthropic",
+     "授权"
+    ]
+   },
+   {
+    "title": "感觉林一快被冻哭了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 16,
+    "url": "https://s.weibo.com/weibo?q=%E6%84%9F%E8%A7%89%E6%9E%97%E4%B8%80%E5%BF%AB%E8%A2%AB%E5%86%BB%E5%93%AD%E4%BA%86&t=31&band_rank=16&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "感觉",
+     "林一快"
+    ]
+   },
+   {
+    "title": "迪温琴佐复出",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 16,
+    "url": "https://www.douyin.com/search/%E8%BF%AA%E6%B8%A9%E7%90%B4%E4%BD%90%E5%A4%8D%E5%87%BA",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "迪温琴",
+     "复出"
+    ]
+   },
+   {
+    "title": "日本同意多承担超50%驻日美军经费",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 16,
+    "url": "https://www.toutiao.com/trending/7723178297035342345/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723178297035342345%22%2C%22hot_board_impr_id%22%3A%2220261227031234370B530F01767A40D60C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%90%8C%E6%84%8F%E5%A4%9A%E6%89%BF%E6%8B%85%E8%B6%8550%25%E9%A9%BB%E6%97%A5%E7%BE%8E%E5%86%9B%E7%BB%8F%E8%B4%B9%22%7D&rank=&style_id=40132&topic_id=7723178297035342345",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "日本",
+     "同意",
+     "承担",
+     "50%",
+     "日美军",
+     "经费"
     ]
    }
   ],
@@ -2326,10 +2262,9 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "news": 13068000,
-    "zhihu": 660000
+    "news": 20000
    },
-   "heat": 13728000,
+   "heat": 20000,
    "members": [
     {
      "platform": "news",
@@ -3047,20 +2982,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 4,
-    "videos_skipped": 2,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "Anthropic"
-    ],
-    "cached": 927,
-    "fresh": 73,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 11.8,
@@ -3374,16 +3299,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T18:00:00+08:00",
-      "label": "18:00",
-      "total": 5971000,
-      "platforms": {
-       "zhihu": 560000,
-       "news": 5411000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T23:00:00+08:00",
       "label": "23:00",
       "total": 1500000,
@@ -3610,16 +3525,25 @@ window.CATCH_DATA = {
        "zhihu": 660000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-27T10:00:00+08:00",
+      "label": "10:00",
+      "total": 20000,
+      "platforms": {
+       "news": 20000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-27T04:50:58.787315+08:00",
+    "updatedAt": "2026-12-27T10:18:02.481703+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 27,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 13,728,000，各平台分项为 news 13068000 + zhihu 660000。本轮触发条目共 4 条，热度居前的是「中国AI公司拒绝向Anthropic授权」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 28 条；情绪分布为积极 11.8%、中性 84.6%、消极 3.6%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 20,000，各平台分项为 news 20000。本轮触发条目共 4 条，热度居前的是「中国AI公司拒绝向Anthropic授权」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 28 条；情绪分布为积极 11.8%、中性 84.6%、消极 3.6%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -3631,7 +3555,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 13,728,000（news 13068000 + zhihu 660000）"
+     "value": "约 20,000（news 20000）"
     },
     {
      "label": "触发条目",
@@ -3668,8 +3592,8 @@ window.CATCH_DATA = {
    "commentRelevance": {
     "tokens": [
      "拒绝向",
-     "中国",
      "公司",
+     "中国",
      "授权"
     ],
     "total": 1000,
@@ -3697,10 +3621,9 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "news": 7681000,
-    "zhihu": 1340000
+    "news": 5000
    },
-   "heat": 9021000,
+   "heat": 5000,
    "members": [
     {
      "platform": "news",
@@ -4402,21 +4325,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 65,
-    "videos_skipped": 67,
     "collected": 985,
-    "want": 1000,
-    "queries": [
-     "乌克兰",
-     "俄罗斯"
-    ],
-    "cached": 0,
-    "fresh": 985,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 10.3,
@@ -4730,13 +4642,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T18:00:00+08:00",
-      "label": "18:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T23:00:00+08:00",
       "label": "23:00",
       "total": 0,
@@ -4955,16 +4860,25 @@ window.CATCH_DATA = {
        "zhihu": 1340000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-27T10:00:00+08:00",
+      "label": "10:00",
+      "total": 5000,
+      "platforms": {
+       "news": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-27T04:50:58.991298+08:00",
+    "updatedAt": "2026-12-27T10:18:02.654398+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 28,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 9,021,000，各平台分项为 news 7681000 + zhihu 1340000。本轮触发条目共 2 条，热度居前的是「乌克兰征兵中心现多名白发新兵」等。系统抓取的真实热评样本 985 条，其中 985 条与本事件相关，近 30 天内发布的有 767 条；情绪分布为积极 10.3%、中性 84.6%、消极 5.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 5,000，各平台分项为 news 5000。本轮触发条目共 2 条，热度居前的是「乌克兰征兵中心现多名白发新兵」等。系统抓取的真实热评样本 985 条，其中 985 条与本事件相关，近 30 天内发布的有 767 条；情绪分布为积极 10.3%、中性 84.6%、消极 5.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -4976,7 +4890,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 9,021,000（news 7681000 + zhihu 1340000）"
+     "value": "约 5,000（news 5000）"
     },
     {
      "label": "触发条目",
@@ -5039,10 +4953,9 @@ window.CATCH_DATA = {
     "news"
    ],
    "platformHeat": {
-    "news": 1714000,
-    "douyin": 5000
+    "news": 5000
    },
-   "heat": 1719000,
+   "heat": 5000,
    "members": [
     {
      "platform": "news",
@@ -5744,23 +5657,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 23,
-    "videos_skipped": 82,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "羽绒服",
-     "服装厂",
-     "一两万",
-     "巴宝莉"
-    ],
-    "cached": 703,
-    "fresh": 297,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 20.8,
@@ -6074,13 +5974,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T18:00:00+08:00",
-      "label": "18:00",
-      "total": 0,
-      "platforms": {},
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T23:00:00+08:00",
       "label": "23:00",
       "total": 0,
@@ -6294,16 +6187,25 @@ window.CATCH_DATA = {
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-27T10:00:00+08:00",
+      "label": "10:00",
+      "total": 5000,
+      "platforms": {
+       "news": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-27T04:50:59.210730+08:00",
+    "updatedAt": "2026-12-27T10:18:02.841370+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 26,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（douyin / news），综合热度约 1,719,000，各平台分项为 news 1714000 + douyin 5000。本轮触发条目共 2 条，热度居前的是「河南一服装厂卖平价羽绒服爆火」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 499 条；情绪分布为积极 20.8%、中性 76.0%、消极 3.2%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（douyin / news），综合热度约 5,000，各平台分项为 news 5000。本轮触发条目共 2 条，热度居前的是「河南一服装厂卖平价羽绒服爆火」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 499 条；情绪分布为积极 20.8%、中性 76.0%、消极 3.2%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -6315,7 +6217,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 1,719,000（news 1714000 + douyin 5000）"
+     "value": "约 5,000（news 5000）"
     },
     {
      "label": "触发条目",
@@ -6378,10 +6280,9 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 530000,
-    "weibo": 41000
+    "weibo": 5000
    },
-   "heat": 571000,
+   "heat": 5000,
    "members": [
     {
      "platform": "zhihu",
@@ -7083,22 +6984,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 36,
-    "videos_skipped": 113,
     "collected": 737,
-    "want": 1000,
-    "queries": [
-     "越来越",
-     "市场竞争"
-    ],
-    "cached": 415,
-    "fresh": 322,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 9,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 18.8,
@@ -7412,15 +7301,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-19T18:00:00+08:00",
-      "label": "18:00",
-      "total": 2830000,
-      "platforms": {
-       "zhihu": 2830000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-19T23:00:00+08:00",
       "label": "23:00",
       "total": 13122800,
@@ -7631,16 +7511,25 @@ window.CATCH_DATA = {
        "weibo": 41000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-27T10:00:00+08:00",
+      "label": "10:00",
+      "total": 5000,
+      "platforms": {
+       "weibo": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-27T04:50:59.332191+08:00",
+    "updatedAt": "2026-12-27T10:18:02.943504+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 23,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（weibo / zhihu），综合热度约 571,000，各平台分项为 zhihu 530000 + weibo 41000。本轮触发条目共 2 条，热度居前的是「雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？」等。系统抓取的真实热评样本 737 条，其中 737 条与本事件相关，近 30 天内发布的有 202 条；情绪分布为积极 18.8%、中性 78.7%、消极 2.5%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（weibo / zhihu），综合热度约 5,000，各平台分项为 weibo 5000。本轮触发条目共 2 条，热度居前的是「雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？」等。系统抓取的真实热评样本 737 条，其中 737 条与本事件相关，近 30 天内发布的有 202 条；情绪分布为积极 18.8%、中性 78.7%、消极 2.5%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -7652,7 +7541,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 571,000（zhihu 530000 + weibo 41000）"
+     "value": "约 5,000（weibo 5000）"
     },
     {
      "label": "触发条目",
@@ -7689,9 +7578,9 @@ window.CATCH_DATA = {
    "commentRelevance": {
     "tokens": [
      "越来越",
-     "市场",
+     "为什",
      "手机",
-     "为什"
+     "市场"
     ],
     "total": 737,
     "relevant": 737,
@@ -7717,11 +7606,8 @@ window.CATCH_DATA = {
     "douyin",
     "zhihu"
    ],
-   "platformHeat": {
-    "zhihu": 540000,
-    "douyin": 5000
-   },
-   "heat": 545000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "zhihu",
@@ -8423,23 +8309,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 4,
-    "videos_skipped": 0,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "GPT6",
-     "GPT6.3",
-     "Astra"
-    ],
-    "cached": 896,
-    "fresh": 104,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 312,
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 12.9,
@@ -8753,15 +8626,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-17T19:00:00+08:00",
-      "label": "19:00",
-      "total": 112000,
-      "platforms": {
-       "news": 112000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-18T05:00:00+08:00",
       "label": "05:00",
       "total": 595000,
@@ -8967,16 +8831,23 @@ window.CATCH_DATA = {
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-27T10:00:00+08:00",
+      "label": "10:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-27T04:50:59.529054+08:00",
+    "updatedAt": "2026-12-27T10:18:03.105981+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 23,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（douyin / zhihu），综合热度约 545,000，各平台分项为 zhihu 540000 + douyin 5000。本轮触发条目共 2 条，热度居前的是「GPT6.3Astra 的参数量可能是多少 T？」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 1000 条；情绪分布为积极 12.9%、中性 85.0%、消极 2.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（douyin / zhihu），综合热度约 0，各平台分项为 未拆分。本轮触发条目共 2 条，热度居前的是「GPT6.3Astra 的参数量可能是多少 T？」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 1000 条；情绪分布为积极 12.9%、中性 85.0%、消极 2.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -8988,7 +8859,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 545,000（zhihu 540000 + douyin 5000）"
+     "value": "约 0（未拆分）"
     },
     {
      "label": "触发条目",
@@ -9042,5 +8913,5 @@ window.CATCH_DATA = {
    "commentsFile": "assets/data/comments/E05.json"
   }
  ],
- "builtAt": "2026-12-27T05:01:57.499081+08:00"
+ "builtAt": "2026-12-27T10:18:04.916353+08:00"
 };
