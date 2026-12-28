@@ -10,10 +10,9 @@
     "weibo"
    ],
    "platformHeat": {
-    "weibo": 5000,
-    "douyin": 5000
+    "weibo": 254000
    },
-   "heat": 10000,
+   "heat": 254000,
    "members": [
     {
      "platform": "weibo",
@@ -2692,20 +2691,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 17,
-    "videos_skipped": 59,
     "collected": 177,
-    "want": 1000,
-    "queries": [
-     "XTNS"
-    ],
-    "cached": 0,
-    "fresh": 177,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 23.7,
@@ -3018,17 +3007,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-20T09:00:00+08:00",
-      "label": "09:00",
-      "total": 24696000,
-      "platforms": {
-       "weibo": 670000,
-       "zhihu": 10260000,
-       "news": 13766000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-20T18:00:00+08:00",
       "label": "18:00",
       "total": 64037000,
@@ -3253,9 +3231,18 @@
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-28T10:00:00+08:00",
+      "label": "10:00",
+      "total": 254000,
+      "platforms": {
+       "weibo": 254000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-28T05:25:23.008522+08:00",
+    "updatedAt": "2026-12-28T10:41:30.985062+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -3279,11 +3266,8 @@
     "douyin",
     "weibo"
    ],
-   "platformHeat": {
-    "weibo": 5000,
-    "douyin": 5000
-   },
-   "heat": 10000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "weibo",
@@ -18307,21 +18291,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 11,
-    "videos_skipped": 2,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "白小纯",
-     "童家堡"
-    ],
-    "cached": 794,
-    "fresh": 206,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 19.8,
@@ -18634,16 +18607,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-20T09:00:00+08:00",
-      "label": "09:00",
-      "total": 26044099,
-      "platforms": {
-       "weibo": 190000,
-       "news": 25854099
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-20T18:00:00+08:00",
       "label": "18:00",
       "total": 6309000,
@@ -18864,9 +18827,16 @@
        "douyin": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-28T10:00:00+08:00",
+      "label": "10:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-28T05:25:23.228683+08:00",
+    "updatedAt": "2026-12-28T10:41:31.354985+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -18891,10 +18861,9 @@
     "news"
    ],
    "platformHeat": {
-    "douyin": 5000,
-    "news": 5000
+    "news": 5240200
    },
-   "heat": 10000,
+   "heat": 5240200,
    "members": [
     {
      "platform": "douyin",
@@ -19338,20 +19307,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 5,
-    "videos_skipped": 66,
     "collected": 28,
-    "want": 1000,
-    "queries": [
-     "江西省委"
-    ],
-    "cached": 0,
-    "fresh": 28,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 10.7,
@@ -19616,15 +19575,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-20T09:00:00+08:00",
-      "label": "09:00",
-      "total": 10260000,
-      "platforms": {
-       "zhihu": 10260000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-20T18:00:00+08:00",
       "label": "18:00",
       "total": 61120000,
@@ -19840,9 +19790,18 @@
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-28T10:00:00+08:00",
+      "label": "10:00",
+      "total": 5240200,
+      "platforms": {
+       "news": 5240200
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-28T05:25:23.233445+08:00",
+    "updatedAt": "2026-12-28T10:41:31.376840+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -19866,11 +19825,8 @@
     "douyin",
     "news"
    ],
-   "platformHeat": {
-    "douyin": 5000,
-    "news": 5000
-   },
-   "heat": 10000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "douyin",
@@ -34294,25 +34250,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 91,
-    "videos_skipped": 282,
     "collected": 960,
-    "want": 1000,
-    "queries": [
-     "演唱会",
-     "小喇叭",
-     "王嘉尔",
-     "余承东",
-     "刘德华"
-    ],
-    "cached": 0,
-    "fresh": 960,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 1000,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 23.1,
@@ -34625,16 +34566,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-20T09:00:00+08:00",
-      "label": "09:00",
-      "total": 755000,
-      "platforms": {
-       "zhihu": 750000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-20T18:00:00+08:00",
       "label": "18:00",
       "total": 0,
@@ -34842,9 +34773,16 @@
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-28T10:00:00+08:00",
+      "label": "10:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-28T05:25:23.366469+08:00",
+    "updatedAt": "2026-12-28T10:41:31.603952+08:00",
     "measuredPoints": 24
    },
    "risk": {
