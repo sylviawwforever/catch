@@ -5543,7 +5543,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "小白自己承认的只对青稚敏感在意，只有易老师能步步打破这个白小纯。",
@@ -6767,7 +6767,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @selong :山东老家是吧[笑哭]",
