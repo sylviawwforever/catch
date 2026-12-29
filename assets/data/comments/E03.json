@@ -341,7 +341,7 @@
    "sentiment": "中性",
    "score": 0.6,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "直接放个路由器在车上[doge]",
@@ -698,7 +698,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "我是不理解哪些说一口气开500公里不上厕所的，貔貅吗？",
@@ -4608,7 +4608,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "车顶无人机绝对是个智障产品，我无人机直接车顶就能放飞，弄个仓故障失败率奇高不说，等于告诉所有人我带了无人机，贼麻烦",
@@ -5509,7 +5509,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @第一次勇敢牛牛 :他又不卖车，",
@@ -14570,7 +14570,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @谢邀_诊断同贵科 :最低配宾利添越落地应该360左右，还是不带选装的，选点配置能过400。而且问的是咬碎了，能买得起库里南么？bb版，落地900+。",
