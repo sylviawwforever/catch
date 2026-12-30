@@ -222,7 +222,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "还可以讲伊比利亚半岛（西班牙的事情为什么总是这么糟糕）",
@@ -494,7 +494,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "不是也得是 不是的也发展不起来[doge]",
@@ -732,7 +732,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @万物未生时 :赶紧翻了下我工牌，还好，我不是做梦",
@@ -851,7 +851,7 @@
    "sentiment": "中性",
    "score": -0.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @冲呀西瓜君 :一般总经理是国资委提，书记是行业主管部门。",

@@ -10,12 +10,8 @@
     "news",
     "zhihu"
    ],
-   "platformHeat": {
-    "douyin": 5000,
-    "zhihu": 5000,
-    "news": 5000
-   },
-   "heat": 15000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "douyin",
@@ -3003,20 +2999,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 12,
-    "videos_skipped": 55,
     "collected": 197,
-    "want": 1000,
-    "queries": [
-     "发生爆炸"
-    ],
-    "cached": 0,
-    "fresh": 197,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 13.2,
@@ -3329,15 +3315,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-21T20:00:00+08:00",
-      "label": "20:00",
-      "total": 5000,
-      "platforms": {
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-22T07:00:00+08:00",
       "label": "07:00",
       "total": 20288000,
@@ -3563,9 +3540,16 @@
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-30T11:00:00+08:00",
+      "label": "11:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-30T06:46:23.046940+08:00",
+    "updatedAt": "2026-12-30T11:16:12.212666+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -3590,10 +3574,9 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 5000,
-    "news": 25000
+    "news": 32707000
    },
-   "heat": 30000,
+   "heat": 32707000,
    "members": [
     {
      "platform": "zhihu",
@@ -14168,23 +14151,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 76,
-    "videos_skipped": 147,
     "collected": 701,
-    "want": 1000,
-    "queries": [
-     "特朗普",
-     "赖清德",
-     "转移视线"
-    ],
-    "cached": 392,
-    "fresh": 309,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 8,
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 10.8,
@@ -14497,15 +14467,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-21T20:00:00+08:00",
-      "label": "20:00",
-      "total": 113000,
-      "platforms": {
-       "news": 113000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-22T07:00:00+08:00",
       "label": "07:00",
       "total": 24581000,
@@ -14725,9 +14686,18 @@
        "news": 25000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-30T11:00:00+08:00",
+      "label": "11:00",
+      "total": 32707000,
+      "platforms": {
+       "news": 32707000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-30T06:46:23.131377+08:00",
+    "updatedAt": "2026-12-30T11:16:12.302024+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -14752,10 +14722,9 @@
     "weibo"
    ],
    "platformHeat": {
-    "weibo": 5000,
-    "news": 15000
+    "news": 5000
    },
-   "heat": 20000,
+   "heat": 5000,
    "members": [
     {
      "platform": "weibo",
@@ -17347,21 +17316,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 18,
-    "videos_skipped": 134,
     "collected": 170,
-    "want": 1000,
-    "queries": [
-     "国资委",
-     "负责人"
-    ],
-    "cached": 0,
-    "fresh": 170,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 9.4,
@@ -17666,15 +17624,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-21T20:00:00+08:00",
-      "label": "20:00",
-      "total": 5830000,
-      "platforms": {
-       "zhihu": 5830000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-22T07:00:00+08:00",
       "label": "07:00",
       "total": 3955000,
@@ -17888,9 +17837,18 @@
        "news": 15000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-30T11:00:00+08:00",
+      "label": "11:00",
+      "total": 5000,
+      "platforms": {
+       "news": 5000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-30T06:46:23.156344+08:00",
+    "updatedAt": "2026-12-30T11:16:12.336821+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -17915,10 +17873,10 @@
     "weibo"
    ],
    "platformHeat": {
-    "weibo": 5000,
-    "news": 5000
+    "douyin": 5000,
+    "news": 7231700
    },
-   "heat": 10000,
+   "heat": 7236700,
    "members": [
     {
      "platform": "weibo",
@@ -32942,22 +32900,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 45,
-    "videos_skipped": 133,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "羽绒服",
-     "露肚脐",
-     "遭吐槽"
-    ],
-    "cached": 703,
-    "fresh": 297,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 17.8,
@@ -33270,15 +33216,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-21T20:00:00+08:00",
-      "label": "20:00",
-      "total": 150000,
-      "platforms": {
-       "weibo": 150000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-22T07:00:00+08:00",
       "label": "07:00",
       "total": 1320000,
@@ -33485,9 +33422,19 @@
        "news": 5000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-30T11:00:00+08:00",
+      "label": "11:00",
+      "total": 7236700,
+      "platforms": {
+       "douyin": 5000,
+       "news": 7231700
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-30T06:46:23.315053+08:00",
+    "updatedAt": "2026-12-30T11:16:12.464678+08:00",
     "measuredPoints": 24
    },
    "risk": {
