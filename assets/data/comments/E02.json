@@ -7906,7 +7906,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "小米的卖的那么好，帐篷都是选配，你个无人机怎么敢的",
@@ -9351,7 +9351,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "俺手机用7年都没坏，和新的一样，就是现在小程序内存越来越大，除了常用的，其他都删除了",

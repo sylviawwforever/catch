@@ -1,15 +1,16 @@
 {
- "generatedAt": "2026-12-31T11:26:24.653134+08:00",
+ "generatedAt": "2026-12-31T20:54:17.146897+08:00",
  "issueDate": "2026-12-31",
  "issueNo": "041",
  "dateLabel": "2026 年 12 月 31 日",
  "weekday": "星期四",
  "mode": "hourly",
  "lastFullRun": "2026-12-31",
- "durationSec": 44.2,
+ "durationSec": 63.2,
  "platformStatus": {
   "weibo": {
-   "source": "tophub.today · weibo",
+   "source": "GitHub 每日热榜归档 · weibo（tophub 暂不可用）",
+   "fallback": true,
    "items": 50,
    "ok": true,
    "error": null,
@@ -17,8 +18,9 @@
    "emoji": "🐦"
   },
   "douyin": {
-   "source": "tophub.today · douyin",
-   "items": 44,
+   "source": "GitHub 每日热榜归档 · douyin（tophub 暂不可用）",
+   "fallback": true,
+   "items": 50,
    "ok": true,
    "error": null,
    "name": "抖音",
@@ -26,8 +28,8 @@
   },
   "xhs": {
    "source": "tophub 小红书热榜",
-   "items": 13,
-   "ok": true,
+   "items": 0,
+   "ok": false,
    "error": null,
    "needs_login": true,
    "note": "小红书 CLI 登录态已失效；执行 `xhs login` 可解锁真实笔记与评论抓取",
@@ -36,23 +38,25 @@
   },
   "x": {
    "source": "trends24.in · X 24h 趋势",
-   "items": 50,
-   "ok": true,
+   "items": 0,
+   "ok": false,
    "error": null,
    "name": "X",
    "emoji": "✳️"
   },
   "zhihu": {
-   "source": "tophub.today · zhihu",
-   "items": 50,
+   "source": "GitHub 每日热榜归档 · zhihu（tophub 暂不可用）",
+   "fallback": true,
+   "items": 25,
    "ok": true,
    "error": null,
    "name": "知乎",
    "emoji": "💡"
   },
   "news": {
-   "source": "tophub.today · news",
-   "items": 124,
+   "source": "GitHub 每日热榜归档 · news（tophub 暂不可用）",
+   "fallback": true,
+   "items": 50,
    "ok": true,
    "error": null,
    "name": "新闻",
@@ -70,14 +74,15 @@
  },
  "partial": true,
  "failedPlatforms": [
-  "xhs"
+  "xhs",
+  "x"
  ],
  "degradedPlatforms": [
   "xhs",
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2026-12-31T11:26:24.653199+08:00",
+  "generatedAt": "2026-12-31T20:54:17.146964+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
@@ -97,7 +102,7 @@
   "hotItems": 60,
   "events": 3,
   "comments": 1533,
-  "rawScanned": 331,
+  "rawScanned": 175,
   "slang": 2
  },
  "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"

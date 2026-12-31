@@ -1,17 +1,18 @@
 /* CATCH · 自动生成，请勿手工修改 —— 由 tools/build_site.py 装配 */
 window.CATCH_DATA = {
  "meta": {
-  "generatedAt": "2026-12-31T11:26:24.653134+08:00",
+  "generatedAt": "2026-12-31T20:54:17.146897+08:00",
   "issueDate": "2026-12-31",
   "issueNo": "041",
   "dateLabel": "2026 年 12 月 31 日",
   "weekday": "星期四",
   "mode": "hourly",
   "lastFullRun": "2026-12-31",
-  "durationSec": 44.2,
+  "durationSec": 63.2,
   "platformStatus": {
    "weibo": {
-    "source": "tophub.today · weibo",
+    "source": "GitHub 每日热榜归档 · weibo（tophub 暂不可用）",
+    "fallback": true,
     "items": 50,
     "ok": true,
     "error": null,
@@ -19,8 +20,9 @@ window.CATCH_DATA = {
     "emoji": "🐦"
    },
    "douyin": {
-    "source": "tophub.today · douyin",
-    "items": 44,
+    "source": "GitHub 每日热榜归档 · douyin（tophub 暂不可用）",
+    "fallback": true,
+    "items": 50,
     "ok": true,
     "error": null,
     "name": "抖音",
@@ -28,8 +30,8 @@ window.CATCH_DATA = {
    },
    "xhs": {
     "source": "tophub 小红书热榜",
-    "items": 13,
-    "ok": true,
+    "items": 0,
+    "ok": false,
     "error": null,
     "needs_login": true,
     "note": "小红书 CLI 登录态已失效；执行 `xhs login` 可解锁真实笔记与评论抓取",
@@ -38,23 +40,25 @@ window.CATCH_DATA = {
    },
    "x": {
     "source": "trends24.in · X 24h 趋势",
-    "items": 50,
-    "ok": true,
+    "items": 0,
+    "ok": false,
     "error": null,
     "name": "X",
     "emoji": "✳️"
    },
    "zhihu": {
-    "source": "tophub.today · zhihu",
-    "items": 50,
+    "source": "GitHub 每日热榜归档 · zhihu（tophub 暂不可用）",
+    "fallback": true,
+    "items": 25,
     "ok": true,
     "error": null,
     "name": "知乎",
     "emoji": "💡"
    },
    "news": {
-    "source": "tophub.today · news",
-    "items": 124,
+    "source": "GitHub 每日热榜归档 · news（tophub 暂不可用）",
+    "fallback": true,
+    "items": 50,
     "ok": true,
     "error": null,
     "name": "新闻",
@@ -72,14 +76,15 @@ window.CATCH_DATA = {
   },
   "partial": true,
   "failedPlatforms": [
-   "xhs"
+   "xhs",
+   "x"
   ],
   "degradedPlatforms": [
    "xhs",
    "bili"
   ],
   "freshness": {
-   "generatedAt": "2026-12-31T11:26:24.653199+08:00",
+   "generatedAt": "2026-12-31T20:54:17.146964+08:00",
    "maxExpectedAgeMinutes": 90,
    "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
   },
@@ -99,7 +104,7 @@ window.CATCH_DATA = {
    "hotItems": 60,
    "events": 3,
    "comments": 1533,
-   "rawScanned": 331,
+   "rawScanned": 175,
    "slang": 2
   },
   "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
@@ -107,240 +112,839 @@ window.CATCH_DATA = {
  "hotspots": {
   "text": [
    {
-    "title": "31国发言仅一国完全支持美国",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 10321000,
+    "title": "现在就出发",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
     "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%2331%E5%9B%BD%E5%8F%91%E8%A8%80%E4%BB%85%E4%B8%80%E5%9B%BD%E5%AE%8C%E5%85%A8%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9B%BD%23",
-    "board": "今日头条热榜",
+    "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91&t=31&band_rank=1&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
-     "发言",
-     "一国",
-     "完全",
-     "支持",
-     "美国"
+     "现在",
+     "出发"
     ]
    },
    {
-    "title": "小米 SU7 碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？",
+    "title": "总台央视跨年晚会来了",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "总台",
+     "跨年",
+     "晚会"
+    ]
+   },
+   {
+    "title": "南大碎尸案",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 9890000,
+    "heat": 0,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2121887157921118014",
-    "board": "知乎热榜",
+    "url": "https://www.zhihu.com/search?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "碎尸案"
+    ]
+   },
+   {
+    "title": "人社部明确2027年工资发放要求",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.toutiao.com/trending/7722066651323269683/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722066651323269683%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%98%8E%E7%A1%AE2027%E5%B9%B4%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E8%A6%81%E6%B1%82%22%7D&rank=&style_id=40132&topic_id=7722066651323269683",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "社部",
+     "明确",
+     "工资",
+     "发放",
+     "要求"
+    ]
+   },
+   {
+    "title": "美顺与长生作者没等到开播",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E4%BD%9C%E8%80%85%E6%B2%A1%E7%AD%89%E5%88%B0%E5%BC%80%E6%92%AD%23&t=31&band_rank=2&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "美顺",
+     "长生",
+     "作者",
+     "等到",
+     "开播"
+    ]
+   },
+   {
+    "title": "中方在安理会上驳斥美方造谣抹黑",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.douyin.com/search/%E4%B8%AD%E6%96%B9%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%8A%E9%A9%B3%E6%96%A5%E7%BE%8E%E6%96%B9%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "中方",
+     "安理会",
+     "驳斥",
+     "美方",
+     "造谣",
+     "抹黑"
+    ]
+   },
+   {
+    "title": "2027年手机国补正式退出",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "手机",
+     "国补",
+     "正式",
+     "退出"
+    ]
+   },
+   {
+    "title": "洪磊任外交部副部长",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.toutiao.com/trending/7725020768161038390/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725020768161038390%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%22%7D&rank=&style_id=40132&topic_id=7725020768161038390",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "洪磊任",
+     "外交部",
+     "部长"
+    ]
+   },
+   {
+    "title": "2027年这些新规将影响你我",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%23&t=31&band_rank=3&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "这些",
+     "新规",
+     "影响"
+    ]
+   },
+   {
+    "title": "明年“国补”继续",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E7%BB%A7%E7%BB%AD",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "明年",
+     "国补",
+     "继续"
+    ]
+   },
+   {
+    "title": "鸿茅药酒案当事人谭秦东医生去世",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "药酒",
+     "当事人",
+     "秦东",
+     "医生",
+     "去世"
+    ]
+   },
+   {
+    "title": "2026中国经济激活“大”的潜能",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.toutiao.com/article/7725008527659663906",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "中国",
+     "经济",
+     "激活",
+     "潜能"
+    ]
+   },
+   {
+    "title": "这种后背痛不是肩周炎是心梗",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97%23&t=31&band_rank=4&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "这种",
+     "背痛",
+     "肩周炎",
+     "心梗"
+    ]
+   },
+   {
+    "title": "后来就2027了",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.douyin.com/search/%E5%90%8E%E6%9D%A5%E5%B0%B12027%E4%BA%86",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "后来"
+    ]
+   },
+   {
+    "title": "外卖补贴十条落地",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.zhihu.com/search?q=%E5%A4%96%E5%8D%96%E8%A1%A5%E8%B4%B4%E5%8D%81%E6%9D%A1%E8%90%BD%E5%9C%B0",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "外卖",
+     "补贴",
+     "十条",
+     "落地"
+    ]
+   },
+   {
+    "title": "女子查出肺结节未复查2年后确诊肺癌",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.toutiao.com/trending/7725056162483372066/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725056162483372066%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%AD%90%E6%9F%A5%E5%87%BA%E8%82%BA%E7%BB%93%E8%8A%82%E6%9C%AA%E5%A4%8D%E6%9F%A52%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%22%7D&rank=&style_id=40132&topic_id=7725056162483372066",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "查出",
+     "结节",
+     "复查",
+     "确诊",
+     "肺癌"
+    ]
+   },
+   {
+    "title": "科技巨头承认破坏性扫描纸质书训练AI",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23&t=31&band_rank=5&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "科技",
+     "巨头",
+     "承认",
+     "破坏性",
+     "扫描",
+     "纸质",
+     "训练",
+     "AI"
+    ]
+   },
+   {
+    "title": "追梦结束14年勇士生涯",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "追梦",
+     "结束",
+     "勇士",
+     "生涯"
+    ]
+   },
+   {
+    "title": "未成年女生汤泉过夜遭陌生人爬床",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.zhihu.com/search?q=%E6%9C%AA%E6%88%90%E5%B9%B4%E5%A5%B3%E7%94%9F%E6%B1%A4%E6%B3%89%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E4%BA%BA%E7%88%AC%E5%BA%8A",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "未成年",
+     "女生",
+     "汤泉",
+     "过夜",
+     "陌生人",
+     "爬床"
+    ]
+   },
+   {
+    "title": "美国打古巴为什么日元先崩了",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.toutiao.com/trending/7724919221557136925/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724919221557136925%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7724919221557136925",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "美国",
+     "古巴",
+     "日元",
+     "先崩"
+    ]
+   },
+   {
+    "title": "董子健评论区现状",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E5%AD%90%E5%81%A5%E8%AF%84%E8%AE%BA%E5%8C%BA%E7%8E%B0%E7%8A%B6&t=31&band_rank=6&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "董子",
+     "评论",
+     "现状"
+    ]
+   },
+   {
+    "title": "古巴驻华大使感谢中方支持",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E6%84%9F%E8%B0%A2%E4%B8%AD%E6%96%B9%E6%94%AF%E6%8C%81",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "古巴",
+     "驻华大使",
+     "感谢",
+     "中方",
+     "支持"
+    ]
+   },
+   {
+    "title": "鸿茅药酒官网疑被黑",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E7%96%91%E8%A2%AB%E9%BB%91",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "药酒",
+     "官网疑"
+    ]
+   },
+   {
+    "title": "优质蛋白食物第一名是什么",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://www.toutiao.com/trending/7724765203502350898/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724765203502350898%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%98%E8%B4%A8%E8%9B%8B%E7%99%BD%E9%A3%9F%E7%89%A9%E7%AC%AC%E4%B8%80%E5%90%8D%E6%98%AF%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7724765203502350898",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "优质",
+     "蛋白",
+     "食物",
+     "第一名"
+    ]
+   },
+   {
+    "title": "蒙淇淇为孙怡发声",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%92%99%E6%B7%87%E6%B7%87%E4%B8%BA%E5%AD%99%E6%80%A1%E5%8F%91%E5%A3%B0%23&t=31&band_rank=7&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "蒙淇淇为",
+     "孙怡",
+     "发声"
+    ]
+   },
+   {
+    "title": "展示我的跨年穿搭",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "展示"
+    ]
+   },
+   {
+    "title": "彭博称中国AI正经历至暗时刻",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.zhihu.com/search?q=%E5%BD%AD%E5%8D%9A%E7%A7%B0%E4%B8%AD%E5%9B%BDAI%E6%AD%A3%E7%BB%8F%E5%8E%86%E8%87%B3%E6%9A%97%E6%97%B6%E5%88%BB",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "彭博称",
+     "中国",
+     "AI",
+     "经历",
+     "至暗",
+     "时刻"
+    ]
+   },
+   {
+    "title": "春晚为什么再次选择广州",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.toutiao.com/trending/7725004823338159670/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725004823338159670%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%98%A5%E6%99%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E5%86%8D%E6%AC%A1%E9%80%89%E6%8B%A9%E5%B9%BF%E5%B7%9E%22%7D&rank=&style_id=40132&topic_id=7725004823338159670",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "春晚",
+     "再次",
+     "选择",
+     "广州"
+    ]
+   },
+   {
+    "title": "许晴快58岁了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E6%99%B4%E5%BF%AB58%E5%B2%81%E4%BA%86%23&t=31&band_rank=8&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "许晴快"
+    ]
+   },
+   {
+    "title": "听永乐大钟108响迎新年",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.douyin.com/search/%E5%90%AC%E6%B0%B8%E4%B9%90%E5%A4%A7%E9%92%9F108%E5%93%8D%E8%BF%8E%E6%96%B0%E5%B9%B4",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "永乐",
+     "大钟",
+     "迎新年"
+    ]
+   },
+   {
+    "title": "大黎曼猜想",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.zhihu.com/search?q=%E5%A4%A7%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "黎曼",
+     "猜想"
+    ]
+   },
+   {
+    "title": "中国第三个800公里地铁城市来了",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.toutiao.com/trending/7725012934664916523/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725012934664916523%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E4%B8%AA800%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E6%9D%A5%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7725012934664916523",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "中国",
+     "第三个",
+     "公里",
+     "地铁",
+     "城市"
+    ]
+   },
+   {
+    "title": "越来越多攻击者尝试入侵银行系统",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F%23&t=31&band_rank=9&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "越来越",
+     "攻击者",
+     "尝试",
+     "入侵",
+     "银行",
+     "系统"
+    ]
+   },
+   {
+    "title": "浓眉加盟勇士",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "浓眉",
+     "加盟",
+     "勇士"
+    ]
+   },
+   {
+    "title": "特朗普称对古巴打击完全成功",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "特朗普",
+     "古巴",
+     "打击",
+     "完全",
+     "成功"
+    ]
+   },
+   {
+    "title": "特朗普抱怨自己做什么都得不到认可",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.toutiao.com/trending/7725048576061833754/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725048576061833754%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%B1%E6%80%A8%E8%87%AA%E5%B7%B1%E5%81%9A%E4%BB%80%E4%B9%88%E9%83%BD%E5%BE%97%E4%B8%8D%E5%88%B0%E8%AE%A4%E5%8F%AF%22%7D&rank=&style_id=40132&topic_id=7725048576061833754",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "特朗普",
+     "抱怨",
+     "自己",
+     "得不到",
+     "认可"
+    ]
+   },
+   {
+    "title": "小米机器人洗衣叠衣超25分钟",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B4%97%E8%A1%A3%E5%8F%A0%E8%A1%A3%E8%B6%8525%E5%88%86%E9%92%9F&t=31&band_rank=10&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "小米",
-     "SU7",
-     "碰撞",
-     "测试",
-     "博主",
-     "原来",
-     "是翔翔",
-     "获刑"
+     "机器人",
+     "洗衣",
+     "叠衣超",
+     "分钟"
     ]
    },
    {
-    "title": "新年贺词里的中国",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 1174000,
-    "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-    "board": "微博热搜榜",
-    "tokens": [
-     "新年贺词",
-     "中国"
-    ]
-   },
-   {
-    "title": "2027请继续和我续火花！”武警贵州总队某支队近日组织喷火器实喷训练，紧贴实战标准，检验喷火器手专业实操水平。",
+    "title": "2027KPL春季赛开战",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 1,
-    "url": "https://www.douyin.com/video/7724246246113709348",
-    "board": "抖音视频总榜",
+    "rank": 10,
+    "url": "https://www.douyin.com/search/2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%BC%80%E6%88%98",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "继续",
-     "我续",
-     "火花",
-     "武警",
-     "贵州",
-     "总队",
-     "支队",
-     "近日"
+     "2027KPL",
+     "春季",
+     "开战"
     ]
    },
    {
-    "title": "用万能旅行拍照姿势美美出片",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-    "board": "小红书热榜",
-    "tokens": [
-     "万能",
-     "旅行",
-     "拍照",
-     "姿势",
-     "美美",
-     "出片"
-    ]
-   },
-   {
-    "title": "Utah",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://twitter.com/search?q=Utah",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Utah"
-    ]
-   },
-   {
-    "title": "金正恩：中国国际地位提升鼓舞朝鲜",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 9338000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "金正恩",
-     "中国",
-     "国际",
-     "地位",
-     "提升",
-     "鼓舞",
-     "朝鲜"
-    ]
-   },
-   {
-    "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的 Gemini 权重是随机数？",
+    "title": "蒙古国79%国土遭白灾覆盖",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6020000,
-    "rank": 2,
-    "url": "https://www.zhihu.com/question/2121637234361364601",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.zhihu.com/search?q=%E8%92%99%E5%8F%A4%E5%9B%BD79%%E5%9B%BD%E5%9C%9F%E9%81%AD%E7%99%BD%E7%81%BE%E8%A6%86%E7%9B%96",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "看待",
-     "谷歌",
-     "代码",
-     "被盗",
-     "Hugging",
-     "Face",
-     "疑似",
-     "泄露"
+     "蒙古国",
+     "79%",
+     "国土",
+     "遭白灾",
+     "覆盖"
     ]
    },
    {
-    "title": "吴宜泽成为世界第一后的采访",
+    "title": "学者：中美博弈中方还有两王炸没出",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.toutiao.com/trending/7725039735814491674/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725039735814491674%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AD%A6%E8%80%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%8D%9A%E5%BC%88%E4%B8%AD%E6%96%B9%E8%BF%98%E6%9C%89%E4%B8%A4%E7%8E%8B%E7%82%B8%E6%B2%A1%E5%87%BA%22%7D&rank=&style_id=40132&topic_id=7725039735814491674",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "学者",
+     "博弈",
+     "中方",
+     "还有",
+     "两王炸",
+     "没出"
+    ]
+   },
+   {
+    "title": "吴宜泽这是承认了吗",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 1174000,
-    "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E5%90%8E%E7%9A%84%E9%87%87%E8%AE%BF",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E8%BF%99%E6%98%AF%E6%89%BF%E8%AE%A4%E4%BA%86%E5%90%97%23&t=31&band_rank=11&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "吴宜泽",
-     "成为",
-     "世界",
-     "第一",
-     "采访"
+     "承认"
     ]
    },
    {
-    "title": "潮汕蚝烙咪也喜欢吃。#蚵仔煎 #偷吃 #被抓包 #搞笑",
+    "title": "愤怒的小鸟游戏上线",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 2,
-    "url": "https://www.douyin.com/video/7723847721681062031",
-    "board": "抖音视频总榜",
+    "rank": 11,
+    "url": "https://www.douyin.com/search/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F%E6%B8%B8%E6%88%8F%E4%B8%8A%E7%BA%BF",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "潮汕",
-     "喜欢",
-     "偷吃",
-     "搞笑"
+     "愤怒",
+     "小鸟",
+     "游戏",
+     "上线"
     ]
    },
    {
-    "title": "我拍到了海鸥雨",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "海鸥"
-    ]
-   },
-   {
-    "title": "Mensah",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://twitter.com/search?q=Mensah",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Mensah"
-    ]
-   },
-   {
-    "title": "回眸2026中国人的文化生活蒸蒸日上",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 8450000,
-    "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%9E%E7%9C%B82026%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB%E8%92%B8%E8%92%B8%E6%97%A5%E4%B8%8A%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "回眸",
-     "中国",
-     "文化",
-     "生活",
-     "蒸蒸日上"
-    ]
-   },
-   {
-    "title": "动保组织称白虎宫百万吞咽功能受损，且伤害或不可逆，单从视频能判断出它目前的健康情况如何吗？",
+    "title": "孙怡回应与吴宜泽恋情",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 5910000,
-    "rank": 3,
-    "url": "https://www.zhihu.com/question/2121610130521453293",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.zhihu.com/search?q=%E5%AD%99%E6%80%A1%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "动保",
-     "组织",
-     "白虎",
-     "百万",
-     "吞咽",
-     "功能",
-     "受损",
-     "伤害"
+     "孙怡",
+     "吴宜泽",
+     "恋情"
+    ]
+   },
+   {
+    "title": "湖南耒阳供水注入有害物质”系谣言",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.toutiao.com/trending/7725031833783500863/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725031833783500863%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80%22%7D&rank=&style_id=40132&topic_id=7725031833783500863",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "湖南",
+     "耒阳",
+     "供水",
+     "注入",
+     "有害物质",
+     "谣言"
+    ]
+   },
+   {
+    "title": "爆料人还在锤孙怡",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%88%86%E6%96%99%E4%BA%BA%E8%BF%98%E5%9C%A8%E9%94%A4%E5%AD%99%E6%80%A1%23&t=31&band_rank=12&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "爆料",
+     "孙怡"
+    ]
+   },
+   {
+    "title": "原来跨年许愿真的有用",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.douyin.com/search/%E5%8E%9F%E6%9D%A5%E8%B7%A8%E5%B9%B4%E8%AE%B8%E6%84%BF%E7%9C%9F%E7%9A%84%E6%9C%89%E7%94%A8",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "原来",
+     "跨年",
+     "许愿",
+     "真的",
+     "有用"
+    ]
+   },
+   {
+    "title": "教师遭多名学生围堵霸凌",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.zhihu.com/search?q=%E6%95%99%E5%B8%88%E9%81%AD%E5%A4%9A%E5%90%8D%E5%AD%A6%E7%94%9F%E5%9B%B4%E5%A0%B5%E9%9C%B8%E5%87%8C",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "教师",
+     "多名",
+     "学生",
+     "围堵",
+     "霸凌"
+    ]
+   },
+   {
+    "title": "新人在海底捞花2.2万办40桌婚宴",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.toutiao.com/trending/7722079876047700518/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2212%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722079876047700518%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E%E8%8A%B12.2%E4%B8%87%E5%8A%9E40%E6%A1%8C%E5%A9%9A%E5%AE%B4%22%7D&rank=&style_id=40132&topic_id=7722079876047700518",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "新人",
+     "海底",
+     "捞花",
+     "2.2",
+     "万办",
+     "婚宴"
+    ]
+   },
+   {
+    "title": "拿外卖没穿衣服被机器人拍",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://s.weibo.com/weibo?q=%E6%8B%BF%E5%A4%96%E5%8D%96%E6%B2%A1%E7%A9%BF%E8%A1%A3%E6%9C%8D%E8%A2%AB%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8B%8D&t=31&band_rank=13&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "外卖",
+     "穿衣服",
+     "机器人"
+    ]
+   },
+   {
+    "title": "湖南耒阳供水注入有害物质系谣言",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E7%B3%BB%E8%B0%A3%E8%A8%80",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "湖南",
+     "耒阳",
+     "供水",
+     "注入",
+     "有害物质",
+     "谣言"
+    ]
+   },
+   {
+    "title": "港媒曝香港禁止尊界V800入境",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.zhihu.com/search?q=%E6%B8%AF%E5%AA%92%E6%9B%9D%E9%A6%99%E6%B8%AF%E7%A6%81%E6%AD%A2%E5%B0%8A%E7%95%8CV800%E5%85%A5%E5%A2%83",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "港媒",
+     "香港",
+     "禁止",
+     "尊界",
+     "V800",
+     "入境"
+    ]
+   },
+   {
+    "title": "兰州监狱服刑者被打后死亡案终审落槌",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.toutiao.com/trending/7724919221974008329/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2212%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724919221974008329%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%85%B0%E5%B7%9E%E7%9B%91%E7%8B%B1%E6%9C%8D%E5%88%91%E8%80%85%E8%A2%AB%E6%89%93%E5%90%8E%E6%AD%BB%E4%BA%A1%E6%A1%88%E7%BB%88%E5%AE%A1%E8%90%BD%E6%A7%8C%22%7D&rank=&style_id=40132&topic_id=7724919221974008329",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "兰州",
+     "监狱",
+     "服刑",
+     "打后",
+     "死亡",
+     "终审",
+     "落槌"
     ]
    },
    {
@@ -348,10 +952,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 843000,
-    "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=14&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "金价",
      "专柜",
@@ -359,1154 +963,954 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "就让他写个作业，还给我整这一出😰",
+    "title": "年末将至请健康请幸福请顺利",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 3,
-    "url": "https://www.douyin.com/video/7723961837167214312",
-    "board": "抖音视频总榜",
+    "rank": 14,
+    "url": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "就让",
-     "写个",
-     "作业",
-     "还给",
-     "我整",
-     "一出"
+     "年末",
+     "健康",
+     "幸福",
+     "顺利"
     ]
    },
    {
-    "title": "超日常美食教程速来get",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
-    "board": "小红书热榜",
-    "tokens": [
-     "日常",
-     "美食",
-     "教程",
-     "速来",
-     "get"
-    ]
-   },
-   {
-    "title": "Dampier",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://twitter.com/search?q=Dampier",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Dampier"
-    ]
-   },
-   {
-    "title": "总书记的2026 一言一行的力量",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904700,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E8%A8%80%E4%B8%80%E8%A1%8C%E7%9A%84%E5%8A%9B%E9%87%8F&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "总书记",
-     "一言一行",
-     "力量"
-    ]
-   },
-   {
-    "title": "外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？",
+    "title": "小米SU7碰撞测试博主获刑",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3390000,
-    "rank": 4,
-    "url": "https://www.zhihu.com/question/2121698745054262896",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.zhihu.com/search?q=%E5%B0%8F%E7%B1%B3SU7%E7%A2%B0%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
+     "小米",
+     "SU7",
+     "碰撞",
+     "测试",
+     "博主",
+     "获刑"
+    ]
+   },
+   {
+    "title": "多国提醒民众备现金意味着什么",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.toutiao.com/trending/7725010041522897434/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725010041522897434%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7725010041522897434",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "提醒",
+     "民众",
+     "现金",
+     "意味着"
+    ]
+   },
+   {
+    "title": "前经纪人回应金晨人品",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%89%8D%E7%BB%8F%E7%BA%AA%E4%BA%BA%E5%9B%9E%E5%BA%94%E9%87%91%E6%99%A8%E4%BA%BA%E5%93%81%23&t=31&band_rank=15&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "经纪人",
+     "金晨",
+     "人品"
+    ]
+   },
+   {
+    "title": "再见2026你好2027",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.douyin.com/search/%E5%86%8D%E8%A7%812026%E4%BD%A0%E5%A5%BD2027",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "再见",
+     "你好"
+    ]
+   },
+   {
+    "title": "孙怡回应与吴宜泽恋情否认当小三",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.zhihu.com/search?q=%E5%AD%99%E6%80%A1%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85%E5%90%A6%E8%AE%A4%E5%BD%93%E5%B0%8F%E4%B8%89",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "孙怡",
+     "吴宜泽",
+     "恋情",
+     "否认",
+     "当小三"
+    ]
+   },
+   {
+    "title": "美团外卖淘宝闪购分别被罚200万",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.toutiao.com/trending/7724930664157790771/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724930664157790771%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E5%88%86%E5%88%AB%E8%A2%AB%E7%BD%9A200%E4%B8%87%22%7D&rank=&style_id=40132&topic_id=7724930664157790771",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "美团",
      "外卖",
-     "补贴",
-     "十条",
-     "落地",
-     "平台",
-     "不得",
-     "强制",
-     "商家"
-    ]
-   },
-   {
-    "title": "九张海报看见非遗中国",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 692000,
-    "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%BC%A0%E6%B5%B7%E6%8A%A5%E7%9C%8B%E8%A7%81%E9%9D%9E%E9%81%97%E4%B8%AD%E5%9B%BD",
-    "board": "微博热搜榜",
-    "tokens": [
-     "九张",
-     "海报",
-     "看见",
-     "非遗",
-     "中国"
-    ]
-   },
-   {
-    "title": "宝宝辅食日常",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.douyin.com/video/7724613676732463529",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "宝宝",
-     "辅食",
-     "日常"
-    ]
-   },
-   {
-    "title": "你可以永远相信赛里木湖的美景",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
-    "board": "小红书热榜",
-    "tokens": [
-     "永远",
-     "相信",
-     "赛里木湖",
-     "美景"
-    ]
-   },
-   {
-    "title": "Grok 5",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://twitter.com/search?q=Grok%205",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Grok"
-    ]
-   },
-   {
-    "title": "地表最强“跨年CP”",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7809100,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%BA%E2%80%9C%E8%B7%A8%E5%B9%B4CP%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "地表",
-     "最强",
-     "跨年",
-     "CP"
-    ]
-   },
-   {
-    "title": "如何评价清华近 10 届特奖公开论文核查报告：47.9% 有严重问题，23.6% 开源代码与正文矛盾？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2350000,
-    "rank": 5,
-    "url": "https://www.zhihu.com/question/2121661885879788240",
-    "board": "知乎热榜",
-    "tokens": [
-     "评价",
-     "清华",
-     "特奖",
-     "公开",
-     "论文",
-     "核查",
-     "报告",
-     "47.9%"
-    ]
-   },
-   {
-    "title": "新手宝妈的AI育儿师阿福",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 410000,
-    "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E6%89%8B%E5%AE%9D%E5%A6%88%E7%9A%84AI%E8%82%B2%E5%84%BF%E5%B8%88%E9%98%BF%E7%A6%8F",
-    "board": "微博热搜榜",
-    "tokens": [
-     "新手",
-     "宝妈",
-     "AI",
-     "育儿",
-     "师阿福"
-    ]
-   },
-   {
-    "title": "约炮和嫖娼有什么区别？很多人一直没搞懂 #法律科普 #治安管理处罚法 #法律知识 #情景演绎 #法律常识",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.douyin.com/video/7724328981436124454",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "约炮",
-     "嫖娼",
-     "区别",
-     "很多",
-     "一直",
-     "搞懂",
-     "法律",
-     "科普"
-    ]
-   },
-   {
-    "title": "我的家庭旅行更像是打副本",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
-    "board": "小红书热榜",
-    "tokens": [
-     "家庭",
-     "旅行",
-     "像是",
-     "副本"
-    ]
-   },
-   {
-    "title": "Miami",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://twitter.com/search?q=Miami",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Miami"
-    ]
-   },
-   {
-    "title": "策划小米SU7对撞测试博主获刑",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7713700,
-    "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E7%AD%96%E5%88%92%E5%B0%8F%E7%B1%B3SU7%E5%AF%B9%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "策划",
-     "小米",
-     "SU7",
-     "对撞",
-     "测试",
-     "博主",
-     "获刑"
-    ]
-   },
-   {
-    "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2210000,
-    "rank": 6,
-    "url": "https://www.zhihu.com/question/2121886807457521907",
-    "board": "知乎热榜",
-    "tokens": [
-     "纽约时报",
-     "Grok",
-     "秘密",
-     "蒸馏",
-     "Claude",
-     "模型",
-     "一年",
-     "马斯克"
-    ]
-   },
-   {
-    "title": "华为Mate90系列降价",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 410000,
-    "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BAMate90%E7%B3%BB%E5%88%97%E9%99%8D%E4%BB%B7",
-    "board": "微博热搜榜",
-    "tokens": [
-     "华为",
-     "Mate90",
-     "系列",
-     "降价"
-    ]
-   },
-   {
-    "title": "请我吃吧！#肯德基 #元旦#灭霸",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.douyin.com/video/7724655142729003657",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "肯德基",
-     "元旦",
-     "灭霸"
-    ]
-   },
-   {
-    "title": "原来古诗词里的河南真的存在",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "原来",
-     "古诗词",
-     "河南",
-     "真的",
-     "存在"
-    ]
-   },
-   {
-    "title": "Wayshawn Parker",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://twitter.com/search?q=Wayshawn%20Parker",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Wayshawn",
-     "Parker"
-    ]
-   },
-   {
-    "title": "三毛演员孟智超直言收入不够生活",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7646000,
-    "rank": 12,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%89%E6%AF%9B%E6%BC%94%E5%91%98%E5%AD%9F%E6%99%BA%E8%B6%85%E7%9B%B4%E8%A8%80%E6%94%B6%E5%85%A5%E4%B8%8D%E5%A4%9F%E7%94%9F%E6%B4%BB%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "三毛",
-     "演员",
-     "孟智超",
-     "直言",
-     "收入",
-     "不够",
-     "生活"
-    ]
-   },
-   {
-    "title": "美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2070000,
-    "rank": 7,
-    "url": "https://www.zhihu.com/question/2121588134894950310",
-    "board": "知乎热榜",
-    "tokens": [
-     "美国",
-     "古巴",
-     "本土",
-     "发起",
-     "军事行动",
-     "传统",
-     "避险",
-     "货币"
-    ]
-   },
-   {
-    "title": "2027江苏卫视跨年节目单官宣",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 350000,
-    "rank": 7,
-    "url": "https://s.weibo.com/weibo?q=2027%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95%E5%AE%98%E5%AE%A3",
-    "board": "微博热搜榜",
-    "tokens": [
-     "江苏",
-     "卫视",
-     "跨年",
-     "节目单",
-     "官宣"
-    ]
-   },
-   {
-    "title": "只要自己够懒 就没有懒孩子！！ 以前是:妈妈早起送我去上学 现在是：娃早起自己去上学 时代红利被00后占完了😁😁#送娃上学日常 #跑腿 #萌娃日常 #上学日常 #抽象艺术",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 7,
-    "url": "https://www.douyin.com/video/7724332326789248678",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "只要",
-     "自己",
-     "孩子",
-     "以前",
-     "妈妈",
-     "早起",
-     "上学",
-     "现在"
-    ]
-   },
-   {
-    "title": "蒸出了奶香爆米花馒头",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 7,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4",
-    "board": "小红书热榜",
-    "tokens": [
-     "蒸出",
-     "奶香",
-     "爆米花",
-     "馒头"
-    ]
-   },
-   {
-    "title": "Lightfoot",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 7,
-    "url": "https://twitter.com/search?q=Lightfoot",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Lightfoot"
-    ]
-   },
-   {
-    "title": "2027“国补”政策更精准更有温度",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7616300,
-    "rank": 4,
-    "url": "https://www.baidu.com/s?wd=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "国补",
-     "政策",
-     "精准",
-     "温度"
-    ]
-   },
-   {
-    "title": "如何评价周杰伦 12 月 30 日零点发布的新的单曲《摇滚圣徒》？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1590000,
-    "rank": 8,
-    "url": "https://www.zhihu.com/question/2121402981476198076",
-    "board": "知乎热榜",
-    "tokens": [
-     "评价",
-     "周杰伦",
-     "零点",
-     "单曲",
-     "摇滚",
-     "圣徒"
-    ]
-   },
-   {
-    "title": "策划小米SU7对撞测试博主获刑",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 349000,
-    "rank": 8,
-    "url": "https://s.weibo.com/weibo?q=%E7%AD%96%E5%88%92%E5%B0%8F%E7%B1%B3SU7%E5%AF%B9%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91",
-    "board": "微博热搜榜",
-    "tokens": [
-     "策划",
-     "小米",
-     "SU7",
-     "对撞",
-     "测试",
-     "博主",
-     "获刑"
-    ]
-   },
-   {
-    "title": "绷得住的来#大学生认真听课挑战 #期末英语口语考试",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 8,
-    "url": "https://www.douyin.com/video/7724625813862210981",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "绷得",
-     "大学生",
-     "认真",
-     "听课",
-     "挑战",
-     "期末",
-     "英语口语",
-     "考试"
-    ]
-   },
-   {
-    "title": "这可能是江西最被低估的一座山",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 8,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E5%8F%AF%E8%83%BD%E6%98%AF%E6%B1%9F%E8%A5%BF%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E5%BA%A7%E5%B1%B1",
-    "board": "小红书热榜",
-    "tokens": [
-     "可能",
-     "江西",
-     "低估",
-     "一座"
-    ]
-   },
-   {
-    "title": "Happy New Year",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 8,
-    "url": "https://twitter.com/search?q=Happy%20New%20Year",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Happy",
-     "New",
-     "Year"
-    ]
-   },
-   {
-    "title": "华为Mate90系列降价",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7523200,
-    "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BAMate90%E7%B3%BB%E5%88%97%E9%99%8D%E4%BB%B7&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "华为",
-     "Mate90",
-     "系列",
-     "降价"
-    ]
-   },
-   {
-    "title": "如何看待「大查理论」趋势？你认为对科研来说是好事还是坏事？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1510000,
-    "rank": 9,
-    "url": "https://www.zhihu.com/question/2121248663334938543",
-    "board": "知乎热榜",
-    "tokens": [
-     "看待",
-     "大查",
-     "理论",
-     "趋势",
-     "科研",
-     "来说",
-     "好事",
-     "坏事"
-    ]
-   },
-   {
-    "title": "从跨年疯到元旦 连疯两天就等你",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 349000,
-    "rank": 9,
-    "url": "https://s.weibo.com/weibo?q=%E4%BB%8E%E8%B7%A8%E5%B9%B4%E7%96%AF%E5%88%B0%E5%85%83%E6%97%A6+%E8%BF%9E%E7%96%AF%E4%B8%A4%E5%A4%A9%E5%B0%B1%E7%AD%89%E4%BD%A0",
-    "board": "微博热搜榜",
-    "tokens": [
-     "疯到",
-     "元旦",
-     "两天"
-    ]
-   },
-   {
-    "title": "我就说一口水的量怎么半个小时都没烧开……拿起来一看…………………….我想了一辈子都没想通，我的身份证为什么在我锅下面….……#大学生干饭日常",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 9,
-    "url": "https://www.douyin.com/video/7724263033678118641",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "一口",
-     "半个",
-     "小时",
-     "烧开",
-     "起来",
-     "一看",
-     "一辈子",
-     "没想通"
-    ]
-   },
-   {
-    "title": "海边日落赴一场温柔约会",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 9,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E8%BE%B9%E6%97%A5%E8%90%BD%E8%B5%B4%E4%B8%80%E5%9C%BA%E6%B8%A9%E6%9F%94%E7%BA%A6%E4%BC%9A",
-    "board": "小红书热榜",
-    "tokens": [
-     "海边",
-     "日落",
-     "一场",
-     "温柔",
-     "约会"
-    ]
-   },
-   {
-    "title": "Lyle",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 9,
-    "url": "https://twitter.com/search?q=Lyle",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Lyle"
-    ]
-   },
-   {
-    "title": "2027 你有哪些愿望",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7424900,
-    "rank": 6,
-    "url": "https://www.baidu.com/s?wd=2027+%E4%BD%A0%E6%9C%89%E5%93%AA%E4%BA%9B%E6%84%BF%E6%9C%9B&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "愿望"
-    ]
-   },
-   {
-    "title": "如果给自己颁一个 2026 年度大奖，奖项名称由你自己决定，你会给自己颁什么奖？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 1370000,
-    "rank": 10,
-    "url": "https://www.zhihu.com/question/2113671823065878859",
-    "board": "知乎热榜",
-    "tokens": [
-     "如果",
-     "自己",
-     "年度",
-     "大奖",
-     "奖项",
-     "名称",
-     "自己",
-     "决定"
-    ]
-   },
-   {
-    "title": "跨年节目单",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 349000,
-    "rank": 10,
-    "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95",
-    "board": "微博热搜榜",
-    "tokens": [
-     "跨年",
-     "节目单"
-    ]
-   },
-   {
-    "title": "陆总的占有欲，已经到了这种地步了吗？！温栀恐怕做梦都想不到，自己嫁了个什么玩意儿……#陆总离婚怎么还自动续约 #AI漫剧 #沙雕花絮 #霸总文学 #甜宠轻喜剧",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 10,
-    "url": "https://www.douyin.com/video/7724605671170073499",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "陆总",
-     "占有欲",
-     "这种",
-     "地步",
-     "温栀",
-     "恐怕",
-     "做梦",
-     "想不到"
-    ]
-   },
-   {
-    "title": "我创造了新型遛狗法",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 10,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E5%88%9B%E9%80%A0%E4%BA%86%E6%96%B0%E5%9E%8B%E9%81%9B%E7%8B%97%E6%B3%95",
-    "board": "小红书热榜",
-    "tokens": [
-     "创造",
-     "新型",
-     "遛狗"
-    ]
-   },
-   {
-    "title": "Utes",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 10,
-    "url": "https://twitter.com/search?q=Utes",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Utes"
+     "淘宝",
+     "闪购",
+     "分别"
     ]
    }
   ],
   "ranking": [
    {
-    "title": "31国发言仅一国完全支持美国",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 10321000,
+    "title": "现在就出发",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
     "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%2331%E5%9B%BD%E5%8F%91%E8%A8%80%E4%BB%85%E4%B8%80%E5%9B%BD%E5%AE%8C%E5%85%A8%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9B%BD%23",
-    "board": "今日头条热榜",
+    "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91&t=31&band_rank=1&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
-     "发言",
-     "一国",
-     "完全",
-     "支持",
-     "美国"
+     "现在",
+     "出发"
     ]
    },
    {
-    "title": "小米 SU7 碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？",
+    "title": "总台央视跨年晚会来了",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.douyin.com/search/%E6%80%BB%E5%8F%B0%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%9D%A5%E4%BA%86",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "总台",
+     "跨年",
+     "晚会"
+    ]
+   },
+   {
+    "title": "南大碎尸案",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 9890000,
+    "heat": 0,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2121887157921118014",
-    "board": "知乎热榜",
+    "url": "https://www.zhihu.com/search?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "碎尸案"
+    ]
+   },
+   {
+    "title": "人社部明确2027年工资发放要求",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 1,
+    "url": "https://www.toutiao.com/trending/7722066651323269683/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722066651323269683%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%98%8E%E7%A1%AE2027%E5%B9%B4%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E8%A6%81%E6%B1%82%22%7D&rank=&style_id=40132&topic_id=7722066651323269683",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "社部",
+     "明确",
+     "工资",
+     "发放",
+     "要求"
+    ]
+   },
+   {
+    "title": "美顺与长生作者没等到开播",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E4%BD%9C%E8%80%85%E6%B2%A1%E7%AD%89%E5%88%B0%E5%BC%80%E6%92%AD%23&t=31&band_rank=2&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "美顺",
+     "长生",
+     "作者",
+     "等到",
+     "开播"
+    ]
+   },
+   {
+    "title": "中方在安理会上驳斥美方造谣抹黑",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.douyin.com/search/%E4%B8%AD%E6%96%B9%E5%9C%A8%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%8A%E9%A9%B3%E6%96%A5%E7%BE%8E%E6%96%B9%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "中方",
+     "安理会",
+     "驳斥",
+     "美方",
+     "造谣",
+     "抹黑"
+    ]
+   },
+   {
+    "title": "2027年手机国补正式退出",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.zhihu.com/search?q=2027%E5%B9%B4%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E6%AD%A3%E5%BC%8F%E9%80%80%E5%87%BA",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "手机",
+     "国补",
+     "正式",
+     "退出"
+    ]
+   },
+   {
+    "title": "洪磊任外交部副部长",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 2,
+    "url": "https://www.toutiao.com/trending/7725020768161038390/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725020768161038390%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%22%7D&rank=&style_id=40132&topic_id=7725020768161038390",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "洪磊任",
+     "外交部",
+     "部长"
+    ]
+   },
+   {
+    "title": "2027年这些新规将影响你我",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%23&t=31&band_rank=3&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "这些",
+     "新规",
+     "影响"
+    ]
+   },
+   {
+    "title": "明年“国补”继续",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.douyin.com/search/%E6%98%8E%E5%B9%B4%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E7%BB%A7%E7%BB%AD",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "明年",
+     "国补",
+     "继续"
+    ]
+   },
+   {
+    "title": "鸿茅药酒案当事人谭秦东医生去世",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E6%A1%88%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "药酒",
+     "当事人",
+     "秦东",
+     "医生",
+     "去世"
+    ]
+   },
+   {
+    "title": "2026中国经济激活“大”的潜能",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 3,
+    "url": "https://www.toutiao.com/article/7725008527659663906",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "中国",
+     "经济",
+     "激活",
+     "潜能"
+    ]
+   },
+   {
+    "title": "这种后背痛不是肩周炎是心梗",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%BF%99%E7%A7%8D%E5%90%8E%E8%83%8C%E7%97%9B%E4%B8%8D%E6%98%AF%E8%82%A9%E5%91%A8%E7%82%8E%E6%98%AF%E5%BF%83%E6%A2%97%23&t=31&band_rank=4&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "这种",
+     "背痛",
+     "肩周炎",
+     "心梗"
+    ]
+   },
+   {
+    "title": "后来就2027了",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.douyin.com/search/%E5%90%8E%E6%9D%A5%E5%B0%B12027%E4%BA%86",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "后来"
+    ]
+   },
+   {
+    "title": "外卖补贴十条落地",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.zhihu.com/search?q=%E5%A4%96%E5%8D%96%E8%A1%A5%E8%B4%B4%E5%8D%81%E6%9D%A1%E8%90%BD%E5%9C%B0",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "外卖",
+     "补贴",
+     "十条",
+     "落地"
+    ]
+   },
+   {
+    "title": "女子查出肺结节未复查2年后确诊肺癌",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 4,
+    "url": "https://www.toutiao.com/trending/7725056162483372066/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725056162483372066%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%AD%90%E6%9F%A5%E5%87%BA%E8%82%BA%E7%BB%93%E8%8A%82%E6%9C%AA%E5%A4%8D%E6%9F%A52%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%22%7D&rank=&style_id=40132&topic_id=7725056162483372066",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "查出",
+     "结节",
+     "复查",
+     "确诊",
+     "肺癌"
+    ]
+   },
+   {
+    "title": "科技巨头承认破坏性扫描纸质书训练AI",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E6%89%BF%E8%AE%A4%E7%A0%B4%E5%9D%8F%E6%80%A7%E6%89%AB%E6%8F%8F%E7%BA%B8%E8%B4%A8%E4%B9%A6%E8%AE%AD%E7%BB%83AI%23&t=31&band_rank=5&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "科技",
+     "巨头",
+     "承认",
+     "破坏性",
+     "扫描",
+     "纸质",
+     "训练",
+     "AI"
+    ]
+   },
+   {
+    "title": "追梦结束14年勇士生涯",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "追梦",
+     "结束",
+     "勇士",
+     "生涯"
+    ]
+   },
+   {
+    "title": "未成年女生汤泉过夜遭陌生人爬床",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.zhihu.com/search?q=%E6%9C%AA%E6%88%90%E5%B9%B4%E5%A5%B3%E7%94%9F%E6%B1%A4%E6%B3%89%E8%BF%87%E5%A4%9C%E9%81%AD%E9%99%8C%E7%94%9F%E4%BA%BA%E7%88%AC%E5%BA%8A",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "未成年",
+     "女生",
+     "汤泉",
+     "过夜",
+     "陌生人",
+     "爬床"
+    ]
+   },
+   {
+    "title": "美国打古巴为什么日元先崩了",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 5,
+    "url": "https://www.toutiao.com/trending/7724919221557136925/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724919221557136925%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7724919221557136925",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "美国",
+     "古巴",
+     "日元",
+     "先崩"
+    ]
+   },
+   {
+    "title": "董子健评论区现状",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E5%AD%90%E5%81%A5%E8%AF%84%E8%AE%BA%E5%8C%BA%E7%8E%B0%E7%8A%B6&t=31&band_rank=6&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "董子",
+     "评论",
+     "现状"
+    ]
+   },
+   {
+    "title": "古巴驻华大使感谢中方支持",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E6%84%9F%E8%B0%A2%E4%B8%AD%E6%96%B9%E6%94%AF%E6%8C%81",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "古巴",
+     "驻华大使",
+     "感谢",
+     "中方",
+     "支持"
+    ]
+   },
+   {
+    "title": "鸿茅药酒官网疑被黑",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://www.zhihu.com/search?q=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E5%AE%98%E7%BD%91%E7%96%91%E8%A2%AB%E9%BB%91",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "药酒",
+     "官网疑"
+    ]
+   },
+   {
+    "title": "优质蛋白食物第一名是什么",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 6,
+    "url": "https://www.toutiao.com/trending/7724765203502350898/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724765203502350898%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%98%E8%B4%A8%E8%9B%8B%E7%99%BD%E9%A3%9F%E7%89%A9%E7%AC%AC%E4%B8%80%E5%90%8D%E6%98%AF%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7724765203502350898",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "优质",
+     "蛋白",
+     "食物",
+     "第一名"
+    ]
+   },
+   {
+    "title": "蒙淇淇为孙怡发声",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%92%99%E6%B7%87%E6%B7%87%E4%B8%BA%E5%AD%99%E6%80%A1%E5%8F%91%E5%A3%B0%23&t=31&band_rank=7&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "蒙淇淇为",
+     "孙怡",
+     "发声"
+    ]
+   },
+   {
+    "title": "展示我的跨年穿搭",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.douyin.com/search/%E5%B1%95%E7%A4%BA%E6%88%91%E7%9A%84%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "展示"
+    ]
+   },
+   {
+    "title": "彭博称中国AI正经历至暗时刻",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.zhihu.com/search?q=%E5%BD%AD%E5%8D%9A%E7%A7%B0%E4%B8%AD%E5%9B%BDAI%E6%AD%A3%E7%BB%8F%E5%8E%86%E8%87%B3%E6%9A%97%E6%97%B6%E5%88%BB",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "彭博称",
+     "中国",
+     "AI",
+     "经历",
+     "至暗",
+     "时刻"
+    ]
+   },
+   {
+    "title": "春晚为什么再次选择广州",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 7,
+    "url": "https://www.toutiao.com/trending/7725004823338159670/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725004823338159670%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%98%A5%E6%99%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E5%86%8D%E6%AC%A1%E9%80%89%E6%8B%A9%E5%B9%BF%E5%B7%9E%22%7D&rank=&style_id=40132&topic_id=7725004823338159670",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "春晚",
+     "再次",
+     "选择",
+     "广州"
+    ]
+   },
+   {
+    "title": "许晴快58岁了",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E6%99%B4%E5%BF%AB58%E5%B2%81%E4%BA%86%23&t=31&band_rank=8&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "许晴快"
+    ]
+   },
+   {
+    "title": "听永乐大钟108响迎新年",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.douyin.com/search/%E5%90%AC%E6%B0%B8%E4%B9%90%E5%A4%A7%E9%92%9F108%E5%93%8D%E8%BF%8E%E6%96%B0%E5%B9%B4",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "永乐",
+     "大钟",
+     "迎新年"
+    ]
+   },
+   {
+    "title": "大黎曼猜想",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.zhihu.com/search?q=%E5%A4%A7%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "黎曼",
+     "猜想"
+    ]
+   },
+   {
+    "title": "中国第三个800公里地铁城市来了",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 8,
+    "url": "https://www.toutiao.com/trending/7725012934664916523/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725012934664916523%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E7%AC%AC%E4%B8%89%E4%B8%AA800%E5%85%AC%E9%87%8C%E5%9C%B0%E9%93%81%E5%9F%8E%E5%B8%82%E6%9D%A5%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7725012934664916523",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "中国",
+     "第三个",
+     "公里",
+     "地铁",
+     "城市"
+    ]
+   },
+   {
+    "title": "越来越多攻击者尝试入侵银行系统",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://s.weibo.com/weibo?q=%23%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E6%94%BB%E5%87%BB%E8%80%85%E5%B0%9D%E8%AF%95%E5%85%A5%E4%BE%B5%E9%93%B6%E8%A1%8C%E7%B3%BB%E7%BB%9F%23&t=31&band_rank=9&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "越来越",
+     "攻击者",
+     "尝试",
+     "入侵",
+     "银行",
+     "系统"
+    ]
+   },
+   {
+    "title": "浓眉加盟勇士",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "浓眉",
+     "加盟",
+     "勇士"
+    ]
+   },
+   {
+    "title": "特朗普称对古巴打击完全成功",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.zhihu.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%89%93%E5%87%BB%E5%AE%8C%E5%85%A8%E6%88%90%E5%8A%9F",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "特朗普",
+     "古巴",
+     "打击",
+     "完全",
+     "成功"
+    ]
+   },
+   {
+    "title": "特朗普抱怨自己做什么都得不到认可",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 9,
+    "url": "https://www.toutiao.com/trending/7725048576061833754/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725048576061833754%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%B1%E6%80%A8%E8%87%AA%E5%B7%B1%E5%81%9A%E4%BB%80%E4%B9%88%E9%83%BD%E5%BE%97%E4%B8%8D%E5%88%B0%E8%AE%A4%E5%8F%AF%22%7D&rank=&style_id=40132&topic_id=7725048576061833754",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "特朗普",
+     "抱怨",
+     "自己",
+     "得不到",
+     "认可"
+    ]
+   },
+   {
+    "title": "小米机器人洗衣叠衣超25分钟",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B4%97%E8%A1%A3%E5%8F%A0%E8%A1%A3%E8%B6%8525%E5%88%86%E9%92%9F&t=31&band_rank=10&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "小米",
-     "SU7",
-     "碰撞",
-     "测试",
-     "博主",
-     "原来",
-     "是翔翔",
-     "获刑"
+     "机器人",
+     "洗衣",
+     "叠衣超",
+     "分钟"
     ]
    },
    {
-    "title": "总书记的2026 一言一行的力量",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904700,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%842026+%E4%B8%80%E8%A8%80%E4%B8%80%E8%A1%8C%E7%9A%84%E5%8A%9B%E9%87%8F&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "总书记",
-     "一言一行",
-     "力量"
-    ]
-   },
-   {
-    "title": "新年贺词里的中国",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 1174000,
-    "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-    "board": "微博热搜榜",
-    "tokens": [
-     "新年贺词",
-     "中国"
-    ]
-   },
-   {
-    "title": "2027请继续和我续火花！”武警贵州总队某支队近日组织喷火器实喷训练，紧贴实战标准，检验喷火器手专业实操水平。",
+    "title": "2027KPL春季赛开战",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 1,
-    "url": "https://www.douyin.com/video/7724246246113709348",
-    "board": "抖音视频总榜",
+    "rank": 10,
+    "url": "https://www.douyin.com/search/2027KPL%E6%98%A5%E5%AD%A3%E8%B5%9B%E5%BC%80%E6%88%98",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "继续",
-     "我续",
-     "火花",
-     "武警",
-     "贵州",
-     "总队",
-     "支队",
-     "近日"
+     "2027KPL",
+     "春季",
+     "开战"
     ]
    },
    {
-    "title": "新娘子说这火有点大，等等#跨火盆习俗 #晒晒你们那的结婚习俗 @DOU+小助手",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.douyin.com/video/7724685249452843515",
-    "board": "抖音热点榜",
-    "tokens": [
-     "新娘子",
-     "这火",
-     "有点",
-     "等等",
-     "火盆",
-     "习俗",
-     "晒晒",
-     "结婚"
-    ]
-   },
-   {
-    "title": "用万能旅行拍照姿势美美出片",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-    "board": "小红书热榜",
-    "tokens": [
-     "万能",
-     "旅行",
-     "拍照",
-     "姿势",
-     "美美",
-     "出片"
-    ]
-   },
-   {
-    "title": "Utah",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://twitter.com/search?q=Utah",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Utah"
-    ]
-   },
-   {
-    "title": "大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34815844",
-    "board": "澎湃新闻",
-    "tokens": [
-     "大理",
-     "女孩",
-     "精神病",
-     "专科医院",
-     "住院",
-     "期间",
-     "猥亵",
-     "嫌疑人"
-    ]
-   },
-   {
-    "title": "目前有正在发生生殖隔离的某个物种吗？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 1,
-    "url": "https://daily.zhihu.com/story/9795042",
-    "board": "知乎日报",
-    "tokens": [
-     "正在",
-     "发生",
-     "生殖隔离",
-     "某个",
-     "物种"
-    ]
-   },
-   {
-    "title": "金正恩：中国国际地位提升鼓舞朝鲜",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 9338000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%9C%B0%E4%BD%8D%E6%8F%90%E5%8D%87%E9%BC%93%E8%88%9E%E6%9C%9D%E9%B2%9C%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "金正恩",
-     "中国",
-     "国际",
-     "地位",
-     "提升",
-     "鼓舞",
-     "朝鲜"
-    ]
-   },
-   {
-    "title": "地表最强“跨年CP”",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7809100,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%BA%E2%80%9C%E8%B7%A8%E5%B9%B4CP%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "地表",
-     "最强",
-     "跨年",
-     "CP"
-    ]
-   },
-   {
-    "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的 Gemini 权重是随机数？",
+    "title": "蒙古国79%国土遭白灾覆盖",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6020000,
-    "rank": 2,
-    "url": "https://www.zhihu.com/question/2121637234361364601",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.zhihu.com/search?q=%E8%92%99%E5%8F%A4%E5%9B%BD79%%E5%9B%BD%E5%9C%9F%E9%81%AD%E7%99%BD%E7%81%BE%E8%A6%86%E7%9B%96",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "看待",
-     "谷歌",
-     "代码",
-     "被盗",
-     "Hugging",
-     "Face",
-     "疑似",
-     "泄露"
+     "蒙古国",
+     "79%",
+     "国土",
+     "遭白灾",
+     "覆盖"
     ]
    },
    {
-    "title": "吴宜泽成为世界第一后的采访",
+    "title": "学者：中美博弈中方还有两王炸没出",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 10,
+    "url": "https://www.toutiao.com/trending/7725039735814491674/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725039735814491674%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AD%A6%E8%80%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%8D%9A%E5%BC%88%E4%B8%AD%E6%96%B9%E8%BF%98%E6%9C%89%E4%B8%A4%E7%8E%8B%E7%82%B8%E6%B2%A1%E5%87%BA%22%7D&rank=&style_id=40132&topic_id=7725039735814491674",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "学者",
+     "博弈",
+     "中方",
+     "还有",
+     "两王炸",
+     "没出"
+    ]
+   },
+   {
+    "title": "吴宜泽这是承认了吗",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 1174000,
-    "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%88%90%E4%B8%BA%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E5%90%8E%E7%9A%84%E9%87%87%E8%AE%BF",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E8%BF%99%E6%98%AF%E6%89%BF%E8%AE%A4%E4%BA%86%E5%90%97%23&t=31&band_rank=11&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "吴宜泽",
-     "成为",
-     "世界",
-     "第一",
-     "采访"
+     "承认"
     ]
    },
    {
-    "title": "潮汕蚝烙咪也喜欢吃。#蚵仔煎 #偷吃 #被抓包 #搞笑",
+    "title": "愤怒的小鸟游戏上线",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 2,
-    "url": "https://www.douyin.com/video/7723847721681062031",
-    "board": "抖音视频总榜",
+    "rank": 11,
+    "url": "https://www.douyin.com/search/%E6%84%A4%E6%80%92%E7%9A%84%E5%B0%8F%E9%B8%9F%E6%B8%B8%E6%88%8F%E4%B8%8A%E7%BA%BF",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "潮汕",
-     "喜欢",
-     "偷吃",
-     "搞笑"
+     "愤怒",
+     "小鸟",
+     "游戏",
+     "上线"
     ]
    },
    {
-    "title": "麦当劳买桶送桶！50多吃2桶冲！#麦当劳 预售1.1可用",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.douyin.com/video/7723868552206661083",
-    "board": "抖音热点榜",
-    "tokens": [
-     "麦当劳",
-     "买桶",
-     "送桶",
-     "麦当劳",
-     "预售",
-     "1.1",
-     "可用"
-    ]
-   },
-   {
-    "title": "我拍到了海鸥雨",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "海鸥"
-    ]
-   },
-   {
-    "title": "Mensah",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://twitter.com/search?q=Mensah",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Mensah"
-    ]
-   },
-   {
-    "title": "新年献词】我们大于孤独",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34811249",
-    "board": "澎湃新闻",
-    "tokens": [
-     "新年",
-     "献词",
-     "大于",
-     "孤独"
-    ]
-   },
-   {
-    "title": "我有一个疑问，人类连太阳系都没有飞出，是如何绘制出银河系的全貌的？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 2,
-    "url": "https://daily.zhihu.com/story/9795046",
-    "board": "知乎日报",
-    "tokens": [
-     "疑问",
-     "人类",
-     "太阳系",
-     "绘制",
-     "银河系",
-     "全貌"
-    ]
-   },
-   {
-    "title": "回眸2026中国人的文化生活蒸蒸日上",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 8450000,
-    "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%9E%E7%9C%B82026%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB%E8%92%B8%E8%92%B8%E6%97%A5%E4%B8%8A%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "回眸",
-     "中国",
-     "文化",
-     "生活",
-     "蒸蒸日上"
-    ]
-   },
-   {
-    "title": "策划小米SU7对撞测试博主获刑",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7713700,
-    "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E7%AD%96%E5%88%92%E5%B0%8F%E7%B1%B3SU7%E5%AF%B9%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "策划",
-     "小米",
-     "SU7",
-     "对撞",
-     "测试",
-     "博主",
-     "获刑"
-    ]
-   },
-   {
-    "title": "动保组织称白虎宫百万吞咽功能受损，且伤害或不可逆，单从视频能判断出它目前的健康情况如何吗？",
+    "title": "孙怡回应与吴宜泽恋情",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 5910000,
-    "rank": 3,
-    "url": "https://www.zhihu.com/question/2121610130521453293",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.zhihu.com/search?q=%E5%AD%99%E6%80%A1%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
-     "动保",
-     "组织",
-     "白虎",
-     "百万",
-     "吞咽",
-     "功能",
-     "受损",
-     "伤害"
+     "孙怡",
+     "吴宜泽",
+     "恋情"
+    ]
+   },
+   {
+    "title": "湖南耒阳供水注入有害物质”系谣言",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 11,
+    "url": "https://www.toutiao.com/trending/7725031833783500863/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725031833783500863%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80%22%7D&rank=&style_id=40132&topic_id=7725031833783500863",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "湖南",
+     "耒阳",
+     "供水",
+     "注入",
+     "有害物质",
+     "谣言"
+    ]
+   },
+   {
+    "title": "爆料人还在锤孙怡",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://s.weibo.com/weibo?q=%23%E7%88%86%E6%96%99%E4%BA%BA%E8%BF%98%E5%9C%A8%E9%94%A4%E5%AD%99%E6%80%A1%23&t=31&band_rank=12&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "爆料",
+     "孙怡"
+    ]
+   },
+   {
+    "title": "原来跨年许愿真的有用",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.douyin.com/search/%E5%8E%9F%E6%9D%A5%E8%B7%A8%E5%B9%B4%E8%AE%B8%E6%84%BF%E7%9C%9F%E7%9A%84%E6%9C%89%E7%94%A8",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "原来",
+     "跨年",
+     "许愿",
+     "真的",
+     "有用"
+    ]
+   },
+   {
+    "title": "教师遭多名学生围堵霸凌",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.zhihu.com/search?q=%E6%95%99%E5%B8%88%E9%81%AD%E5%A4%9A%E5%90%8D%E5%AD%A6%E7%94%9F%E5%9B%B4%E5%A0%B5%E9%9C%B8%E5%87%8C",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "教师",
+     "多名",
+     "学生",
+     "围堵",
+     "霸凌"
+    ]
+   },
+   {
+    "title": "新人在海底捞花2.2万办40桌婚宴",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 12,
+    "url": "https://www.toutiao.com/trending/7722079876047700518/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2212%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722079876047700518%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E%E8%8A%B12.2%E4%B8%87%E5%8A%9E40%E6%A1%8C%E5%A9%9A%E5%AE%B4%22%7D&rank=&style_id=40132&topic_id=7722079876047700518",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "新人",
+     "海底",
+     "捞花",
+     "2.2",
+     "万办",
+     "婚宴"
+    ]
+   },
+   {
+    "title": "拿外卖没穿衣服被机器人拍",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://s.weibo.com/weibo?q=%E6%8B%BF%E5%A4%96%E5%8D%96%E6%B2%A1%E7%A9%BF%E8%A1%A3%E6%9C%8D%E8%A2%AB%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8B%8D&t=31&band_rank=13&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "外卖",
+     "穿衣服",
+     "机器人"
+    ]
+   },
+   {
+    "title": "湖南耒阳供水注入有害物质系谣言",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E8%80%92%E9%98%B3%E4%BE%9B%E6%B0%B4%E6%B3%A8%E5%85%A5%E6%9C%89%E5%AE%B3%E7%89%A9%E8%B4%A8%E7%B3%BB%E8%B0%A3%E8%A8%80",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "湖南",
+     "耒阳",
+     "供水",
+     "注入",
+     "有害物质",
+     "谣言"
+    ]
+   },
+   {
+    "title": "港媒曝香港禁止尊界V800入境",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.zhihu.com/search?q=%E6%B8%AF%E5%AA%92%E6%9B%9D%E9%A6%99%E6%B8%AF%E7%A6%81%E6%AD%A2%E5%B0%8A%E7%95%8CV800%E5%85%A5%E5%A2%83",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "港媒",
+     "香港",
+     "禁止",
+     "尊界",
+     "V800",
+     "入境"
+    ]
+   },
+   {
+    "title": "兰州监狱服刑者被打后死亡案终审落槌",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 13,
+    "url": "https://www.toutiao.com/trending/7724919221974008329/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2212%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724919221974008329%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%85%B0%E5%B7%9E%E7%9B%91%E7%8B%B1%E6%9C%8D%E5%88%91%E8%80%85%E8%A2%AB%E6%89%93%E5%90%8E%E6%AD%BB%E4%BA%A1%E6%A1%88%E7%BB%88%E5%AE%A1%E8%90%BD%E6%A7%8C%22%7D&rank=&style_id=40132&topic_id=7724919221974008329",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "兰州",
+     "监狱",
+     "服刑",
+     "打后",
+     "死亡",
+     "终审",
+     "落槌"
     ]
    },
    {
@@ -1514,10 +1918,10 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 843000,
-    "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0",
-    "board": "微博热搜榜",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=14&Refer=top",
+    "board": "微博热榜(每日归档)",
     "tokens": [
      "金价",
      "专柜",
@@ -1525,633 +1929,141 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "就让他写个作业，还给我整这一出😰",
+    "title": "年末将至请健康请幸福请顺利",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
-    "rank": 3,
-    "url": "https://www.douyin.com/video/7723961837167214312",
-    "board": "抖音视频总榜",
+    "rank": 14,
+    "url": "https://www.douyin.com/search/%E5%B9%B4%E6%9C%AB%E5%B0%86%E8%87%B3%E8%AF%B7%E5%81%A5%E5%BA%B7%E8%AF%B7%E5%B9%B8%E7%A6%8F%E8%AF%B7%E9%A1%BA%E5%88%A9",
+    "board": "抖音热榜(每日归档)",
     "tokens": [
-     "就让",
-     "写个",
-     "作业",
-     "还给",
-     "我整",
-     "一出"
+     "年末",
+     "健康",
+     "幸福",
+     "顺利"
     ]
    },
    {
-    "title": "这火烧得太旺了，#跨火盆习俗 #婚礼那天的接亲有多有趣 @DOU+小助手",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.douyin.com/video/7724686389846405797",
-    "board": "抖音热点榜",
-    "tokens": [
-     "火烧",
-     "得太旺",
-     "火盆",
-     "习俗",
-     "婚礼",
-     "那天",
-     "接亲",
-     "有趣"
-    ]
-   },
-   {
-    "title": "超日常美食教程速来get",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
-    "board": "小红书热榜",
-    "tokens": [
-     "日常",
-     "美食",
-     "教程",
-     "速来",
-     "get"
-    ]
-   },
-   {
-    "title": "Dampier",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://twitter.com/search?q=Dampier",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Dampier"
-    ]
-   },
-   {
-    "title": "澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34808870",
-    "board": "澎湃新闻",
-    "tokens": [
-     "澎湃",
-     "评论",
-     "年终",
-     "策划",
-     "AI",
-     "重新认识",
-     "生命",
-     "壮丽"
-    ]
-   },
-   {
-    "title": "有哪些文字正在逐渐消失？",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 3,
-    "url": "https://daily.zhihu.com/story/9795051",
-    "board": "知乎日报",
-    "tokens": [
-     "文字",
-     "正在",
-     "逐渐",
-     "消失"
-    ]
-   },
-   {
-    "title": "2027“国补”政策更精准更有温度",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7616300,
-    "rank": 4,
-    "url": "https://www.baidu.com/s?wd=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "国补",
-     "政策",
-     "精准",
-     "温度"
-    ]
-   },
-   {
-    "title": "美突袭古巴 万斯为何不在特朗普身边",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 4637000,
-    "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%BE%8E%E7%AA%81%E8%A2%AD%E5%8F%A4%E5%B7%B4+%E4%B8%87%E6%96%AF%E4%B8%BA%E4%BD%95%E4%B8%8D%E5%9C%A8%E7%89%B9%E6%9C%97%E6%99%AE%E8%BA%AB%E8%BE%B9%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "突袭",
-     "古巴",
-     "万斯",
-     "为何",
-     "特朗普",
-     "身边"
-    ]
-   },
-   {
-    "title": "外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？",
+    "title": "小米SU7碰撞测试博主获刑",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3390000,
-    "rank": 4,
-    "url": "https://www.zhihu.com/question/2121698745054262896",
-    "board": "知乎热榜",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.zhihu.com/search?q=%E5%B0%8F%E7%B1%B3SU7%E7%A2%B0%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E8%8E%B7%E5%88%91",
+    "board": "知乎热榜(每日归档)",
     "tokens": [
+     "小米",
+     "SU7",
+     "碰撞",
+     "测试",
+     "博主",
+     "获刑"
+    ]
+   },
+   {
+    "title": "多国提醒民众备现金意味着什么",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 14,
+    "url": "https://www.toutiao.com/trending/7725010041522897434/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725010041522897434%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7725010041522897434",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "提醒",
+     "民众",
+     "现金",
+     "意味着"
+    ]
+   },
+   {
+    "title": "前经纪人回应金晨人品",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://s.weibo.com/weibo?q=%23%E5%89%8D%E7%BB%8F%E7%BA%AA%E4%BA%BA%E5%9B%9E%E5%BA%94%E9%87%91%E6%99%A8%E4%BA%BA%E5%93%81%23&t=31&band_rank=15&Refer=top",
+    "board": "微博热榜(每日归档)",
+    "tokens": [
+     "经纪人",
+     "金晨",
+     "人品"
+    ]
+   },
+   {
+    "title": "再见2026你好2027",
+    "platform": "douyin",
+    "platformName": "抖音",
+    "emoji": "🎵",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.douyin.com/search/%E5%86%8D%E8%A7%812026%E4%BD%A0%E5%A5%BD2027",
+    "board": "抖音热榜(每日归档)",
+    "tokens": [
+     "再见",
+     "你好"
+    ]
+   },
+   {
+    "title": "孙怡回应与吴宜泽恋情否认当小三",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.zhihu.com/search?q=%E5%AD%99%E6%80%A1%E5%9B%9E%E5%BA%94%E4%B8%8E%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%81%8B%E6%83%85%E5%90%A6%E8%AE%A4%E5%BD%93%E5%B0%8F%E4%B8%89",
+    "board": "知乎热榜(每日归档)",
+    "tokens": [
+     "孙怡",
+     "吴宜泽",
+     "恋情",
+     "否认",
+     "当小三"
+    ]
+   },
+   {
+    "title": "美团外卖淘宝闪购分别被罚200万",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 0,
+    "rank": 15,
+    "url": "https://www.toutiao.com/trending/7724930664157790771/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724930664157790771%22%2C%22hot_board_impr_id%22%3A%2220261231042917E3B22F1391DF543C1F0A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E5%88%86%E5%88%AB%E8%A2%AB%E7%BD%9A200%E4%B8%87%22%7D&rank=&style_id=40132&topic_id=7724930664157790771",
+    "board": "今日头条热榜(每日归档)",
+    "tokens": [
+     "美团",
      "外卖",
-     "补贴",
-     "十条",
-     "落地",
-     "平台",
-     "不得",
-     "强制",
-     "商家"
-    ]
-   },
-   {
-    "title": "九张海报看见非遗中国",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 692000,
-    "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%BC%A0%E6%B5%B7%E6%8A%A5%E7%9C%8B%E8%A7%81%E9%9D%9E%E9%81%97%E4%B8%AD%E5%9B%BD",
-    "board": "微博热搜榜",
-    "tokens": [
-     "九张",
-     "海报",
-     "看见",
-     "非遗",
-     "中国"
-    ]
-   },
-   {
-    "title": "宝宝辅食日常",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.douyin.com/video/7724613676732463529",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "宝宝",
-     "辅食",
-     "日常"
-    ]
-   },
-   {
-    "title": "这小伙子适合干司仪@静姐(栋仔助理) #司仪栋仔",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.douyin.com/video/7724911990628207990",
-    "board": "抖音热点榜",
-    "tokens": [
-     "小伙子",
-     "适合",
-     "司仪",
-     "静姐",
-     "助理",
-     "司仪"
-    ]
-   },
-   {
-    "title": "你可以永远相信赛里木湖的美景",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
-    "board": "小红书热榜",
-    "tokens": [
-     "永远",
-     "相信",
-     "赛里木湖",
-     "美景"
-    ]
-   },
-   {
-    "title": "Grok 5",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://twitter.com/search?q=Grok%205",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Grok"
-    ]
-   },
-   {
-    "title": "外卖补贴“十条”落地！平台不得强制商家、骑手承担补贴成本",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34816936",
-    "board": "澎湃新闻",
-    "tokens": [
-     "外卖",
-     "补贴",
-     "十条",
-     "落地",
-     "平台",
-     "不得",
-     "强制",
-     "商家"
-    ]
-   },
-   {
-    "title": "瞎扯 · 如何正确地吐槽",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 4,
-    "url": "https://daily.zhihu.com/story/9795056",
-    "board": "知乎日报",
-    "tokens": [
-     "瞎扯",
-     "正确",
-     "地吐槽"
-    ]
-   },
-   {
-    "title": "华为Mate90系列降价",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7523200,
-    "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BAMate90%E7%B3%BB%E5%88%97%E9%99%8D%E4%BB%B7&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "华为",
-     "Mate90",
-     "系列",
-     "降价"
-    ]
-   },
-   {
-    "title": "金正恩：2027年更重视同中国关系",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 5125000,
-    "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A2027%E5%B9%B4%E6%9B%B4%E9%87%8D%E8%A7%86%E5%90%8C%E4%B8%AD%E5%9B%BD%E5%85%B3%E7%B3%BB%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "金正恩",
-     "重视",
-     "中国",
-     "关系"
-    ]
-   },
-   {
-    "title": "如何评价清华近 10 届特奖公开论文核查报告：47.9% 有严重问题，23.6% 开源代码与正文矛盾？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2350000,
-    "rank": 5,
-    "url": "https://www.zhihu.com/question/2121661885879788240",
-    "board": "知乎热榜",
-    "tokens": [
-     "评价",
-     "清华",
-     "特奖",
-     "公开",
-     "论文",
-     "核查",
-     "报告",
-     "47.9%"
-    ]
-   },
-   {
-    "title": "新手宝妈的AI育儿师阿福",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 410000,
-    "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E6%89%8B%E5%AE%9D%E5%A6%88%E7%9A%84AI%E8%82%B2%E5%84%BF%E5%B8%88%E9%98%BF%E7%A6%8F",
-    "board": "微博热搜榜",
-    "tokens": [
-     "新手",
-     "宝妈",
-     "AI",
-     "育儿",
-     "师阿福"
-    ]
-   },
-   {
-    "title": "约炮和嫖娼有什么区别？很多人一直没搞懂 #法律科普 #治安管理处罚法 #法律知识 #情景演绎 #法律常识",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.douyin.com/video/7724328981436124454",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "约炮",
-     "嫖娼",
-     "区别",
-     "很多",
-     "一直",
-     "搞懂",
-     "法律",
-     "科普"
-    ]
-   },
-   {
-    "title": "陪朋友相亲",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.douyin.com/video/7721672910910110794",
-    "board": "抖音热点榜",
-    "tokens": [
-     "朋友",
-     "相亲"
-    ]
-   },
-   {
-    "title": "我的家庭旅行更像是打副本",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
-    "board": "小红书热榜",
-    "tokens": [
-     "家庭",
-     "旅行",
-     "像是",
-     "副本"
-    ]
-   },
-   {
-    "title": "Miami",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://twitter.com/search?q=Miami",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Miami"
-    ]
-   },
-   {
-    "title": "澎湃回声2026｜江西鄱阳高标准农田问题后续：整改见成效，种粮大户称晚稻亩产1300斤",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 5,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34815995",
-    "board": "澎湃新闻",
-    "tokens": [
-     "澎湃",
-     "回声",
-     "江西",
-     "鄱阳",
-     "高标准",
-     "农田",
-     "问题",
-     "后续"
-    ]
-   },
-   {
-    "title": "2027 你有哪些愿望",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7424900,
-    "rank": 6,
-    "url": "https://www.baidu.com/s?wd=2027+%E4%BD%A0%E6%9C%89%E5%93%AA%E4%BA%9B%E6%84%BF%E6%9C%9B&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "愿望"
-    ]
-   },
-   {
-    "title": "山西一彩民中体彩大乐透1000万",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 6918000,
-    "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%B1%B1%E8%A5%BF%E4%B8%80%E5%BD%A9%E6%B0%91%E4%B8%AD%E4%BD%93%E5%BD%A9%E5%A4%A7%E4%B9%90%E9%80%8F1000%E4%B8%87%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "山西",
-     "彩民",
-     "体彩",
-     "大乐透"
-    ]
-   },
-   {
-    "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2210000,
-    "rank": 6,
-    "url": "https://www.zhihu.com/question/2121886807457521907",
-    "board": "知乎热榜",
-    "tokens": [
-     "纽约时报",
-     "Grok",
-     "秘密",
-     "蒸馏",
-     "Claude",
-     "模型",
-     "一年",
-     "马斯克"
-    ]
-   },
-   {
-    "title": "华为Mate90系列降价",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 410000,
-    "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BAMate90%E7%B3%BB%E5%88%97%E9%99%8D%E4%BB%B7",
-    "board": "微博热搜榜",
-    "tokens": [
-     "华为",
-     "Mate90",
-     "系列",
-     "降价"
-    ]
-   },
-   {
-    "title": "请我吃吧！#肯德基 #元旦#灭霸",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.douyin.com/video/7724655142729003657",
-    "board": "抖音视频总榜",
-    "tokens": [
-     "肯德基",
-     "元旦",
-     "灭霸"
-    ]
-   },
-   {
-    "title": "家乡办喜事有多热闹 #满满的幸福感 #乡村婚礼现场 #家里办喜事的看过来 #办喜事就得这么热闹",
-    "platform": "douyin",
-    "platformName": "抖音",
-    "emoji": "🎵",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.douyin.com/video/7724490966849573241",
-    "board": "抖音热点榜",
-    "tokens": [
-     "家乡",
-     "办喜事",
-     "热闹",
-     "满满的",
-     "幸福感",
-     "乡村",
-     "婚礼",
-     "家里"
-    ]
-   },
-   {
-    "title": "原来古诗词里的河南真的存在",
-    "platform": "xhs",
-    "platformName": "小红书",
-    "emoji": "📕",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
-    "board": "小红书热榜",
-    "tokens": [
-     "原来",
-     "古诗词",
-     "河南",
-     "真的",
-     "存在"
-    ]
-   },
-   {
-    "title": "Wayshawn Parker",
-    "platform": "x",
-    "platformName": "X",
-    "emoji": "✳️",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://twitter.com/search?q=Wayshawn%20Parker",
-    "board": "X Trending (24h)",
-    "tokens": [
-     "Wayshawn",
-     "Parker"
-    ]
-   },
-   {
-    "title": "马宁任中国足协裁判委员会主任",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 0,
-    "rank": 6,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34816531",
-    "board": "澎湃新闻",
-    "tokens": [
-     "马宁任",
-     "中国足协",
-     "裁判",
-     "委员会",
-     "主任"
-    ]
-   },
-   {
-    "title": "女生1天躺20小时刷视频分不清星期几",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7327800,
-    "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%94%9F1%E5%A4%A9%E8%BA%BA20%E5%B0%8F%E6%97%B6%E5%88%B7%E8%A7%86%E9%A2%91%E5%88%86%E4%B8%8D%E6%B8%85%E6%98%9F%E6%9C%9F%E5%87%A0&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "女生",
-     "小时",
-     "分不清",
-     "星期"
-    ]
-   },
-   {
-    "title": "邱淑贞现身刘德华演唱会",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 6260000,
-    "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E9%82%B1%E6%B7%91%E8%B4%9E%E7%8E%B0%E8%BA%AB%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "邱淑贞",
-     "现身",
-     "刘德华",
-     "演唱会"
+     "淘宝",
+     "闪购",
+     "分别"
     ]
    }
   ],
   "resonance": [
    {
-    "token": "SU7",
+    "token": "吴宜泽",
     "platforms": [
-     "news",
      "weibo",
      "zhihu"
     ],
     "count": 3
    },
    {
-    "token": "Grok",
+    "token": "特朗普",
     "platforms": [
-     "x",
+     "news",
      "zhihu"
     ],
     "count": 2
    },
    {
-    "token": "Mate90",
+    "token": "有害物质",
     "platforms": [
-     "news",
-     "weibo"
+     "douyin",
+     "news"
     ],
     "count": 2
    }
@@ -2244,10 +2156,10 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "weibo": 1479000,
-    "zhihu": 10380000
+    "weibo": 10000,
+    "zhihu": 10000
    },
-   "heat": 11859000,
+   "heat": 20000,
    "members": [
     {
      "platform": "zhihu",
@@ -3274,15 +3186,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-23T11:00:00+08:00",
-      "label": "11:00",
-      "total": 180000,
-      "platforms": {
-       "weibo": 180000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-23T20:00:00+08:00",
       "label": "20:00",
       "total": 5000,
@@ -3503,16 +3406,26 @@ window.CATCH_DATA = {
        "zhihu": 10380000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-31T20:00:00+08:00",
+      "label": "20:00",
+      "total": 20000,
+      "platforms": {
+       "weibo": 10000,
+       "zhihu": 10000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-31T11:26:24.419218+08:00",
+    "updatedAt": "2026-12-31T20:54:16.920803+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 28,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（weibo / zhihu），综合热度约 11,859,000，各平台分项为 weibo 1479000 + zhihu 10380000。本轮触发条目共 3 条，热度居前的是「如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？」等。系统抓取的真实热评样本 238 条，其中 238 条与本事件相关，近 30 天内发布的有 175 条；情绪分布为积极 22.9%、中性 73.7%、消极 3.4%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（weibo / zhihu），综合热度约 20,000，各平台分项为 weibo 10000 + zhihu 10000。本轮触发条目共 3 条，热度居前的是「如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？」等。系统抓取的真实热评样本 238 条，其中 238 条与本事件相关，近 30 天内发布的有 175 条；情绪分布为积极 22.9%、中性 73.7%、消极 3.4%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -3524,7 +3437,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 11,859,000（weibo 1479000 + zhihu 10380000）"
+     "value": "约 20,000（weibo 10000 + zhihu 10000）"
     },
     {
      "label": "触发条目",
@@ -3587,10 +3500,8 @@ window.CATCH_DATA = {
     "weibo",
     "zhihu"
    ],
-   "platformHeat": {
-    "zhihu": 570000
-   },
-   "heat": 570000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "zhihu",
@@ -4302,7 +4213,7 @@ window.CATCH_DATA = {
     "neutral": 82.1,
     "negative": 3.7,
     "anger": 0.0,
-    "samples": 755,
+    "samples": 753,
     "keywords": [
      {
       "word": "好",
@@ -4366,7 +4277,7 @@ window.CATCH_DATA = {
    "wordcloud": [
     {
      "word": "回复",
-     "weight": 194.0,
+     "weight": 193.0,
      "sentiment": "中性"
     },
     {
@@ -4570,11 +4481,6 @@ window.CATCH_DATA = {
      "sentiment": "中性"
     },
     {
-     "word": "油车",
-     "weight": 13.0,
-     "sentiment": "中性"
-    },
-    {
      "word": "成本",
      "weight": 13.0,
      "sentiment": "中性"
@@ -4603,20 +4509,16 @@ window.CATCH_DATA = {
      "word": "确实",
      "weight": 13.0,
      "sentiment": "中性"
+    },
+    {
+     "word": "看看",
+     "weight": 12.0,
+     "sentiment": "中性"
     }
    ],
    "wordcloudBasis": "真实热评 + 榜单标题",
    "trend": {
     "series": [
-     {
-      "t": "2026-12-23T11:00:00+08:00",
-      "label": "11:00",
-      "total": 180000,
-      "platforms": {
-       "weibo": 180000
-      },
-      "type": "measured"
-     },
      {
       "t": "2026-12-23T20:00:00+08:00",
       "label": "20:00",
@@ -4837,16 +4739,23 @@ window.CATCH_DATA = {
        "zhihu": 570000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-31T20:00:00+08:00",
+      "label": "20:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-31T11:26:24.579221+08:00",
+    "updatedAt": "2026-12-31T20:54:17.084521+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 28,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（weibo / zhihu），综合热度约 570,000，各平台分项为 zhihu 570000。本轮触发条目共 2 条，热度居前的是「从三年累销超 160 万辆，到比亚迪第二代海鸥上市即热销，这款纯电车凭什么能火两代？」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 755 条；情绪分布为积极 14.2%、中性 82.1%、消极 3.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（weibo / zhihu），综合热度约 0，各平台分项为 未拆分。本轮触发条目共 2 条，热度居前的是「从三年累销超 160 万辆，到比亚迪第二代海鸥上市即热销，这款纯电车凭什么能火两代？」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 753 条；情绪分布为积极 14.2%、中性 82.1%、消极 3.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -4858,7 +4767,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 570,000（zhihu 570000）"
+     "value": "约 0（未拆分）"
     },
     {
      "label": "触发条目",
@@ -4870,7 +4779,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "热评样本与相关性",
-     "value": "1000 条真实热评中 1000 条相关（相关率 100.0%）；近 30 天样本 755 条"
+     "value": "1000 条真实热评中 1000 条相关（相关率 100.0%）；近 30 天样本 753 条"
     },
     {
      "label": "风险等级",
@@ -4905,8 +4814,8 @@ window.CATCH_DATA = {
    "commentRecency": {
     "windowDays": 30,
     "total": 1000,
-    "recent": 755,
-    "ratio": 0.755
+    "recent": 753,
+    "ratio": 0.753
    },
    "commentCount": 1000,
    "commentsFile": "assets/data/comments/E02.json"
@@ -4920,10 +4829,8 @@ window.CATCH_DATA = {
     "news",
     "zhihu"
    ],
-   "platformHeat": {
-    "zhihu": 560000
-   },
-   "heat": 560000,
+   "platformHeat": {},
+   "heat": 0,
    "members": [
     {
      "platform": "zhihu",
@@ -5926,18 +5833,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-23T11:00:00+08:00",
-      "label": "11:00",
-      "total": 1893000,
-      "platforms": {
-       "weibo": 110000,
-       "x": 5000,
-       "zhihu": 1110000,
-       "news": 668000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-23T20:00:00+08:00",
       "label": "20:00",
       "total": 296000,
@@ -6147,16 +6042,23 @@ window.CATCH_DATA = {
        "zhihu": 560000
       },
       "type": "measured"
+     },
+     {
+      "t": "2026-12-31T20:00:00+08:00",
+      "label": "20:00",
+      "total": 0,
+      "platforms": {},
+      "type": "measured"
      }
     ],
-    "updatedAt": "2026-12-31T11:26:24.629883+08:00",
+    "updatedAt": "2026-12-31T20:54:17.134817+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 23,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 560,000，各平台分项为 zhihu 560000。本轮触发条目共 2 条，热度居前的是「李阳街头下跪致敬环卫工人，网友质疑其博流量，为啥这件事会引起争议？这种 「致敬」算不算消费劳动者？」等。系统抓取的真实热评样本 295 条，其中 295 条与本事件相关，近 30 天内发布的有 74 条；情绪分布为积极 14.9%、中性 79.7%、消极 5.4%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 0，各平台分项为 未拆分。本轮触发条目共 2 条，热度居前的是「李阳街头下跪致敬环卫工人，网友质疑其博流量，为啥这件事会引起争议？这种 「致敬」算不算消费劳动者？」等。系统抓取的真实热评样本 295 条，其中 295 条与本事件相关，近 30 天内发布的有 74 条；情绪分布为积极 14.9%、中性 79.7%、消极 5.4%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -6168,7 +6070,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 560,000（zhihu 560000）"
+     "value": "约 0（未拆分）"
     },
     {
      "label": "触发条目",
@@ -6207,8 +6109,8 @@ window.CATCH_DATA = {
      "环卫工人",
      "流量",
      "致敬",
-     "李阳",
-     "下跪"
+     "下跪",
+     "李阳"
     ],
     "total": 295,
     "relevant": 295,
@@ -6226,5 +6128,5 @@ window.CATCH_DATA = {
    "commentsFile": "assets/data/comments/E03.json"
   }
  ],
- "builtAt": "2026-12-31T11:26:25.573280+08:00"
+ "builtAt": "2026-12-31T20:54:18.368766+08:00"
 };
