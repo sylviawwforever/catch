@@ -11,11 +11,13 @@
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 11100000,
-    "news": 8822000,
-    "weibo": 984000
+    "weibo": 3654000,
+    "douyin": 5000,
+    "x": 20000,
+    "zhihu": 22060000,
+    "news": 39369300
    },
-   "heat": 20906000,
+   "heat": 65108300,
    "members": [
     {
      "platform": "zhihu",
@@ -2891,21 +2893,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 51,
-    "videos_skipped": 58,
     "collected": 186,
-    "want": 1000,
-    "queries": [
-     "新年贺词",
-     "习近平"
-    ],
-    "cached": 0,
-    "fresh": 186,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 40.3,
@@ -3218,16 +3209,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-24T06:00:00+08:00",
-      "label": "06:00",
-      "total": 14397000,
-      "platforms": {
-       "news": 10597000,
-       "zhihu": 3800000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-24T11:00:00+08:00",
       "label": "11:00",
       "total": 26406600,
@@ -3450,9 +3431,22 @@
        "weibo": 984000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-01T11:00:00+08:00",
+      "label": "11:00",
+      "total": 65108300,
+      "platforms": {
+       "weibo": 3654000,
+       "douyin": 5000,
+       "x": 20000,
+       "zhihu": 22060000,
+       "news": 39369300
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-01T06:36:16.760601+08:00",
+    "updatedAt": "2027-01-01T11:32:52.578648+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -3477,10 +3471,10 @@
     "zhihu"
    ],
    "platformHeat": {
-    "news": 1702000,
-    "zhihu": 550000
+    "weibo": 164000,
+    "news": 538000
    },
-   "heat": 2252000,
+   "heat": 702000,
    "members": [
     {
      "platform": "news",
@@ -18502,23 +18496,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 2,
-    "videos_skipped": 1,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "比亚迪",
-     "江向荣",
-     "第二代"
-    ],
-    "cached": 995,
-    "fresh": 5,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 5,
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 13.5,
@@ -18831,16 +18812,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-24T06:00:00+08:00",
-      "label": "06:00",
-      "total": 6442000,
-      "platforms": {
-       "news": 5262000,
-       "zhihu": 1180000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-24T11:00:00+08:00",
       "label": "11:00",
       "total": 1045000,
@@ -19060,9 +19031,19 @@
        "zhihu": 550000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-01T11:00:00+08:00",
+      "label": "11:00",
+      "total": 702000,
+      "platforms": {
+       "weibo": 164000,
+       "news": 538000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-01T06:36:16.904972+08:00",
+    "updatedAt": "2027-01-01T11:32:52.781209+08:00",
     "measuredPoints": 24
    },
    "risk": {
@@ -19087,10 +19068,10 @@
     "weibo"
    ],
    "platformHeat": {
-    "news": 425000,
-    "weibo": 147000
+    "zhihu": 1040000,
+    "news": 5606900
    },
-   "heat": 572000,
+   "heat": 6646900,
    "members": [
     {
      "platform": "news",
@@ -22090,22 +22071,10 @@
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 34,
-    "videos_skipped": 182,
     "collected": 198,
-    "want": 1000,
-    "queries": [
-     "国防部",
-     "南天门",
-     "记者会"
-    ],
-    "cached": 0,
-    "fresh": 198,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 15.2,
@@ -22418,16 +22387,6 @@
    "trend": {
     "series": [
      {
-      "t": "2026-12-24T06:00:00+08:00",
-      "label": "06:00",
-      "total": 2633000,
-      "platforms": {
-       "news": 2613000,
-       "weibo": 20000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-24T11:00:00+08:00",
       "label": "11:00",
       "total": 797000,
@@ -22634,9 +22593,19 @@
        "weibo": 147000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-01T11:00:00+08:00",
+      "label": "11:00",
+      "total": 6646900,
+      "platforms": {
+       "zhihu": 1040000,
+       "news": 5606900
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-01T06:36:16.926987+08:00",
+    "updatedAt": "2027-01-01T11:32:52.828961+08:00",
     "measuredPoints": 24
    },
    "risk": {

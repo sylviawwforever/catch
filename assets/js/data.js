@@ -1,14 +1,14 @@
 /* CATCH · 自动生成，请勿手工修改 —— 由 tools/build_site.py 装配 */
 window.CATCH_DATA = {
  "meta": {
-  "generatedAt": "2027-01-01T06:44:21.490541+08:00",
+  "generatedAt": "2027-01-01T11:32:52.864494+08:00",
   "issueDate": "2027-01-01",
   "issueNo": "042",
   "dateLabel": "2027 年 01 月 01 日",
   "weekday": "星期五",
-  "mode": "full",
+  "mode": "hourly",
   "lastFullRun": "2027-01-01",
-  "durationSec": 933.0,
+  "durationSec": 55.7,
   "platformStatus": {
    "weibo": {
     "source": "tophub.today · weibo",
@@ -79,7 +79,7 @@ window.CATCH_DATA = {
    "bili"
   ],
   "freshness": {
-   "generatedAt": "2027-01-01T06:44:21.490577+08:00",
+   "generatedAt": "2027-01-01T11:32:52.864605+08:00",
    "maxExpectedAgeMinutes": 90,
    "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
   },
@@ -111,7 +111,7 @@ window.CATCH_DATA = {
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 11100000,
+    "heat": 12680000,
     "rank": 1,
     "url": "https://www.zhihu.com/question/2122045653853409331",
     "board": "知乎热榜",
@@ -127,30 +127,33 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "2027新年贺词",
+    "title": "新年贺词金句来了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7904500,
+    "heat": 8852000,
     "rank": 1,
-    "url": "https://www.baidu.com/s?wd=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "新年贺词"
+     "新年贺词",
+     "金句"
     ]
    },
    {
-    "title": "2027新年贺词全文",
+    "title": "跟着总书记看2027两件大事",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 336000,
+    "heat": 1041000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87",
+    "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9C%8B2027%E4%B8%A4%E4%BB%B6%E5%A4%A7%E4%BA%8B",
     "board": "微博热搜榜",
     "tokens": [
-     "新年贺词",
-     "全文"
+     "跟着",
+     "总书记",
+     "两件",
+     "大事"
     ]
    },
    {
@@ -202,36 +205,35 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "2026 年最后的夜晚，你在哪里度过？用什么方式和这一年说再见？",
+    "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6320000,
+    "heat": 7770000,
     "rank": 2,
-    "url": "https://www.zhihu.com/question/2121290936802207310",
+    "url": "https://www.zhihu.com/question/2121290747702014849",
     "board": "知乎热榜",
     "tokens": [
-     "最后",
-     "夜晚",
-     "哪里",
-     "度过",
-     "方式",
-     "一年",
-     "再见"
+     "自己",
+     "踮脚",
+     "够得着",
+     "目标",
+     "你会选"
     ]
    },
    {
-    "title": "新年贺词金句来了",
+    "title": "天安门放飞10000羽和平鸽",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7809500,
+    "heat": 8010000,
     "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A9%E5%AE%89%E9%97%A8%E6%94%BE%E9%A3%9E10000%E7%BE%BD%E5%92%8C%E5%B9%B3%E9%B8%BD%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "新年贺词",
-     "金句"
+     "天安门",
+     "放飞",
+     "和平鸽"
     ]
    },
    {
@@ -239,7 +241,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 336000,
+    "heat": 1041000,
     "rank": 2,
     "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
     "board": "微博热搜榜",
@@ -276,16 +278,17 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Nebraska",
+    "title": "Ole Miss",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Nebraska",
+    "url": "https://twitter.com/search?q=Ole%20Miss",
     "board": "X Trending (24h)",
     "tokens": [
-     "Nebraska"
+     "Ole",
+     "Miss"
     ]
    },
    {
@@ -293,7 +296,7 @@ window.CATCH_DATA = {
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 4090000,
+    "heat": 5470000,
     "rank": 3,
     "url": "https://www.zhihu.com/question/623567368",
     "board": "知乎热榜",
@@ -308,16 +311,20 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "2027新年快乐",
+    "title": "感受家国同心的最美画卷",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7712600,
-    "rank": 3,
-    "url": "https://www.baidu.com/s?wd=2027%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7904700,
+    "rank": 1,
+    "url": "https://www.baidu.com/s?wd=%E6%84%9F%E5%8F%97%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BF%83%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "新年快乐"
+     "感受",
+     "家国",
+     "同心",
+     "最美",
+     "画卷"
     ]
    },
    {
@@ -325,7 +332,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 292000,
+    "heat": 876000,
     "rank": 3,
     "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87",
     "board": "微博热搜榜",
@@ -370,68 +377,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Nebraska",
+    "title": "Grok 5",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=Nebraska",
+    "url": "https://twitter.com/search?q=Grok%205",
     "board": "X Trending (24h)",
     "tokens": [
-     "Nebraska"
+     "Grok"
     ]
    },
    {
-    "title": "2027 年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
+    "title": "如何评价 DeepSeek Harness 理科学习插件 DSH-Grind？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3010000,
+    "heat": 3280000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2121362846495930335",
+    "url": "https://www.zhihu.com/question/2121213492174905998",
     "board": "知乎热榜",
     "tokens": [
-     "两新",
-     "政策",
-     "公布",
-     "手机",
-     "电脑",
-     "数码",
-     "补贴",
-     "退出"
+     "评价",
+     "DeepSeek",
+     "Harness",
+     "理科",
+     "学习",
+     "插件",
+     "DSH",
+     "Grind"
     ]
    },
    {
-    "title": "幸福需要大家一起创造和守护",
+    "title": "天安门广场新年升旗仪式",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7616200,
-    "rank": 4,
-    "url": "https://www.baidu.com/s?wd=%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7808400,
+    "rank": 2,
+    "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E6%96%B0%E5%B9%B4%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "幸福",
-     "需要",
-     "大家",
-     "一起",
-     "创造",
-     "守护"
+     "天安门广场",
+     "新年",
+     "升旗仪式"
     ]
    },
    {
-    "title": "新年贺词的暖心话",
+    "title": "新年贺词温暖人心凝聚奋进力量",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 186000,
+    "heat": 605000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D",
+    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E6%B8%A9%E6%9A%96%E4%BA%BA%E5%BF%83%E5%87%9D%E8%81%9A%E5%A5%8B%E8%BF%9B%E5%8A%9B%E9%87%8F",
     "board": "微博热搜榜",
     "tokens": [
      "新年贺词",
-     "心话"
+     "温暖",
+     "人心",
+     "凝聚",
+     "奋进",
+     "力量"
     ]
    },
    {
@@ -471,64 +479,67 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "\\#SheikhZayedFestival",
+    "title": "Happy 2027",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=%23SheikhZayedFestival",
+    "url": "https://twitter.com/search?q=Happy%202027",
     "board": "X Trending (24h)",
     "tokens": [
-     "SheikhZayedFestival"
+     "Happy"
     ]
    },
    {
-    "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
+    "title": "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调 AI 时代将组织重构、减少管理层级？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2480000,
+    "heat": 2560000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2121290747702014849",
+    "url": "https://www.zhihu.com/question/2121975079169016096",
     "board": "知乎热榜",
     "tokens": [
-     "自己",
-     "踮脚",
-     "够得着",
-     "目标",
-     "你会选"
+     "怎样",
+     "看待",
+     "腾讯",
+     "新年",
+     "全员",
+     "表扬",
+     "各大",
+     "事业"
     ]
    },
    {
-    "title": "手机降价潮来了",
+    "title": "六大跨年晚会收视出炉",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7523900,
-    "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7711900,
+    "rank": 3,
+    "url": "https://www.baidu.com/s?wd=%E5%85%AD%E5%A4%A7%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%94%B6%E8%A7%86%E5%87%BA%E7%82%89&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "手机",
-     "降价",
-     "潮来"
+     "六大",
+     "跨年",
+     "晚会",
+     "收视",
+     "出炉"
     ]
    },
    {
-    "title": "小米SU7薰衣草紫限定上新",
+    "title": "小米徕卡跨年影展",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 179000,
+    "heat": 388000,
     "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3SU7%E8%96%B0%E8%A1%A3%E8%8D%89%E7%B4%AB%E9%99%90%E5%AE%9A%E4%B8%8A%E6%96%B0",
+    "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E5%BE%95%E5%8D%A1%E8%B7%A8%E5%B9%B4%E5%BD%B1%E5%B1%95",
     "board": "微博热搜榜",
     "tokens": [
      "小米",
-     "SU7",
-     "薰衣草",
-     "限定"
+     "影展"
     ]
    },
    {
@@ -568,63 +579,66 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "\\#مهرجان_الشيخ_زايد",
+    "title": "Lincoln Riley",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=%23%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B2%D8%A7%D9%8A%D8%AF",
+    "url": "https://twitter.com/search?q=Lincoln%20Riley",
     "board": "X Trending (24h)",
-    "tokens": []
+    "tokens": [
+     "Lincoln",
+     "Riley"
+    ]
    },
    {
-    "title": "一对新人在海底捞办 40 桌婚宴只花 2.2 万元，酒店 20 桌就要 16 万元，年轻人的选择会改变婚宴行业吗？",
+    "title": "多国因网络攻击频发提醒民众储备现金，网络攻击为何可能影响整个金融系统？普通人该如何做好这类应急准备？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2220000,
+    "heat": 1300000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2121530899040827200",
+    "url": "https://www.zhihu.com/question/2121532272096580261",
     "board": "知乎热榜",
     "tokens": [
-     "一对",
-     "新人",
-     "海底",
-     "婚宴",
-     "只花",
-     "2.2",
-     "万元",
-     "酒店"
+     "多国",
+     "网络攻击",
+     "频发",
+     "提醒",
+     "民众",
+     "储备",
+     "现金",
+     "网络攻击"
     ]
    },
    {
-    "title": "准备迎接能量爆棚的2027年了吗",
+    "title": "新年贺词金句来了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7429400,
-    "rank": 6,
-    "url": "https://www.baidu.com/s?wd=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7618900,
+    "rank": 4,
+    "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "准备",
-     "迎接",
-     "能量",
-     "爆棚"
+     "新年贺词",
+     "金句"
     ]
    },
    {
-    "title": "2027壁纸",
+    "title": "车厘子自由了但不好吃了",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 179000,
+    "heat": 388000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=2027%E5%A3%81%E7%BA%B8",
+    "url": "https://s.weibo.com/weibo?q=%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86",
     "board": "微博热搜榜",
     "tokens": [
-     "壁纸"
+     "车厘子",
+     "自由",
+     "好吃"
     ]
    },
    {
@@ -665,66 +679,63 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Philo",
+    "title": "\\#CNNNYE",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Philo",
+    "url": "https://twitter.com/search?q=%23CNNNYE",
     "board": "X Trending (24h)",
     "tokens": [
-     "Philo"
+     "CNNNYE"
     ]
    },
    {
-    "title": "多国因网络攻击频发提醒民众储备现金，网络攻击为何可能影响整个金融系统？普通人该如何做好这类应急准备？",
+    "title": "DeepSeek 比 Kimi 好在哪里？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1960000,
+    "heat": 1170000,
     "rank": 7,
-    "url": "https://www.zhihu.com/question/2121532272096580261",
+    "url": "https://www.zhihu.com/question/1885121338173289950",
     "board": "知乎热榜",
     "tokens": [
-     "多国",
-     "网络攻击",
-     "频发",
-     "提醒",
-     "民众",
-     "储备",
-     "现金",
-     "网络攻击"
+     "DeepSeek",
+     "Kimi",
+     "哪里"
     ]
    },
    {
-    "title": "湖南跨晚封神舞台来了",
+    "title": "毛阿敏刘欢三十年跨时空合唱",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7329200,
-    "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7521400,
+    "rank": 5,
+    "url": "https://www.baidu.com/s?wd=%E6%AF%9B%E9%98%BF%E6%95%8F%E5%88%98%E6%AC%A2%E4%B8%89%E5%8D%81%E5%B9%B4%E8%B7%A8%E6%97%B6%E7%A9%BA%E5%90%88%E5%94%B1&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "湖南",
-     "跨晚",
-     "封神",
-     "舞台"
+     "毛阿敏",
+     "刘欢",
+     "三十年",
+     "时空",
+     "合唱"
     ]
    },
    {
-    "title": "新年红包",
+    "title": "小米汽车2026年交付量",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 170000,
+    "heat": 388000,
     "rank": 7,
-    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E7%BA%A2%E5%8C%85",
+    "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A62026%E5%B9%B4%E4%BA%A4%E4%BB%98%E9%87%8F",
     "board": "微博热搜榜",
     "tokens": [
-     "新年",
-     "红包"
+     "小米",
+     "汽车",
+     "交付"
     ]
    },
    {
@@ -764,65 +775,66 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Grok 5",
+    "title": "\\#OlandriaxRockinEve",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 7,
-    "url": "https://twitter.com/search?q=Grok%205",
+    "url": "https://twitter.com/search?q=%23OlandriaxRockinEve",
     "board": "X Trending (24h)",
     "tokens": [
-     "Grok"
+     "OlandriaxRockinEve"
     ]
    },
    {
-    "title": "华为 Mate90 系列降价，最高减一千元，你怎么看手机国补取消后厂家自行降价？其他厂商会跟进降价吗？",
+    "title": "如何看待 12 月 31 日长江存储科创板 IPO 中止审核？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1690000,
+    "heat": 1150000,
     "rank": 8,
-    "url": "https://www.zhihu.com/question/2121914420951638864",
+    "url": "https://www.zhihu.com/question/2122053218972848710",
     "board": "知乎热榜",
     "tokens": [
-     "华为",
-     "Mate90",
-     "系列",
-     "降价",
-     "最高",
-     "一千元",
-     "手机",
-     "国补"
+     "看待",
+     "长江",
+     "存储",
+     "科创板",
+     "IPO",
+     "中止",
+     "审核"
     ]
    },
    {
-    "title": "深圳公积金大调整",
+    "title": "微信官宣新功能",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7233099,
-    "rank": 8,
-    "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E5%9C%B3%E5%85%AC%E7%A7%AF%E9%87%91%E5%A4%A7%E8%B0%83%E6%95%B4&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7428800,
+    "rank": 6,
+    "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E4%BF%A1%E5%AE%98%E5%AE%A3%E6%96%B0%E5%8A%9F%E8%83%BD&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "深圳",
-     "公积金",
-     "调整"
+     "微信官",
+     "宣新",
+     "功能"
     ]
    },
    {
-    "title": "邓超回应舞台疯了",
+    "title": "白小纯青稚抱着必出神图的决心",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 170000,
+    "heat": 388000,
     "rank": 8,
-    "url": "https://s.weibo.com/weibo?q=%E9%82%93%E8%B6%85%E5%9B%9E%E5%BA%94%E8%88%9E%E5%8F%B0%E7%96%AF%E4%BA%86",
+    "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E6%8A%B1%E7%9D%80%E5%BF%85%E5%87%BA%E7%A5%9E%E5%9B%BE%E7%9A%84%E5%86%B3%E5%BF%83",
     "board": "微博热搜榜",
     "tokens": [
-     "邓超",
-     "舞台"
+     "白小纯",
+     "青稚",
+     "出神",
+     "决心"
     ]
    },
    {
@@ -860,68 +872,69 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Sumrall",
+    "title": "\\#WinterClassic",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 8,
-    "url": "https://twitter.com/search?q=Sumrall",
+    "url": "https://twitter.com/search?q=%23WinterClassic",
     "board": "X Trending (24h)",
     "tokens": [
-     "Sumrall"
+     "WinterClassic"
     ]
    },
    {
-    "title": "深圳跑山赛第一名因没带充电宝的充电线被取消成绩，充电宝在比赛中起什么作用？不带数码配件取消成绩合理吗？",
+    "title": "剧版《哈利·波特》推出后不少观众开始共情姨妈，这种角色改编好在哪里？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1560000,
+    "heat": 1140000,
     "rank": 9,
-    "url": "https://www.zhihu.com/question/2121213885915198966",
+    "url": "https://www.zhihu.com/question/2121569310334363195",
     "board": "知乎热榜",
     "tokens": [
-     "深圳",
-     "山赛",
-     "第一名",
-     "因没带",
-     "充电",
-     "充电",
-     "取消",
-     "成绩"
+     "剧版",
+     "哈利",
+     "波特",
+     "推出",
+     "不少",
+     "观众",
+     "开始",
+     "共情"
     ]
    },
    {
-    "title": "周传雄唱《花香》 DNA动了",
+    "title": "法院裁定：恒大地产集团破产",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7137500,
-    "rank": 9,
-    "url": "https://www.baidu.com/s?wd=%E5%91%A8%E4%BC%A0%E9%9B%84%E5%94%B1%E3%80%8A%E8%8A%B1%E9%A6%99%E3%80%8B+DNA%E5%8A%A8%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+    "heat": 7332200,
+    "rank": 7,
+    "url": "https://www.baidu.com/s?wd=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "周传雄",
-     "花香",
-     "DNA"
+     "法院",
+     "裁定",
+     "恒大",
+     "地产",
+     "集团",
+     "破产"
     ]
    },
    {
-    "title": "酒驾三大误区你了解多少",
+    "title": "周深送好运接接接",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 170000,
+    "heat": 388000,
     "rank": 9,
-    "url": "https://s.weibo.com/weibo?q=%E9%85%92%E9%A9%BE%E4%B8%89%E5%A4%A7%E8%AF%AF%E5%8C%BA%E4%BD%A0%E4%BA%86%E8%A7%A3%E5%A4%9A%E5%B0%91",
+    "url": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%B7%B1%E9%80%81%E5%A5%BD%E8%BF%90%E6%8E%A5%E6%8E%A5%E6%8E%A5",
     "board": "微博热搜榜",
     "tokens": [
-     "酒驾",
-     "三大",
-     "误区",
-     "了解",
-     "多少"
+     "周深",
+     "好运",
+     "接接"
     ]
    },
    {
@@ -962,65 +975,67 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Optimus",
+    "title": "\\#WhoDey",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 9,
-    "url": "https://twitter.com/search?q=Optimus",
+    "url": "https://twitter.com/search?q=%23WhoDey",
     "board": "X Trending (24h)",
     "tokens": [
-     "Optimus"
+     "WhoDey"
     ]
    },
    {
-    "title": "全国住房城乡建设工作会议提出「努力稳住房地产市场」，2027 年哪些政策值得期待？",
+    "title": "华为徐直军称算力基础设施是「确定性的大机会」，并强调坚持硬件战略，为什么 AI 越发展，硬件反而越重要？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1530000,
+    "heat": 1090000,
     "rank": 10,
-    "url": "https://www.zhihu.com/question/2119447663619995129",
+    "url": "https://www.zhihu.com/question/2121963043970213667",
     "board": "知乎热榜",
     "tokens": [
-     "全国",
-     "住房",
-     "城乡建设",
-     "工作",
-     "会议",
-     "提出",
-     "努力",
-     "稳住"
+     "华为",
+     "徐直军",
+     "称算力",
+     "基础设施",
+     "确定性",
+     "机会",
+     "强调",
+     "坚持"
     ]
    },
    {
-    "title": "特朗普六度打击“台独”",
+    "title": "新年贺词里提到哪些事",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7046700,
-    "rank": 10,
-    "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%85%AD%E5%BA%A6%E6%89%93%E5%87%BB%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "heat": 7248000,
+    "rank": 3,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "特朗普",
-     "六度",
-     "打击",
-     "台独"
+     "新年贺词",
+     "提到"
     ]
    },
    {
-    "title": "湖南卫视杀疯了",
+    "title": "阿信回应被质疑跨年舞台假唱",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 170000,
+    "heat": 388000,
     "rank": 10,
-    "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86",
+    "url": "https://s.weibo.com/weibo?q=%E9%98%BF%E4%BF%A1%E5%9B%9E%E5%BA%94%E8%A2%AB%E8%B4%A8%E7%96%91%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%81%87%E5%94%B1",
     "board": "微博热搜榜",
     "tokens": [
-     "湖南卫视"
+     "阿信",
+     "质疑",
+     "跨年",
+     "舞台",
+     "假唱"
     ]
    },
    {
@@ -1059,17 +1074,18 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Ben Hanks",
+    "title": "Communist Control Act",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 10,
-    "url": "https://twitter.com/search?q=Ben%20Hanks",
+    "url": "https://twitter.com/search?q=Communist%20Control%20Act",
     "board": "X Trending (24h)",
     "tokens": [
-     "Ben",
-     "Hanks"
+     "Communist",
+     "Control",
+     "Act"
     ]
    }
   ],
@@ -1079,7 +1095,7 @@ window.CATCH_DATA = {
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 11100000,
+    "heat": 12680000,
     "rank": 1,
     "url": "https://www.zhihu.com/question/2122045653853409331",
     "board": "知乎热榜",
@@ -1095,24 +1111,11 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "2027新年贺词",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904500,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "新年贺词"
-    ]
-   },
-   {
     "title": "新年贺词金句来了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 4626000,
+    "heat": 8852000,
     "rank": 1,
     "url": "https://so.toutiao.com/search?keyword=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86%23",
     "board": "今日头条热榜",
@@ -1122,17 +1125,36 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "2027新年贺词全文",
+    "title": "感受家国同心的最美画卷",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7904700,
+    "rank": 1,
+    "url": "https://www.baidu.com/s?wd=%E6%84%9F%E5%8F%97%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BF%83%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "感受",
+     "家国",
+     "同心",
+     "最美",
+     "画卷"
+    ]
+   },
+   {
+    "title": "跟着总书记看2027两件大事",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 336000,
+    "heat": 1041000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87",
+    "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9C%8B2027%E4%B8%A4%E4%BB%B6%E5%A4%A7%E4%BA%8B",
     "board": "微博热搜榜",
     "tokens": [
-     "新年贺词",
-     "全文"
+     "跟着",
+     "总书记",
+     "两件",
+     "大事"
     ]
    },
    {
@@ -1204,13 +1226,13 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "直播丨国家主席习近平发表二〇二七年新年贺词",
+    "title": "视频丨国家主席习近平发表二〇二七年新年贺词",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 1,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34813139",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34826298",
     "board": "澎湃新闻",
     "tokens": [
      "国家",
@@ -1222,66 +1244,67 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "目前有正在发生生殖隔离的某个物种吗？",
+    "title": "有网友发现 2027 年日历和 2021 年一模一样，为啥会出现这种情况？有多罕见？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 1,
-    "url": "https://daily.zhihu.com/story/9795042",
+    "url": "https://daily.zhihu.com/story/9795083",
     "board": "知乎日报",
     "tokens": [
-     "正在",
-     "发生",
-     "生殖隔离",
-     "某个",
-     "物种"
+     "日历",
+     "一模一样",
+     "为啥",
+     "这种",
+     "罕见"
     ]
    },
    {
-    "title": "新年贺词金句来了",
+    "title": "天安门放飞10000羽和平鸽",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7809500,
+    "heat": 8010000,
     "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%A4%A9%E5%AE%89%E9%97%A8%E6%94%BE%E9%A3%9E10000%E7%BE%BD%E5%92%8C%E5%B9%B3%E9%B8%BD%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "新年贺词",
-     "金句"
+     "天安门",
+     "放飞",
+     "和平鸽"
     ]
    },
    {
-    "title": "2026 年最后的夜晚，你在哪里度过？用什么方式和这一年说再见？",
+    "title": "天安门广场新年升旗仪式",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7808400,
+    "rank": 2,
+    "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E6%96%B0%E5%B9%B4%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "天安门广场",
+     "新年",
+     "升旗仪式"
+    ]
+   },
+   {
+    "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6320000,
+    "heat": 7770000,
     "rank": 2,
-    "url": "https://www.zhihu.com/question/2121290936802207310",
+    "url": "https://www.zhihu.com/question/2121290747702014849",
     "board": "知乎热榜",
     "tokens": [
-     "最后",
-     "夜晚",
-     "哪里",
-     "度过",
-     "方式",
-     "一年",
-     "再见"
-    ]
-   },
-   {
-    "title": "新年贺词完整视频",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 4186000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%AE%8C%E6%95%B4%E8%A7%86%E9%A2%91%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "新年贺词"
+     "自己",
+     "踮脚",
+     "够得着",
+     "目标",
+     "你会选"
     ]
    },
    {
@@ -1289,7 +1312,7 @@ window.CATCH_DATA = {
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 336000,
+    "heat": 1041000,
     "rank": 2,
     "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
     "board": "微博热搜榜",
@@ -1346,16 +1369,17 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Nebraska",
+    "title": "Ole Miss",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Nebraska",
+    "url": "https://twitter.com/search?q=Ole%20Miss",
     "board": "X Trending (24h)",
     "tokens": [
-     "Nebraska"
+     "Ole",
+     "Miss"
     ]
    },
    {
@@ -1378,34 +1402,51 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "我有一个疑问，人类连太阳系都没有飞出，是如何绘制出银河系的全貌的？",
+    "title": "人类是怎么确定从0℃到1℃的那一度，和从99℃到100℃的那一度是相等的？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 2,
-    "url": "https://daily.zhihu.com/story/9795046",
+    "url": "https://daily.zhihu.com/story/9795069",
     "board": "知乎日报",
     "tokens": [
-     "疑问",
      "人类",
-     "太阳系",
-     "绘制",
-     "银河系",
-     "全貌"
+     "确定",
+     "一度",
+     "一度",
+     "相等"
     ]
    },
    {
-    "title": "2027新年快乐",
+    "title": "六大跨年晚会收视出炉",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7712600,
+    "heat": 7711900,
     "rank": 3,
-    "url": "https://www.baidu.com/s?wd=2027%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%85%AD%E5%A4%A7%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%94%B6%E8%A7%86%E5%87%BA%E7%82%89&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "新年快乐"
+     "六大",
+     "跨年",
+     "晚会",
+     "收视",
+     "出炉"
+    ]
+   },
+   {
+    "title": "新年贺词里提到哪些事",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7248000,
+    "rank": 3,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "新年贺词",
+     "提到"
     ]
    },
    {
@@ -1413,7 +1454,7 @@ window.CATCH_DATA = {
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 4090000,
+    "heat": 5470000,
     "rank": 3,
     "url": "https://www.zhihu.com/question/623567368",
     "board": "知乎热榜",
@@ -1428,29 +1469,11 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "幸福需要大家一起创造和守护",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 3788000,
-    "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "幸福",
-     "需要",
-     "大家",
-     "一起",
-     "创造",
-     "守护"
-    ]
-   },
-   {
     "title": "跨年演唱会各卫视收视率",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 292000,
+    "heat": 876000,
     "rank": 3,
     "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87",
     "board": "微博热搜榜",
@@ -1515,123 +1538,120 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Nebraska",
+    "title": "Grok 5",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=Nebraska",
+    "url": "https://twitter.com/search?q=Grok%205",
     "board": "X Trending (24h)",
     "tokens": [
-     "Nebraska"
+     "Grok"
     ]
    },
    {
-    "title": "言短意长｜惩戒学生决不能体罚，老教师尤其要丢掉戒尺",
+    "title": "美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34817941",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34823734",
     "board": "澎湃新闻",
     "tokens": [
-     "言短",
-     "意长",
-     "惩戒",
-     "学生",
-     "决不能",
-     "体罚",
-     "教师",
-     "尤其"
+     "法案",
+     "禁止",
+     "中国",
+     "汽车",
+     "销售",
+     "外交部",
+     "强烈不满",
+     "坚决"
     ]
    },
    {
-    "title": "有哪些文字正在逐渐消失？",
+    "title": "生物圈内，有灭绝的生态位吗？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://daily.zhihu.com/story/9795051",
+    "url": "https://daily.zhihu.com/story/9795071",
     "board": "知乎日报",
     "tokens": [
-     "文字",
-     "正在",
-     "逐渐",
-     "消失"
+     "生物圈",
+     "灭绝",
+     "生态"
     ]
    },
    {
-    "title": "幸福需要大家一起创造和守护",
+    "title": "新年贺词金句来了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7616200,
+    "heat": 7618900,
     "rank": 4,
-    "url": "https://www.baidu.com/s?wd=%E5%B9%B8%E7%A6%8F%E9%9C%80%E8%A6%81%E5%A4%A7%E5%AE%B6%E4%B8%80%E8%B5%B7%E5%88%9B%E9%80%A0%E5%92%8C%E5%AE%88%E6%8A%A4&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "幸福",
-     "需要",
-     "大家",
-     "一起",
-     "创造",
-     "守护"
+     "新年贺词",
+     "金句"
     ]
    },
    {
-    "title": "好日子不仅要物质富足还要精神富有",
+    "title": "特斯拉第三代人形机器人亮相",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 3427000,
+    "heat": 6558000,
     "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A5%BD%E6%97%A5%E5%AD%90%E4%B8%8D%E4%BB%85%E8%A6%81%E7%89%A9%E8%B4%A8%E5%AF%8C%E8%B6%B3%E8%BF%98%E8%A6%81%E7%B2%BE%E7%A5%9E%E5%AF%8C%E6%9C%89%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%AE%E7%9B%B8%23",
     "board": "今日头条热榜",
     "tokens": [
-     "好日子",
-     "不仅",
-     "物质",
-     "富足",
-     "还要",
-     "精神",
-     "富有"
+     "特斯拉",
+     "第三代",
+     "人形",
+     "机器人",
+     "亮相"
     ]
    },
    {
-    "title": "2027 年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？",
+    "title": "如何评价 DeepSeek Harness 理科学习插件 DSH-Grind？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 3010000,
+    "heat": 3280000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2121362846495930335",
+    "url": "https://www.zhihu.com/question/2121213492174905998",
     "board": "知乎热榜",
     "tokens": [
-     "两新",
-     "政策",
-     "公布",
-     "手机",
-     "电脑",
-     "数码",
-     "补贴",
-     "退出"
+     "评价",
+     "DeepSeek",
+     "Harness",
+     "理科",
+     "学习",
+     "插件",
+     "DSH",
+     "Grind"
     ]
    },
    {
-    "title": "新年贺词的暖心话",
+    "title": "新年贺词温暖人心凝聚奋进力量",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 186000,
+    "heat": 605000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D",
+    "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E6%B8%A9%E6%9A%96%E4%BA%BA%E5%BF%83%E5%87%9D%E8%81%9A%E5%A5%8B%E8%BF%9B%E5%8A%9B%E9%87%8F",
     "board": "微博热搜榜",
     "tokens": [
      "新年贺词",
-     "心话"
+     "温暖",
+     "人心",
+     "凝聚",
+     "奋进",
+     "力量"
     ]
    },
    {
@@ -1688,115 +1708,120 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "\\#SheikhZayedFestival",
+    "title": "Happy 2027",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=%23SheikhZayedFestival",
+    "url": "https://twitter.com/search?q=Happy%202027",
     "board": "X Trending (24h)",
     "tokens": [
-     "SheikhZayedFestival"
+     "Happy"
     ]
    },
    {
-    "title": "美相关法案将禁止中国汽车在美销售，外交部：强烈不满，坚决反对",
+    "title": "娃哈哈系工厂风波后，宗馥莉最新发声",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34823734",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34824094",
     "board": "澎湃新闻",
     "tokens": [
-     "法案",
-     "禁止",
-     "中国",
-     "汽车",
-     "销售",
-     "外交部",
-     "强烈不满",
-     "坚决"
+     "娃哈哈",
+     "工厂",
+     "风波",
+     "宗馥莉",
+     "最新",
+     "发声"
     ]
    },
    {
-    "title": "瞎扯 · 如何正确地吐槽",
+    "title": "有哪些看似微不足道的科学发现，却挽救了数千万人的生命？",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://daily.zhihu.com/story/9795056",
+    "url": "https://daily.zhihu.com/story/9795078",
     "board": "知乎日报",
     "tokens": [
-     "瞎扯",
-     "正确",
-     "地吐槽"
+     "看似",
+     "微不足道",
+     "科学",
+     "挽救",
+     "数千万",
+     "生命"
     ]
    },
    {
-    "title": "手机降价潮来了",
+    "title": "毛阿敏刘欢三十年跨时空合唱",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7523900,
+    "heat": 7521400,
     "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E6%AF%9B%E9%98%BF%E6%95%8F%E5%88%98%E6%AC%A2%E4%B8%89%E5%8D%81%E5%B9%B4%E8%B7%A8%E6%97%B6%E7%A9%BA%E5%90%88%E5%94%B1&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "手机",
-     "降价",
-     "潮来"
+     "毛阿敏",
+     "刘欢",
+     "三十年",
+     "时空",
+     "合唱"
     ]
    },
    {
-    "title": "带着热爱和期许一起奔赴2027",
+    "title": "美俄乌法领导人新年致辞都说了啥",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 3101000,
+    "heat": 3978000,
     "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%BE%8E%E4%BF%84%E4%B9%8C%E6%B3%95%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E%E9%83%BD%E8%AF%B4%E4%BA%86%E5%95%A5%23",
     "board": "今日头条热榜",
     "tokens": [
-     "热爱",
-     "期许",
-     "一起",
-     "奔赴"
+     "美俄",
+     "乌法",
+     "领导人",
+     "新年",
+     "致辞"
     ]
    },
    {
-    "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
+    "title": "怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调 AI 时代将组织重构、减少管理层级？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2480000,
+    "heat": 2560000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2121290747702014849",
+    "url": "https://www.zhihu.com/question/2121975079169016096",
     "board": "知乎热榜",
     "tokens": [
-     "自己",
-     "踮脚",
-     "够得着",
-     "目标",
-     "你会选"
+     "怎样",
+     "看待",
+     "腾讯",
+     "新年",
+     "全员",
+     "表扬",
+     "各大",
+     "事业"
     ]
    },
    {
-    "title": "小米SU7薰衣草紫限定上新",
+    "title": "小米徕卡跨年影展",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 179000,
+    "heat": 388000,
     "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3SU7%E8%96%B0%E8%A1%A3%E8%8D%89%E7%B4%AB%E9%99%90%E5%AE%9A%E4%B8%8A%E6%96%B0",
+    "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E5%BE%95%E5%8D%A1%E8%B7%A8%E5%B9%B4%E5%BD%B1%E5%B1%95",
     "board": "微博热搜榜",
     "tokens": [
      "小米",
-     "SU7",
-     "薰衣草",
-     "限定"
+     "影展"
     ]
    },
    {
@@ -1856,96 +1881,104 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "\\#مهرجان_الشيخ_زايد",
+    "title": "Lincoln Riley",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=%23%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B2%D8%A7%D9%8A%D8%AF",
+    "url": "https://twitter.com/search?q=Lincoln%20Riley",
     "board": "X Trending (24h)",
-    "tokens": []
+    "tokens": [
+     "Lincoln",
+     "Riley"
+    ]
    },
    {
-    "title": "斯人远去：2026年逝世的中外历史学者",
+    "title": "A股2026年收官：40股股价翻番，九州一轨涨近260%成最牛股",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34801434",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34825003",
     "board": "澎湃新闻",
     "tokens": [
-     "斯人",
-     "远去",
-     "逝世",
-     "中外历史",
-     "学者"
+     "A股",
+     "收官",
+     "股价",
+     "翻番",
+     "九州",
+     "一轨",
+     "涨近",
+     "260%"
     ]
    },
    {
-    "title": "准备迎接能量爆棚的2027年了吗",
+    "title": "微信官宣新功能",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7429400,
+    "heat": 7428800,
     "rank": 6,
-    "url": "https://www.baidu.com/s?wd=%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E8%83%BD%E9%87%8F%E7%88%86%E6%A3%9A%E7%9A%842027%E5%B9%B4%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E4%BF%A1%E5%AE%98%E5%AE%A3%E6%96%B0%E5%8A%9F%E8%83%BD&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "准备",
-     "迎接",
-     "能量",
-     "爆棚"
+     "微信官",
+     "宣新",
+     "功能"
     ]
    },
    {
-    "title": "每天吃一个苹果会升高血糖吗",
+    "title": "姑姑20年前旧衣被侄女穿火了",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 2806000,
+    "heat": 5369000,
     "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E6%AF%8F%E5%A4%A9%E5%90%83%E4%B8%80%E4%B8%AA%E8%8B%B9%E6%9E%9C%E4%BC%9A%E5%8D%87%E9%AB%98%E8%A1%80%E7%B3%96%E5%90%97%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86%23",
     "board": "今日头条热榜",
     "tokens": [
-     "每天",
-     "苹果",
-     "升高",
-     "血糖"
+     "姑姑",
+     "年前",
+     "衣被",
+     "侄女",
+     "穿火"
     ]
    },
    {
-    "title": "一对新人在海底捞办 40 桌婚宴只花 2.2 万元，酒店 20 桌就要 16 万元，年轻人的选择会改变婚宴行业吗？",
+    "title": "多国因网络攻击频发提醒民众储备现金，网络攻击为何可能影响整个金融系统？普通人该如何做好这类应急准备？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2220000,
+    "heat": 1300000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2121530899040827200",
+    "url": "https://www.zhihu.com/question/2121532272096580261",
     "board": "知乎热榜",
     "tokens": [
-     "一对",
-     "新人",
-     "海底",
-     "婚宴",
-     "只花",
-     "2.2",
-     "万元",
-     "酒店"
+     "多国",
+     "网络攻击",
+     "频发",
+     "提醒",
+     "民众",
+     "储备",
+     "现金",
+     "网络攻击"
     ]
    },
    {
-    "title": "2027壁纸",
+    "title": "车厘子自由了但不好吃了",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 179000,
+    "heat": 388000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=2027%E5%A3%81%E7%BA%B8",
+    "url": "https://s.weibo.com/weibo?q=%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86",
     "board": "微博热搜榜",
     "tokens": [
-     "壁纸"
+     "车厘子",
+     "自由",
+     "好吃"
     ]
    },
    {
@@ -2005,67 +2038,72 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Philo",
+    "title": "\\#CNNNYE",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Philo",
+    "url": "https://twitter.com/search?q=%23CNNNYE",
     "board": "X Trending (24h)",
     "tokens": [
-     "Philo"
+     "CNNNYE"
     ]
    },
    {
-    "title": "娃哈哈系工厂风波后，宗馥莉最新发声",
+    "title": "现场观察·国防部记者会｜中国战机“高性价比”吸引国际买家",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34824094",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34827035",
     "board": "澎湃新闻",
     "tokens": [
-     "娃哈哈",
-     "工厂",
-     "风波",
-     "宗馥莉",
-     "最新",
-     "发声"
+     "观察",
+     "国防部",
+     "记者会",
+     "中国",
+     "战机",
+     "高性价比",
+     "吸引",
+     "国际"
     ]
    },
    {
-    "title": "湖南跨晚封神舞台来了",
+    "title": "法院裁定：恒大地产集团破产",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7329200,
+    "heat": 7332200,
     "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E8%B7%A8%E6%99%9A%E5%B0%81%E7%A5%9E%E8%88%9E%E5%8F%B0%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "湖南",
-     "跨晚",
-     "封神",
-     "舞台"
+     "法院",
+     "裁定",
+     "恒大",
+     "地产",
+     "集团",
+     "破产"
     ]
    },
    {
-    "title": "姑姑20年前旧衣被侄女穿火了",
+    "title": "八台跨年演唱会混战谁拿下大结果",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 2539000,
+    "heat": 2666000,
     "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%85%AB%E5%8F%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E6%B7%B7%E6%88%98%E8%B0%81%E6%8B%BF%E4%B8%8B%E5%A4%A7%E7%BB%93%E6%9E%9C%23",
     "board": "今日头条热榜",
     "tokens": [
-     "姑姑",
-     "年前",
-     "衣被",
-     "侄女",
-     "穿火"
+     "八台",
+     "跨年",
+     "演唱会",
+     "混战",
+     "拿下",
+     "结果"
     ]
    }
   ],
@@ -2169,11 +2207,13 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 11100000,
-    "news": 8822000,
-    "weibo": 984000
+    "weibo": 3654000,
+    "douyin": 5000,
+    "x": 20000,
+    "zhihu": 22060000,
+    "news": 39369300
    },
-   "heat": 20906000,
+   "heat": 65108300,
    "members": [
     {
      "platform": "zhihu",
@@ -2939,21 +2979,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 51,
-    "videos_skipped": 58,
     "collected": 186,
-    "want": 1000,
-    "queries": [
-     "新年贺词",
-     "习近平"
-    ],
-    "cached": 0,
-    "fresh": 186,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 42.9,
@@ -3235,16 +3264,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-24T06:00:00+08:00",
-      "label": "06:00",
-      "total": 14397000,
-      "platforms": {
-       "news": 10597000,
-       "zhihu": 3800000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-24T11:00:00+08:00",
       "label": "11:00",
       "total": 26406600,
@@ -3467,16 +3486,29 @@ window.CATCH_DATA = {
        "weibo": 984000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-01T11:00:00+08:00",
+      "label": "11:00",
+      "total": 65108300,
+      "platforms": {
+       "weibo": 3654000,
+       "douyin": 5000,
+       "x": 20000,
+       "zhihu": 22060000,
+       "news": 39369300
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-01T06:36:16.760601+08:00",
+    "updatedAt": "2027-01-01T11:32:52.578648+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 19,
     "level": "低"
    },
-   "summary": "本事件由 3 个平台共振（news / weibo / zhihu），综合热度约 20,906,000，各平台分项为 zhihu 11100000 + news 8822000 + weibo 984000。本轮触发条目共 10 条，热度居前的是「听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？」等。系统抓取的真实热评样本 186 条，其中 186 条与本事件相关，近 30 天内发布的有 35 条；情绪分布为积极 42.9%、中性 57.1%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 3 个平台共振（news / weibo / zhihu），综合热度约 65,108,300，各平台分项为 weibo 3654000 + douyin 5000 + x 20000 + zhihu 22060000 + news 39369300。本轮触发条目共 10 条，热度居前的是「听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？」等。系统抓取的真实热评样本 186 条，其中 186 条与本事件相关，近 30 天内发布的有 35 条；情绪分布为积极 42.9%、中性 57.1%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -3488,7 +3520,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 20,906,000（zhihu 11100000 + news 8822000 + weibo 984000）"
+     "value": "约 65,108,300（weibo 3654000 + douyin 5000 + x 20000 + zhihu 22060000 + news 39369300）"
     },
     {
      "label": "触发条目",
@@ -3525,15 +3557,15 @@ window.CATCH_DATA = {
    "commentRelevance": {
     "tokens": [
      "席习近平发表",
-     "二七年新年贺",
-     "主席习近平发",
-     "家主席习近平",
      "七年新年贺词",
+     "家主席习近平",
+     "二七年新年贺",
      "国家主席习近",
-     "新年贺词金句",
-     "新年贺词全文",
+     "主席习近平发",
      "习近平发表二",
      "丨国家主席习",
+     "新年贺词金句",
+     "新年贺词全文",
      "的二"
     ],
     "total": 186,
@@ -3561,10 +3593,10 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "news": 1702000,
-    "zhihu": 550000
+    "weibo": 164000,
+    "news": 538000
    },
-   "heat": 2252000,
+   "heat": 702000,
    "members": [
     {
      "platform": "news",
@@ -4266,23 +4298,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 2,
-    "videos_skipped": 1,
     "collected": 1000,
-    "want": 1000,
-    "queries": [
-     "比亚迪",
-     "江向荣",
-     "第二代"
-    ],
-    "cached": 995,
-    "fresh": 5,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "cached_rejected": 5,
-    "complete": true,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": true
    },
    "sentiment": {
     "positive": 14.2,
@@ -4596,16 +4615,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-24T06:00:00+08:00",
-      "label": "06:00",
-      "total": 6442000,
-      "platforms": {
-       "news": 5262000,
-       "zhihu": 1180000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-24T11:00:00+08:00",
       "label": "11:00",
       "total": 1045000,
@@ -4825,16 +4834,26 @@ window.CATCH_DATA = {
        "zhihu": 550000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-01T11:00:00+08:00",
+      "label": "11:00",
+      "total": 702000,
+      "platforms": {
+       "weibo": 164000,
+       "news": 538000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-01T06:36:16.904972+08:00",
+    "updatedAt": "2027-01-01T11:32:52.781209+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 28,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 2,252,000，各平台分项为 news 1702000 + zhihu 550000。本轮触发条目共 2 条，热度居前的是「比亚迪电子执行董事江向荣被刑拘」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 753 条；情绪分布为积极 14.2%、中性 82.1%、消极 3.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 702,000，各平台分项为 weibo 164000 + news 538000。本轮触发条目共 2 条，热度居前的是「比亚迪电子执行董事江向荣被刑拘」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 753 条；情绪分布为积极 14.2%、中性 82.1%、消极 3.7%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -4846,7 +4865,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 2,252,000（news 1702000 + zhihu 550000）"
+     "value": "约 702,000（weibo 164000 + news 538000）"
     },
     {
      "label": "触发条目",
@@ -4909,10 +4928,10 @@ window.CATCH_DATA = {
     "weibo"
    ],
    "platformHeat": {
-    "news": 425000,
-    "weibo": 147000
+    "zhihu": 1040000,
+    "news": 5606900
    },
-   "heat": 572000,
+   "heat": 6646900,
    "members": [
     {
      "platform": "news",
@@ -5622,22 +5641,10 @@ window.CATCH_DATA = {
     }
    ],
    "commentStats": {
-    "source": "B站公开评论接口（热度排序 + 二级回复）+ 小红书评论",
-    "videos_scanned": 34,
-    "videos_skipped": 182,
     "collected": 198,
-    "want": 1000,
-    "queries": [
-     "国防部",
-     "南天门",
-     "记者会"
-    ],
-    "cached": 0,
-    "fresh": 198,
-    "relevanceGate": "仅采集标题与该事件相关的源视频评论",
-    "relevanceBasis": "标题含事件关键词，或与事件触发条目共享 ≥4 字连续片段",
-    "complete": false,
-    "target": 1000
+    "reused": true,
+    "target": 1000,
+    "complete": false
    },
    "sentiment": {
     "positive": 15.5,
@@ -5951,16 +5958,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-24T06:00:00+08:00",
-      "label": "06:00",
-      "total": 2633000,
-      "platforms": {
-       "news": 2613000,
-       "weibo": 20000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-24T11:00:00+08:00",
       "label": "11:00",
       "total": 797000,
@@ -6167,16 +6164,26 @@ window.CATCH_DATA = {
        "weibo": 147000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-01T11:00:00+08:00",
+      "label": "11:00",
+      "total": 6646900,
+      "platforms": {
+       "zhihu": 1040000,
+       "news": 5606900
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-01T06:36:16.926987+08:00",
+    "updatedAt": "2027-01-01T11:32:52.828961+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 23,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 572,000，各平台分项为 news 425000 + weibo 147000。本轮触发条目共 3 条，热度居前的是「国防部回应南天门计划」等。系统抓取的真实热评样本 198 条，其中 198 条与本事件相关，近 30 天内发布的有 193 条；情绪分布为积极 15.5%、中性 82.9%、消极 1.6%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 6,646,900，各平台分项为 zhihu 1040000 + news 5606900。本轮触发条目共 3 条，热度居前的是「国防部回应南天门计划」等。系统抓取的真实热评样本 198 条，其中 198 条与本事件相关，近 30 天内发布的有 193 条；情绪分布为积极 15.5%、中性 82.9%、消极 1.6%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -6188,7 +6195,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 572,000（news 425000 + weibo 147000）"
+     "value": "约 6,646,900（zhihu 1040000 + news 5606900）"
     },
     {
      "label": "触发条目",
@@ -6225,10 +6232,10 @@ window.CATCH_DATA = {
    "commentRelevance": {
     "tokens": [
      "国防部回应南",
-     "部回应南天门",
      "应南天门计划",
+     "回应南天门计",
      "防部回应南天",
-     "回应南天门计"
+     "部回应南天门"
     ],
     "total": 198,
     "relevant": 198,
@@ -6246,5 +6253,5 @@ window.CATCH_DATA = {
    "commentsFile": "assets/data/comments/E03.json"
   }
  ],
- "builtAt": "2027-01-01T06:44:22.671153+08:00"
+ "builtAt": "2027-01-01T11:32:54.192252+08:00"
 };
