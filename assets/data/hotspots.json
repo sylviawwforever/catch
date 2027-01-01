@@ -1,18 +1,18 @@
 {
  "text": [
   {
-   "title": "不该沉默的沉默……",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 27808000,
-   "rank": 29,
-   "url": "https://www.douyin.com/video/7724688373587270307",
-   "board": "抖音视频总榜",
+   "title": "邓超拄拐现身上海",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 13086000,
+   "rank": 12,
+   "url": "https://so.toutiao.com/search?keyword=%23%E9%82%93%E8%B6%85%E6%8B%84%E6%8B%90%E7%8E%B0%E8%BA%AB%E4%B8%8A%E6%B5%B7%23",
+   "board": "今日头条热榜",
    "tokens": [
-    "不该",
-    "沉默",
-    "沉默"
+    "邓超",
+    "现身",
+    "上海"
    ]
   },
   {
@@ -20,7 +20,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 12900000,
+   "heat": 10460000,
    "rank": 1,
    "url": "https://www.zhihu.com/question/2122045653853409331",
    "board": "知乎热榜",
@@ -36,665 +36,19 @@
    ]
   },
   {
-   "title": "在北京站听见2027新年愿望",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 12210000,
+   "title": "跟着习近平总书记奔赴2027",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 203000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9C%A8%E5%8C%97%E4%BA%AC%E7%AB%99%E5%90%AC%E8%A7%812027%E6%96%B0%E5%B9%B4%E6%84%BF%E6%9C%9B%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "北京站",
-    "听见",
-    "新年",
-    "愿望"
-   ]
-  },
-  {
-   "title": "时隔11年习主席再提人字之喻",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 1001000,
-   "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E6%97%B6%E9%9A%9411%E5%B9%B4%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%86%8D%E6%8F%90%E4%BA%BA%E5%AD%97%E4%B9%8B%E5%96%BB",
+   "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027",
    "board": "微博热搜榜",
    "tokens": [
-    "时隔",
-    "年习",
-    "主席",
-    "提人字",
-    "之喻"
-   ]
-  },
-  {
-   "title": "用万能旅行拍照姿势美美出片",
-   "platform": "xhs",
-   "platformName": "小红书",
-   "emoji": "📕",
-   "heat": 0,
-   "rank": 1,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-   "board": "小红书热榜",
-   "tokens": [
-    "万能",
-    "旅行",
-    "拍照",
-    "姿势",
-    "美美",
-    "出片"
-   ]
-  },
-  {
-   "title": "Happy New Year",
-   "platform": "x",
-   "platformName": "X",
-   "emoji": "✳️",
-   "heat": 0,
-   "rank": 1,
-   "url": "https://twitter.com/search?q=Happy%20New%20Year",
-   "board": "X Trending (24h)",
-   "tokens": [
-    "Happy",
-    "New",
-    "Year"
-   ]
-  },
-  {
-   "title": "悲伤又好笑的瞬间 #让你哭笑不得的熊孩子 #小屁孩的崩溃瞬间 事发突然，毫无愤怒和担忧， 全程憋笑记录🤳",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 9744000,
-   "rank": 30,
-   "url": "https://www.douyin.com/video/7724732839857681777",
-   "board": "抖音视频总榜",
-   "tokens": [
-    "悲伤",
-    "好笑",
-    "瞬间",
-    "哭笑不得",
-    "孩子",
-    "小屁孩",
-    "崩溃",
-    "瞬间"
-   ]
-  },
-  {
-   "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 7970000,
-   "rank": 2,
-   "url": "https://www.zhihu.com/question/2121290747702014849",
-   "board": "知乎热榜",
-   "tokens": [
-    "自己",
-    "踮脚",
-    "够得着",
-    "目标",
-    "你会选"
-   ]
-  },
-  {
-   "title": "哈梅内伊遇害更多内幕披露 亲信被查",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 11048000,
-   "rank": 2,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E9%81%87%E5%AE%B3%E6%9B%B4%E5%A4%9A%E5%86%85%E5%B9%95%E6%8A%AB%E9%9C%B2+%E4%BA%B2%E4%BF%A1%E8%A2%AB%E6%9F%A5%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "哈梅内伊",
-    "遇害",
-    "内幕",
-    "披露",
-    "亲信",
-    "被查"
-   ]
-  },
-  {
-   "title": "2027新年贺词",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 1001000,
-   "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
-   "board": "微博热搜榜",
-   "tokens": [
-    "新年贺词"
-   ]
-  },
-  {
-   "title": "我拍到了海鸥雨",
-   "platform": "xhs",
-   "platformName": "小红书",
-   "emoji": "📕",
-   "heat": 0,
-   "rank": 2,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-   "board": "小红书热榜",
-   "tokens": [
-    "海鸥"
-   ]
-  },
-  {
-   "title": "\\#PValley",
-   "platform": "x",
-   "platformName": "X",
-   "emoji": "✳️",
-   "heat": 0,
-   "rank": 2,
-   "url": "https://twitter.com/search?q=%23PValley",
-   "board": "X Trending (24h)",
-   "tokens": [
-    "PValley"
-   ]
-  },
-  {
-   "title": "一个丰发正茂.一个聪明绝顶#人生百态在公交",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 8443000,
-   "rank": 32,
-   "url": "https://www.douyin.com/video/7724630493790769506",
-   "board": "抖音视频总榜",
-   "tokens": [
-    "丰发",
-    "正茂",
-    "聪明绝顶",
-    "人生",
-    "百态",
-    "公交"
-   ]
-  },
-  {
-   "title": "古代糖那么贵，冰糖葫芦真的是街头美食吗？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 5660000,
-   "rank": 3,
-   "url": "https://www.zhihu.com/question/449213329",
-   "board": "知乎热榜",
-   "tokens": [
-    "古代",
-    "那么",
-    "冰糖葫芦",
-    "真的",
-    "街头",
-    "美食"
-   ]
-  },
-  {
-   "title": "满怀热爱期许 追逐荣光梦想",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 9997000,
-   "rank": 3,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%BB%A1%E6%80%80%E7%83%AD%E7%88%B1%E6%9C%9F%E8%AE%B8+%E8%BF%BD%E9%80%90%E8%8D%A3%E5%85%89%E6%A2%A6%E6%83%B3%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "满怀",
-    "热爱",
-    "期许",
-    "追逐",
-    "荣光",
-    "梦想"
-   ]
-  },
-  {
-   "title": "Gucci母公司一年扔15.7万个包和鞋",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 721000,
-   "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8%E4%B8%80%E5%B9%B4%E6%89%9415.7%E4%B8%87%E4%B8%AA%E5%8C%85%E5%92%8C%E9%9E%8B",
-   "board": "微博热搜榜",
-   "tokens": [
-    "Gucci",
-    "母公司",
-    "一年",
-    "15.7",
-    "万个",
-    "包和鞋"
-   ]
-  },
-  {
-   "title": "超日常美食教程速来get",
-   "platform": "xhs",
-   "platformName": "小红书",
-   "emoji": "📕",
-   "heat": 0,
-   "rank": 3,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
-   "board": "小红书热榜",
-   "tokens": [
-    "日常",
-    "美食",
-    "教程",
-    "速来",
-    "get"
-   ]
-  },
-  {
-   "title": "Tlaquiltenango",
-   "platform": "x",
-   "platformName": "X",
-   "emoji": "✳️",
-   "heat": 0,
-   "rank": 3,
-   "url": "https://twitter.com/search?q=Tlaquiltenango",
-   "board": "X Trending (24h)",
-   "tokens": [
-    "Tlaquiltenango"
-   ]
-  },
-  {
-   "title": "首先咪很可爱 其次你离我远点啊啊啊啊#地上长猫了 #橘猫 #一摊猫 #神经猫",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 7256000,
-   "rank": 31,
-   "url": "https://www.douyin.com/video/7724669137427037797",
-   "board": "抖音视频总榜",
-   "tokens": [
-    "首先",
-    "可爱",
-    "其次",
-    "远点",
-    "啊啊啊",
-    "地上",
-    "长猫",
-    "橘猫"
-   ]
-  },
-  {
-   "title": "如何评价 2026 年小米汽车全年交付量超过 43 万台？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 3460000,
-   "rank": 4,
-   "url": "https://www.zhihu.com/question/2122254853355354037",
-   "board": "知乎热榜",
-   "tokens": [
-    "评价",
-    "小米",
-    "汽车",
-    "全年",
-    "交付",
-    "超过",
-    "万台"
-   ]
-  },
-  {
-   "title": "漠河-44.2℃云海奇观",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 9046000,
-   "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "漠河",
-    "44.2",
-    "云海",
-    "奇观"
-   ]
-  },
-  {
-   "title": "一起拼出新年贺词里的奋进中国",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 586000,
-   "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E6%8B%BC%E5%87%BA%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E5%A5%8B%E8%BF%9B%E4%B8%AD%E5%9B%BD",
-   "board": "微博热搜榜",
-   "tokens": [
-    "一起",
-    "拼出",
-    "新年贺词",
-    "奋进",
-    "中国"
-   ]
-  },
-  {
-   "title": "你可以永远相信赛里木湖的美景",
-   "platform": "xhs",
-   "platformName": "小红书",
-   "emoji": "📕",
-   "heat": 0,
-   "rank": 4,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
-   "board": "小红书热榜",
-   "tokens": [
-    "永远",
-    "相信",
-    "赛里木湖",
-    "美景"
-   ]
-  },
-  {
-   "title": "RED Friday",
-   "platform": "x",
-   "platformName": "X",
-   "emoji": "✳️",
-   "heat": 0,
-   "rank": 4,
-   "url": "https://twitter.com/search?q=RED%20Friday",
-   "board": "X Trending (24h)",
-   "tokens": [
-    "RED",
-    "Friday"
-   ]
-  },
-  {
-   "title": "掏空。我的所有 #掏空 #忧郁",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 5427000,
-   "rank": 27,
-   "url": "https://www.douyin.com/video/7725112935202409403",
-   "board": "抖音视频总榜",
-   "tokens": [
-    "掏空",
-    "所有",
-    "掏空",
-    "忧郁"
-   ]
-  },
-  {
-   "title": "为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2560000,
-   "rank": 5,
-   "url": "https://www.zhihu.com/question/2118652093133354391",
-   "board": "知乎热榜",
-   "tokens": [
-    "一看",
-    "AI",
-    "失去",
-    "阅读",
-    "兴趣",
-    "大家",
-    "究竟",
-    "嫌弃"
-   ]
-  },
-  {
-   "title": "美官员警告墨西哥海陆空突袭马上到",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 8185000,
-   "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%BE%8E%E5%AE%98%E5%91%98%E8%AD%A6%E5%91%8A%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%B5%B7%E9%99%86%E7%A9%BA%E7%AA%81%E8%A2%AD%E9%A9%AC%E4%B8%8A%E5%88%B0%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "官员",
-    "警告",
-    "墨西哥",
-    "海陆空",
-    "突袭",
-    "马上"
-   ]
-  },
-  {
-   "title": "80亿砸算力选华为乾崑智驾更安全",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 248000,
-   "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=80%E4%BA%BF%E7%A0%B8%E7%AE%97%E5%8A%9B%E9%80%89%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E6%99%BA%E9%A9%BE%E6%9B%B4%E5%AE%89%E5%85%A8",
-   "board": "微博热搜榜",
-   "tokens": [
-    "亿砸算力",
-    "华为",
-    "智驾",
-    "安全"
-   ]
-  },
-  {
-   "title": "我的家庭旅行更像是打副本",
-   "platform": "xhs",
-   "platformName": "小红书",
-   "emoji": "📕",
-   "heat": 0,
-   "rank": 5,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
-   "board": "小红书热榜",
-   "tokens": [
-    "家庭",
-    "旅行",
-    "像是",
-    "副本"
-   ]
-  },
-  {
-   "title": "El Rollo",
-   "platform": "x",
-   "platformName": "X",
-   "emoji": "✳️",
-   "heat": 0,
-   "rank": 5,
-   "url": "https://twitter.com/search?q=El%20Rollo",
-   "board": "X Trending (24h)",
-   "tokens": [
-    "El",
-    "Rollo"
-   ]
-  },
-  {
-   "title": "自己笑的不行了才舍得分享出来#知识分享 #冷知识",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 5395000,
-   "rank": 33,
-   "url": "https://www.douyin.com/video/7724203707160333027",
-   "board": "抖音视频总榜",
-   "tokens": [
-    "自己",
-    "不行",
-    "舍得",
-    "分享",
-    "出来",
-    "知识",
-    "分享",
-    "知识"
-   ]
-  },
-  {
-   "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 2120000,
-   "rank": 6,
-   "url": "https://www.zhihu.com/question/2119180341357442103",
-   "board": "知乎热榜",
-   "tokens": [
-    "开智",
-    "时刻",
-    "获得",
-    "怎样",
-    "结果"
-   ]
-  },
-  {
-   "title": "满怀热爱期许 追逐荣光梦想",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7904200,
-   "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E6%BB%A1%E6%80%80%E7%83%AD%E7%88%B1%E6%9C%9F%E8%AE%B8+%E8%BF%BD%E9%80%90%E8%8D%A3%E5%85%89%E6%A2%A6%E6%83%B3&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "满怀",
-    "热爱",
-    "期许",
-    "追逐",
-    "荣光",
-    "梦想"
-   ]
-  },
-  {
-   "title": "80元一根手指羊年羊蹄美甲走红",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 248000,
-   "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=80%E5%85%83%E4%B8%80%E6%A0%B9%E6%89%8B%E6%8C%87%E7%BE%8A%E5%B9%B4%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E8%B5%B0%E7%BA%A2",
-   "board": "微博热搜榜",
-   "tokens": [
-    "一根",
-    "手指",
-    "羊年",
-    "羊蹄",
-    "美甲",
-    "走红"
-   ]
-  },
-  {
-   "title": "原来古诗词里的河南真的存在",
-   "platform": "xhs",
-   "platformName": "小红书",
-   "emoji": "📕",
-   "heat": 0,
-   "rank": 6,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
-   "board": "小红书热榜",
-   "tokens": [
-    "原来",
-    "古诗词",
-    "河南",
-    "真的",
-    "存在"
-   ]
-  },
-  {
-   "title": "Ravens",
-   "platform": "x",
-   "platformName": "X",
-   "emoji": "✳️",
-   "heat": 0,
-   "rank": 6,
-   "url": "https://twitter.com/search?q=Ravens",
-   "board": "X Trending (24h)",
-   "tokens": [
-    "Ravens"
-   ]
-  },
-  {
-   "title": "看完能绷住的是这个👍 #这谁能绷住 #三角洲行动#三角洲 #三角洲蜂医",
-   "platform": "douyin",
-   "platformName": "抖音",
-   "emoji": "🎵",
-   "heat": 3901000,
-   "rank": 28,
-   "url": "https://www.douyin.com/video/7724954546716409491",
-   "board": "抖音视频总榜",
-   "tokens": [
-    "完能",
-    "绷住",
-    "绷住",
-    "三角洲",
-    "行动",
-    "三角洲",
-    "三角洲",
-    "蜂医"
-   ]
-  },
-  {
-   "title": "如何评价罗振宇「2027 时间的朋友」跨年演讲？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1690000,
-   "rank": 7,
-   "url": "https://www.zhihu.com/question/2122242049357488696",
-   "board": "知乎热榜",
-   "tokens": [
-    "评价",
-    "罗振宇",
-    "时间",
-    "朋友",
-    "跨年",
-    "演讲"
-   ]
-  },
-  {
-   "title": "新年贺词里提到哪些事",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7809100,
-   "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "新年贺词",
-    "提到"
-   ]
-  },
-  {
-   "title": "明日乐园",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 231000,
-   "rank": 7,
-   "url": "https://s.weibo.com/weibo?q=%E6%98%8E%E6%97%A5%E4%B9%90%E5%9B%AD",
-   "board": "微博热搜榜",
-   "tokens": [
-    "明日",
-    "乐园"
-   ]
-  },
-  {
-   "title": "蒸出了奶香爆米花馒头",
-   "platform": "xhs",
-   "platformName": "小红书",
-   "emoji": "📕",
-   "heat": 0,
-   "rank": 7,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4",
-   "board": "小红书热榜",
-   "tokens": [
-    "蒸出",
-    "奶香",
-    "爆米花",
-    "馒头"
-   ]
-  },
-  {
-   "title": "Bengals",
-   "platform": "x",
-   "platformName": "X",
-   "emoji": "✳️",
-   "heat": 0,
-   "rank": 7,
-   "url": "https://twitter.com/search?q=Bengals",
-   "board": "X Trending (24h)",
-   "tokens": [
-    "Bengals"
+    "跟着",
+    "习近平",
+    "总书记",
+    "奔赴"
    ]
   },
   {
@@ -718,85 +72,83 @@
    ]
   },
   {
-   "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1420000,
-   "rank": 8,
-   "url": "https://www.zhihu.com/question/2121268018382628385",
-   "board": "知乎热榜",
-   "tokens": [
-    "智元",
-    "拟人",
-    "机器人",
-    "定位",
-    "全球",
-    "首个",
-    "具身",
-    "偶像"
-   ]
-  },
-  {
-   "title": "漠河-44.2℃极寒天气现云海奇观",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7714500,
-   "rank": 3,
-   "url": "https://www.baidu.com/s?wd=%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94%E7%8E%B0%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "漠河",
-    "44.2",
-    "极寒",
-    "天气",
-    "云海",
-    "奇观"
-   ]
-  },
-  {
-   "title": "斗鱼平台故障",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 225000,
-   "rank": 51,
-   "url": "https://s.weibo.com/weibo?q=%E6%96%97%E9%B1%BC%E5%B9%B3%E5%8F%B0%E6%95%85%E9%9A%9C",
-   "board": "微博热搜榜",
-   "tokens": [
-    "斗鱼",
-    "平台",
-    "故障"
-   ]
-  },
-  {
-   "title": "这可能是江西最被低估的一座山",
+   "title": "用万能旅行拍照姿势美美出片",
    "platform": "xhs",
    "platformName": "小红书",
    "emoji": "📕",
    "heat": 0,
-   "rank": 8,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E5%8F%AF%E8%83%BD%E6%98%AF%E6%B1%9F%E8%A5%BF%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E5%BA%A7%E5%B1%B1",
+   "rank": 1,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
    "board": "小红书热榜",
    "tokens": [
-    "可能",
-    "江西",
-    "低估",
-    "一座"
+    "万能",
+    "旅行",
+    "拍照",
+    "姿势",
+    "美美",
+    "出片"
    ]
   },
   {
-   "title": "joon",
+   "title": "Iowa",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
-   "rank": 8,
-   "url": "https://twitter.com/search?q=joon",
+   "rank": 1,
+   "url": "https://twitter.com/search?q=Iowa",
    "board": "X Trending (24h)",
    "tokens": [
-    "joon"
+    "Iowa"
+   ]
+  },
+  {
+   "title": "微信官宣新功能",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 11840000,
+   "rank": 4,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%BE%AE%E4%BF%A1%E5%AE%98%E5%AE%A3%E6%96%B0%E5%8A%9F%E8%83%BD%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "微信官",
+    "宣新",
+    "功能"
+   ]
+  },
+  {
+   "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 5730000,
+   "rank": 2,
+   "url": "https://www.zhihu.com/question/2121290747702014849",
+   "board": "知乎热榜",
+   "tokens": [
+    "自己",
+    "踮脚",
+    "够得着",
+    "目标",
+    "你会选"
+   ]
+  },
+  {
+   "title": "3.5亿台iPhone或面临威胁",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 203000,
+   "rank": 2,
+   "url": "https://s.weibo.com/weibo?q=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81",
+   "board": "微博热搜榜",
+   "tokens": [
+    "3.5",
+    "亿台",
+    "iPhone",
+    "面临",
+    "威胁"
    ]
   },
   {
@@ -820,86 +172,82 @@
    ]
   },
   {
-   "title": "进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1410000,
-   "rank": 9,
-   "url": "https://www.zhihu.com/question/2120554339207073927",
-   "board": "知乎热榜",
-   "tokens": [
-    "进价",
-    "羽绒服",
-    "东来",
-    "仅售",
-    "这种",
-    "薄利",
-    "定价",
-    "模式"
-   ]
-  },
-  {
-   "title": "每一步都凝结着大家辛勤的付出",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7617800,
-   "rank": 4,
-   "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E4%B8%80%E6%AD%A5%E9%83%BD%E5%87%9D%E7%BB%93%E7%9D%80%E5%A4%A7%E5%AE%B6%E8%BE%9B%E5%8B%A4%E7%9A%84%E4%BB%98%E5%87%BA&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "一步",
-    "凝结",
-    "大家",
-    "辛勤",
-    "付出"
-   ]
-  },
-  {
-   "title": "宝马召回近69万辆汽车",
-   "platform": "weibo",
-   "platformName": "微博",
-   "emoji": "🐦",
-   "heat": 218000,
-   "rank": 8,
-   "url": "https://s.weibo.com/weibo?q=%E5%AE%9D%E9%A9%AC%E5%8F%AC%E5%9B%9E%E8%BF%9169%E4%B8%87%E8%BE%86%E6%B1%BD%E8%BD%A6",
-   "board": "微博热搜榜",
-   "tokens": [
-    "宝马",
-    "召回",
-    "万辆",
-    "汽车"
-   ]
-  },
-  {
-   "title": "海边日落赴一场温柔约会",
+   "title": "我拍到了海鸥雨",
    "platform": "xhs",
    "platformName": "小红书",
    "emoji": "📕",
    "heat": 0,
-   "rank": 9,
-   "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E8%BE%B9%E6%97%A5%E8%90%BD%E8%B5%B4%E4%B8%80%E5%9C%BA%E6%B8%A9%E6%9F%94%E7%BA%A6%E4%BC%9A",
+   "rank": 2,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
    "board": "小红书热榜",
    "tokens": [
-    "海边",
-    "日落",
-    "一场",
-    "温柔",
-    "约会"
+    "海鸥"
    ]
   },
   {
-   "title": "Baylor",
+   "title": "Notre Dame",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
-   "rank": 9,
-   "url": "https://twitter.com/search?q=Baylor",
+   "rank": 2,
+   "url": "https://twitter.com/search?q=Notre%20Dame",
    "board": "X Trending (24h)",
    "tokens": [
-    "Baylor"
+    "Notre",
+    "Dame"
+   ]
+  },
+  {
+   "title": "满怀热爱期许 追逐荣光梦想",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 10714000,
+   "rank": 3,
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%BB%A1%E6%80%80%E7%83%AD%E7%88%B1%E6%9C%9F%E8%AE%B8+%E8%BF%BD%E9%80%90%E8%8D%A3%E5%85%89%E6%A2%A6%E6%83%B3%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "满怀",
+    "热爱",
+    "期许",
+    "追逐",
+    "荣光",
+    "梦想"
+   ]
+  },
+  {
+   "title": "古代糖那么贵，冰糖葫芦真的是街头美食吗？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 3530000,
+   "rank": 3,
+   "url": "https://www.zhihu.com/question/449213329",
+   "board": "知乎热榜",
+   "tokens": [
+    "古代",
+    "那么",
+    "冰糖葫芦",
+    "真的",
+    "街头",
+    "美食"
+   ]
+  },
+  {
+   "title": "皮卡晨50万年薪入职新景区",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 143000,
+   "rank": 3,
+   "url": "https://s.weibo.com/weibo?q=%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA",
+   "board": "微博热搜榜",
+   "tokens": [
+    "皮卡晨",
+    "年薪",
+    "入职",
+    "景区"
    ]
   },
   {
@@ -923,51 +271,710 @@
    ]
   },
   {
-   "title": "为什么穿越剧几乎没看到造无线电这么重要的物件的？",
-   "platform": "zhihu",
-   "platformName": "知乎",
-   "emoji": "💡",
-   "heat": 1360000,
-   "rank": 10,
-   "url": "https://www.zhihu.com/question/2120181886567956652",
-   "board": "知乎热榜",
+   "title": "超日常美食教程速来get",
+   "platform": "xhs",
+   "platformName": "小红书",
+   "emoji": "📕",
+   "heat": 0,
+   "rank": 3,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%85%E6%97%A5%E5%B8%B8%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B%E9%80%9F%E6%9D%A5get",
+   "board": "小红书热榜",
    "tokens": [
-    "穿越",
-    "几乎",
-    "无线电",
-    "这么",
-    "重要",
-    "物件"
+    "日常",
+    "美食",
+    "教程",
+    "速来",
+    "get"
    ]
   },
   {
-   "title": "张一山工作室发布声明",
+   "title": "Georgia",
+   "platform": "x",
+   "platformName": "X",
+   "emoji": "✳️",
+   "heat": 0,
+   "rank": 3,
+   "url": "https://twitter.com/search?q=Georgia",
+   "board": "X Trending (24h)",
+   "tokens": [
+    "Georgia"
+   ]
+  },
+  {
+   "title": "沈腾贾玲时隔四年再合体",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7520900,
+   "heat": 9694000,
+   "rank": 13,
+   "url": "https://so.toutiao.com/search?keyword=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E6%97%B6%E9%9A%94%E5%9B%9B%E5%B9%B4%E5%86%8D%E5%90%88%E4%BD%93%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "沈腾",
+    "贾玲",
+    "时隔",
+    "四年",
+    "合体"
+   ]
+  },
+  {
+   "title": "怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 1420000,
+   "rank": 4,
+   "url": "https://www.zhihu.com/question/2122456834690832045",
+   "board": "知乎热榜",
+   "tokens": [
+    "看待",
+    "Anthropic",
+    "跨年",
+    "道歉",
+    "Claude",
+    "用户",
+    "聊天",
+    "发给"
+   ]
+  },
+  {
+   "title": "足迹2026",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 134000,
+   "rank": 4,
+   "url": "https://s.weibo.com/weibo?q=%E8%B6%B3%E8%BF%B92026",
+   "board": "微博热搜榜",
+   "tokens": [
+    "足迹"
+   ]
+  },
+  {
+   "title": "警方隔空“喊话”在逃嫌疑人：回来自首吧！提醒：主动投案、如实供述，依法可以从轻或减轻处罚！@平安汝州",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 4,
+   "url": "https://www.douyin.com/video/7725293856865946890",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "警方",
+    "隔空",
+    "喊话",
+    "嫌疑人",
+    "回来",
+    "自首",
+    "提醒",
+    "主动"
+   ]
+  },
+  {
+   "title": "你可以永远相信赛里木湖的美景",
+   "platform": "xhs",
+   "platformName": "小红书",
+   "emoji": "📕",
+   "heat": 0,
+   "rank": 4,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E6%B0%B8%E8%BF%9C%E7%9B%B8%E4%BF%A1%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E7%BE%8E%E6%99%AF",
+   "board": "小红书热榜",
+   "tokens": [
+    "永远",
+    "相信",
+    "赛里木湖",
+    "美景"
+   ]
+  },
+  {
+   "title": "Rose Bowl",
+   "platform": "x",
+   "platformName": "X",
+   "emoji": "✳️",
+   "heat": 0,
+   "rank": 4,
+   "url": "https://twitter.com/search?q=Rose%20Bowl",
+   "board": "X Trending (24h)",
+   "tokens": [
+    "Rose",
+    "Bowl"
+   ]
+  },
+  {
+   "title": "哈梅内伊遇害更多内幕披露 亲信被查",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 8772000,
+   "rank": 2,
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E9%81%87%E5%AE%B3%E6%9B%B4%E5%A4%9A%E5%86%85%E5%B9%95%E6%8A%AB%E9%9C%B2+%E4%BA%B2%E4%BF%A1%E8%A2%AB%E6%9F%A5%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "哈梅内伊",
+    "遇害",
+    "内幕",
+    "披露",
+    "亲信",
+    "被查"
+   ]
+  },
+  {
+   "title": "比亚迪 2026 年销量 460.57 万压线超过去年，如何看待这一成绩？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 1400000,
    "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E4%B8%80%E5%B1%B1%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%8F%91%E5%B8%83%E5%A3%B0%E6%98%8E&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.zhihu.com/question/2122391027189400041",
+   "board": "知乎热榜",
+   "tokens": [
+    "比亚迪",
+    "年销量",
+    "460.57",
+    "压线",
+    "超过",
+    "去年",
+    "看待",
+    "这一"
+   ]
+  },
+  {
+   "title": "贾玲隔两三天才回刘德华微信",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 132000,
+   "rank": 5,
+   "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1",
+   "board": "微博热搜榜",
+   "tokens": [
+    "贾玲",
+    "两三天",
+    "刘德华",
+    "微信"
+   ]
+  },
+  {
+   "title": "唉，运气不好的时候连筷子都跟你较劲🌞",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 5,
+   "url": "https://www.douyin.com/video/7725048585360094842",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "运气",
+    "不好",
+    "时候",
+    "筷子",
+    "较劲"
+   ]
+  },
+  {
+   "title": "我的家庭旅行更像是打副本",
+   "platform": "xhs",
+   "platformName": "小红书",
+   "emoji": "📕",
+   "heat": 0,
+   "rank": 5,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E7%9A%84%E5%AE%B6%E5%BA%AD%E6%97%85%E8%A1%8C%E6%9B%B4%E5%83%8F%E6%98%AF%E6%89%93%E5%89%AF%E6%9C%AC",
+   "board": "小红书热榜",
+   "tokens": [
+    "家庭",
+    "旅行",
+    "像是",
+    "副本"
+   ]
+  },
+  {
+   "title": "\\#AEWDynamite",
+   "platform": "x",
+   "platformName": "X",
+   "emoji": "✳️",
+   "heat": 0,
+   "rank": 5,
+   "url": "https://twitter.com/search?q=%23AEWDynamite",
+   "board": "X Trending (24h)",
+   "tokens": [
+    "AEWDynamite"
+   ]
+  },
+  {
+   "title": "129万抗癌针纳入医保后降价超100万",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7937000,
+   "rank": 1,
+   "url": "https://so.toutiao.com/search?keyword=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "抗癌",
+    "纳入",
+    "医保",
+    "降价"
+   ]
+  },
+  {
+   "title": "2026 年，你有哪些开智时刻，获得了怎样的「大结果」？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 1350000,
+   "rank": 6,
+   "url": "https://www.zhihu.com/question/2119180341357442103",
+   "board": "知乎热榜",
+   "tokens": [
+    "开智",
+    "时刻",
+    "获得",
+    "怎样",
+    "结果"
+   ]
+  },
+  {
+   "title": "睡觉并非越早越好",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 69000,
+   "rank": 6,
+   "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD",
+   "board": "微博热搜榜",
+   "tokens": [
+    "睡觉",
+    "并非",
+    "越早"
+   ]
+  },
+  {
+   "title": "第一篇章完结：往前走，别回头 #七颗猩猩#七颗猩猩新系列 #小时候留在老家的孩子 #抖音精选app#DOU斯卡2026",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 6,
+   "url": "https://www.douyin.com/video/7725298994712765363",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "第一",
+    "篇章",
+    "完结",
+    "往前走",
+    "回头",
+    "七颗",
+    "猩猩",
+    "七颗"
+   ]
+  },
+  {
+   "title": "原来古诗词里的河南真的存在",
+   "platform": "xhs",
+   "platformName": "小红书",
+   "emoji": "📕",
+   "heat": 0,
+   "rank": 6,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8E%9F%E6%9D%A5%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E6%B2%B3%E5%8D%97%E7%9C%9F%E7%9A%84%E5%AD%98%E5%9C%A8",
+   "board": "小红书热榜",
+   "tokens": [
+    "原来",
+    "古诗词",
+    "河南",
+    "真的",
+    "存在"
+   ]
+  },
+  {
+   "title": "CJ Carr",
+   "platform": "x",
+   "platformName": "X",
+   "emoji": "✳️",
+   "heat": 0,
+   "rank": 6,
+   "url": "https://twitter.com/search?q=CJ%20Carr",
+   "board": "X Trending (24h)",
+   "tokens": [
+    "CJ",
+    "Carr"
+   ]
+  },
+  {
+   "title": "相互支撑的“人”字 立己达人的胸怀",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7904500,
+   "rank": 1,
+   "url": "https://www.baidu.com/s?wd=%E7%9B%B8%E4%BA%92%E6%94%AF%E6%92%91%E7%9A%84%E2%80%9C%E4%BA%BA%E2%80%9D%E5%AD%97+%E7%AB%8B%E5%B7%B1%E8%BE%BE%E4%BA%BA%E7%9A%84%E8%83%B8%E6%80%80&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "张一山",
-    "工作室",
+    "相互",
+    "支撑",
+    "立己",
+    "胸怀"
+   ]
+  },
+  {
+   "title": "进价 381 元的羽绒服胖东来仅售 399 元，这种薄利定价模式值得其他零售品牌参考吗？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 1290000,
+   "rank": 7,
+   "url": "https://www.zhihu.com/question/2120554339207073927",
+   "board": "知乎热榜",
+   "tokens": [
+    "进价",
+    "羽绒服",
+    "东来",
+    "仅售",
+    "这种",
+    "薄利",
+    "定价",
+    "模式"
+   ]
+  },
+  {
+   "title": "张一山方声明",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 54000,
+   "rank": 7,
+   "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%96%B9%E5%A3%B0%E6%98%8E",
+   "board": "微博热搜榜",
+   "tokens": [
+    "张一山方",
     "声明"
    ]
   },
   {
-   "title": "十几元钱一个脆皮捏捏承载了太多",
+   "title": "向大家致以美好的祝福！”跨年之夜，习近平主席温暖而坚定的声音，给予我们信心和力量。#2027新年贺词",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 7,
+   "url": "https://www.douyin.com/video/7725422226798824704",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "大家",
+    "致以",
+    "美好",
+    "祝福",
+    "跨年",
+    "之夜",
+    "习近平",
+    "主席"
+   ]
+  },
+  {
+   "title": "蒸出了奶香爆米花馒头",
+   "platform": "xhs",
+   "platformName": "小红书",
+   "emoji": "📕",
+   "heat": 0,
+   "rank": 7,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%92%B8%E5%87%BA%E4%BA%86%E5%A5%B6%E9%A6%99%E7%88%86%E7%B1%B3%E8%8A%B1%E9%A6%92%E5%A4%B4",
+   "board": "小红书热榜",
+   "tokens": [
+    "蒸出",
+    "奶香",
+    "爆米花",
+    "馒头"
+   ]
+  },
+  {
+   "title": "\\#PeachBowl",
+   "platform": "x",
+   "platformName": "X",
+   "emoji": "✳️",
+   "heat": 0,
+   "rank": 7,
+   "url": "https://twitter.com/search?q=%23PeachBowl",
+   "board": "X Trending (24h)",
+   "tokens": [
+    "PeachBowl"
+   ]
+  },
+  {
+   "title": "羊蹄美甲爆火 但指甲可能“吃不消”",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7808800,
+   "rank": 2,
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E7%88%86%E7%81%AB+%E4%BD%86%E6%8C%87%E7%94%B2%E5%8F%AF%E8%83%BD%E2%80%9C%E5%90%83%E4%B8%8D%E6%B6%88%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "羊蹄",
+    "美甲",
+    "爆火",
+    "指甲",
+    "可能",
+    "吃不消"
+   ]
+  },
+  {
+   "title": "为什么很多真品瓷器上印有“大明康熙年制“？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 1260000,
+   "rank": 8,
+   "url": "https://www.zhihu.com/question/2111840311697790693",
+   "board": "知乎热榜",
+   "tokens": [
+    "很多",
+    "真品",
+    "瓷器",
+    "印有",
+    "大明",
+    "康熙",
+    "年制"
+   ]
+  },
+  {
+   "title": "129万抗癌针纳入医保后患者自付10万",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 217000,
-   "rank": 53,
-   "url": "https://s.weibo.com/weibo?q=%E5%8D%81%E5%87%A0%E5%85%83%E9%92%B1%E4%B8%80%E4%B8%AA%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E6%89%BF%E8%BD%BD%E4%BA%86%E5%A4%AA%E5%A4%9A",
+   "heat": 53000,
+   "rank": 8,
+   "url": "https://s.weibo.com/weibo?q=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87",
    "board": "微博热搜榜",
    "tokens": [
-    "十几元",
-    "脆皮",
-    "承载"
+    "抗癌",
+    "纳入",
+    "医保",
+    "患者",
+    "自付"
+   ]
+  },
+  {
+   "title": "快过年啦，还记得你的童年伙伴们吗？本作品由@LibTV制作 #LibTV #LibTV创作者成长计划 #过年 #羊年 #抖音精选app",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 8,
+   "url": "https://www.douyin.com/video/7724198895005322546",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "过年",
+    "记得",
+    "童年",
+    "伙伴",
+    "作品",
+    "LibTV",
+    "制作",
+    "LibTV"
+   ]
+  },
+  {
+   "title": "这可能是江西最被低估的一座山",
+   "platform": "xhs",
+   "platformName": "小红书",
+   "emoji": "📕",
+   "heat": 0,
+   "rank": 8,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E5%8F%AF%E8%83%BD%E6%98%AF%E6%B1%9F%E8%A5%BF%E6%9C%80%E8%A2%AB%E4%BD%8E%E4%BC%B0%E7%9A%84%E4%B8%80%E5%BA%A7%E5%B1%B1",
+   "board": "小红书热榜",
+   "tokens": [
+    "可能",
+    "江西",
+    "低估",
+    "一座"
+   ]
+  },
+  {
+   "title": "\\#GoDawgs",
+   "platform": "x",
+   "platformName": "X",
+   "emoji": "✳️",
+   "heat": 0,
+   "rank": 8,
+   "url": "https://twitter.com/search?q=%23GoDawgs",
+   "board": "X Trending (24h)",
+   "tokens": [
+    "GoDawgs"
+   ]
+  },
+  {
+   "title": "漠河-44.2℃极寒天气现云海奇观",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7714600,
+   "rank": 3,
+   "url": "https://www.baidu.com/s?wd=%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94%E7%8E%B0%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "漠河",
+    "44.2",
+    "极寒",
+    "天气",
+    "云海",
+    "奇观"
+   ]
+  },
+  {
+   "title": "为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 1240000,
+   "rank": 9,
+   "url": "https://www.zhihu.com/question/2118652093133354391",
+   "board": "知乎热榜",
+   "tokens": [
+    "一看",
+    "AI",
+    "失去",
+    "阅读",
+    "兴趣",
+    "大家",
+    "究竟",
+    "嫌弃"
+   ]
+  },
+  {
+   "title": "复仇者联盟5泄露",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 52000,
+   "rank": 9,
+   "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%B3%84%E9%9C%B2",
+   "board": "微博热搜榜",
+   "tokens": [
+    "复仇者",
+    "联盟",
+    "泄露"
+   ]
+  },
+  {
+   "title": "起床起床起床！！！ 本视频由微盟星创制作#起床困难户 #起床的正确打开方式 #人类幼崽 #咕咕嘎嘎#微盟星创",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 9,
+   "url": "https://www.douyin.com/video/7725260454050787571",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "起床",
+    "起床",
+    "起床",
+    "微盟星",
+    "创制",
+    "起床",
+    "困难户",
+    "起床"
+   ]
+  },
+  {
+   "title": "海边日落赴一场温柔约会",
+   "platform": "xhs",
+   "platformName": "小红书",
+   "emoji": "📕",
+   "heat": 0,
+   "rank": 9,
+   "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E8%BE%B9%E6%97%A5%E8%90%BD%E8%B5%B4%E4%B8%80%E5%9C%BA%E6%B8%A9%E6%9F%94%E7%BA%A6%E4%BC%9A",
+   "board": "小红书热榜",
+   "tokens": [
+    "海边",
+    "日落",
+    "一场",
+    "温柔",
+    "约会"
+   ]
+  },
+  {
+   "title": "\\#GoIrish",
+   "platform": "x",
+   "platformName": "X",
+   "emoji": "✳️",
+   "heat": 0,
+   "rank": 9,
+   "url": "https://twitter.com/search?q=%23GoIrish",
+   "board": "X Trending (24h)",
+   "tokens": [
+    "GoIrish"
+   ]
+  },
+  {
+   "title": "每一步都凝结着大家辛勤的付出",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7617900,
+   "rank": 4,
+   "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E4%B8%80%E6%AD%A5%E9%83%BD%E5%87%9D%E7%BB%93%E7%9D%80%E5%A4%A7%E5%AE%B6%E8%BE%9B%E5%8B%A4%E7%9A%84%E4%BB%98%E5%87%BA&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "一步",
+    "凝结",
+    "大家",
+    "辛勤",
+    "付出"
+   ]
+  },
+  {
+   "title": "智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？",
+   "platform": "zhihu",
+   "platformName": "知乎",
+   "emoji": "💡",
+   "heat": 1220000,
+   "rank": 10,
+   "url": "https://www.zhihu.com/question/2121268018382628385",
+   "board": "知乎热榜",
+   "tokens": [
+    "智元",
+    "拟人",
+    "机器人",
+    "定位",
+    "全球",
+    "首个",
+    "具身",
+    "偶像"
+   ]
+  },
+  {
+   "title": "活明白的人开始松弛过年了",
+   "platform": "weibo",
+   "platformName": "微博",
+   "emoji": "🐦",
+   "heat": 50000,
+   "rank": 10,
+   "url": "https://s.weibo.com/weibo?q=%E6%B4%BB%E6%98%8E%E7%99%BD%E7%9A%84%E4%BA%BA%E5%BC%80%E5%A7%8B%E6%9D%BE%E5%BC%9B%E8%BF%87%E5%B9%B4%E4%BA%86",
+   "board": "微博热搜榜",
+   "tokens": [
+    "明白",
+    "开始",
+    "松弛",
+    "过年"
+   ]
+  },
+  {
+   "title": "锻炼身体不孤单，#橘猫日常 #我和猫 #肌肉#阿妈阿特拉斯 练点小肌肉. 睡一些小觉. 老一些吴. 溜肩小橘",
+   "platform": "douyin",
+   "platformName": "抖音",
+   "emoji": "🎵",
+   "heat": 0,
+   "rank": 10,
+   "url": "https://www.douyin.com/video/7725083341988798314",
+   "board": "抖音视频总榜",
+   "tokens": [
+    "锻炼身体",
+    "孤单",
+    "橘猫",
+    "日常",
+    "肌肉",
+    "阿妈",
+    "阿特拉斯",
+    "练点"
    ]
   },
   {
@@ -986,16 +993,17 @@
    ]
   },
   {
-   "title": "Terricka",
+   "title": "Kyle Fletcher",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 10,
-   "url": "https://twitter.com/search?q=Terricka",
+   "url": "https://twitter.com/search?q=Kyle%20Fletcher",
    "board": "X Trending (24h)",
    "tokens": [
-    "Terricka"
+    "Kyle",
+    "Fletcher"
    ]
   }
  ],
@@ -1005,7 +1013,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 12900000,
+   "heat": 10460000,
    "rank": 1,
    "url": "https://www.zhihu.com/question/2122045653853409331",
    "board": "知乎热榜",
@@ -1021,54 +1029,51 @@
    ]
   },
   {
-   "title": "在北京站听见2027新年愿望",
+   "title": "129万抗癌针纳入医保后降价超100万",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 12210000,
+   "heat": 7937000,
    "rank": 1,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9C%A8%E5%8C%97%E4%BA%AC%E7%AB%99%E5%90%AC%E8%A7%812027%E6%96%B0%E5%B9%B4%E6%84%BF%E6%9C%9B%23",
+   "url": "https://so.toutiao.com/search?keyword=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87%23",
    "board": "今日头条热榜",
    "tokens": [
-    "北京站",
-    "听见",
-    "新年",
-    "愿望"
+    "抗癌",
+    "纳入",
+    "医保",
+    "降价"
    ]
   },
   {
-   "title": "满怀热爱期许 追逐荣光梦想",
+   "title": "相互支撑的“人”字 立己达人的胸怀",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7904200,
+   "heat": 7904500,
    "rank": 1,
-   "url": "https://www.baidu.com/s?wd=%E6%BB%A1%E6%80%80%E7%83%AD%E7%88%B1%E6%9C%9F%E8%AE%B8+%E8%BF%BD%E9%80%90%E8%8D%A3%E5%85%89%E6%A2%A6%E6%83%B3&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E7%9B%B8%E4%BA%92%E6%94%AF%E6%92%91%E7%9A%84%E2%80%9C%E4%BA%BA%E2%80%9D%E5%AD%97+%E7%AB%8B%E5%B7%B1%E8%BE%BE%E4%BA%BA%E7%9A%84%E8%83%B8%E6%80%80&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "满怀",
-    "热爱",
-    "期许",
-    "追逐",
-    "荣光",
-    "梦想"
+    "相互",
+    "支撑",
+    "立己",
+    "胸怀"
    ]
   },
   {
-   "title": "时隔11年习主席再提人字之喻",
+   "title": "跟着习近平总书记奔赴2027",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1001000,
+   "heat": 203000,
    "rank": 1,
-   "url": "https://s.weibo.com/weibo?q=%E6%97%B6%E9%9A%9411%E5%B9%B4%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%86%8D%E6%8F%90%E4%BA%BA%E5%AD%97%E4%B9%8B%E5%96%BB",
+   "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027",
    "board": "微博热搜榜",
    "tokens": [
-    "时隔",
-    "年习",
-    "主席",
-    "提人字",
-    "之喻"
+    "跟着",
+    "习近平",
+    "总书记",
+    "奔赴"
    ]
   },
   {
@@ -1130,34 +1135,36 @@
    ]
   },
   {
-   "title": "Happy New Year",
+   "title": "Iowa",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 1,
-   "url": "https://twitter.com/search?q=Happy%20New%20Year",
+   "url": "https://twitter.com/search?q=Iowa",
    "board": "X Trending (24h)",
    "tokens": [
-    "Happy",
-    "New",
-    "Year"
+    "Iowa"
    ]
   },
   {
-   "title": "1月起，这些新规开始施行",
+   "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 1,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34830954",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34833189",
    "board": "澎湃新闻",
    "tokens": [
-    "这些",
-    "新规",
-    "开始",
-    "施行"
+    "百万",
+    "抗癌",
+    "首进",
+    "国家",
+    "医保",
+    "上海",
+    "迎来",
+    "首批"
    ]
   },
   {
@@ -1182,7 +1189,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 11048000,
+   "heat": 8772000,
    "rank": 2,
    "url": "https://so.toutiao.com/search?keyword=%23%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E9%81%87%E5%AE%B3%E6%9B%B4%E5%A4%9A%E5%86%85%E5%B9%95%E6%8A%AB%E9%9C%B2+%E4%BA%B2%E4%BF%A1%E8%A2%AB%E6%9F%A5%23",
    "board": "今日头条热榜",
@@ -1196,11 +1203,29 @@
    ]
   },
   {
+   "title": "羊蹄美甲爆火 但指甲可能“吃不消”",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7808800,
+   "rank": 2,
+   "url": "https://www.baidu.com/s?wd=%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E7%88%86%E7%81%AB+%E4%BD%86%E6%8C%87%E7%94%B2%E5%8F%AF%E8%83%BD%E2%80%9C%E5%90%83%E4%B8%8D%E6%B6%88%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+   "board": "百度热搜",
+   "tokens": [
+    "羊蹄",
+    "美甲",
+    "爆火",
+    "指甲",
+    "可能",
+    "吃不消"
+   ]
+  },
+  {
    "title": "给 2027 年的自己，定一个「踮踮脚就够得着」的小目标，你会选什么？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 7970000,
+   "heat": 5730000,
    "rank": 2,
    "url": "https://www.zhihu.com/question/2121290747702014849",
    "board": "知乎热榜",
@@ -1213,30 +1238,20 @@
    ]
   },
   {
-   "title": "新年贺词里提到哪些事",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7809100,
-   "rank": 2,
-   "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B&sa=fyb_news&rsv_dl=fyb_news",
-   "board": "百度热搜",
-   "tokens": [
-    "新年贺词",
-    "提到"
-   ]
-  },
-  {
-   "title": "2027新年贺词",
+   "title": "3.5亿台iPhone或面临威胁",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 1001000,
+   "heat": 203000,
    "rank": 2,
-   "url": "https://s.weibo.com/weibo?q=2027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D",
+   "url": "https://s.weibo.com/weibo?q=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81",
    "board": "微博热搜榜",
    "tokens": [
-    "新年贺词"
+    "3.5",
+    "亿台",
+    "iPhone",
+    "面临",
+    "威胁"
    ]
   },
   {
@@ -1293,32 +1308,37 @@
    ]
   },
   {
-   "title": "\\#PValley",
+   "title": "Notre Dame",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 2,
-   "url": "https://twitter.com/search?q=%23PValley",
+   "url": "https://twitter.com/search?q=Notre%20Dame",
    "board": "X Trending (24h)",
    "tokens": [
-    "PValley"
+    "Notre",
+    "Dame"
    ]
   },
   {
-   "title": "赵家驹：在越野跑里一次次重生",
+   "title": "澎湃读报｜用新的奋斗书写新的华章，主要央媒元旦献词一览",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 2,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34824630",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34830417",
    "board": "澎湃新闻",
    "tokens": [
-    "赵家",
-    "越野跑",
-    "一次次",
-    "重生"
+    "澎湃",
+    "读报",
+    "奋斗",
+    "书写",
+    "华章",
+    "主要",
+    "央媒",
+    "元旦"
    ]
   },
   {
@@ -1343,7 +1363,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 9997000,
+   "heat": 10714000,
    "rank": 3,
    "url": "https://so.toutiao.com/search?keyword=%23%E6%BB%A1%E6%80%80%E7%83%AD%E7%88%B1%E6%9C%9F%E8%AE%B8+%E8%BF%BD%E9%80%90%E8%8D%A3%E5%85%89%E6%A2%A6%E6%83%B3%23",
    "board": "今日头条热榜",
@@ -1361,7 +1381,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7714500,
+   "heat": 7714600,
    "rank": 3,
    "url": "https://www.baidu.com/s?wd=%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E6%9E%81%E5%AF%92%E5%A4%A9%E6%B0%94%E7%8E%B0%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1379,7 +1399,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 5660000,
+   "heat": 3530000,
    "rank": 3,
    "url": "https://www.zhihu.com/question/449213329",
    "board": "知乎热榜",
@@ -1393,21 +1413,19 @@
    ]
   },
   {
-   "title": "Gucci母公司一年扔15.7万个包和鞋",
+   "title": "皮卡晨50万年薪入职新景区",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 721000,
+   "heat": 143000,
    "rank": 3,
-   "url": "https://s.weibo.com/weibo?q=Gucci%E6%AF%8D%E5%85%AC%E5%8F%B8%E4%B8%80%E5%B9%B4%E6%89%9415.7%E4%B8%87%E4%B8%AA%E5%8C%85%E5%92%8C%E9%9E%8B",
+   "url": "https://s.weibo.com/weibo?q=%E7%9A%AE%E5%8D%A1%E6%99%A850%E4%B8%87%E5%B9%B4%E8%96%AA%E5%85%A5%E8%81%8C%E6%96%B0%E6%99%AF%E5%8C%BA",
    "board": "微博热搜榜",
    "tokens": [
-    "Gucci",
-    "母公司",
-    "一年",
-    "15.7",
-    "万个",
-    "包和鞋"
+    "皮卡晨",
+    "年薪",
+    "入职",
+    "景区"
    ]
   },
   {
@@ -1468,34 +1486,33 @@
    ]
   },
   {
-   "title": "Tlaquiltenango",
+   "title": "Georgia",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 3,
-   "url": "https://twitter.com/search?q=Tlaquiltenango",
+   "url": "https://twitter.com/search?q=Georgia",
    "board": "X Trending (24h)",
    "tokens": [
-    "Tlaquiltenango"
+    "Georgia"
    ]
   },
   {
-   "title": "前瞻2027：党的二十一大召开，人民军队迎建军百年",
+   "title": "个税APP改叫“个人税费”：从“税”到“费”，变的是什么",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 3,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34830331",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34809003",
    "board": "澎湃新闻",
    "tokens": [
-    "前瞻",
-    "二十一",
-    "召开",
-    "人民军队",
-    "建军",
-    "百年"
+    "个税",
+    "APP",
+    "改叫",
+    "个人",
+    "税费"
    ]
   },
   {
@@ -1514,19 +1531,18 @@
    ]
   },
   {
-   "title": "漠河-44.2℃云海奇观",
+   "title": "微信官宣新功能",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 9046000,
+   "heat": 11840000,
    "rank": 4,
-   "url": "https://so.toutiao.com/search?keyword=%23%E6%BC%A0%E6%B2%B3-44.2%E2%84%83%E4%BA%91%E6%B5%B7%E5%A5%87%E8%A7%82%23",
+   "url": "https://so.toutiao.com/search?keyword=%23%E5%BE%AE%E4%BF%A1%E5%AE%98%E5%AE%A3%E6%96%B0%E5%8A%9F%E8%83%BD%23",
    "board": "今日头条热榜",
    "tokens": [
-    "漠河",
-    "44.2",
-    "云海",
-    "奇观"
+    "微信官",
+    "宣新",
+    "功能"
    ]
   },
   {
@@ -1534,7 +1550,7 @@
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7617800,
+   "heat": 7617900,
    "rank": 4,
    "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E4%B8%80%E6%AD%A5%E9%83%BD%E5%87%9D%E7%BB%93%E7%9D%80%E5%A4%A7%E5%AE%B6%E8%BE%9B%E5%8B%A4%E7%9A%84%E4%BB%98%E5%87%BA&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
@@ -1547,39 +1563,36 @@
    ]
   },
   {
-   "title": "如何评价 2026 年小米汽车全年交付量超过 43 万台？",
+   "title": "怎么看待 Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 3460000,
+   "heat": 1420000,
    "rank": 4,
-   "url": "https://www.zhihu.com/question/2122254853355354037",
+   "url": "https://www.zhihu.com/question/2122456834690832045",
    "board": "知乎热榜",
    "tokens": [
-    "评价",
-    "小米",
-    "汽车",
-    "全年",
-    "交付",
-    "超过",
-    "万台"
+    "看待",
+    "Anthropic",
+    "跨年",
+    "道歉",
+    "Claude",
+    "用户",
+    "聊天",
+    "发给"
    ]
   },
   {
-   "title": "一起拼出新年贺词里的奋进中国",
+   "title": "足迹2026",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 586000,
+   "heat": 134000,
    "rank": 4,
-   "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E6%8B%BC%E5%87%BA%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E5%A5%8B%E8%BF%9B%E4%B8%AD%E5%9B%BD",
+   "url": "https://s.weibo.com/weibo?q=%E8%B6%B3%E8%BF%B92026",
    "board": "微博热搜榜",
    "tokens": [
-    "一起",
-    "拼出",
-    "新年贺词",
-    "奋进",
-    "中国"
+    "足迹"
    ]
   },
   {
@@ -1636,33 +1649,37 @@
    ]
   },
   {
-   "title": "RED Friday",
+   "title": "Rose Bowl",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 4,
-   "url": "https://twitter.com/search?q=RED%20Friday",
+   "url": "https://twitter.com/search?q=Rose%20Bowl",
    "board": "X Trending (24h)",
    "tokens": [
-    "RED",
-    "Friday"
+    "Rose",
+    "Bowl"
    ]
   },
   {
-   "title": "全国人民代表大会常务委员会公告〔十四届〕第二十一号",
+   "title": "汽车门把手、辅助驾驶两项强制国标今日实施，对消费者和车企意味着什么？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 4,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34827150",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34821929",
    "board": "澎湃新闻",
    "tokens": [
-    "全国人民代表大会常务委员会",
-    "公告",
-    "十四届",
-    "第二十一"
+    "汽车",
+    "门把手",
+    "辅助",
+    "驾驶",
+    "两项",
+    "强制",
+    "国标",
+    "实施"
    ]
   },
   {
@@ -1684,72 +1701,72 @@
    ]
   },
   {
-   "title": "美官员警告墨西哥海陆空突袭马上到",
+   "title": "大学生对着楼下开强光手电 全网点赞",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 8185000,
+   "heat": 7520599,
    "rank": 5,
-   "url": "https://so.toutiao.com/search?keyword=%23%E7%BE%8E%E5%AE%98%E5%91%98%E8%AD%A6%E5%91%8A%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%B5%B7%E9%99%86%E7%A9%BA%E7%AA%81%E8%A2%AD%E9%A9%AC%E4%B8%8A%E5%88%B0%23",
-   "board": "今日头条热榜",
-   "tokens": [
-    "官员",
-    "警告",
-    "墨西哥",
-    "海陆空",
-    "突袭",
-    "马上"
-   ]
-  },
-  {
-   "title": "张一山工作室发布声明",
-   "platform": "news",
-   "platformName": "新闻",
-   "emoji": "📰",
-   "heat": 7520900,
-   "rank": 5,
-   "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E4%B8%80%E5%B1%B1%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%8F%91%E5%B8%83%E5%A3%B0%E6%98%8E&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%AF%B9%E7%9D%80%E6%A5%BC%E4%B8%8B%E5%BC%80%E5%BC%BA%E5%85%89%E6%89%8B%E7%94%B5+%E5%85%A8%E7%BD%91%E7%82%B9%E8%B5%9E&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "张一山",
-    "工作室",
-    "声明"
+    "大学生",
+    "楼下",
+    "强光",
+    "手电",
+    "网点"
    ]
   },
   {
-   "title": "为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么？",
+   "title": "中国最高薪本科专业已易主",
+   "platform": "news",
+   "platformName": "新闻",
+   "emoji": "📰",
+   "heat": 7182000,
+   "rank": 5,
+   "url": "https://so.toutiao.com/search?keyword=%23%E4%B8%AD%E5%9B%BD%E6%9C%80%E9%AB%98%E8%96%AA%E6%9C%AC%E7%A7%91%E4%B8%93%E4%B8%9A%E5%B7%B2%E6%98%93%E4%B8%BB%23",
+   "board": "今日头条热榜",
+   "tokens": [
+    "中国",
+    "高薪",
+    "本科专业",
+    "易主"
+   ]
+  },
+  {
+   "title": "比亚迪 2026 年销量 460.57 万压线超过去年，如何看待这一成绩？",
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2560000,
+   "heat": 1400000,
    "rank": 5,
-   "url": "https://www.zhihu.com/question/2118652093133354391",
+   "url": "https://www.zhihu.com/question/2122391027189400041",
    "board": "知乎热榜",
    "tokens": [
-    "一看",
-    "AI",
-    "失去",
-    "阅读",
-    "兴趣",
-    "大家",
-    "究竟",
-    "嫌弃"
+    "比亚迪",
+    "年销量",
+    "460.57",
+    "压线",
+    "超过",
+    "去年",
+    "看待",
+    "这一"
    ]
   },
   {
-   "title": "80亿砸算力选华为乾崑智驾更安全",
+   "title": "贾玲隔两三天才回刘德华微信",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 248000,
+   "heat": 132000,
    "rank": 5,
-   "url": "https://s.weibo.com/weibo?q=80%E4%BA%BF%E7%A0%B8%E7%AE%97%E5%8A%9B%E9%80%89%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E6%99%BA%E9%A9%BE%E6%9B%B4%E5%AE%89%E5%85%A8",
+   "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1",
    "board": "微博热搜榜",
    "tokens": [
-    "亿砸算力",
-    "华为",
-    "智驾",
-    "安全"
+    "贾玲",
+    "两三天",
+    "刘德华",
+    "微信"
    ]
   },
   {
@@ -1806,69 +1823,68 @@
    ]
   },
   {
-   "title": "El Rollo",
+   "title": "\\#AEWDynamite",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 5,
-   "url": "https://twitter.com/search?q=El%20Rollo",
+   "url": "https://twitter.com/search?q=%23AEWDynamite",
    "board": "X Trending (24h)",
    "tokens": [
-    "El",
-    "Rollo"
+    "AEWDynamite"
    ]
   },
   {
-   "title": "新元启序迎新生，上海多家产科医院迎来首批“元旦宝宝”",
+   "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 5,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34832508",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34833005",
    "board": "澎湃新闻",
    "tokens": [
-    "新元",
-    "启序",
-    "迎新生",
-    "上海",
-    "多家",
-    "产科医院",
-    "迎来",
-    "首批"
+    "安徽",
+    "卫视",
+    "跨年",
+    "晚会",
+    "全员",
+    "AI",
+    "平台",
+    "制作"
    ]
   },
   {
-   "title": "哈梅内伊遇害更多内幕披露 亲信被查",
+   "title": "不倒翁小姐姐”正式演出 年薪50万",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7428200,
+   "heat": 7427100,
    "rank": 6,
-   "url": "https://www.baidu.com/s?wd=%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E9%81%87%E5%AE%B3%E6%9B%B4%E5%A4%9A%E5%86%85%E5%B9%95%E6%8A%AB%E9%9C%B2+%E4%BA%B2%E4%BF%A1%E8%A2%AB%E6%9F%A5&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%8D%E5%80%92%E7%BF%81%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E6%AD%A3%E5%BC%8F%E6%BC%94%E5%87%BA+%E5%B9%B4%E8%96%AA50%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "哈梅内伊",
-    "遇害",
-    "内幕",
-    "披露",
-    "亲信",
-    "被查"
+    "不倒翁",
+    "小姐姐",
+    "正式",
+    "演出",
+    "年薪"
    ]
   },
   {
-   "title": "国足终于不是养老院了",
+   "title": "126岁长寿奶奶作息表",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7406000,
+   "heat": 6498000,
    "rank": 6,
-   "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E8%B6%B3%E7%BB%88%E4%BA%8E%E4%B8%8D%E6%98%AF%E5%85%BB%E8%80%81%E9%99%A2%E4%BA%86%23",
+   "url": "https://so.toutiao.com/search?keyword=%23126%E5%B2%81%E9%95%BF%E5%AF%BF%E5%A5%B6%E5%A5%B6%E4%BD%9C%E6%81%AF%E8%A1%A8%23",
    "board": "今日头条热榜",
    "tokens": [
-    "终于",
-    "养老院"
+    "长寿",
+    "奶奶",
+    "作息"
    ]
   },
   {
@@ -1876,7 +1892,7 @@
    "platform": "zhihu",
    "platformName": "知乎",
    "emoji": "💡",
-   "heat": 2120000,
+   "heat": 1350000,
    "rank": 6,
    "url": "https://www.zhihu.com/question/2119180341357442103",
    "board": "知乎热榜",
@@ -1889,21 +1905,18 @@
    ]
   },
   {
-   "title": "80元一根手指羊年羊蹄美甲走红",
+   "title": "睡觉并非越早越好",
    "platform": "weibo",
    "platformName": "微博",
    "emoji": "🐦",
-   "heat": 248000,
+   "heat": 69000,
    "rank": 6,
-   "url": "https://s.weibo.com/weibo?q=80%E5%85%83%E4%B8%80%E6%A0%B9%E6%89%8B%E6%8C%87%E7%BE%8A%E5%B9%B4%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E8%B5%B0%E7%BA%A2",
+   "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD",
    "board": "微博热搜榜",
    "tokens": [
-    "一根",
-    "手指",
-    "羊年",
-    "羊蹄",
-    "美甲",
-    "走红"
+    "睡觉",
+    "并非",
+    "越早"
    ]
   },
   {
@@ -1963,87 +1976,87 @@
    ]
   },
   {
-   "title": "Ravens",
+   "title": "CJ Carr",
    "platform": "x",
    "platformName": "X",
    "emoji": "✳️",
    "heat": 0,
    "rank": 6,
-   "url": "https://twitter.com/search?q=Ravens",
+   "url": "https://twitter.com/search?q=CJ%20Carr",
    "board": "X Trending (24h)",
    "tokens": [
-    "Ravens"
+    "CJ",
+    "Carr"
    ]
   },
   {
-   "title": "言短意长｜体检代检乱象，最该堵上“实名制”漏洞",
+   "title": "当AI黑手来敲门｜攻击时间按秒计算，一人同时发动数百个攻击！AI自动攻防时代要来了？",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
    "heat": 0,
    "rank": 6,
-   "url": "https://www.thepaper.cn/newsDetail_forward_34830983",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34821506",
    "board": "澎湃新闻",
    "tokens": [
-    "言短",
-    "意长",
-    "体检",
-    "代检",
-    "乱象",
-    "最该",
-    "实名制",
-    "漏洞"
+    "AI",
+    "黑手",
+    "敲门",
+    "攻击",
+    "时间",
+    "计算",
+    "一人",
+    "同时"
    ]
   },
   {
-   "title": "安徽卫视跨年主持人演员观众都是AI",
+   "title": "中方：深切哀悼 将向秘鲁提供紧急援助",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 7331200,
+   "heat": 7329200,
    "rank": 7,
-   "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI&sa=fyb_news&rsv_dl=fyb_news",
+   "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E6%B7%B1%E5%88%87%E5%93%80%E6%82%BC+%E5%B0%86%E5%90%91%E7%A7%98%E9%B2%81%E6%8F%90%E4%BE%9B%E7%B4%A7%E6%80%A5%E6%8F%B4%E5%8A%A9&sa=fyb_news&rsv_dl=fyb_news",
    "board": "百度热搜",
    "tokens": [
-    "安徽",
-    "卫视",
-    "跨年",
-    "主持人",
-    "演员",
-    "观众",
-    "AI"
+    "中方",
+    "深切",
+    "哀悼",
+    "秘鲁",
+    "提供",
+    "紧急",
+    "援助"
    ]
   },
   {
-   "title": "芳名三九》口碑井喷",
+   "title": "2027年看病报销有这些新变化",
    "platform": "news",
    "platformName": "新闻",
    "emoji": "📰",
-   "heat": 6063000,
+   "heat": 5880000,
    "rank": 7,
-   "url": "https://so.toutiao.com/search?keyword=%23%E3%80%8A%E8%8A%B3%E5%90%8D%E4%B8%89%E4%B9%9D%E3%80%8B%E5%8F%A3%E7%A2%91%E4%BA%95%E5%96%B7%23",
+   "url": "https://so.toutiao.com/search?keyword=%232027%E5%B9%B4%E7%9C%8B%E7%97%85%E6%8A%A5%E9%94%80%E6%9C%89%E8%BF%99%E4%BA%9B%E6%96%B0%E5%8F%98%E5%8C%96%23",
    "board": "今日头条热榜",
    "tokens": [
-    "芳名",
-    "三九",
-    "口碑",
-    "井喷"
+    "看病",
+    "报销",
+    "这些",
+    "变化"
    ]
   }
  ],
  "resonance": [
   {
-   "token": "新年贺词",
+   "token": "习近平",
    "platforms": [
     "douyin",
-    "news",
     "weibo",
     "zhihu"
    ],
-   "count": 5
+   "count": 4
   },
   {
-   "token": "习近平",
+   "token": "新年贺词",
    "platforms": [
     "douyin",
     "zhihu"
@@ -2053,16 +2066,16 @@
  ],
  "slang": [
   {
-   "word": "闹太套",
-   "desc": "指黄晓明对英文短语“not at all”的发音音译",
+   "word": "顶流",
+   "desc": "给极出名的人物、事物或内容赋予的称号",
    "defSource": "百度百科",
-   "kind": "网络流行语",
+   "kind": "网络流行词",
    "mentions": 4,
    "days": 3,
    "dayList": [
-    "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2027-01-01"
    ],
    "platforms": [
     "微博",
@@ -2073,25 +2086,25 @@
    "variants": 3,
    "samples": [
     {
-     "platform": "微博",
-     "day": "2026-12-26",
-     "title": "黄晓明 闹太套去你的",
-     "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%99%93%E6%98%8E%20%E9%97%B9%E5%A4%AA%E5%A5%97%E5%8E%BB%E4%BD%A0%E7%9A%84&t=31&band_rank=23&Refer=top"
+     "platform": "抖音",
+     "day": "2026-12-27",
+     "title": "漫剧顶流CP集体进入爱情循环",
+     "url": "https://www.douyin.com/search/%E6%BC%AB%E5%89%A7%E9%A1%B6%E6%B5%81CP%E9%9B%86%E4%BD%93%E8%BF%9B%E5%85%A5%E7%88%B1%E6%83%85%E5%BE%AA%E7%8E%AF"
     },
     {
      "platform": "百度",
-     "day": "2026-12-26",
-     "title": "黄晓明自曝曾因“闹太套”差点轻生",
-     "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%99%93%E6%98%8E%E8%87%AA%E6%9B%9D%E6%9B%BE%E5%9B%A0%E2%80%9C%E9%97%B9%E5%A4%AA%E5%A5%97%E2%80%9D%E5%B7%AE%E7%82%B9%E8%BD%BB%E7%94%9F"
+     "day": "2026-12-28",
+     "title": "白小纯青稚流量堪比内娱顶流",
+     "url": "https://www.baidu.com/s?wd=%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E6%B5%81%E9%87%8F%E5%A0%AA%E6%AF%94%E5%86%85%E5%A8%B1%E9%A1%B6%E6%B5%81"
     },
     {
-     "platform": "抖音",
-     "day": "2026-12-28",
-     "title": "黄晓明发起翻唱闹太套挑战",
-     "url": "https://www.douyin.com/search/%E9%BB%84%E6%99%93%E6%98%8E%E5%8F%91%E8%B5%B7%E7%BF%BB%E5%94%B1%E9%97%B9%E5%A4%AA%E5%A5%97%E6%8C%91%E6%88%98"
+     "platform": "微博",
+     "day": "2027-01-01",
+     "title": "为什么直播带货很难再出顶流了",
+     "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9B%B4%E6%92%AD%E5%B8%A6%E8%B4%A7%E5%BE%88%E9%9A%BE%E5%86%8D%E5%87%BA%E9%A1%B6%E6%B5%81%E4%BA%86%23&t=31&band_rank=50&Refer=top"
     }
    ],
-   "url": "http://baike.baidu.com/view/4047022.htm"
+   "url": "http://baike.baidu.com/item/%E9%A1%B6%E6%B5%81/55705618"
   },
   {
    "word": "王者新",
@@ -2125,6 +2138,72 @@
     }
    ],
    "url": "https://baike.baidu.com/item/%E7%8E%8B%E8%80%85%E6%96%B0"
+  },
+  {
+   "word": "闹太套",
+   "desc": "指黄晓明对英文短语“not at all”的发音音译",
+   "defSource": "百度百科",
+   "kind": "网络流行语",
+   "mentions": 2,
+   "days": 2,
+   "dayList": [
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "platforms": [
+    "微博",
+    "抖音"
+   ],
+   "platformCount": 2,
+   "variants": 2,
+   "samples": [
+    {
+     "platform": "微博",
+     "day": "2026-12-27",
+     "title": "黄晓明 闹太套去你的",
+     "url": "https://s.weibo.com/weibo?q=%E9%BB%84%E6%99%93%E6%98%8E%20%E9%97%B9%E5%A4%AA%E5%A5%97%E5%8E%BB%E4%BD%A0%E7%9A%84&t=31&band_rank=13&Refer=top"
+    },
+    {
+     "platform": "抖音",
+     "day": "2026-12-28",
+     "title": "黄晓明发起翻唱闹太套挑战",
+     "url": "https://www.douyin.com/search/%E9%BB%84%E6%99%93%E6%98%8E%E5%8F%91%E8%B5%B7%E7%BF%BB%E5%94%B1%E9%97%B9%E5%A4%AA%E5%A5%97%E6%8C%91%E6%88%98"
+    }
+   ],
+   "url": "http://baike.baidu.com/view/4047022.htm"
+  },
+  {
+   "word": "带货",
+   "desc": "带货是网络流行语，指明星、网红等公众人物或从业者通过视频直播等途径推销商品、带动商品销售的行为，也泛指公众人物对商品的带动作用",
+   "defSource": "百度百科",
+   "kind": "网络流行语",
+   "mentions": 2,
+   "days": 2,
+   "dayList": [
+    "2027-01-01",
+    "2027-01-02"
+   ],
+   "platforms": [
+    "今日头条",
+    "微博"
+   ],
+   "platformCount": 2,
+   "variants": 2,
+   "samples": [
+    {
+     "platform": "微博",
+     "day": "2027-01-01",
+     "title": "为什么直播带货很难再出顶流了",
+     "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9B%B4%E6%92%AD%E5%B8%A6%E8%B4%A7%E5%BE%88%E9%9A%BE%E5%86%8D%E5%87%BA%E9%A1%B6%E6%B5%81%E4%BA%86%23&t=31&band_rank=50&Refer=top"
+    },
+    {
+     "platform": "今日头条",
+     "day": "2027-01-02",
+     "title": "罗振宇跨年演讲又带货了",
+     "url": "https://www.toutiao.com/trending/7725763002008224282/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725763002008224282%22%2C%22hot_board_impr_id%22%3A%2220270102032547705C7A4FFB69FEDD29F4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BD%97%E6%8C%AF%E5%AE%87%E8%B7%A8%E5%B9%B4%E6%BC%94%E8%AE%B2%E5%8F%88%E5%B8%A6%E8%B4%A7%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7725763002008224282"
+    }
+   ],
+   "url": "http://baike.baidu.com/view/10644968.htm"
   }
  ]
 }
