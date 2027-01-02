@@ -953,7 +953,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "格局",
@@ -1089,7 +1089,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "可以降低员工工资，把成本打下来",
@@ -1208,7 +1208,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "没事我们有贷款,不比你钱多",
@@ -1854,7 +1854,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "有一个谭秦东那么大",
@@ -2483,7 +2483,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "老马加油，谁不想急头白脸地问SOTA级别的模型几个成人问题？",
@@ -4472,7 +4472,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "人家是为了星辰大海，这能叫血汗工厂吗？[呲牙]",
@@ -7855,7 +7855,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "复活甲用掉了[doge]",
@@ -9929,7 +9929,7 @@
    "sentiment": "消极",
    "score": -2.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "是航天史上燃料使用最低效的航空器。。。有效载荷比更低。",
@@ -13312,7 +13312,7 @@
    "sentiment": "中性",
    "score": -0.4,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @Kenn_TK :哈哈，有些事古今都有前例，懂得都懂",
@@ -14145,7 +14145,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "不nb了",
@@ -14672,7 +14672,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @-旋律下的星空- :亲，留个位置。万一有机会，我帮你捧场[呲牙]",
@@ -14689,7 +14689,7 @@
    "sentiment": "中性",
    "score": 0.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "回复 @哔哩鲨 :审批通过了，不早与12月16日，但是发射许可取决于空叉的具体宣布时间，估计跟上次差不多发射前几个小时才会发许可证",
@@ -15590,7 +15590,7 @@
    "sentiment": "积极",
    "score": 1.0,
    "relevant": true,
-   "recent": true
+   "recent": false
   },
   {
    "text": "!!...粉丝蝙蝠9054313[来古-沉思][笑]",

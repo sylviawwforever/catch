@@ -1,18 +1,18 @@
 /* CATCH · 自动生成，请勿手工修改 —— 由 tools/build_site.py 装配 */
 window.CATCH_DATA = {
  "meta": {
-  "generatedAt": "2027-01-02T11:05:54.898894+08:00",
+  "generatedAt": "2027-01-02T19:58:50.177043+08:00",
   "issueDate": "2027-01-02",
   "issueNo": "043",
   "dateLabel": "2027 年 01 月 02 日",
   "weekday": "星期六",
   "mode": "hourly",
   "lastFullRun": "2027-01-02",
-  "durationSec": 39.1,
+  "durationSec": 65.0,
   "platformStatus": {
    "weibo": {
     "source": "tophub.today · weibo",
-    "items": 50,
+    "items": 55,
     "ok": true,
     "error": null,
     "name": "微博",
@@ -20,7 +20,7 @@ window.CATCH_DATA = {
    },
    "douyin": {
     "source": "tophub.today · douyin",
-    "items": 46,
+    "items": 39,
     "ok": true,
     "error": null,
     "name": "抖音",
@@ -54,7 +54,7 @@ window.CATCH_DATA = {
    },
    "news": {
     "source": "tophub.today · news",
-    "items": 124,
+    "items": 141,
     "ok": true,
     "error": null,
     "name": "新闻",
@@ -79,7 +79,7 @@ window.CATCH_DATA = {
    "bili"
   ],
   "freshness": {
-   "generatedAt": "2027-01-02T11:05:54.899052+08:00",
+   "generatedAt": "2027-01-02T19:58:50.177122+08:00",
    "maxExpectedAgeMinutes": 90,
    "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
   },
@@ -99,7 +99,7 @@ window.CATCH_DATA = {
    "hotItems": 60,
    "events": 5,
    "comments": 2536,
-   "rawScanned": 333,
+   "rawScanned": 348,
    "slang": 4
   },
   "source": "微博 / 抖音 / 小红书 / X / 知乎 / 新闻 / B站 公开榜单与真实接口"
@@ -107,77 +107,79 @@ window.CATCH_DATA = {
  "hotspots": {
   "text": [
    {
-    "title": "直击美以重启伊朗战争最新进展",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 15315000,
-    "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%90%AF%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "直击",
-     "美以",
-     "重启",
-     "伊朗",
-     "战争",
-     "最新进展"
-    ]
-   },
-   {
-    "title": "听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？",
+    "title": "以方称伊朗最高领袖穆杰塔巴已遇袭身亡，具体情况如何？若情况属实会对当前战局产生哪些影响？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 14370000,
+    "heat": 72070000,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2122045653853409331",
+    "url": "https://www.zhihu.com/question/2122639702310384159",
     "board": "知乎热榜",
     "tokens": [
-     "国家",
-     "主席",
-     "习近平",
-     "发表",
-     "二七",
-     "新年贺词",
-     "怎样",
-     "感触"
+     "以方",
+     "伊朗",
+     "最高",
+     "领袖",
+     "穆杰",
+     "塔巴",
+     "遇袭",
+     "身亡"
     ]
    },
    {
-    "title": "跟着习近平总书记奔赴2027",
+    "title": "伊朗最高领袖社媒账号再次更新动态",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 55299000,
+    "rank": 12,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E5%86%8D%E6%AC%A1%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "伊朗",
+     "最高",
+     "领袖",
+     "社媒",
+     "账号",
+     "再次",
+     "更新",
+     "动态"
+    ]
+   },
+   {
+    "title": "感悟总书记的惦念牵挂",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 1731000,
+    "heat": 1184000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027",
+    "url": "https://s.weibo.com/weibo?q=%E6%84%9F%E6%82%9F%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%84%E6%83%A6%E5%BF%B5%E7%89%B5%E6%8C%82",
     "board": "微博热搜榜",
     "tokens": [
-     "跟着",
-     "习近平",
+     "感悟",
      "总书记",
-     "奔赴"
+     "惦念",
+     "牵挂"
     ]
    },
    {
-    "title": "完整版视频来了！国家主席习近平发表二〇二七年新年贺词。#2027新年贺词",
+    "title": "阿穗的翅膀》 别的孩子越长越重 我却越长越轻 本片由@即梦AI 制作#即梦AI创作者成长计划 #ai创作浪潮计划 #抖音精选AI惊奇夜 #国漫 #愿与愁",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 1,
-    "url": "https://www.douyin.com/video/7725425593835212074",
+    "url": "https://www.douyin.com/video/7725398684447313152",
     "board": "抖音视频总榜",
     "tokens": [
-     "完整版",
-     "国家",
-     "主席",
-     "习近平",
-     "发表",
-     "二七",
-     "新年贺词",
-     "新年贺词"
+     "阿穗",
+     "翅膀",
+     "别的",
+     "孩子",
+     "越长越",
+     "越长越",
+     "本片",
+     "AI"
     ]
    },
    {
@@ -212,70 +214,81 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "伊朗最高领袖地堡遭袭",
+    "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 5290000,
+    "rank": 2,
+    "url": "https://www.zhihu.com/question/2122291834911208614",
+    "board": "知乎热榜",
+    "tokens": [
+     "手机",
+     "国补",
+     "退出",
+     "部分",
+     "机型",
+     "降价",
+     "千元",
+     "看待"
+    ]
+   },
+   {
+    "title": "伊朗革命卫队总司令通过伊媒发声",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 13858000,
-    "rank": 13,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%9C%B0%E5%A0%A1%E9%81%AD%E8%A2%AD%23",
+    "heat": 50037000,
+    "rank": 15,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E6%80%BB%E5%8F%B8%E4%BB%A4%E9%80%9A%E8%BF%87%E4%BC%8A%E5%AA%92%E5%8F%91%E5%A3%B0%23",
     "board": "今日头条热榜",
+    "tokens": [
+     "伊朗",
+     "革命",
+     "卫队",
+     "总司令",
+     "通过",
+     "伊媒",
+     "发声"
+    ]
+   },
+   {
+    "title": "伊朗最高领袖社媒账号更新动态",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 1184000,
+    "rank": 2,
+    "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81",
+    "board": "微博热搜榜",
     "tokens": [
      "伊朗",
      "最高",
      "领袖",
-     "地堡",
-     "遭袭"
+     "社媒",
+     "账号",
+     "更新",
+     "动态"
     ]
    },
    {
-    "title": "你无意间做过哪些好事？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 9320000,
-    "rank": 2,
-    "url": "https://www.zhihu.com/question/291727586",
-    "board": "知乎热榜",
-    "tokens": [
-     "无意间",
-     "做过",
-     "好事"
-    ]
-   },
-   {
-    "title": "一夜之间伊朗发生了什么",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 1731000,
-    "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88",
-    "board": "微博热搜榜",
-    "tokens": [
-     "一夜之间",
-     "伊朗",
-     "发生"
-    ]
-   },
-   {
-    "title": "我人生第一次跨年！ #跨年 #精神状态belike #搞笑 #太真实了 #大学生",
+    "title": "原来，童年也有片尾曲，全员到齐，唯独少了小时候的你。 #童年动画 #成龙历险记 #国产动画 #下水道的酸黄瓜 #童年回忆",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.douyin.com/video/7725129147953387931",
+    "url": "https://www.douyin.com/video/7725359863873719590",
     "board": "抖音视频总榜",
     "tokens": [
-     "人生",
-     "第一次",
-     "跨年",
-     "跨年",
-     "精神状态",
-     "belike",
-     "搞笑",
-     "真实"
+     "原来",
+     "童年",
+     "片尾曲",
+     "全员",
+     "唯独",
+     "小时候",
+     "童年",
+     "动画"
     ]
    },
    {
@@ -292,32 +305,17 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Iran",
+    "title": "Good Saturday",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Iran",
+    "url": "https://twitter.com/search?q=Good%20Saturday",
     "board": "X Trending (24h)",
     "tokens": [
-     "Iran"
-    ]
-   },
-   {
-    "title": "迎新文旅热力全开",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 12539000,
-    "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "迎新",
-     "文旅",
-     "热力",
-     "全开"
+     "Good",
+     "Saturday"
     ]
    },
    {
@@ -325,7 +323,7 @@ window.CATCH_DATA = {
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6950000,
+    "heat": 5010000,
     "rank": 3,
     "url": "https://www.zhihu.com/question/2122273599398614875",
     "board": "知乎热榜",
@@ -341,40 +339,51 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "伊朗反击美以空袭现场画面",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 904000,
+    "title": "各地新年仪式感“溢出屏幕”",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 45275000,
     "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E5%8F%8D%E5%87%BB%E7%BE%8E%E4%BB%A5%E7%A9%BA%E8%A2%AD%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2",
-    "board": "微博热搜榜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%90%84%E5%9C%B0%E6%96%B0%E5%B9%B4%E4%BB%AA%E5%BC%8F%E6%84%9F%E2%80%9C%E6%BA%A2%E5%87%BA%E5%B1%8F%E5%B9%95%E2%80%9D%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "伊朗",
-     "反击",
-     "美以",
-     "空袭",
-     "画面"
+     "各地",
+     "新年",
+     "仪式",
+     "溢出",
+     "屏幕"
     ]
    },
    {
-    "title": "快要过年了，还记得这些老伙计吗?本作品由@LibTV制作 #寻找年味 #童年 #抖音精选#LibTV #LibTV创作者成长计划",
+    "title": "美顺与长生",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 839000,
+    "rank": 3,
+    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F",
+    "board": "微博热搜榜",
+    "tokens": [
+     "美顺",
+     "长生"
+    ]
+   },
+   {
+    "title": "祝妹妹生日快乐 这个视角#王进#八音盒",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.douyin.com/video/7724942356813761842",
+    "url": "https://www.douyin.com/video/7725406640007241445",
     "board": "抖音视频总榜",
     "tokens": [
-     "快要",
-     "过年",
-     "记得",
-     "这些",
-     "老伙计",
-     "作品",
-     "LibTV",
-     "制作"
+     "妹妹",
+     "生日快乐",
+     "视角",
+     "王进",
+     "八音盒"
     ]
    },
    {
@@ -395,89 +404,85 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "MOAB",
+    "title": "Israel",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=MOAB",
+    "url": "https://twitter.com/search?q=Israel",
     "board": "X Trending (24h)",
     "tokens": [
-     "MOAB"
+     "Israel"
     ]
    },
    {
-    "title": "伊朗向以色列发射超30枚弹道导弹",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 11346000,
-    "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "伊朗",
-     "以色列",
-     "发射",
-     "弹道导弹"
-    ]
-   },
-   {
-    "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+    "title": "安徽卫视推出主持人、观众、演员全员 AI 阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对 AI 脸厌烦了？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 4690000,
+    "heat": 4740000,
     "rank": 4,
-    "url": "https://www.zhihu.com/question/2122291834911208614",
+    "url": "https://www.zhihu.com/question/2122029336039518243",
     "board": "知乎热榜",
     "tokens": [
-     "手机",
-     "国补",
-     "退出",
-     "部分",
-     "机型",
-     "降价",
-     "千元",
-     "看待"
+     "安徽",
+     "卫视",
+     "推出",
+     "主持人",
+     "观众",
+     "演员",
+     "全员",
+     "AI"
     ]
    },
    {
-    "title": "一起拼出新年贺词里的奋进中国",
+    "title": "美媒：重启打击后美国传话伊朗勿报复",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 40966000,
+    "rank": 1,
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%BE%8E%E5%AA%92%EF%BC%9A%E9%87%8D%E5%90%AF%E6%89%93%E5%87%BB%E5%90%8E%E7%BE%8E%E5%9B%BD%E4%BC%A0%E8%AF%9D%E4%BC%8A%E6%9C%97%E5%8B%BF%E6%8A%A5%E5%A4%8D%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "美媒",
+     "重启",
+     "打击",
+     "美国",
+     "传话",
+     "伊朗",
+     "报复"
+    ]
+   },
+   {
+    "title": "元旦消费市场热力全开",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 713000,
+    "heat": 668000,
     "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E6%8B%BC%E5%87%BA%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E5%A5%8B%E8%BF%9B%E4%B8%AD%E5%9B%BD",
+    "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80",
     "board": "微博热搜榜",
     "tokens": [
-     "一起",
-     "拼出",
-     "新年贺词",
-     "奋进",
-     "中国"
+     "元旦",
+     "消费市场",
+     "热力",
+     "全开"
     ]
    },
    {
-    "title": "警方隔空“喊话”在逃嫌疑人：回来自首吧！提醒：主动投案、如实供述，依法可以从轻或减轻处罚！@平安汝州",
+    "title": "笑死我了哈哈哈哈哈",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.douyin.com/video/7725293856865946890",
+    "url": "https://www.douyin.com/video/7725586118187562489",
     "board": "抖音视频总榜",
     "tokens": [
-     "警方",
-     "隔空",
-     "喊话",
-     "嫌疑人",
-     "回来",
-     "自首",
-     "提醒",
-     "主动"
+     "哈哈哈",
+     "哈哈"
     ]
    },
    {
@@ -497,88 +502,85 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Georgia",
+    "title": "IRGC",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Georgia",
+    "url": "https://twitter.com/search?q=IRGC",
     "board": "X Trending (24h)",
     "tokens": [
-     "Georgia"
+     "IRGC"
     ]
    },
    {
-    "title": "特朗普下令对伊朗发动大规模空袭",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 10266000,
-    "rank": 16,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%8B%E4%BB%A4%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "特朗普",
-     "下令",
-     "伊朗",
-     "发动",
-     "大规模",
-     "空袭"
-    ]
-   },
-   {
-    "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
+    "title": "除了「水开了」，汉语中还有哪些极具画面感的日常表达？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 4540000,
+    "heat": 3550000,
     "rank": 5,
-    "url": "https://www.zhihu.com/question/2116194532253623619",
+    "url": "https://www.zhihu.com/question/2118697326927804252",
     "board": "知乎热榜",
     "tokens": [
-     "很多",
-     "年轻人",
-     "降薪",
-     "入职",
-     "大厂",
-     "幼年",
-     "这是",
-     "为啥"
+     "除了",
+     "水开",
+     "汉语",
+     "还有",
+     "极具",
+     "画面感",
+     "日常",
+     "表达"
     ]
    },
    {
-    "title": "美国对伊朗发动大规模空袭",
+    "title": "黑天鹅突袭全球市场",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 37068000,
+    "rank": 2,
+    "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%91%E5%A4%A9%E9%B9%85%E7%AA%81%E8%A2%AD%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "黑天鹅",
+     "突袭",
+     "全球",
+     "市场"
+    ]
+   },
+   {
+    "title": "张靓颖三国志战略版主题曲上线",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 645000,
+    "heat": 606000,
     "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+    "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9D%93%E9%A2%96%E4%B8%89%E5%9B%BD%E5%BF%97%E6%88%98%E7%95%A5%E7%89%88%E4%B8%BB%E9%A2%98%E6%9B%B2%E4%B8%8A%E7%BA%BF",
     "board": "微博热搜榜",
     "tokens": [
-     "美国",
-     "伊朗",
-     "发动",
-     "大规模",
-     "空袭"
+     "张靓颖",
+     "三国志",
+     "战略版",
+     "主题曲",
+     "上线"
     ]
    },
    {
-    "title": "唉，运气不好的时候连筷子都跟你较劲🌞",
+    "title": "2028年 新年快乐#新年快乐 #新年倒计时",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.douyin.com/video/7725048585360094842",
+    "url": "https://www.douyin.com/video/7725543686474465634",
     "board": "抖音视频总榜",
     "tokens": [
-     "运气",
-     "不好",
-     "时候",
-     "筷子",
-     "较劲"
+     "新年快乐",
+     "新年快乐",
+     "新年",
+     "倒计时"
     ]
    },
    {
@@ -598,91 +600,90 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "\\#SmackDown",
+    "title": "MOAB",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=%23SmackDown",
+    "url": "https://twitter.com/search?q=MOAB",
     "board": "X Trending (24h)",
     "tokens": [
-     "SmackDown"
+     "MOAB"
     ]
    },
    {
-    "title": "特朗普：伊朗最高领袖死亡概率五五开",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 9289000,
-    "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E6%AD%BB%E4%BA%A1%E6%A6%82%E7%8E%87%E4%BA%94%E4%BA%94%E5%BC%80%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "特朗普",
-     "伊朗",
-     "最高",
-     "领袖",
-     "死亡",
-     "概率",
-     "五五开"
-    ]
-   },
-   {
-    "title": "消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？",
+    "title": "伊朗总统称将对侵略者予以有力回击，凭伊朗现在的军事力量，能牵制美以吗？战争局势是否会进一步升级？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 4380000,
+    "heat": 2970000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2122599232750347990",
+    "url": "https://www.zhihu.com/question/2122713012964554035",
     "board": "知乎热榜",
     "tokens": [
-     "以色列",
-     "试图",
-     "刺杀",
      "伊朗",
-     "最高",
-     "领袖",
+     "总统",
+     "侵略者",
+     "予以",
+     "有力",
+     "回击",
      "伊朗",
-     "敌方"
+     "现在"
     ]
    },
    {
-    "title": "贾玲 如果把我换成马丽呢",
+    "title": "挪威司机拒载中国游客撂话我说了算",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 33540000,
+    "rank": 4,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%8C%AA%E5%A8%81%E5%8F%B8%E6%9C%BA%E6%8B%92%E8%BD%BD%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%92%82%E8%AF%9D%E6%88%91%E8%AF%B4%E4%BA%86%E7%AE%97%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "挪威",
+     "司机",
+     "拒载",
+     "中国",
+     "游客",
+     "撂话",
+     "说了算"
+    ]
+   },
+   {
+    "title": "伊朗将进行毁灭性回击",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 424000,
+    "heat": 606000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2+%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2",
+    "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%AF%81%E7%81%AD%E6%80%A7%E5%9B%9E%E5%87%BB",
     "board": "微博热搜榜",
     "tokens": [
-     "贾玲",
-     "如果",
-     "换成",
-     "马丽"
+     "伊朗",
+     "毁灭性",
+     "回击"
     ]
    },
    {
-    "title": "第一篇章完结：往前走，别回头 #七颗猩猩#七颗猩猩新系列 #小时候留在老家的孩子 #抖音精选app#DOU斯卡2026",
+    "title": "向大家致以美好的祝福！”跨年之夜，习近平主席温暖而坚定的声音，给予我们信心和力量。#2027新年贺词",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.douyin.com/video/7725298994712765363",
+    "url": "https://www.douyin.com/video/7725422226798824704",
     "board": "抖音视频总榜",
     "tokens": [
-     "第一",
-     "篇章",
-     "完结",
-     "往前走",
-     "回头",
-     "七颗",
-     "猩猩",
-     "七颗"
+     "大家",
+     "致以",
+     "美好",
+     "祝福",
+     "跨年",
+     "之夜",
+     "习近平",
+     "主席"
     ]
    },
    {
@@ -703,89 +704,89 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Tel Aviv",
+    "title": "Riyadh",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Tel%20Aviv",
+    "url": "https://twitter.com/search?q=Riyadh",
     "board": "X Trending (24h)",
     "tokens": [
-     "Tel",
-     "Aviv"
+     "Riyadh"
     ]
    },
    {
-    "title": "伊朗前首席核谈判代表身亡",
+    "title": "曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 2390000,
+    "rank": 7,
+    "url": "https://www.zhihu.com/question/2122400191169028657",
+    "board": "知乎热榜",
+    "tokens": [
+     "复联",
+     "4K",
+     "完整版",
+     "网络",
+     "泄露",
+     "真的",
+     "泄露",
+     "票房"
+    ]
+   },
+   {
+    "title": "曝伊朗武装部队总参谋部副部长身亡",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 8405000,
-    "rank": 10,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%8A%E6%9C%97%E5%89%8D%E9%A6%96%E5%B8%AD%E6%A0%B8%E8%B0%88%E5%88%A4%E4%BB%A3%E8%A1%A8%E8%BA%AB%E4%BA%A1%23",
+    "heat": 30349000,
+    "rank": 5,
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%9B%9D%E4%BC%8A%E6%9C%97%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F%E6%80%BB%E5%8F%82%E8%B0%8B%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%E8%BA%AB%E4%BA%A1%23",
     "board": "今日头条热榜",
     "tokens": [
      "伊朗",
-     "首席",
-     "谈判代表",
+     "武装部队",
+     "总参谋部",
+     "部长",
      "身亡"
     ]
    },
    {
-    "title": "比亚迪 2026 年销量突破 460 万辆，海外销量首次超过 180 万辆，同比增长 76.5%，如何评价这一成绩？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 2850000,
-    "rank": 7,
-    "url": "https://www.zhihu.com/question/2122410158831825050",
-    "board": "知乎热榜",
-    "tokens": [
-     "比亚迪",
-     "年销量",
-     "突破",
-     "万辆",
-     "海外",
-     "销量",
-     "首次",
-     "超过"
-    ]
-   },
-   {
-    "title": "迪拜传出巨大爆炸声",
+    "title": "贝儿跨年舞台表现对比",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 420000,
+    "heat": 520000,
     "rank": 7,
-    "url": "https://s.weibo.com/weibo?q=%E8%BF%AA%E6%8B%9C%E4%BC%A0%E5%87%BA%E5%B7%A8%E5%A4%A7%E7%88%86%E7%82%B8%E5%A3%B0",
+    "url": "https://s.weibo.com/weibo?q=%E8%B4%9D%E5%84%BF%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E8%A1%A8%E7%8E%B0%E5%AF%B9%E6%AF%94",
     "board": "微博热搜榜",
     "tokens": [
-     "迪拜",
-     "传出",
-     "巨大",
-     "爆炸声"
+     "贝儿",
+     "舞台",
+     "表现",
+     "对比"
     ]
    },
    {
-    "title": "向大家致以美好的祝福！”跨年之夜，习近平主席温暖而坚定的声音，给予我们信心和力量。#2027新年贺词",
+    "title": "南宁丢那猩 南宁丢那猩 50票价值49的网红#南宁动物园黑猩猩 #南宁丢那猩 #动物园",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 7,
-    "url": "https://www.douyin.com/video/7725422226798824704",
+    "url": "https://www.douyin.com/video/7725760229900865457",
     "board": "抖音视频总榜",
     "tokens": [
-     "大家",
-     "致以",
-     "美好",
-     "祝福",
-     "跨年",
-     "之夜",
-     "习近平",
-     "主席"
+     "南宁",
+     "那猩",
+     "南宁",
+     "那猩",
+     "价值",
+     "网红",
+     "南宁",
+     "动物园"
     ]
    },
    {
@@ -805,95 +806,88 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Mother of All Bombs",
+    "title": "OTF Jam",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 7,
-    "url": "https://twitter.com/search?q=Mother%20of%20All%20Bombs",
+    "url": "https://twitter.com/search?q=OTF%20Jam",
     "board": "X Trending (24h)",
     "tokens": [
-     "Mother",
-     "of",
-     "All",
-     "Bombs"
+     "OTF",
+     "Jam"
     ]
    },
    {
-    "title": "联接中外、沟通世界 讲好中国故事",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7904400,
-    "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E8%81%94%E6%8E%A5%E4%B8%AD%E5%A4%96%E3%80%81%E6%B2%9F%E9%80%9A%E4%B8%96%E7%95%8C+%E8%AE%B2%E5%A5%BD%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "联接",
-     "中外",
-     "沟通",
-     "世界",
-     "讲好",
-     "中国",
-     "故事"
-    ]
-   },
-   {
-    "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
+    "title": "博主用 AI 视频「复活」因与母亲吵架而自杀的孩子向其道歉，这种做法合适吗？AI 创作的伦理边界应如何划定？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 2070000,
+    "heat": 1980000,
     "rank": 8,
-    "url": "https://www.zhihu.com/question/2118745710321522460",
+    "url": "https://www.zhihu.com/question/2122467479364687013",
     "board": "知乎热榜",
     "tokens": [
-     "羽绒",
-     "成本",
-     "持续",
-     "走高",
-     "市面上",
-     "一直",
-     "鸡绒服"
+     "博主用",
+     "AI",
+     "复活",
+     "母亲",
+     "吵架",
+     "自杀",
+     "孩子",
+     "道歉"
     ]
    },
    {
-    "title": "马天宇提着张萌的裙子入场这段好绝",
+    "title": "南大碎尸案嫌疑人已招供？警方回应",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 27461000,
+    "rank": 13,
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%AB%8C%E7%96%91%E4%BA%BA%E5%B7%B2%E6%8B%9B%E4%BE%9B%EF%BC%9F%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "碎尸案",
+     "嫌疑人",
+     "招供",
+     "警方"
+    ]
+   },
+   {
+    "title": "PEL这波是首发退让者原则了",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 415000,
+    "heat": 407000,
     "rank": 8,
-    "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%8F%90%E7%9D%80%E5%BC%A0%E8%90%8C%E7%9A%84%E8%A3%99%E5%AD%90%E5%85%A5%E5%9C%BA%E8%BF%99%E6%AE%B5%E5%A5%BD%E7%BB%9D",
+    "url": "https://s.weibo.com/weibo?q=PEL%E8%BF%99%E6%B3%A2%E6%98%AF%E9%A6%96%E5%8F%91%E9%80%80%E8%AE%A9%E8%80%85%E5%8E%9F%E5%88%99%E4%BA%86",
     "board": "微博热搜榜",
     "tokens": [
-     "天宇",
-     "提着",
-     "张萌",
-     "裙子",
-     "入场",
-     "这段"
+     "PEL",
+     "这波",
+     "退让",
+     "原则"
     ]
    },
    {
-    "title": "快过年啦，还记得你的童年伙伴们吗？本作品由@LibTV制作 #LibTV #LibTV创作者成长计划 #过年 #羊年 #抖音精选app",
+    "title": "羊羊大作战#新年吃火锅，幸福一整年 #喜羊羊与灰太狼",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 8,
-    "url": "https://www.douyin.com/video/7724198895005322546",
+    "url": "https://www.douyin.com/video/7725447981940438905",
     "board": "抖音视频总榜",
     "tokens": [
-     "过年",
-     "记得",
-     "童年",
-     "伙伴",
-     "作品",
-     "LibTV",
-     "制作",
-     "LibTV"
+     "羊羊大",
+     "作战",
+     "新年",
+     "吃火锅",
+     "幸福",
+     "整年",
+     "喜羊羊"
     ]
    },
    {
@@ -913,91 +907,89 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Tehran",
+    "title": "Fentanyl",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 8,
-    "url": "https://twitter.com/search?q=Tehran",
+    "url": "https://twitter.com/search?q=Fentanyl",
     "board": "X Trending (24h)",
     "tokens": [
-     "Tehran"
+     "Fentanyl"
     ]
    },
    {
-    "title": "特朗普称尚无法确认伊朗最高领袖生死",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7808800,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%9A%E6%97%A0%E6%B3%95%E7%A1%AE%E8%AE%A4%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%94%9F%E6%AD%BB&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "特朗普",
-     "称尚",
-     "无法",
-     "确认",
-     "伊朗",
-     "最高",
-     "领袖",
-     "生死"
-    ]
-   },
-   {
-    "title": "本科高薪专业从传统 IT 向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？",
+    "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1870000,
+    "heat": 1880000,
     "rank": 9,
-    "url": "https://www.zhihu.com/question/2122382423480722915",
+    "url": "https://www.zhihu.com/question/2116194532253623619",
     "board": "知乎热榜",
     "tokens": [
-     "本科",
-     "高薪",
-     "专业",
-     "传统",
-     "IT",
-     "芯片",
-     "集成电路",
-     "智能"
+     "很多",
+     "年轻人",
+     "降薪",
+     "入职",
+     "大厂",
+     "幼年",
+     "这是",
+     "为啥"
     ]
    },
    {
-    "title": "美军打击伊朗镐山",
+    "title": "伊朗第一副总统发表声明",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 24847000,
+    "rank": 14,
+    "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%8A%E6%9C%97%E7%AC%AC%E4%B8%80%E5%89%AF%E6%80%BB%E7%BB%9F%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "伊朗",
+     "第一副",
+     "总统",
+     "发表声明"
+    ]
+   },
+   {
+    "title": "钟薛高回归雪糕降至6.9元",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 413000,
+    "heat": 315000,
     "rank": 9,
-    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%86%9B%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97%E9%95%90%E5%B1%B1",
+    "url": "https://s.weibo.com/weibo?q=%E9%92%9F%E8%96%9B%E9%AB%98%E5%9B%9E%E5%BD%92%E9%9B%AA%E7%B3%95%E9%99%8D%E8%87%B36.9%E5%85%83",
     "board": "微博热搜榜",
     "tokens": [
-     "美军",
-     "打击",
-     "伊朗"
+     "薛高",
+     "回归",
+     "雪糕",
+     "降至",
+     "6.9"
     ]
    },
    {
-    "title": "起床起床起床！！！ 本视频由微盟星创制作#起床困难户 #起床的正确打开方式 #人类幼崽 #咕咕嘎嘎#微盟星创",
+    "title": "我有婆娘。 姑娘姑娘我就要嫁人啦#鬼门关 #老实内向",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 9,
-    "url": "https://www.douyin.com/video/7725260454050787571",
+    "url": "https://www.douyin.com/video/7725641653994233705",
     "board": "抖音视频总榜",
     "tokens": [
-     "起床",
-     "起床",
-     "起床",
-     "微盟星",
-     "创制",
-     "起床",
-     "困难户",
-     "起床"
+     "婆娘",
+     "姑娘",
+     "姑娘",
+     "就要",
+     "嫁人",
+     "鬼门关",
+     "老实",
+     "内向"
     ]
    },
    {
@@ -1018,88 +1010,85 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "\\#GoDawgs",
+    "title": "Karbala",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 9,
-    "url": "https://twitter.com/search?q=%23GoDawgs",
+    "url": "https://twitter.com/search?q=Karbala",
     "board": "X Trending (24h)",
     "tokens": [
-     "GoDawgs"
+     "Karbala"
     ]
    },
    {
-    "title": "国补退出后部分手机降价千元",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7714299,
-    "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "国补",
-     "退出",
-     "部分",
-     "手机",
-     "降价",
-     "千元"
-    ]
-   },
-   {
-    "title": "为什么很多真品瓷器上印有「大明康熙年制」？",
+    "title": "为什么草原只长草不长树呢？为什么会出现这种情况？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 1840000,
+    "heat": 1850000,
     "rank": 10,
-    "url": "https://www.zhihu.com/question/2111840311697790693",
+    "url": "https://www.zhihu.com/question/2053180030927254802",
     "board": "知乎热榜",
     "tokens": [
-     "很多",
-     "真品",
-     "瓷器",
-     "印有",
-     "大明",
-     "康熙",
-     "年制"
+     "草原",
+     "只长",
+     "草不长",
+     "这种"
     ]
    },
    {
-    "title": "睡觉并非越早越好",
+    "title": "周鸿祎：英伟达在中国的垄断线被打破",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 22483000,
+    "rank": 16,
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%91%A8%E9%B8%BF%E7%A5%8E%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9C%A8%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%9E%84%E6%96%AD%E7%BA%BF%E8%A2%AB%E6%89%93%E7%A0%B4%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "周鸿祎",
+     "伟达",
+     "中国",
+     "垄断",
+     "打破"
+    ]
+   },
+   {
+    "title": "男子洗澡1小时一氧化碳中毒",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 407000,
+    "heat": 225000,
     "rank": 10,
-    "url": "https://s.weibo.com/weibo?q=%E7%9D%A1%E8%A7%89%E5%B9%B6%E9%9D%9E%E8%B6%8A%E6%97%A9%E8%B6%8A%E5%A5%BD",
+    "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%B4%97%E6%BE%A11%E5%B0%8F%E6%97%B6%E4%B8%80%E6%B0%A7%E5%8C%96%E7%A2%B3%E4%B8%AD%E6%AF%92",
     "board": "微博热搜榜",
     "tokens": [
-     "睡觉",
-     "并非",
-     "越早"
+     "洗澡",
+     "小时",
+     "一氧化碳",
+     "中毒"
     ]
    },
    {
-    "title": "锻炼身体不孤单，#橘猫日常 #我和猫 #肌肉#阿妈阿特拉斯 练点小肌肉. 睡一些小觉. 老一些吴. 溜肩小橘",
+    "title": "2026，百万的高光时刻。 毫无疑问，2026年百万的高光时刻就是这个了🤣。 配合超级爆梗闪身步，简直无敌。 #2026 #狗狗 #狗 #狗狗的心思都写在脸上了 #萌宠出道计划",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 10,
-    "url": "https://www.douyin.com/video/7725083341988798314",
+    "url": "https://www.douyin.com/video/7725323644700101049",
     "board": "抖音视频总榜",
     "tokens": [
-     "锻炼身体",
-     "孤单",
-     "橘猫",
-     "日常",
-     "肌肉",
-     "阿妈",
-     "阿特拉斯",
-     "练点"
+     "百万",
+     "高光",
+     "时刻",
+     "毫无疑问",
+     "百万",
+     "高光",
+     "时刻",
+     "配合"
     ]
    },
    {
@@ -1118,111 +1107,109 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Finish",
+    "title": "Durk",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 10,
-    "url": "https://twitter.com/search?q=Finish",
+    "url": "https://twitter.com/search?q=Durk",
     "board": "X Trending (24h)",
     "tokens": [
-     "Finish"
+     "Durk"
     ]
    }
   ],
   "ranking": [
    {
-    "title": "直击美以重启伊朗战争最新进展",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 15315000,
-    "rank": 1,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E9%87%8D%E5%90%AF%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "直击",
-     "美以",
-     "重启",
-     "伊朗",
-     "战争",
-     "最新进展"
-    ]
-   },
-   {
-    "title": "听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？",
+    "title": "以方称伊朗最高领袖穆杰塔巴已遇袭身亡，具体情况如何？若情况属实会对当前战局产生哪些影响？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 14370000,
+    "heat": 72070000,
     "rank": 1,
-    "url": "https://www.zhihu.com/question/2122045653853409331",
+    "url": "https://www.zhihu.com/question/2122639702310384159",
     "board": "知乎热榜",
     "tokens": [
-     "国家",
-     "主席",
-     "习近平",
-     "发表",
-     "二七",
-     "新年贺词",
-     "怎样",
-     "感触"
+     "以方",
+     "伊朗",
+     "最高",
+     "领袖",
+     "穆杰",
+     "塔巴",
+     "遇袭",
+     "身亡"
     ]
    },
    {
-    "title": "联接中外、沟通世界 讲好中国故事",
+    "title": "美媒：重启打击后美国传话伊朗勿报复",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7904400,
+    "heat": 40966000,
     "rank": 1,
-    "url": "https://www.baidu.com/s?wd=%E8%81%94%E6%8E%A5%E4%B8%AD%E5%A4%96%E3%80%81%E6%B2%9F%E9%80%9A%E4%B8%96%E7%95%8C+%E8%AE%B2%E5%A5%BD%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%BE%8E%E5%AA%92%EF%BC%9A%E9%87%8D%E5%90%AF%E6%89%93%E5%87%BB%E5%90%8E%E7%BE%8E%E5%9B%BD%E4%BC%A0%E8%AF%9D%E4%BC%8A%E6%9C%97%E5%8B%BF%E6%8A%A5%E5%A4%8D%23",
+    "board": "今日头条热榜",
     "tokens": [
-     "联接",
-     "中外",
-     "沟通",
-     "世界",
-     "讲好",
-     "中国",
-     "故事"
+     "美媒",
+     "重启",
+     "打击",
+     "美国",
+     "传话",
+     "伊朗",
+     "报复"
     ]
    },
    {
-    "title": "跟着习近平总书记奔赴2027",
+    "title": "习近平同乌兹别克斯坦总统互致贺电",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7904700,
+    "rank": 1,
+    "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E4%B9%8C%E5%85%B9%E5%88%AB%E5%85%8B%E6%96%AF%E5%9D%A6%E6%80%BB%E7%BB%9F%E4%BA%92%E8%87%B4%E8%B4%BA%E7%94%B5&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "习近平",
+     "乌兹别克斯坦",
+     "总统",
+     "致贺"
+    ]
+   },
+   {
+    "title": "感悟总书记的惦念牵挂",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 1731000,
+    "heat": 1184000,
     "rank": 1,
-    "url": "https://s.weibo.com/weibo?q=%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027",
+    "url": "https://s.weibo.com/weibo?q=%E6%84%9F%E6%82%9F%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%9A%84%E6%83%A6%E5%BF%B5%E7%89%B5%E6%8C%82",
     "board": "微博热搜榜",
     "tokens": [
-     "跟着",
-     "习近平",
+     "感悟",
      "总书记",
-     "奔赴"
+     "惦念",
+     "牵挂"
     ]
    },
    {
-    "title": "完整版视频来了！国家主席习近平发表二〇二七年新年贺词。#2027新年贺词",
+    "title": "阿穗的翅膀》 别的孩子越长越重 我却越长越轻 本片由@即梦AI 制作#即梦AI创作者成长计划 #ai创作浪潮计划 #抖音精选AI惊奇夜 #国漫 #愿与愁",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 1,
-    "url": "https://www.douyin.com/video/7725425593835212074",
+    "url": "https://www.douyin.com/video/7725398684447313152",
     "board": "抖音视频总榜",
     "tokens": [
-     "完整版",
-     "国家",
-     "主席",
-     "习近平",
-     "发表",
-     "二七",
-     "新年贺词",
-     "新年贺词"
+     "阿穗",
+     "翅膀",
+     "别的",
+     "孩子",
+     "越长越",
+     "越长越",
+     "本片",
+     "AI"
     ]
    },
    {
@@ -1276,23 +1263,23 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
+    "title": "解读｜专家：美以已消除对伊朗战略分歧，“斩首”行动或刺激伊朗报复升级",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 1,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34833189",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34839572",
     "board": "澎湃新闻",
     "tokens": [
-     "百万",
-     "抗癌",
-     "首进",
-     "国家",
-     "医保",
-     "上海",
-     "迎来",
-     "首批"
+     "解读",
+     "专家",
+     "美以",
+     "消除",
+     "伊朗",
+     "战略",
+     "分歧",
+     "斩首"
     ]
    },
    {
@@ -1311,89 +1298,96 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "你无意间做过哪些好事？",
+    "title": "黑天鹅突袭全球市场",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 37068000,
+    "rank": 2,
+    "url": "https://so.toutiao.com/search?keyword=%23%E9%BB%91%E5%A4%A9%E9%B9%85%E7%AA%81%E8%A2%AD%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "黑天鹅",
+     "突袭",
+     "全球",
+     "市场"
+    ]
+   },
+   {
+    "title": "伊朗革命卫队总司令瓦希迪发声",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 7809100,
+    "rank": 2,
+    "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E6%80%BB%E5%8F%B8%E4%BB%A4%E7%93%A6%E5%B8%8C%E8%BF%AA%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
+    "tokens": [
+     "伊朗",
+     "革命",
+     "卫队",
+     "总司令",
+     "瓦希迪",
+     "发声"
+    ]
+   },
+   {
+    "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 9320000,
+    "heat": 5290000,
     "rank": 2,
-    "url": "https://www.zhihu.com/question/291727586",
+    "url": "https://www.zhihu.com/question/2122291834911208614",
     "board": "知乎热榜",
     "tokens": [
-     "无意间",
-     "做过",
-     "好事"
+     "手机",
+     "国补",
+     "退出",
+     "部分",
+     "机型",
+     "降价",
+     "千元",
+     "看待"
     ]
    },
    {
-    "title": "特朗普称尚无法确认伊朗最高领袖生死",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 7808800,
-    "rank": 2,
-    "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%9A%E6%97%A0%E6%B3%95%E7%A1%AE%E8%AE%A4%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%94%9F%E6%AD%BB&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
-    "tokens": [
-     "特朗普",
-     "称尚",
-     "无法",
-     "确认",
-     "伊朗",
-     "最高",
-     "领袖",
-     "生死"
-    ]
-   },
-   {
-    "title": "129万抗癌针纳入医保后降价超100万",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 3777000,
-    "rank": 2,
-    "url": "https://so.toutiao.com/search?keyword=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "抗癌",
-     "纳入",
-     "医保",
-     "降价"
-    ]
-   },
-   {
-    "title": "一夜之间伊朗发生了什么",
+    "title": "伊朗最高领袖社媒账号更新动态",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 1731000,
+    "heat": 1184000,
     "rank": 2,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%A4%9C%E4%B9%8B%E9%97%B4%E4%BC%8A%E6%9C%97%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88",
+    "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81",
     "board": "微博热搜榜",
     "tokens": [
-     "一夜之间",
      "伊朗",
-     "发生"
+     "最高",
+     "领袖",
+     "社媒",
+     "账号",
+     "更新",
+     "动态"
     ]
    },
    {
-    "title": "我人生第一次跨年！ #跨年 #精神状态belike #搞笑 #太真实了 #大学生",
+    "title": "原来，童年也有片尾曲，全员到齐，唯独少了小时候的你。 #童年动画 #成龙历险记 #国产动画 #下水道的酸黄瓜 #童年回忆",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.douyin.com/video/7725129147953387931",
+    "url": "https://www.douyin.com/video/7725359863873719590",
     "board": "抖音视频总榜",
     "tokens": [
-     "人生",
-     "第一次",
-     "跨年",
-     "跨年",
-     "精神状态",
-     "belike",
-     "搞笑",
-     "真实"
+     "原来",
+     "童年",
+     "片尾曲",
+     "全员",
+     "唯独",
+     "小时候",
+     "童年",
+     "动画"
     ]
    },
    {
@@ -1430,36 +1424,37 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Iran",
+    "title": "Good Saturday",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 2,
-    "url": "https://twitter.com/search?q=Iran",
+    "url": "https://twitter.com/search?q=Good%20Saturday",
     "board": "X Trending (24h)",
     "tokens": [
-     "Iran"
+     "Good",
+     "Saturday"
     ]
    },
    {
-    "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
+    "title": "广西来宾警方：致一人死亡后潜逃的嫌犯韦某声已投案",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 2,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34833005",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34836458",
     "board": "澎湃新闻",
     "tokens": [
-     "安徽",
-     "卫视",
-     "跨年",
-     "晚会",
-     "全员",
-     "AI",
-     "平台",
-     "制作"
+     "广西",
+     "来宾",
+     "警方",
+     "致一人",
+     "死亡",
+     "潜逃",
+     "嫌犯",
+     "韦某"
     ]
    },
    {
@@ -1483,37 +1478,38 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "迎新文旅热力全开",
+    "title": "各地新年仪式感“溢出屏幕”",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 12539000,
+    "heat": 45275000,
     "rank": 3,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E5%90%84%E5%9C%B0%E6%96%B0%E5%B9%B4%E4%BB%AA%E5%BC%8F%E6%84%9F%E2%80%9C%E6%BA%A2%E5%87%BA%E5%B1%8F%E5%B9%95%E2%80%9D%23",
     "board": "今日头条热榜",
     "tokens": [
-     "迎新",
-     "文旅",
-     "热力",
-     "全开"
+     "各地",
+     "新年",
+     "仪式",
+     "溢出",
+     "屏幕"
     ]
    },
    {
-    "title": "国补退出后部分手机降价千元",
+    "title": "英媒称伊朗最高领袖未在袭击中身亡",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7714299,
+    "heat": 7713400,
     "rank": 3,
-    "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E6%9C%AA%E5%9C%A8%E8%A2%AD%E5%87%BB%E4%B8%AD%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "国补",
-     "退出",
-     "部分",
-     "手机",
-     "降价",
-     "千元"
+     "英媒称",
+     "伊朗",
+     "最高",
+     "领袖",
+     "袭击",
+     "身亡"
     ]
    },
    {
@@ -1521,7 +1517,7 @@ window.CATCH_DATA = {
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 6950000,
+    "heat": 5010000,
     "rank": 3,
     "url": "https://www.zhihu.com/question/2122273599398614875",
     "board": "知乎热榜",
@@ -1537,40 +1533,34 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "伊朗反击美以空袭现场画面",
+    "title": "美顺与长生",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 904000,
+    "heat": 839000,
     "rank": 3,
-    "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E5%8F%8D%E5%87%BB%E7%BE%8E%E4%BB%A5%E7%A9%BA%E8%A2%AD%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2",
+    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F",
     "board": "微博热搜榜",
     "tokens": [
-     "伊朗",
-     "反击",
-     "美以",
-     "空袭",
-     "画面"
+     "美顺",
+     "长生"
     ]
    },
    {
-    "title": "快要过年了，还记得这些老伙计吗?本作品由@LibTV制作 #寻找年味 #童年 #抖音精选#LibTV #LibTV创作者成长计划",
+    "title": "祝妹妹生日快乐 这个视角#王进#八音盒",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.douyin.com/video/7724942356813761842",
+    "url": "https://www.douyin.com/video/7725406640007241445",
     "board": "抖音视频总榜",
     "tokens": [
-     "快要",
-     "过年",
-     "记得",
-     "这些",
-     "老伙计",
-     "作品",
-     "LibTV",
-     "制作"
+     "妹妹",
+     "生日快乐",
+     "视角",
+     "王进",
+     "八音盒"
     ]
    },
    {
@@ -1611,36 +1601,36 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "MOAB",
+    "title": "Israel",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 3,
-    "url": "https://twitter.com/search?q=MOAB",
+    "url": "https://twitter.com/search?q=Israel",
     "board": "X Trending (24h)",
     "tokens": [
-     "MOAB"
+     "Israel"
     ]
    },
    {
-    "title": "12306优化候补购票，新增“接受夜间兑现”功能",
+    "title": "海南一中学校徽使用北美洲地图，回应：初衷是放眼世界，将启动优化整改",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 3,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34832162",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34839372",
     "board": "澎湃新闻",
     "tokens": [
-     "优化",
-     "候补",
-     "购票",
-     "新增",
-     "接受",
-     "夜间",
-     "兑现",
-     "功能"
+     "海南",
+     "一中",
+     "学校",
+     "使用",
+     "北美洲",
+     "地图",
+     "初衷",
+     "放眼世界"
     ]
    },
    {
@@ -1659,92 +1649,89 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "伊朗向以色列发射超30枚弹道导弹",
+    "title": "挪威司机拒载中国游客撂话我说了算",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 11346000,
+    "heat": 33540000,
     "rank": 4,
-    "url": "https://so.toutiao.com/search?keyword=%23%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9%23",
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%8C%AA%E5%A8%81%E5%8F%B8%E6%9C%BA%E6%8B%92%E8%BD%BD%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%92%82%E8%AF%9D%E6%88%91%E8%AF%B4%E4%BA%86%E7%AE%97%23",
     "board": "今日头条热榜",
     "tokens": [
-     "伊朗",
-     "以色列",
-     "发射",
-     "弹道导弹"
+     "挪威",
+     "司机",
+     "拒载",
+     "中国",
+     "游客",
+     "撂话",
+     "说了算"
     ]
    },
    {
-    "title": "迎新文旅热力全开",
+    "title": "人间烟火里的温情 千万奋斗者的奉献",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7617300,
+    "heat": 7619299,
     "rank": 4,
-    "url": "https://www.baidu.com/s?wd=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E9%97%B4%E7%83%9F%E7%81%AB%E9%87%8C%E7%9A%84%E6%B8%A9%E6%83%85+%E5%8D%83%E4%B8%87%E5%A5%8B%E6%96%97%E8%80%85%E7%9A%84%E5%A5%89%E7%8C%AE&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "迎新",
-     "文旅",
+     "人间烟火",
+     "温情",
+     "千万",
+     "奋斗者",
+     "奉献"
+    ]
+   },
+   {
+    "title": "安徽卫视推出主持人、观众、演员全员 AI 阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对 AI 脸厌烦了？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 4740000,
+    "rank": 4,
+    "url": "https://www.zhihu.com/question/2122029336039518243",
+    "board": "知乎热榜",
+    "tokens": [
+     "安徽",
+     "卫视",
+     "推出",
+     "主持人",
+     "观众",
+     "演员",
+     "全员",
+     "AI"
+    ]
+   },
+   {
+    "title": "元旦消费市场热力全开",
+    "platform": "weibo",
+    "platformName": "微博",
+    "emoji": "🐦",
+    "heat": 668000,
+    "rank": 4,
+    "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80",
+    "board": "微博热搜榜",
+    "tokens": [
+     "元旦",
+     "消费市场",
      "热力",
      "全开"
     ]
    },
    {
-    "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 4690000,
-    "rank": 4,
-    "url": "https://www.zhihu.com/question/2122291834911208614",
-    "board": "知乎热榜",
-    "tokens": [
-     "手机",
-     "国补",
-     "退出",
-     "部分",
-     "机型",
-     "降价",
-     "千元",
-     "看待"
-    ]
-   },
-   {
-    "title": "一起拼出新年贺词里的奋进中国",
-    "platform": "weibo",
-    "platformName": "微博",
-    "emoji": "🐦",
-    "heat": 713000,
-    "rank": 4,
-    "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E6%8B%BC%E5%87%BA%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E5%A5%8B%E8%BF%9B%E4%B8%AD%E5%9B%BD",
-    "board": "微博热搜榜",
-    "tokens": [
-     "一起",
-     "拼出",
-     "新年贺词",
-     "奋进",
-     "中国"
-    ]
-   },
-   {
-    "title": "警方隔空“喊话”在逃嫌疑人：回来自首吧！提醒：主动投案、如实供述，依法可以从轻或减轻处罚！@平安汝州",
+    "title": "笑死我了哈哈哈哈哈",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.douyin.com/video/7725293856865946890",
+    "url": "https://www.douyin.com/video/7725586118187562489",
     "board": "抖音视频总榜",
     "tokens": [
-     "警方",
-     "隔空",
-     "喊话",
-     "嫌疑人",
-     "回来",
-     "自首",
-     "提醒",
-     "主动"
+     "哈哈哈",
+     "哈哈"
     ]
    },
    {
@@ -1783,36 +1770,36 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Georgia",
+    "title": "IRGC",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 4,
-    "url": "https://twitter.com/search?q=Georgia",
+    "url": "https://twitter.com/search?q=IRGC",
     "board": "X Trending (24h)",
     "tokens": [
-     "Georgia"
+     "IRGC"
     ]
    },
    {
-    "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
+    "title": "律所回应律师被委托人打伤：持续通过合法途径维护受伤律师正当权益",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 4,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34786415",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34835825",
     "board": "澎湃新闻",
     "tokens": [
-     "单粒",
-     "价格",
-     "元降",
-     "一款",
-     "罕见",
-     "病药",
-     "新年",
-     "破冰"
+     "律所",
+     "律师",
+     "委托人",
+     "打伤",
+     "持续",
+     "通过",
+     "合法",
+     "途径"
     ]
    },
    {
@@ -1833,89 +1820,90 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "伊朗前最高安全官员遇袭身亡",
+    "title": "曝伊朗武装部队总参谋部副部长身亡",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7523000,
+    "heat": 30349000,
     "rank": 5,
-    "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%89%8D%E6%9C%80%E9%AB%98%E5%AE%89%E5%85%A8%E5%AE%98%E5%91%98%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
-    "board": "百度热搜",
+    "url": "https://so.toutiao.com/search?keyword=%23%E6%9B%9D%E4%BC%8A%E6%9C%97%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F%E6%80%BB%E5%8F%82%E8%B0%8B%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%E8%BA%AB%E4%BA%A1%23",
+    "board": "今日头条热榜",
     "tokens": [
      "伊朗",
-     "最高",
-     "安全",
-     "官员",
-     "遇袭",
+     "武装部队",
+     "总参谋部",
+     "部长",
      "身亡"
     ]
    },
    {
-    "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
-    "platform": "zhihu",
-    "platformName": "知乎",
-    "emoji": "💡",
-    "heat": 4540000,
-    "rank": 5,
-    "url": "https://www.zhihu.com/question/2116194532253623619",
-    "board": "知乎热榜",
-    "tokens": [
-     "很多",
-     "年轻人",
-     "降薪",
-     "入职",
-     "大厂",
-     "幼年",
-     "这是",
-     "为啥"
-    ]
-   },
-   {
-    "title": "国足终于不是养老院了",
+    "title": "中方回应美以再次打击伊朗",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 2291000,
+    "heat": 7521799,
     "rank": 5,
-    "url": "https://so.toutiao.com/search?keyword=%23%E5%9B%BD%E8%B6%B3%E7%BB%88%E4%BA%8E%E4%B8%8D%E6%98%AF%E5%85%BB%E8%80%81%E9%99%A2%E4%BA%86%23",
-    "board": "今日头条热榜",
+    "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BE%8E%E4%BB%A5%E5%86%8D%E6%AC%A1%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
+    "board": "百度热搜",
     "tokens": [
-     "终于",
-     "养老院"
+     "中方",
+     "美以",
+     "再次",
+     "打击",
+     "伊朗"
     ]
    },
    {
-    "title": "美国对伊朗发动大规模空袭",
+    "title": "除了「水开了」，汉语中还有哪些极具画面感的日常表达？",
+    "platform": "zhihu",
+    "platformName": "知乎",
+    "emoji": "💡",
+    "heat": 3550000,
+    "rank": 5,
+    "url": "https://www.zhihu.com/question/2118697326927804252",
+    "board": "知乎热榜",
+    "tokens": [
+     "除了",
+     "水开",
+     "汉语",
+     "还有",
+     "极具",
+     "画面感",
+     "日常",
+     "表达"
+    ]
+   },
+   {
+    "title": "张靓颖三国志战略版主题曲上线",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 645000,
+    "heat": 606000,
     "rank": 5,
-    "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD",
+    "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9D%93%E9%A2%96%E4%B8%89%E5%9B%BD%E5%BF%97%E6%88%98%E7%95%A5%E7%89%88%E4%B8%BB%E9%A2%98%E6%9B%B2%E4%B8%8A%E7%BA%BF",
     "board": "微博热搜榜",
     "tokens": [
-     "美国",
-     "伊朗",
-     "发动",
-     "大规模",
-     "空袭"
+     "张靓颖",
+     "三国志",
+     "战略版",
+     "主题曲",
+     "上线"
     ]
    },
    {
-    "title": "唉，运气不好的时候连筷子都跟你较劲🌞",
+    "title": "2028年 新年快乐#新年快乐 #新年倒计时",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.douyin.com/video/7725048585360094842",
+    "url": "https://www.douyin.com/video/7725543686474465634",
     "board": "抖音视频总榜",
     "tokens": [
-     "运气",
-     "不好",
-     "时候",
-     "筷子",
-     "较劲"
+     "新年快乐",
+     "新年快乐",
+     "新年",
+     "倒计时"
     ]
    },
    {
@@ -1955,123 +1943,125 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "\\#SmackDown",
+    "title": "MOAB",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 5,
-    "url": "https://twitter.com/search?q=%23SmackDown",
+    "url": "https://twitter.com/search?q=MOAB",
     "board": "X Trending (24h)",
     "tokens": [
-     "SmackDown"
+     "MOAB"
     ]
    },
    {
-    "title": "新势力2026销量成绩单：零跑跨过百万辆，小鹏、小米、蔚来均创历史新高",
+    "title": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 5,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34834341",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34833196",
     "board": "澎湃新闻",
     "tokens": [
-     "势力",
-     "销量",
-     "成绩单",
-     "零跑",
-     "跨过",
-     "万辆",
-     "小鹏",
-     "小米"
+     "港股",
+     "IPO",
+     "募资超",
+     "亿港元",
+     "新股",
+     "首日",
+     "翻倍",
+     "年末"
     ]
    },
    {
-    "title": "车厘子为啥变难吃了",
+    "title": "法医刘良谈被悬赏：大不了一条命给他",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7425300,
+    "heat": 7424900,
     "rank": 6,
-    "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%8C%BB%E5%88%98%E8%89%AF%E8%B0%88%E8%A2%AB%E6%82%AC%E8%B5%8F%EF%BC%9A%E5%A4%A7%E4%B8%8D%E4%BA%86%E4%B8%80%E6%9D%A1%E5%91%BD%E7%BB%99%E4%BB%96&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "车厘子",
-     "为啥",
-     "难吃"
+     "法医",
+     "刘良谈",
+     "悬赏",
+     "大不了",
+     "一条"
     ]
    },
    {
-    "title": "消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？",
+    "title": "王传福向经销商发放近10亿元红包",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 4539000,
+    "rank": 6,
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%8E%8B%E4%BC%A0%E7%A6%8F%E5%90%91%E7%BB%8F%E9%94%80%E5%95%86%E5%8F%91%E6%94%BE%E8%BF%9110%E4%BA%BF%E5%85%83%E7%BA%A2%E5%8C%85%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "王传福",
+     "经销商",
+     "发放",
+     "亿元",
+     "红包"
+    ]
+   },
+   {
+    "title": "伊朗总统称将对侵略者予以有力回击，凭伊朗现在的军事力量，能牵制美以吗？战争局势是否会进一步升级？",
     "platform": "zhihu",
     "platformName": "知乎",
     "emoji": "💡",
-    "heat": 4380000,
+    "heat": 2970000,
     "rank": 6,
-    "url": "https://www.zhihu.com/question/2122599232750347990",
+    "url": "https://www.zhihu.com/question/2122713012964554035",
     "board": "知乎热榜",
     "tokens": [
-     "以色列",
-     "试图",
-     "刺杀",
      "伊朗",
-     "最高",
-     "领袖",
+     "总统",
+     "侵略者",
+     "予以",
+     "有力",
+     "回击",
      "伊朗",
-     "敌方"
+     "现在"
     ]
    },
    {
-    "title": "跨年晚会纯AI零真人",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 1389000,
-    "rank": 6,
-    "url": "https://so.toutiao.com/search?keyword=%23%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E7%BA%AFAI%E9%9B%B6%E7%9C%9F%E4%BA%BA%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "跨年",
-     "晚会",
-     "AI",
-     "真人"
-    ]
-   },
-   {
-    "title": "贾玲 如果把我换成马丽呢",
+    "title": "伊朗将进行毁灭性回击",
     "platform": "weibo",
     "platformName": "微博",
     "emoji": "🐦",
-    "heat": 424000,
+    "heat": 606000,
     "rank": 6,
-    "url": "https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2+%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2",
+    "url": "https://s.weibo.com/weibo?q=%E4%BC%8A%E6%9C%97%E5%B0%86%E8%BF%9B%E8%A1%8C%E6%AF%81%E7%81%AD%E6%80%A7%E5%9B%9E%E5%87%BB",
     "board": "微博热搜榜",
     "tokens": [
-     "贾玲",
-     "如果",
-     "换成",
-     "马丽"
+     "伊朗",
+     "毁灭性",
+     "回击"
     ]
    },
    {
-    "title": "第一篇章完结：往前走，别回头 #七颗猩猩#七颗猩猩新系列 #小时候留在老家的孩子 #抖音精选app#DOU斯卡2026",
+    "title": "向大家致以美好的祝福！”跨年之夜，习近平主席温暖而坚定的声音，给予我们信心和力量。#2027新年贺词",
     "platform": "douyin",
     "platformName": "抖音",
     "emoji": "🎵",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.douyin.com/video/7725298994712765363",
+    "url": "https://www.douyin.com/video/7725422226798824704",
     "board": "抖音视频总榜",
     "tokens": [
-     "第一",
-     "篇章",
-     "完结",
-     "往前走",
-     "回头",
-     "七颗",
-     "猩猩",
-     "七颗"
+     "大家",
+     "致以",
+     "美好",
+     "祝福",
+     "跨年",
+     "之夜",
+     "习近平",
+     "主席"
     ]
    },
    {
@@ -2112,114 +2102,73 @@ window.CATCH_DATA = {
     ]
    },
    {
-    "title": "Tel Aviv",
+    "title": "Riyadh",
     "platform": "x",
     "platformName": "X",
     "emoji": "✳️",
     "heat": 0,
     "rank": 6,
-    "url": "https://twitter.com/search?q=Tel%20Aviv",
+    "url": "https://twitter.com/search?q=Riyadh",
     "board": "X Trending (24h)",
     "tokens": [
-     "Tel",
-     "Aviv"
+     "Riyadh"
     ]
    },
    {
-    "title": "蔡磊新年公开信披露近况：连唾液都无法吞咽，除了胜利我们别无选择",
+    "title": "以色列声称伊朗最高领袖已身亡，尚无法确认",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
     "heat": 0,
     "rank": 6,
-    "url": "https://www.thepaper.cn/newsDetail_forward_34832070",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34838566",
     "board": "澎湃新闻",
     "tokens": [
-     "蔡磊",
-     "新年",
-     "公开信",
-     "披露",
-     "近况",
-     "唾液",
-     "无法",
-     "吞咽"
-    ]
-   },
-   {
-    "title": "特朗普：伊朗最高领袖死亡概率五五开",
-    "platform": "news",
-    "platformName": "新闻",
-    "emoji": "📰",
-    "heat": 9289000,
-    "rank": 7,
-    "url": "https://so.toutiao.com/search?keyword=%23%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E6%AD%BB%E4%BA%A1%E6%A6%82%E7%8E%87%E4%BA%94%E4%BA%94%E5%BC%80%23",
-    "board": "今日头条热榜",
-    "tokens": [
-     "特朗普",
+     "以色列",
+     "声称",
      "伊朗",
      "最高",
      "领袖",
-     "死亡",
-     "概率",
-     "五五开"
+     "身亡",
+     "无法",
+     "确认"
     ]
    },
    {
-    "title": "美军战机从航母上起飞 空袭伊朗",
+    "title": "别图方便！插座倒装隐患极大",
     "platform": "news",
     "platformName": "新闻",
     "emoji": "📰",
-    "heat": 7330100,
+    "heat": 7327800,
     "rank": 7,
-    "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%86%9B%E6%88%98%E6%9C%BA%E4%BB%8E%E8%88%AA%E6%AF%8D%E4%B8%8A%E8%B5%B7%E9%A3%9E+%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news",
+    "url": "https://www.baidu.com/s?wd=%E5%88%AB%E5%9B%BE%E6%96%B9%E4%BE%BF%EF%BC%81%E6%8F%92%E5%BA%A7%E5%80%92%E8%A3%85%E9%9A%90%E6%82%A3%E6%9E%81%E5%A4%A7&sa=fyb_news&rsv_dl=fyb_news",
     "board": "百度热搜",
     "tokens": [
-     "美军",
-     "战机",
-     "航母",
-     "起飞",
-     "空袭",
-     "伊朗"
+     "别图",
+     "方便",
+     "插座",
+     "倒装",
+     "隐患",
+     "极大"
+    ]
+   },
+   {
+    "title": "绫濑遥杰西结婚",
+    "platform": "news",
+    "platformName": "新闻",
+    "emoji": "📰",
+    "heat": 2753000,
+    "rank": 7,
+    "url": "https://so.toutiao.com/search?keyword=%23%E7%BB%AB%E6%BF%91%E9%81%A5%E6%9D%B0%E8%A5%BF%E7%BB%93%E5%A9%9A%23",
+    "board": "今日头条热榜",
+    "tokens": [
+     "绫濑遥",
+     "杰西",
+     "结婚"
     ]
    }
   ],
-  "resonance": [
-   {
-    "token": "习近平",
-    "platforms": [
-     "douyin",
-     "weibo",
-     "zhihu"
-    ],
-    "count": 4
-   },
-   {
-    "token": "新年贺词",
-    "platforms": [
-     "douyin",
-     "weibo",
-     "zhihu"
-    ],
-    "count": 3
-   },
-   {
-    "token": "大规模",
-    "platforms": [
-     "news",
-     "weibo",
-     "zhihu"
-    ],
-    "count": 3
-   },
-   {
-    "token": "以色列",
-    "platforms": [
-     "news",
-     "zhihu"
-    ],
-    "count": 2
-   }
-  ],
+  "resonance": [],
   "slang": [
    {
     "word": "顶流",
@@ -2375,12 +2324,11 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "weibo": 2444000,
-    "douyin": 25000,
-    "zhihu": 19570000,
-    "news": 6406900
+    "douyin": 20000,
+    "zhihu": 1880000,
+    "news": 7909700
    },
-   "heat": 28445900,
+   "heat": 9809700,
    "members": [
     {
      "platform": "zhihu",
@@ -3387,17 +3335,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-25T10:00:00+08:00",
-      "label": "10:00",
-      "total": 6245000,
-      "platforms": {
-       "weibo": 170000,
-       "zhihu": 6070000,
-       "news": 5000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-25T19:00:00+08:00",
       "label": "19:00",
       "total": 5078000,
@@ -3626,16 +3563,27 @@ window.CATCH_DATA = {
        "news": 6406900
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-02T19:00:00+08:00",
+      "label": "19:00",
+      "total": 9809700,
+      "platforms": {
+       "douyin": 20000,
+       "zhihu": 1880000,
+       "news": 7909700
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-02T11:05:54.125612+08:00",
+    "updatedAt": "2027-01-02T19:58:49.738591+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 18,
     "level": "低"
    },
-   "summary": "本事件由 3 个平台共振（douyin / weibo / zhihu），综合热度约 28,445,900，各平台分项为 weibo 2444000 + douyin 25000 + zhihu 19570000 + news 6406900。本轮触发条目共 4 条，热度居前的是「听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？」等。系统抓取的真实热评样本 120 条，其中 120 条与本事件相关，近 30 天内发布的有 50 条；情绪分布为积极 42.0%、中性 58.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 3 个平台共振（douyin / weibo / zhihu），综合热度约 9,809,700，各平台分项为 douyin 20000 + zhihu 1880000 + news 7909700。本轮触发条目共 4 条，热度居前的是「听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？」等。系统抓取的真实热评样本 120 条，其中 120 条与本事件相关，近 30 天内发布的有 50 条；情绪分布为积极 42.0%、中性 58.0%、消极 0.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -3647,7 +3595,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 28,445,900（weibo 2444000 + douyin 25000 + zhihu 19570000 + news 6406900）"
+     "value": "约 9,809,700（douyin 20000 + zhihu 1880000 + news 7909700）"
     },
     {
      "label": "触发条目",
@@ -3683,12 +3631,12 @@ window.CATCH_DATA = {
    "resonance": 3,
    "commentRelevance": {
     "tokens": [
-     "主席习近平发",
-     "二七年新年贺",
-     "国家主席习近",
-     "席习近平发表",
      "七年新年贺词",
+     "国家主席习近",
+     "二七年新年贺",
      "家主席习近平",
+     "席习近平发表",
+     "主席习近平发",
      "的二"
     ],
     "total": 120,
@@ -3716,9 +3664,10 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 1770000
+    "zhihu": 530000,
+    "news": 41000
    },
-   "heat": 1770000,
+   "heat": 571000,
    "members": [
     {
      "platform": "news",
@@ -4753,17 +4702,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-25T10:00:00+08:00",
-      "label": "10:00",
-      "total": 24853800,
-      "platforms": {
-       "weibo": 100000,
-       "zhihu": 2260000,
-       "news": 22493800
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-25T19:00:00+08:00",
       "label": "19:00",
       "total": 3029000,
@@ -4981,16 +4919,26 @@ window.CATCH_DATA = {
        "zhihu": 1770000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-02T19:00:00+08:00",
+      "label": "19:00",
+      "total": 571000,
+      "platforms": {
+       "zhihu": 530000,
+       "news": 41000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-02T11:05:54.296115+08:00",
+    "updatedAt": "2027-01-02T19:58:49.831776+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 28,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 1,770,000，各平台分项为 zhihu 1770000。本轮触发条目共 4 条，热度居前的是「福建舰“全家福”亮相意味着什么」等。系统抓取的真实热评样本 458 条，其中 458 条与本事件相关，近 30 天内发布的有 288 条；情绪分布为积极 21.5%、中性 75.3%、消极 3.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 571,000，各平台分项为 zhihu 530000 + news 41000。本轮触发条目共 4 条，热度居前的是「福建舰“全家福”亮相意味着什么」等。系统抓取的真实热评样本 458 条，其中 458 条与本事件相关，近 30 天内发布的有 288 条；情绪分布为积极 21.5%、中性 75.3%、消极 3.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -5002,7 +4950,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 1,770,000（zhihu 1770000）"
+     "value": "约 571,000（zhihu 530000 + news 41000）"
     },
     {
      "label": "触发条目",
@@ -5067,10 +5015,9 @@ window.CATCH_DATA = {
     "weibo"
    ],
    "platformHeat": {
-    "weibo": 260000,
-    "news": 7425300
+    "news": 4855300
    },
-   "heat": 7685300,
+   "heat": 4855300,
    "members": [
     {
      "platform": "news",
@@ -6089,15 +6036,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-25T10:00:00+08:00",
-      "label": "10:00",
-      "total": 790000,
-      "platforms": {
-       "zhihu": 790000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-25T19:00:00+08:00",
       "label": "19:00",
       "total": 640000,
@@ -6307,16 +6245,25 @@ window.CATCH_DATA = {
        "news": 7425300
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-02T19:00:00+08:00",
+      "label": "19:00",
+      "total": 4855300,
+      "platforms": {
+       "news": 4855300
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-02T11:05:54.410315+08:00",
+    "updatedAt": "2027-01-02T19:58:49.896619+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 29,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 7,685,300，各平台分项为 weibo 260000 + news 7425300。本轮触发条目共 2 条，热度居前的是「车厘子价格走低口感却被吐槽」等。系统抓取的真实热评样本 381 条，其中 381 条与本事件相关，近 30 天内发布的有 268 条；情绪分布为积极 21.6%、中性 72.4%、消极 6.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / weibo），综合热度约 4,855,300，各平台分项为 news 4855300。本轮触发条目共 2 条，热度居前的是「车厘子价格走低口感却被吐槽」等。系统抓取的真实热评样本 381 条，其中 381 条与本事件相关，近 30 天内发布的有 268 条；情绪分布为积极 21.6%、中性 72.4%、消极 6.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -6328,7 +6275,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 7,685,300（weibo 260000 + news 7425300）"
+     "value": "约 4,855,300（news 4855300）"
     },
     {
      "label": "触发条目",
@@ -6391,10 +6338,9 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 7700000,
-    "news": 34000
+    "zhihu": 3730000
    },
-   "heat": 7734000,
+   "heat": 3730000,
    "members": [
     {
      "platform": "zhihu",
@@ -7413,16 +7359,6 @@ window.CATCH_DATA = {
    "trend": {
     "series": [
      {
-      "t": "2026-12-23T11:00:00+08:00",
-      "label": "11:00",
-      "total": 4140000,
-      "platforms": {
-       "douyin": 20000,
-       "zhihu": 4120000
-      },
-      "type": "measured"
-     },
-     {
       "t": "2026-12-23T20:00:00+08:00",
       "label": "20:00",
       "total": 1965000,
@@ -7629,16 +7565,25 @@ window.CATCH_DATA = {
        "news": 34000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-02T19:00:00+08:00",
+      "label": "19:00",
+      "total": 3730000,
+      "platforms": {
+       "zhihu": 3730000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-02T11:05:54.580675+08:00",
+    "updatedAt": "2027-01-02T19:58:49.990378+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 23,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 7,734,000，各平台分项为 zhihu 7700000 + news 34000。本轮触发条目共 2 条，热度居前的是「智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？」等。系统抓取的真实热评样本 577 条，其中 570 条与本事件相关，近 30 天内发布的有 577 条；情绪分布为积极 16.3%、中性 81.6%、消极 2.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（news / zhihu），综合热度约 3,730,000，各平台分项为 zhihu 3730000。本轮触发条目共 2 条，热度居前的是「智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？」等。系统抓取的真实热评样本 577 条，其中 570 条与本事件相关，近 30 天内发布的有 577 条；情绪分布为积极 16.3%、中性 81.6%、消极 2.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -7650,7 +7595,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 7,734,000（zhihu 7700000 + news 34000）"
+     "value": "约 3,730,000（zhihu 3730000）"
     },
     {
      "label": "触发条目",
@@ -7713,9 +7658,9 @@ window.CATCH_DATA = {
     "zhihu"
    ],
    "platformHeat": {
-    "zhihu": 7700000
+    "zhihu": 3730000
    },
-   "heat": 7700000,
+   "heat": 3730000,
    "members": [
     {
      "platform": "zhihu",
@@ -8424,31 +8369,27 @@ window.CATCH_DATA = {
     "complete": true
    },
    "sentiment": {
-    "positive": 12.0,
-    "neutral": 84.9,
-    "negative": 3.1,
+    "positive": 11.9,
+    "neutral": 85.1,
+    "negative": 3.0,
     "anger": 0.0,
-    "samples": 482,
+    "samples": 469,
     "keywords": [
      {
       "word": "好",
       "count": 29
      },
      {
-      "word": "生气",
-      "count": 9
+      "word": "差",
+      "count": 6
      },
      {
-      "word": "差",
+      "word": "生气",
       "count": 6
      },
      {
       "word": "成功",
       "count": 5
-     },
-     {
-      "word": "加油",
-      "count": 4
      },
      {
       "word": "谢谢",
@@ -8468,6 +8409,10 @@ window.CATCH_DATA = {
      },
      {
       "word": "负责",
+      "count": 3
+     },
+     {
+      "word": "加油",
       "count": 3
      },
      {
@@ -8492,12 +8437,12 @@ window.CATCH_DATA = {
    "wordcloud": [
     {
      "word": "回复",
-     "weight": 139.0,
+     "weight": 136.0,
      "sentiment": "中性"
     },
     {
      "word": "doge",
-     "weight": 56.0,
+     "weight": 54.0,
      "sentiment": "中性"
     },
     {
@@ -8507,7 +8452,7 @@ window.CATCH_DATA = {
     },
     {
      "word": "发射",
-     "weight": 21.0,
+     "weight": 19.0,
      "sentiment": "中性"
     },
     {
@@ -8526,22 +8471,22 @@ window.CATCH_DATA = {
      "sentiment": "中性"
     },
     {
-     "word": "现在",
-     "weight": 16.0,
-     "sentiment": "中性"
-    },
-    {
-     "word": "马斯克",
-     "weight": 16.0,
-     "sentiment": "中性"
-    },
-    {
      "word": "吃瓜",
      "weight": 16.0,
      "sentiment": "中性"
     },
     {
      "word": "自己",
+     "weight": 15.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "现在",
+     "weight": 15.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "马斯克",
      "weight": 15.0,
      "sentiment": "中性"
     },
@@ -8581,11 +8526,6 @@ window.CATCH_DATA = {
      "sentiment": "中性"
     },
     {
-     "word": "真的",
-     "weight": 11.0,
-     "sentiment": "中性"
-    },
-    {
      "word": "BigDick",
      "weight": 11.0,
      "sentiment": "中性"
@@ -8606,17 +8546,17 @@ window.CATCH_DATA = {
      "sentiment": "中性"
     },
     {
-     "word": "确实",
-     "weight": 11.0,
-     "sentiment": "中性"
-    },
-    {
      "word": "一样",
      "weight": 10.0,
      "sentiment": "中性"
     },
     {
      "word": "老马",
+     "weight": 10.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "真的",
      "weight": 10.0,
      "sentiment": "中性"
     },
@@ -8651,13 +8591,8 @@ window.CATCH_DATA = {
      "sentiment": "中性"
     },
     {
-     "word": "其实",
-     "weight": 9.0,
-     "sentiment": "中性"
-    },
-    {
-     "word": "那么",
-     "weight": 9.0,
+     "word": "确实",
+     "weight": 10.0,
      "sentiment": "中性"
     },
     {
@@ -8681,17 +8616,22 @@ window.CATCH_DATA = {
      "sentiment": "中性"
     },
     {
-     "word": "只能",
-     "weight": 9.0,
-     "sentiment": "中性"
-    },
-    {
      "word": "太空",
      "weight": 9.0,
      "sentiment": "中性"
     },
     {
      "word": "Grok",
+     "weight": 8.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "其实",
+     "weight": 8.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "那么",
      "weight": 8.0,
      "sentiment": "中性"
     },
@@ -8707,6 +8647,11 @@ window.CATCH_DATA = {
     },
     {
      "word": "科技",
+     "weight": 8.0,
+     "sentiment": "中性"
+    },
+    {
+     "word": "只能",
      "weight": 8.0,
      "sentiment": "中性"
     },
@@ -8734,16 +8679,6 @@ window.CATCH_DATA = {
    "wordcloudBasis": "真实热评 + 榜单标题",
    "trend": {
     "series": [
-     {
-      "t": "2026-12-19T09:00:00+08:00",
-      "label": "09:00",
-      "total": 111000,
-      "platforms": {
-       "douyin": 5000,
-       "news": 106000
-      },
-      "type": "measured"
-     },
      {
       "t": "2026-12-19T18:00:00+08:00",
       "label": "18:00",
@@ -8947,16 +8882,25 @@ window.CATCH_DATA = {
        "zhihu": 7700000
       },
       "type": "measured"
+     },
+     {
+      "t": "2027-01-02T19:00:00+08:00",
+      "label": "19:00",
+      "total": 3730000,
+      "platforms": {
+       "zhihu": 3730000
+      },
+      "type": "measured"
      }
     ],
-    "updatedAt": "2027-01-02T11:05:54.845278+08:00",
+    "updatedAt": "2027-01-02T19:58:50.143287+08:00",
     "measuredPoints": 24
    },
    "risk": {
     "score": 27,
     "level": "低"
    },
-   "summary": "本事件由 2 个平台共振（x / zhihu），综合热度约 7,700,000，各平台分项为 zhihu 7700000。本轮触发条目共 2 条，热度居前的是「如何评价 SpaceX 刚发布的 Grok 5？」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 482 条；情绪分布为积极 12.0%、中性 84.9%、消极 3.1%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
+   "summary": "本事件由 2 个平台共振（x / zhihu），综合热度约 3,730,000，各平台分项为 zhihu 3730000。本轮触发条目共 2 条，热度居前的是「如何评价 SpaceX 刚发布的 Grok 5？」等。系统抓取的真实热评样本 1000 条，其中 1000 条与本事件相关，近 30 天内发布的有 469 条；情绪分布为积极 11.9%、中性 85.1%、消极 3.0%、愤怒 0.0%，风险等级 低。本段仅陈述本轮可核验的数据事实，不含对传播机制的解释；完整的传播阶段梳理与研判要点将在分析层撰写后补入。",
    "facts": [
     {
      "label": "事件类型",
@@ -8968,7 +8912,7 @@ window.CATCH_DATA = {
     },
     {
      "label": "综合热度",
-     "value": "约 7,700,000（zhihu 7700000）"
+     "value": "约 3,730,000（zhihu 3730000）"
     },
     {
      "label": "触发条目",
@@ -8976,11 +8920,11 @@ window.CATCH_DATA = {
     },
     {
      "label": "情绪基调",
-     "value": "积极 12.0% / 中性 84.9% / 消极 3.1% / 愤怒 0.0%"
+     "value": "积极 11.9% / 中性 85.1% / 消极 3.0% / 愤怒 0.0%"
     },
     {
      "label": "热评样本与相关性",
-     "value": "1000 条真实热评中 1000 条相关（相关率 100.0%）；近 30 天样本 482 条"
+     "value": "1000 条真实热评中 1000 条相关（相关率 100.0%）；近 30 天样本 469 条"
     },
     {
      "label": "风险等级",
@@ -9013,12 +8957,12 @@ window.CATCH_DATA = {
    "commentRecency": {
     "windowDays": 30,
     "total": 1000,
-    "recent": 482,
-    "ratio": 0.482
+    "recent": 469,
+    "ratio": 0.469
    },
    "commentCount": 1000,
    "commentsFile": "assets/data/comments/E05.json"
   }
  ],
- "builtAt": "2027-01-02T11:05:56.902318+08:00"
+ "builtAt": "2027-01-02T19:58:51.468160+08:00"
 };
