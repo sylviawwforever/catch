@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-02T07:03:51.543644+08:00",
+ "generatedAt": "2027-01-02T11:05:54.898894+08:00",
  "issueDate": "2027-01-02",
  "issueNo": "043",
  "dateLabel": "2027 年 01 月 02 日",
  "weekday": "星期六",
- "mode": "full",
+ "mode": "hourly",
  "lastFullRun": "2027-01-02",
- "durationSec": 1864.7,
+ "durationSec": 39.1,
  "platformStatus": {
   "weibo": {
    "source": "tophub.today · weibo",
@@ -77,7 +77,7 @@
   "bili"
  ],
  "freshness": {
-  "generatedAt": "2027-01-02T07:03:51.543690+08:00",
+  "generatedAt": "2027-01-02T11:05:54.899052+08:00",
   "maxExpectedAgeMinutes": 90,
   "note": "页面展示最近一次成功发布的云端快照；单个平台失败会明确标记"
  },
